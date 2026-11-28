@@ -21319,7 +21319,10 @@
       "backgroundBadge": "Configurando en segundo plano",
       "reducedBadge": "Listo sin conexión",
       "retry": "Reintentar",
-      "noCloudNote": "Cero telemetría · Nunca bloquea la configuración"
+      "noCloudNote": "Cero telemetría · Nunca bloquea la configuración",
+      "compressionTitle": "Ahorro inteligente de tokens",
+      "compressionDescription": "Recorta automáticamente el ruido repetitivo de registros, archivos y salidas grandes en tu dispositivo: respuestas más rápidas y menos tokens.",
+      "compressionNative": "Nativo · Sin nube"
     },
     "productFolder": {
       "nameRequired": "Introduce un nombre para tu nueva carpeta.",

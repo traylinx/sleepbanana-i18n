@@ -21260,7 +21260,10 @@
       "backgroundBadge": "バックグラウンドで準備中",
       "reducedBadge": "オフライン対応",
       "retry": "再試行",
-      "noCloudNote": "テレメトリなし・セットアップを妨げません"
+      "noCloudNote": "テレメトリなし・セットアップを妨げません",
+      "compressionTitle": "スマートトークン節約",
+      "compressionDescription": "大きなログ、ファイル、ツール出力の重複ノイズをデバイス上で自動削減し、応答を高速化してトークン消費を抑えます。",
+      "compressionNative": "ネイティブ · クラウド不要"
     },
     "productFolder": {
       "nameRequired": "新しいフォルダの名前を入力してください。",

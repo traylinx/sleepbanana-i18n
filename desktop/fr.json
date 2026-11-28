@@ -21319,7 +21319,10 @@
       "backgroundBadge": "Configuration en arrière-plan",
       "reducedBadge": "Prêt hors ligne",
       "retry": "Réessayer",
-      "noCloudNote": "Zéro télémétrie · Ne bloque jamais la configuration"
+      "noCloudNote": "Zéro télémétrie · Ne bloque jamais la configuration",
+      "compressionTitle": "Économiseur intelligent de tokens",
+      "compressionDescription": "Supprime automatiquement le bruit répétitif des gros journaux, fichiers et sorties d'outils en local — réponses plus rapides, moins de tokens.",
+      "compressionNative": "Natif · Zéro cloud"
     },
     "productFolder": {
       "nameRequired": "Saisissez un nom pour votre nouveau dossier.",

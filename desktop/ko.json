@@ -21260,7 +21260,10 @@
       "backgroundBadge": "백그라운드에서 설정 중",
       "reducedBadge": "오프라인 준비됨",
       "retry": "다시 시도",
-      "noCloudNote": "텔레메트리 없음 · 설정을 방해하지 않음"
+      "noCloudNote": "텔레메트리 없음 · 설정을 방해하지 않음",
+      "compressionTitle": "스마트 토큰 절약",
+      "compressionDescription": "대용량 로그, 파일, 도구 출력의 반복 노이즈를 기기에서 자동으로 줄여 응답은 더 빠르게, 토큰 사용량은 더 적게 유지합니다.",
+      "compressionNative": "네이티브 · 클라우드 없음"
     },
     "productFolder": {
       "nameRequired": "새 폴더의 이름을 입력하세요.",

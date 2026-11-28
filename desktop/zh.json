@@ -21260,7 +21260,10 @@
       "backgroundBadge": "正在后台配置",
       "reducedBadge": "可离线使用",
       "retry": "重试",
-      "noCloudNote": "零遥测 · 绝不阻塞引导"
+      "noCloudNote": "零遥测 · 绝不阻塞引导",
+      "compressionTitle": "智能 Token 节省",
+      "compressionDescription": "在本地自动精简大型日志、文件和工具输出中的重复冗余内容——响应更快，消耗更少 Token。",
+      "compressionNative": "原生引擎 · 零云端"
     },
     "productFolder": {
       "nameRequired": "请输入新文件夹的名称。",

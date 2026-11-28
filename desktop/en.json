@@ -21343,7 +21343,10 @@
       "backgroundBadge": "Setting up in background",
       "reducedBadge": "Offline ready",
       "retry": "Retry",
-      "noCloudNote": "Zero telemetry · Never blocks setup"
+      "noCloudNote": "Zero telemetry · Never blocks setup",
+      "compressionTitle": "Smart Token Saver",
+      "compressionDescription": "Automatically trims repetitive noise from large logs, files, and tool outputs on-device — faster replies, fewer tokens.",
+      "compressionNative": "Native · Zero cloud"
     }
   },
   "resourceManager": {

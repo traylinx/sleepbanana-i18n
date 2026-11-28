@@ -21320,7 +21320,10 @@
       "backgroundBadge": "Configurando em segundo plano",
       "reducedBadge": "Pronto offline",
       "retry": "Tentar novamente",
-      "noCloudNote": "Zero telemetria · Nunca bloqueia a configuração"
+      "noCloudNote": "Zero telemetria · Nunca bloqueia a configuração",
+      "compressionTitle": "Economizador inteligente de tokens",
+      "compressionDescription": "Remove automaticamente o ruído repetitivo de logs, arquivos e saídas grandes no dispositivo — respostas mais rápidas e menos tokens.",
+      "compressionNative": "Nativo · Zero nuvem"
     },
     "productFolder": {
       "nameRequired": "Digite um nome para sua nova pasta.",

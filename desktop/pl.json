@@ -2918,7 +2918,10 @@
       "privateLocalReady": "Prywatnie · Lokalnie",
       "backgroundBadge": "Konfiguracja w tle",
       "reducedBadge": "Gotowe offline",
-      "noCloudNote": "Zero telemetrii · Nigdy nie blokuje konfiguracji"
+      "noCloudNote": "Zero telemetrii · Nigdy nie blokuje konfiguracji",
+      "compressionTitle": "Inteligentne oszczędzanie tokenów",
+      "compressionDescription": "Automatycznie usuwa powtarzalny szum z dużych logów, plików i wyników narzędzi lokalnie — szybsze odpowiedzi, mniej tokenów.",
+      "compressionNative": "Natywnie · Zero chmury"
     },
     "flow": {
       "language": {

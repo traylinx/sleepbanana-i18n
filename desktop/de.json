@@ -2918,7 +2918,10 @@
       "privateLocalReady": "Privat · Lokal",
       "backgroundBadge": "Wird im Hintergrund eingerichtet",
       "reducedBadge": "Offline bereit",
-      "noCloudNote": "Keine Telemetrie · Blockiert Einrichtung nie"
+      "noCloudNote": "Keine Telemetrie · Blockiert Einrichtung nie",
+      "compressionTitle": "Intelligenter Token-Sparer",
+      "compressionDescription": "Entfernt automatisch repetitives Rauschen aus großen Logs, Dateien und Tool-Ausgaben lokal auf dem Gerät — schnellere Antworten, weniger Tokens.",
+      "compressionNative": "Nativ · Keine Cloud"
     },
     "flow": {
       "language": {
