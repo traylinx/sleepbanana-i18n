@@ -82,6 +82,15 @@
       "save": "Zapisz",
       "autoPermissions": "Auto",
       "customArgsBadge": "Własny"
+    },
+    "intelligence": {
+      "title": "Prywatny Mózg AI i Inteligentne Oszczędzanie Tokenów",
+      "description": "Działa w 100% lokalnie na tym urządzeniu i automatycznie podłącza natywną kompresję tokenów do zainstalowanych narzędzi AI.",
+      "refresh": "Synchronizuj i odśwież",
+      "tokensSavedLabel": "Zaoszczędzone tokeny",
+      "compressionsLabel": "Skompresowane wyniki",
+      "connectedToolsLabel": "Automatycznie podłączone narzędzia AI",
+      "noneDetected": "Podłącza automatycznie po wykryciu"
     }
   },
   "menu": {
@@ -2921,7 +2930,9 @@
       "noCloudNote": "Zero telemetrii · Nigdy nie blokuje konfiguracji",
       "compressionTitle": "Inteligentne oszczędzanie tokenów",
       "compressionDescription": "Automatycznie usuwa powtarzalny szum z dużych logów, plików i wyników narzędzi lokalnie — szybsze odpowiedzi, mniej tokenów.",
-      "compressionNative": "Natywnie · Zero chmury"
+      "compressionNative": "Natywnie · Zero chmury",
+      "compressionSavedBadge": "Zaoszczędzono {{tokens}} tokenów ({{percent}}%)",
+      "compressionConnectedBadge": "Automatycznie połączono · {{count}} narzędzi AI"
     },
     "flow": {
       "language": {

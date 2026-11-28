@@ -338,6 +338,15 @@
         "studio": "Studio",
         "dev": "Dev"
       }
+    },
+    "intelligence": {
+      "title": "Cerebro de IA privado y ahorro inteligente de tokens",
+      "description": "Se ejecuta 100% localmente en este dispositivo y conecta automáticamente la compresión nativa de tokens con tus herramientas de IA instaladas.",
+      "refresh": "Sincronizar y actualizar",
+      "tokensSavedLabel": "Tokens ahorrados",
+      "compressionsLabel": "Salidas comprimidas",
+      "connectedToolsLabel": "Herramientas de IA conectadas",
+      "noneDetected": "Se conecta automáticamente al detectarlas"
     }
   },
   "menu": {
@@ -21322,7 +21331,9 @@
       "noCloudNote": "Cero telemetría · Nunca bloquea la configuración",
       "compressionTitle": "Ahorro inteligente de tokens",
       "compressionDescription": "Recorta automáticamente el ruido repetitivo de registros, archivos y salidas grandes en tu dispositivo: respuestas más rápidas y menos tokens.",
-      "compressionNative": "Nativo · Sin nube"
+      "compressionNative": "Nativo · Sin nube",
+      "compressionSavedBadge": "{{tokens}} tokens ahorrados ({{percent}}%)",
+      "compressionConnectedBadge": "Conectado automáticamente · {{count}} herramientas IA"
     },
     "productFolder": {
       "nameRequired": "Introduce un nombre para tu nueva carpeta.",

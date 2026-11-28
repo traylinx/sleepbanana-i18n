@@ -564,6 +564,15 @@
         "studio": "Studio",
         "dev": "Dev"
       }
+    },
+    "intelligence": {
+      "title": "Private AI Brain & Smart Token Saver",
+      "description": "Runs 100% locally on this device and auto-connects native token compression to your installed AI tools.",
+      "refresh": "Sync & Refresh",
+      "tokensSavedLabel": "Tokens saved",
+      "compressionsLabel": "Outputs compressed",
+      "connectedToolsLabel": "Auto-wired AI tools",
+      "noneDetected": "Auto-connects when detected"
     }
   },
   "menu": {
@@ -21346,7 +21355,9 @@
       "noCloudNote": "Zero telemetry · Never blocks setup",
       "compressionTitle": "Smart Token Saver",
       "compressionDescription": "Automatically trims repetitive noise from large logs, files, and tool outputs on-device — faster replies, fewer tokens.",
-      "compressionNative": "Native · Zero cloud"
+      "compressionNative": "Native · Zero cloud",
+      "compressionSavedBadge": "{{tokens}} tokens saved ({{percent}}%)",
+      "compressionConnectedBadge": "Auto-wired · {{count}} AI tools"
     }
   },
   "resourceManager": {

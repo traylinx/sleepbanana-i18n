@@ -500,6 +500,15 @@
         "studio": "Studio",
         "dev": "Dev"
       }
+    },
+    "intelligence": {
+      "title": "Cerveau IA privé et économiseur de jetons intelligent",
+      "description": "Fonctionne 100% en local sur cet appareil et connecte automatiquement la compression native de jetons à vos outils IA installés.",
+      "refresh": "Synchroniser et actualiser",
+      "tokensSavedLabel": "Jetons économisés",
+      "compressionsLabel": "Sorties compressées",
+      "connectedToolsLabel": "Outils IA connectés automatiquement",
+      "noneDetected": "Connexion automatique dès détection"
     }
   },
   "menu": {
@@ -21322,7 +21331,9 @@
       "noCloudNote": "Zéro télémétrie · Ne bloque jamais la configuration",
       "compressionTitle": "Économiseur intelligent de tokens",
       "compressionDescription": "Supprime automatiquement le bruit répétitif des gros journaux, fichiers et sorties d'outils en local — réponses plus rapides, moins de tokens.",
-      "compressionNative": "Natif · Zéro cloud"
+      "compressionNative": "Natif · Zéro cloud",
+      "compressionSavedBadge": "{{tokens}} jetons économisés ({{percent}}%)",
+      "compressionConnectedBadge": "Connecté automatiquement · {{count}} outils IA"
     },
     "productFolder": {
       "nameRequired": "Saisissez un nom pour votre nouveau dossier.",

@@ -338,6 +338,15 @@
         "studio": "Studio",
         "dev": "Dev"
       }
+    },
+    "intelligence": {
+      "title": "프라이빗 AI 브레인 및 스마트 토큰 절약기",
+      "description": "이 기기에서 100% 로컬로 실행되며 설치된 AI 도구에 네이티브 토큰 압축을 자동으로 연결합니다.",
+      "refresh": "동기화 및 새로고침",
+      "tokensSavedLabel": "절약된 토큰",
+      "compressionsLabel": "압축된 출력",
+      "connectedToolsLabel": "자동 연결된 AI 도구",
+      "noneDetected": "감지 시 자동 연결"
     }
   },
   "menu": {
@@ -21263,7 +21272,9 @@
       "noCloudNote": "텔레메트리 없음 · 설정을 방해하지 않음",
       "compressionTitle": "스마트 토큰 절약",
       "compressionDescription": "대용량 로그, 파일, 도구 출력의 반복 노이즈를 기기에서 자동으로 줄여 응답은 더 빠르게, 토큰 사용량은 더 적게 유지합니다.",
-      "compressionNative": "네이티브 · 클라우드 없음"
+      "compressionNative": "네이티브 · 클라우드 없음",
+      "compressionSavedBadge": "{{tokens}} 토큰 절약 ({{percent}}%)",
+      "compressionConnectedBadge": "자동 연결됨 · AI 도구 {{count}}개"
     },
     "productFolder": {
       "nameRequired": "새 폴더의 이름을 입력하세요.",

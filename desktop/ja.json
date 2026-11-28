@@ -338,6 +338,15 @@
         "studio": "Studio",
         "dev": "Dev"
       }
+    },
+    "intelligence": {
+      "title": "プライベート AI ブレインとスマートトークン節約",
+      "description": "このデバイス上で 100% ローカル動作し、インストール済みの AI ツールへネイティブトークン圧縮を自動連携します。",
+      "refresh": "同期して更新",
+      "tokensSavedLabel": "節約トークン数",
+      "compressionsLabel": "圧縮済み出力",
+      "connectedToolsLabel": "自動連携 AI ツール",
+      "noneDetected": "検出時に自動接続"
     }
   },
   "menu": {
@@ -21263,7 +21272,9 @@
       "noCloudNote": "テレメトリなし・セットアップを妨げません",
       "compressionTitle": "スマートトークン節約",
       "compressionDescription": "大きなログ、ファイル、ツール出力の重複ノイズをデバイス上で自動削減し、応答を高速化してトークン消費を抑えます。",
-      "compressionNative": "ネイティブ · クラウド不要"
+      "compressionNative": "ネイティブ · クラウド不要",
+      "compressionSavedBadge": "{{tokens}} トークン節約 ({{percent}}%)",
+      "compressionConnectedBadge": "自動連携 · {{count}} 個の AI ツール"
     },
     "productFolder": {
       "nameRequired": "新しいフォルダの名前を入力してください。",

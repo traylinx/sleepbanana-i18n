@@ -338,6 +338,15 @@
         "studio": "Studio",
         "dev": "Dev"
       }
+    },
+    "intelligence": {
+      "title": "私密 AI 大脑与智能 Token 节省器",
+      "description": "在本设备 100% 本地运行，并自动将原生 Token 压缩连接到你已安装的 AI 工具。",
+      "refresh": "同步并刷新",
+      "tokensSavedLabel": "已节省 Tokens",
+      "compressionsLabel": "已压缩输出",
+      "connectedToolsLabel": "自动连接的 AI 工具",
+      "noneDetected": "检测到工具后自动连接"
     }
   },
   "menu": {
@@ -21263,7 +21272,9 @@
       "noCloudNote": "零遥测 · 绝不阻塞引导",
       "compressionTitle": "智能 Token 节省",
       "compressionDescription": "在本地自动精简大型日志、文件和工具输出中的重复冗余内容——响应更快，消耗更少 Token。",
-      "compressionNative": "原生引擎 · 零云端"
+      "compressionNative": "原生引擎 · 零云端",
+      "compressionSavedBadge": "已节省 {{tokens}} tokens ({{percent}}%)",
+      "compressionConnectedBadge": "已自动连接 · {{count}} 个 AI 工具"
     },
     "productFolder": {
       "nameRequired": "请输入新文件夹的名称。",

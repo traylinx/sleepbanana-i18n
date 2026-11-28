@@ -82,6 +82,15 @@
       "save": "Speichern",
       "autoPermissions": "Auto",
       "customArgsBadge": "Eigene"
+    },
+    "intelligence": {
+      "title": "Privates KI-Gehirn & Intelligenter Token-Sparer",
+      "description": "Läuft 100% lokal auf diesem Gerät und verbindet die native Token-Komprimierung automatisch mit deinen installierten KI-Tools.",
+      "refresh": "Synchronisieren & aktualisieren",
+      "tokensSavedLabel": "Gesparte Tokens",
+      "compressionsLabel": "Komprimierte Ausgaben",
+      "connectedToolsLabel": "Automatisch verbundene KI-Tools",
+      "noneDetected": "Verbindet automatisch bei Erkennung"
     }
   },
   "menu": {
@@ -2921,7 +2930,9 @@
       "noCloudNote": "Keine Telemetrie · Blockiert Einrichtung nie",
       "compressionTitle": "Intelligenter Token-Sparer",
       "compressionDescription": "Entfernt automatisch repetitives Rauschen aus großen Logs, Dateien und Tool-Ausgaben lokal auf dem Gerät — schnellere Antworten, weniger Tokens.",
-      "compressionNative": "Nativ · Keine Cloud"
+      "compressionNative": "Nativ · Keine Cloud",
+      "compressionSavedBadge": "{{tokens}} Tokens gespart ({{percent}}%)",
+      "compressionConnectedBadge": "Automatisch verbunden · {{count}} KI-Tools"
     },
     "flow": {
       "language": {
