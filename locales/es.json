@@ -4,7 +4,7 @@
     "name": "Spanish",
     "nativeName": "Español",
     "dir": "ltr",
-    "version": "0.43.2",
+    "version": "0.43.7",
     "author": "SleepBanana Core"
   },
   "messages": {
@@ -543,6 +543,14 @@
     "conflict.diffLegend": "Borrador local (−) vs Disco (+)",
     "conflict.reloadedToast": "Recargado desde disco (borrador guardado en Historial)",
     "conflict.keptLocalToast": "Se mantuvieron tus cambios - guarda cuando quieras",
+    "conflict.noticeSubtitle": "La recarga en vivo está desactivada. Recarga para ver la nueva versión.",
+    "conflict.changedSubtitle": "La versión en disco es distinta de la que ves. Recarga para verla.",
+    "conflict.draftNotKeptToast": "No se pudieron copiar a Historial los cambios sin guardar de {name}",
+    "conflict.dismiss": "Descartar",
+    "conflict.deletedTitle": "{name} se eliminó del disco",
+    "conflict.deletedSubtitle": "Tu texto sigue abierto aquí. Consérvalo sin guardar para volver a guardarlo más tarde.",
+    "conflict.keepUnsaved": "Conservar sin guardar",
+    "conflict.reloadedCleanToast": "Recargado desde el disco",
     "props.addProperties": "Añadir propiedades",
     "props.addProperty": "Añadir propiedad YAML",
     "props.addBtn": "Añadir",

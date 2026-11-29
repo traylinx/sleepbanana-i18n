@@ -4,7 +4,7 @@
     "name": "German",
     "nativeName": "Deutsch",
     "dir": "ltr",
-    "version": "0.43.2",
+    "version": "0.43.7",
     "author": "SleepBanana Core"
   },
   "messages": {
@@ -543,6 +543,14 @@
     "conflict.diffLegend": "Lokaler Entwurf (−) vs. Festplatte (+)",
     "conflict.reloadedToast": "Von Festplatte neu geladen (Entwurf im Verlauf gesichert)",
     "conflict.keptLocalToast": "Deine Änderungen behalten - speichere, wenn bereit",
+    "conflict.noticeSubtitle": "Live-Reload ist aus. Neu laden, um die neue Version zu sehen.",
+    "conflict.changedSubtitle": "Die Version auf der Festplatte weicht von der angezeigten ab. Neu laden, um sie zu sehen.",
+    "conflict.draftNotKeptToast": "Ungespeicherte Änderungen an {name} konnten nicht in den Verlauf kopiert werden",
+    "conflict.dismiss": "Ausblenden",
+    "conflict.deletedTitle": "{name} wurde auf der Festplatte gelöscht",
+    "conflict.deletedSubtitle": "Dein Text ist hier noch geöffnet. Behalte ihn als ungespeichert, um ihn später erneut zu speichern.",
+    "conflict.keepUnsaved": "Als ungespeichert behalten",
+    "conflict.reloadedCleanToast": "Von der Festplatte neu geladen",
     "props.addProperties": "Eigenschaften hinzufügen",
     "props.addProperty": "YAML-Eigenschaft hinzufügen",
     "props.addBtn": "Hinzufügen",

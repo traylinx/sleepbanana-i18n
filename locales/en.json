@@ -4,7 +4,7 @@
     "name": "English",
     "nativeName": "English",
     "dir": "ltr",
-    "version": "0.43.2",
+    "version": "0.43.7",
     "author": "SleepBanana Core"
   },
   "messages": {
@@ -543,6 +543,14 @@
     "conflict.diffLegend": "Local draft (−) vs Disk (+)",
     "conflict.reloadedToast": "Reloaded from disk (draft saved in History)",
     "conflict.keptLocalToast": "Kept your edits - save when ready",
+    "conflict.noticeSubtitle": "Live Reload is off. Reload to see the new version.",
+    "conflict.changedSubtitle": "The version on disk differs from what you see. Reload to see it.",
+    "conflict.draftNotKeptToast": "Unsaved changes to {name} could not be copied to History",
+    "conflict.dismiss": "Dismiss",
+    "conflict.deletedTitle": "{name} was deleted on disk",
+    "conflict.deletedSubtitle": "Your text is still open here. Keep it as unsaved to save it again later.",
+    "conflict.keepUnsaved": "Keep as unsaved",
+    "conflict.reloadedCleanToast": "Reloaded from disk",
     "props.addProperties": "Add properties",
     "props.addProperty": "Add YAML property",
     "props.addBtn": "Add",

@@ -4,7 +4,7 @@
     "name": "Polish",
     "nativeName": "Polski",
     "dir": "ltr",
-    "version": "0.43.2",
+    "version": "0.43.7",
     "author": "SleepBanana Core"
   },
   "messages": {
@@ -543,6 +543,14 @@
     "conflict.diffLegend": "Lokalny szkic (−) vs Dysk (+)",
     "conflict.reloadedToast": "Wczytano z dysku (szkic zapisano w Historii)",
     "conflict.keptLocalToast": "Zachowano Twoje zmiany - zapisz, gdy będziesz gotowy",
+    "conflict.noticeSubtitle": "Odświeżanie na żywo jest wyłączone. Przeładuj, aby zobaczyć nową wersję.",
+    "conflict.changedSubtitle": "Wersja na dysku różni się od tej, którą widzisz. Przeładuj, aby ją zobaczyć.",
+    "conflict.draftNotKeptToast": "Nie udało się skopiować niezapisanych zmian w {name} do Historii",
+    "conflict.dismiss": "Ukryj",
+    "conflict.deletedTitle": "Plik {name} został usunięty z dysku",
+    "conflict.deletedSubtitle": "Twój tekst nadal jest tu otwarty. Zachowaj go jako niezapisany, aby później zapisać go ponownie.",
+    "conflict.keepUnsaved": "Zachowaj jako niezapisany",
+    "conflict.reloadedCleanToast": "Przeładowano z dysku",
     "props.addProperties": "Dodaj właściwości",
     "props.addProperty": "Dodaj właściwość YAML",
     "props.addBtn": "Dodaj",
