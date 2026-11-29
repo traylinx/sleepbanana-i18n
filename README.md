@@ -55,3 +55,16 @@ To sync built-in catalogs from the sibling repos:
 node ../sleepbanana/scripts/sync-i18n-repo.mjs
 node ../sleepbanana-desktop/config/scripts/sync-i18n-repo.mjs
 ```
+
+---
+
+## Commit Hook: Secret Scan (One-Time Setup)
+
+Every commit is scanned for secrets by [gitleaks](https://github.com/gitleaks/gitleaks) through the tracked `.githooks/pre-commit` hook (rules: [`.gitleaks.toml`](.gitleaks.toml)). This repository has no `package.json`, so nothing turns the hook on for you. Run once per clone:
+
+```bash
+git config core.hooksPath .githooks
+git config --get core.hooksPath   # prints: .githooks
+```
+
+The hook needs gitleaks 8.x (`brew install gitleaks`, or a release from https://github.com/gitleaks/gitleaks/releases); without it the commit is refused. When `CI` is set the scan is skipped. [`.github/workflows/secret-scan.yml`](.github/workflows/secret-scan.yml) scans pushed commits too, but only after the push: the hook is what stops a leak.

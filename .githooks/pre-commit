@@ -1,0 +1,25 @@
+#!/usr/bin/env sh
+# Secret scan before every commit (TR0-A.1/A.3, Spec 11 §3.5 Part C).
+# main takes direct pushes, so this hook is the only layer that blocks a leak;
+# .github/workflows/secret-scan.yml only detects it after the push.
+# Activated by core.hooksPath=.githooks (set by `npm install` / `npm ci` through the
+# "prepare" script, or once by hand: git config core.hooksPath .githooks).
+
+if [ -n "${CI:-}" ]; then
+  echo "pre-commit: CI is set; skipping the gitleaks secret scan." >&2
+  exit 0
+fi
+
+if ! command -v gitleaks >/dev/null 2>&1; then
+  cat >&2 <<'MSG'
+pre-commit: gitleaks is not installed, so staged changes cannot be scanned for secrets.
+Commit refused. Install gitleaks 8.x and commit again:
+  macOS:          brew install gitleaks
+  Linux/Windows:  https://github.com/gitleaks/gitleaks/releases
+  Go toolchain:   go install github.com/zricethezav/gitleaks/v8@latest
+MSG
+  exit 1
+fi
+
+root=$(git rev-parse --show-toplevel) || exit 1
+exec gitleaks git --pre-commit --staged --redact --verbose --no-banner --config "$root/.gitleaks.toml" "$root"

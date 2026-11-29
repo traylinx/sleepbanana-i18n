@@ -1,0 +1,28 @@
+# gitleaks config for sleepbanana-i18n (TR0-A.4, Spec 11 §3.5 Part C).
+# Used by .githooks/pre-commit (blocking; activate once with
+# `git config core.hooksPath .githooks`) and .github/workflows/secret-scan.yml (detective).
+# History baseline 2026-11-29 (default rules, --redact): 0 findings, so no allowlist.
+
+title = "sleepbanana-i18n gitleaks config"
+
+[extend]
+useDefault = true
+
+# Formats from bridge/handlers/file-lock.mjs:19-28 that the default rules do not cover.
+[[rules]]
+id = "tytus-user-key"
+description = "Tytus per-user gateway key (sk-tytus-user-<32 hex>)"
+regex = '''\bsk-tytus-user-[0-9a-f]{32}\b'''
+keywords = ["sk-tytus-user-"]
+
+[[rules]]
+id = "openrouter-api-key"
+description = "OpenRouter API key (sk-or-v1-<64 hex>)"
+regex = '''\bsk-or-v1-[0-9a-f]{64}\b'''
+keywords = ["sk-or-v1-"]
+
+[[rules]]
+id = "groq-api-key"
+description = "Groq API key (gsk_<52 alphanumerics>)"
+regex = '''\bgsk_[A-Za-z0-9]{52}\b'''
+keywords = ["gsk_"]
