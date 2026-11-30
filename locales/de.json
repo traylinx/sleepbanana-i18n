@@ -4,7 +4,7 @@
     "name": "German",
     "nativeName": "Deutsch",
     "dir": "ltr",
-    "version": "0.43.9",
+    "version": "0.43.10",
     "author": "SleepBanana Core"
   },
   "messages": {
@@ -732,6 +732,7 @@
     "search.replacing": "Ersetze...",
     "search.replaceNeedsBridge": "Installiere Local Bridge in den Einstellungen für atomares Suchen & Ersetzen.",
     "search.replaceDone": "{matches} Treffer in {files} Dateien ersetzt (Schnappschüsse gespeichert)",
+    "search.replaceConflicts": "{count} Datei(en) wurden nicht verändert: Sie haben sich nach dem Lesen geändert, oder der Verlauf konnte keine Sicherung behalten. Suche erneut, um sie zu prüfen.",
     "search.replaceFailed": "Workspace-Ersetzen fehlgeschlagen",
     "search.caseSensitive": "Groß-/Kleinschreibung",
     "search.regex": "Regulärer Ausdruck",
@@ -953,6 +954,9 @@
     "toast.handleUnavailable": "Datei-Handle nicht verfügbar - klicke auf Einbinden, um den Ordner zu aktualisieren",
     "toast.fsUnavailable": "File System Access API nicht verfügbar - installiere Local Bridge",
     "toast.selectFolderHint": "Wähle den Ordner \"{name}\" (Pfad bereits kopiert - drücke Cmd+Shift+G)",
+    "toast.imageSavedNotInserted": "{name} gespeichert. Das Dokument hat sich beim Speichern geändert, daher wurde der Link nicht eingefügt.",
+    "grant.confirmLocated": "In {path} im gewählten Ordner speichern? SleepBanana kann nur den Ordnernamen prüfen und dass diese Datei denselben Text wie {original} enthält. Wähle Abbrechen, wenn du einen anderen Ordner mit demselben Namen gewählt hast.",
+    "grant.confirmRename": "{from} im gewählten Ordner ({folder}) in {to} umbenennen? SleepBanana kann nur den Ordnernamen prüfen. Wähle Abbrechen, wenn du einen anderen Ordner mit demselben Namen gewählt hast.",
     "toast.grantPercentName": "\"{name}\" enthält ein % im Namen, das ein freigegebener Ordner noch nicht öffnen kann. Benenne die Datei um oder speichere über die Local Bridge.",
     "toast.renamedMounted": "In {name} umbenannt (Ordner eingebunden)",
     "toast.savedMounted": "Direkt gespeichert (Ordner eingebunden)",

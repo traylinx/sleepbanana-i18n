@@ -4,7 +4,7 @@
     "name": "English",
     "nativeName": "English",
     "dir": "ltr",
-    "version": "0.43.9",
+    "version": "0.43.10",
     "author": "SleepBanana Core"
   },
   "messages": {
@@ -732,6 +732,7 @@
     "search.replacing": "Replacing...",
     "search.replaceNeedsBridge": "Install Local Bridge in Settings to enable atomic multi-file Find & Replace.",
     "search.replaceDone": "Replaced {matches} matches in {files} files (auto-snapshots saved)",
+    "search.replaceConflicts": "{count} file(s) were left as they are: they changed after they were read, or History could not keep a backup. Search again to review them.",
     "search.replaceFailed": "Workspace replace failed",
     "search.caseSensitive": "Case Sensitive",
     "search.regex": "Regular Expression",
@@ -953,6 +954,9 @@
     "toast.handleUnavailable": "File handle unavailable - click Mount to refresh folder",
     "toast.fsUnavailable": "Browser File System Access is unavailable - install Local Bridge",
     "toast.selectFolderHint": "Select the folder \"{name}\" (path already copied - press Cmd+Shift+G)",
+    "toast.imageSavedNotInserted": "Saved {name}. The document changed while saving, so its link was not inserted.",
+    "grant.confirmLocated": "Save into {path} in the folder you picked? SleepBanana can only check the folder name and that this file holds the same text as {original}. Choose Cancel if you picked a different folder with the same name.",
+    "grant.confirmRename": "Rename {from} to {to} in the folder you picked ({folder})? SleepBanana can only check the folder name. Choose Cancel if you picked a different folder with the same name.",
     "toast.grantPercentName": "\"{name}\" has a % in its name, which a granted folder cannot open yet. Rename the file, or save through the Local Bridge.",
     "toast.renamedMounted": "Renamed to {name} (folder mounted)",
     "toast.savedMounted": "Saved in place (folder mounted)",

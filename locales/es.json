@@ -4,7 +4,7 @@
     "name": "Spanish",
     "nativeName": "Español",
     "dir": "ltr",
-    "version": "0.43.9",
+    "version": "0.43.10",
     "author": "SleepBanana Core"
   },
   "messages": {
@@ -732,6 +732,7 @@
     "search.replacing": "Reemplazando...",
     "search.replaceNeedsBridge": "Instala Local Bridge en Ajustes para habilitar Buscar y Reemplazar atómico.",
     "search.replaceDone": "Se reemplazaron {matches} coincidencias en {files} archivos (instantáneas guardadas)",
+    "search.replaceConflicts": "Se dejaron como estaban {count} archivo(s): cambiaron después de leerse o el Historial no pudo guardar una copia. Busca de nuevo para revisarlos.",
     "search.replaceFailed": "Error al reemplazar en el espacio",
     "search.caseSensitive": "Distinguir mayúsculas",
     "search.regex": "Expresión regular",
@@ -953,6 +954,9 @@
     "toast.handleUnavailable": "Manejador de archivo no disponible - haz clic en Montar para actualizar",
     "toast.fsUnavailable": "File System Access API no disponible - instala Local Bridge",
     "toast.selectFolderHint": "Selecciona la carpeta \"{name}\" (ruta copiada - pulsa Cmd+Shift+G)",
+    "toast.imageSavedNotInserted": "Se guardó {name}. El documento cambió mientras se guardaba, así que no se insertó el enlace.",
+    "grant.confirmLocated": "¿Guardar en {path} dentro de la carpeta elegida? SleepBanana solo puede comprobar el nombre de la carpeta y que este archivo tiene el mismo texto que {original}. Elige Cancelar si elegiste otra carpeta con el mismo nombre.",
+    "grant.confirmRename": "¿Cambiar el nombre de {from} a {to} en la carpeta elegida ({folder})? SleepBanana solo puede comprobar el nombre de la carpeta. Elige Cancelar si elegiste otra carpeta con el mismo nombre.",
     "toast.grantPercentName": "\"{name}\" tiene un % en el nombre, y una carpeta concedida aún no puede abrirlo. Cambia el nombre del archivo o guarda mediante el Local Bridge.",
     "toast.renamedMounted": "Renombrado a {name} (carpeta montada)",
     "toast.savedMounted": "Guardado en su sitio (carpeta montada)",

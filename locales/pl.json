@@ -4,7 +4,7 @@
     "name": "Polish",
     "nativeName": "Polski",
     "dir": "ltr",
-    "version": "0.43.9",
+    "version": "0.43.10",
     "author": "SleepBanana Core"
   },
   "messages": {
@@ -732,6 +732,7 @@
     "search.replacing": "Zamienianie...",
     "search.replaceNeedsBridge": "Zainstaluj Local Bridge w Ustawieniach, aby włączyć atomowe Znajdź i Zamień.",
     "search.replaceDone": "Zamieniono {matches} dopasowań w {files} plikach (zapisano migawki)",
+    "search.replaceConflicts": "Pozostawiono bez zmian pliki ({count}): zmieniły się po odczytaniu albo Historia nie mogła zachować kopii. Wyszukaj ponownie, aby je sprawdzić.",
     "search.replaceFailed": "Zamiana w przestrzeni nie powiodła się",
     "search.caseSensitive": "Rozróżniaj wielkość liter",
     "search.regex": "Wyrażenie regularne",
@@ -953,6 +954,9 @@
     "toast.handleUnavailable": "Uchwyt pliku niedostępny - kliknij Zamontuj, aby odświeżyć folder",
     "toast.fsUnavailable": "Brak dostępu do File System Access API - zainstaluj Local Bridge",
     "toast.selectFolderHint": "Wybierz folder \"{name}\" (ścieżka skopiowana - naciśnij Cmd+Shift+G)",
+    "toast.imageSavedNotInserted": "Zapisano {name}. Dokument zmienił się podczas zapisu, więc link nie został wstawiony.",
+    "grant.confirmLocated": "Zapisać w {path} w wybranym folderze? SleepBanana może sprawdzić tylko nazwę folderu i to, że ten plik ma ten sam tekst co {original}. Wybierz Anuluj, jeśli wybrano inny folder o tej samej nazwie.",
+    "grant.confirmRename": "Zmienić nazwę {from} na {to} w wybranym folderze ({folder})? SleepBanana może sprawdzić tylko nazwę folderu. Wybierz Anuluj, jeśli wybrano inny folder o tej samej nazwie.",
     "toast.grantPercentName": "Nazwa \"{name}\" zawiera znak %, którego udostępniony folder nie może jeszcze otworzyć. Zmień nazwę pliku albo zapisz przez Local Bridge.",
     "toast.renamedMounted": "Zmieniono nazwę na {name} (folder zamontowany)",
     "toast.savedMounted": "Zapisano na miejscu (folder zamontowany)",
