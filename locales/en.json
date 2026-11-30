@@ -4,7 +4,7 @@
     "name": "English",
     "nativeName": "English",
     "dir": "ltr",
-    "version": "0.43.7",
+    "version": "0.43.8",
     "author": "SleepBanana Core"
   },
   "messages": {
@@ -546,6 +546,7 @@
     "conflict.noticeSubtitle": "Live Reload is off. Reload to see the new version.",
     "conflict.changedSubtitle": "The version on disk differs from what you see. Reload to see it.",
     "conflict.draftNotKeptToast": "Unsaved changes to {name} could not be copied to History",
+    "conflict.leaveDiscardConfirm": "Unsaved changes to {name} can't be copied to History (too large, or storage is full). Discard them and leave? Choose Cancel to stay and save first.",
     "conflict.dismiss": "Dismiss",
     "conflict.deletedTitle": "{name} was deleted on disk",
     "conflict.deletedSubtitle": "Your text is still open here. Keep it as unsaved to save it again later.",

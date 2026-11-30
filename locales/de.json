@@ -4,7 +4,7 @@
     "name": "German",
     "nativeName": "Deutsch",
     "dir": "ltr",
-    "version": "0.43.7",
+    "version": "0.43.8",
     "author": "SleepBanana Core"
   },
   "messages": {
@@ -546,6 +546,7 @@
     "conflict.noticeSubtitle": "Live-Reload ist aus. Neu laden, um die neue Version zu sehen.",
     "conflict.changedSubtitle": "Die Version auf der Festplatte weicht von der angezeigten ab. Neu laden, um sie zu sehen.",
     "conflict.draftNotKeptToast": "Ungespeicherte Änderungen an {name} konnten nicht in den Verlauf kopiert werden",
+    "conflict.leaveDiscardConfirm": "Ungespeicherte Änderungen an {name} können nicht in den Verlauf kopiert werden (zu groß oder Speicher voll). Verwerfen und verlassen? Wähle Abbrechen, um zu bleiben und zuerst zu speichern.",
     "conflict.dismiss": "Ausblenden",
     "conflict.deletedTitle": "{name} wurde auf der Festplatte gelöscht",
     "conflict.deletedSubtitle": "Dein Text ist hier noch geöffnet. Behalte ihn als ungespeichert, um ihn später erneut zu speichern.",
