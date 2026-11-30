@@ -26,3 +26,14 @@ id = "groq-api-key"
 description = "Groq API key (gsk_<52 alphanumerics>)"
 regex = '''\bgsk_[A-Za-z0-9]{52}\b'''
 keywords = ["gsk_"]
+
+# Opaque Bearer tokens (file-lock.mjs SECRET_VALUE_PATTERNS, first entry). The default rules
+# only catch provider-prefixed values, so "Authorization: Bearer <opaque>" passed (TR0-A.7
+# acceptance 2026-11-30). Entropy keeps placeholders such as "Bearer YOUR_TOKEN" out.
+[[rules]]
+id = "bearer-token"
+description = "Opaque token after 'Bearer' (Authorization header or string)"
+regex = '''(?i)\bbearer\s+([A-Za-z0-9._~+/=-]{20,})'''
+secretGroup = 1
+entropy = 3.5
+keywords = ["bearer"]
