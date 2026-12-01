@@ -4,7 +4,7 @@
     "name": "Spanish",
     "nativeName": "Español",
     "dir": "ltr",
-    "version": "0.43.10",
+    "version": "0.43.14",
     "author": "SleepBanana Core"
   },
   "messages": {
@@ -1671,6 +1671,33 @@
     "emptyState.standaloneSubtitle": "Abre cualquier carpeta o archivo local para leer, editar y organizar tu trabajo, o conversa con Operator.",
     "emptyState.folderSubtitle": "Esta carpeta está vacía. Abre otra carpeta, inicia Operator o crea tu primera nota abajo.",
     "emptyState.openFolder": "Abrir carpeta",
-    "emptyState.openOperator": "Abrir Operator"
+    "emptyState.openOperator": "Abrir Operator",
+    "harness.refuse.title": "Sesión no guardada en disco",
+    "harness.refuse.deleteTitle": "Sesión no eliminada del disco",
+    "harness.refuse.notDispatchedTitle": "La solicitud no se inició",
+    "harness.refuse.uncertainTitle": "Resultado desconocido",
+    "harness.refuse.schemaNewer": "Escrita por una versión más nueva de SleepBanana. Actualiza para editar; borrador conservado.",
+    "harness.refuse.unreadable": "El almacenamiento de sesiones en disco no es legible. Borrador conservado.",
+    "harness.refuse.lockStuck": "El bloqueo de sesión está atascado. Cierra el proceso o ejecuta el comando de reparación:",
+    "harness.refuse.lockBusy": "El almacenamiento de sesiones está ocupado. Reintenta en un momento; borrador conservado.",
+    "harness.refuse.unsupportedVol": "Esta unidad no admite bloqueos seguros. Borrador conservado.",
+    "harness.refuse.hostIdentity": "El archivo de identidad del host no es legible. Ejecuta el comando de reparación:",
+    "harness.refuse.upgradeBridge": "Actualiza Local Bridge antes de guardar sesiones compartidas. Borrador conservado.",
+    "harness.refuse.notDispatched": "La solicitud no se inició — seguro reintentar. Borrador conservado.",
+    "harness.refuse.uncertain": "Resultado desconocido — recarga para verificar antes de reintentar. Borrador conservado.",
+    "harness.refuse.conflict": "Actualizada en otra pestaña. Se recargó la última conversación; borrador sin guardar conservado.",
+    "harness.refuse.deleted": "La sesión se eliminó del disco. Borrador sin guardar conservado.",
+    "harness.refuse.unknown": "Operación en disco rechazada ({code}). Borrador conservado.",
+    "harness.refuse.copyCmd": "Copiar comando",
+    "harness.refuse.copyDraft": "Copiar borrador",
+    "harness.refuse.copied": "Copiado al portapapeles",
+    "harness.refuse.copyFailed": "No se pudo copiar al portapapeles",
+    "harness.refuse.toastRefused": "No guardado ({code}) — borrador conservado",
+    "harness.refuse.toastRefusedRepair": "No guardado ({code}). Ejecuta: {cmd}",
+    "harness.refuse.toastDeleteRefused": "No eliminado ({code})",
+    "harness.refuse.toastDeleteRepair": "No eliminado ({code}). Ejecuta: {cmd}",
+    "harness.refuse.toastNotDispatched": "La solicitud no se inició — seguro reintentar",
+    "harness.refuse.toastUncertain": "Resultado desconocido — recarga para verificar antes de reintentar",
+    "harness.refuse.toastDeleted": "Sesión eliminada"
   }
 }

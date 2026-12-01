@@ -4,7 +4,7 @@
     "name": "German",
     "nativeName": "Deutsch",
     "dir": "ltr",
-    "version": "0.43.10",
+    "version": "0.43.14",
     "author": "SleepBanana Core"
   },
   "messages": {
@@ -1671,6 +1671,33 @@
     "emptyState.standaloneSubtitle": "Öffne einen lokalen Ordner oder eine Datei zum Lesen und Bearbeiten oder starte einen Chat mit Operator.",
     "emptyState.folderSubtitle": "Dieser Ordner ist leer. Öffne einen anderen Ordner, starte Operator oder erstelle unten deine erste Notiz.",
     "emptyState.openFolder": "Ordner öffnen",
-    "emptyState.openOperator": "Operator öffnen"
+    "emptyState.openOperator": "Operator öffnen",
+    "harness.refuse.title": "Sitzung nicht auf Datenträger gespeichert",
+    "harness.refuse.deleteTitle": "Sitzung nicht vom Datenträger gelöscht",
+    "harness.refuse.notDispatchedTitle": "Anfrage nicht gestartet",
+    "harness.refuse.uncertainTitle": "Ergebnis unbekannt",
+    "harness.refuse.schemaNewer": "Von einer neueren SleepBanana-Version geschrieben. Zum Bearbeiten aktualisieren; Entwurf bleibt erhalten.",
+    "harness.refuse.unreadable": "Sitzungsspeicher auf Datenträger unlesbar. Entwurf bleibt erhalten.",
+    "harness.refuse.lockStuck": "Sitzungssperre hängt. Beende den Prozess oder führe den Reparaturbefehl aus:",
+    "harness.refuse.lockBusy": "Sitzungsspeicher ist belegt. Gleich erneut versuchen; Entwurf bleibt erhalten.",
+    "harness.refuse.unsupportedVol": "Dieses Laufwerk unterstützt keine sicheren Sperren. Entwurf bleibt erhalten.",
+    "harness.refuse.hostIdentity": "Host-Identitätsdatei ist unlesbar. Führe den Reparaturbefehl aus:",
+    "harness.refuse.upgradeBridge": "Aktualisiere Local Bridge vor dem Speichern geteilter Sitzungen. Entwurf bleibt erhalten.",
+    "harness.refuse.notDispatched": "Anfrage nicht gestartet — sicher erneut versuchen. Entwurf bleibt erhalten.",
+    "harness.refuse.uncertain": "Ergebnis unbekannt — vor erneutem Versuch neu laden. Entwurf bleibt erhalten.",
+    "harness.refuse.conflict": "In anderem Tab geändert. Aktueller Verlauf neu geladen; ungespeicherter Entwurf erhalten.",
+    "harness.refuse.deleted": "Sitzung wurde auf Datenträger gelöscht. Ungespeicherter Entwurf erhalten.",
+    "harness.refuse.unknown": "Datenträgervorgang abgelehnt ({code}). Entwurf bleibt erhalten.",
+    "harness.refuse.copyCmd": "Befehl kopieren",
+    "harness.refuse.copyDraft": "Entwurf kopieren",
+    "harness.refuse.copied": "In Zwischenablage kopiert",
+    "harness.refuse.copyFailed": "Kopieren fehlgeschlagen",
+    "harness.refuse.toastRefused": "Nicht gespeichert ({code}) — Entwurf erhalten",
+    "harness.refuse.toastRefusedRepair": "Nicht gespeichert ({code}). Ausführen: {cmd}",
+    "harness.refuse.toastDeleteRefused": "Nicht gelöscht ({code})",
+    "harness.refuse.toastDeleteRepair": "Nicht gelöscht ({code}). Ausführen: {cmd}",
+    "harness.refuse.toastNotDispatched": "Anfrage nicht gestartet — sicher erneut versuchen",
+    "harness.refuse.toastUncertain": "Ergebnis unbekannt — vor erneutem Versuch neu laden",
+    "harness.refuse.toastDeleted": "Sitzung gelöscht"
   }
 }

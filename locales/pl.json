@@ -4,7 +4,7 @@
     "name": "Polish",
     "nativeName": "Polski",
     "dir": "ltr",
-    "version": "0.43.10",
+    "version": "0.43.14",
     "author": "SleepBanana Core"
   },
   "messages": {
@@ -1671,6 +1671,33 @@
     "emptyState.standaloneSubtitle": "Otwórz lokalny folder lub plik, aby czytać, edytować i porządkować pracę, albo porozmawiaj z Operatorem.",
     "emptyState.folderSubtitle": "Ten folder jest pusty. Otwórz inny folder, uruchom Operatora lub utwórz pierwszą notatkę poniżej.",
     "emptyState.openFolder": "Otwórz folder",
-    "emptyState.openOperator": "Otwórz Operatora"
+    "emptyState.openOperator": "Otwórz Operatora",
+    "harness.refuse.title": "Sesja nie została zapisana na dysku",
+    "harness.refuse.deleteTitle": "Sesja nie została usunięta z dysku",
+    "harness.refuse.notDispatchedTitle": "Żądanie nie wystartowało",
+    "harness.refuse.uncertainTitle": "Wynik nieznany",
+    "harness.refuse.schemaNewer": "Zapisano w nowszej wersji SleepBanana. Zaktualizuj, aby edytować; szkic zachowany.",
+    "harness.refuse.unreadable": "Magazyn sesji na dysku jest nieczytelny. Szkic zachowany.",
+    "harness.refuse.lockStuck": "Blokada sesji jest zablokowana. Zamknij proces lub uruchom polecenie naprawy:",
+    "harness.refuse.lockBusy": "Magazyn sesji jest zajęty. Spróbuj za chwilę; szkic zachowany.",
+    "harness.refuse.unsupportedVol": "Ten dysk nie obsługuje bezpiecznych blokad. Szkic zachowany.",
+    "harness.refuse.hostIdentity": "Plik tożsamości hosta jest nieczytelny. Uruchom polecenie naprawy:",
+    "harness.refuse.upgradeBridge": "Zaktualizuj Local Bridge przed zapisem współdzielonych sesji. Szkic zachowany.",
+    "harness.refuse.notDispatched": "Żądanie nie wystartowało — można bezpiecznie ponowić. Szkic zachowany.",
+    "harness.refuse.uncertain": "Wynik nieznany — odśwież przed ponowieniem. Szkic zachowany.",
+    "harness.refuse.conflict": "Zmieniono w innej karcie. Wczytano aktualną rozmowę; niezapisany szkic zachowany.",
+    "harness.refuse.deleted": "Sesja została usunięta z dysku. Niezapisany szkic zachowany.",
+    "harness.refuse.unknown": "Operacja dyskowa odrzucona ({code}). Szkic zachowany.",
+    "harness.refuse.copyCmd": "Kopiuj polecenie",
+    "harness.refuse.copyDraft": "Kopiuj szkic",
+    "harness.refuse.copied": "Skopiowano do schowka",
+    "harness.refuse.copyFailed": "Nie udało się skopiować do schowka",
+    "harness.refuse.toastRefused": "Nie zapisano ({code}) — szkic zachowany",
+    "harness.refuse.toastRefusedRepair": "Nie zapisano ({code}). Uruchom: {cmd}",
+    "harness.refuse.toastDeleteRefused": "Nie usunięto ({code})",
+    "harness.refuse.toastDeleteRepair": "Nie usunięto ({code}). Uruchom: {cmd}",
+    "harness.refuse.toastNotDispatched": "Żądanie nie wystartowało — można bezpiecznie ponowić",
+    "harness.refuse.toastUncertain": "Wynik nieznany — odśwież przed ponowieniem",
+    "harness.refuse.toastDeleted": "Sesja usunięta"
   }
 }
