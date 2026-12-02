@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repo": "traylinx/sleepbanana-i18n",
   "branch": "main",
-  "canonicalKeys": 1691,
+  "canonicalKeys": 1718,
   "updatedAt": "2026-12-02",
   "locales": [
     {
@@ -13,8 +13,8 @@
       "bundled": true,
       "file": "locales/en.json",
       "coveragePct": 100,
-      "translatedKeys": 1691,
-      "version": "0.43.14",
+      "translatedKeys": 1718,
+      "version": "0.43.15",
       "author": "SleepBanana Core"
     },
     {
@@ -25,8 +25,8 @@
       "bundled": true,
       "file": "locales/pl.json",
       "coveragePct": 100,
-      "translatedKeys": 1691,
-      "version": "0.43.14",
+      "translatedKeys": 1718,
+      "version": "0.43.15",
       "author": "SleepBanana Core"
     },
     {
@@ -37,8 +37,8 @@
       "bundled": true,
       "file": "locales/es.json",
       "coveragePct": 100,
-      "translatedKeys": 1691,
-      "version": "0.43.14",
+      "translatedKeys": 1718,
+      "version": "0.43.15",
       "author": "SleepBanana Core"
     },
     {
@@ -49,8 +49,8 @@
       "bundled": true,
       "file": "locales/de.json",
       "coveragePct": 100,
-      "translatedKeys": 1691,
-      "version": "0.43.14",
+      "translatedKeys": 1718,
+      "version": "0.43.15",
       "author": "SleepBanana Core"
     },
     {
@@ -61,7 +61,7 @@
       "bundled": false,
       "file": "locales/zh.json",
       "coveragePct": 100,
-      "translatedKeys": 1691,
+      "translatedKeys": 1718,
       "version": "0.43.2",
       "author": "SleepBanana Community"
     },

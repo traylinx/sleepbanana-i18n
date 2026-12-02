@@ -4,7 +4,7 @@
     "name": "English",
     "nativeName": "English",
     "dir": "ltr",
-    "version": "0.43.14",
+    "version": "0.43.15",
     "author": "SleepBanana Core"
   },
   "messages": {
@@ -1698,6 +1698,33 @@
     "harness.refuse.toastDeleteRepair": "Not deleted ({code}). Run: {cmd}",
     "harness.refuse.toastNotDispatched": "Request did not start — safe to retry",
     "harness.refuse.toastUncertain": "Outcome unknown — reload to verify before retrying",
-    "harness.refuse.toastDeleted": "Session deleted"
+    "harness.refuse.toastDeleted": "Session deleted",
+    "memory.err.title": "Memory not saved",
+    "memory.err.readTitle": "Memory unreadable",
+    "memory.err.lockBusy": "Memory is busy. Retry in a moment.",
+    "memory.err.lockStuck": "Memory lock is stuck. Quit the holder or run:",
+    "memory.err.upgradeBridge": "Upgrade Local Bridge before modifying MEMORY.md.",
+    "memory.err.unavailable": "Local Bridge unavailable. Disk MEMORY.md unchanged.",
+    "memory.err.uncertain": "Save outcome unknown. Re-read disk before retrying.",
+    "memory.err.casConflict": "MEMORY.md changed on disk. Draft kept — reload or copy it.",
+    "memory.err.baseHashRequired": "Reload MEMORY.md before saving (missing base hash).",
+    "memory.err.browserStorageFailed": "Could not save memory to browser storage.",
+    "memory.err.recheckBtn": "Re-read & check",
+    "memory.err.retryBtn": "Retry",
+    "memory.err.reloadBtn": "Reload from disk",
+    "memory.toast.savedDisk": "Saved MEMORY.md (active next session)",
+    "memory.toast.savedBrowser": "Saved Memory (browser storage)",
+    "memory.toast.memoSavedDisk": "Memo saved to MEMORY.md",
+    "memory.toast.memoSavedBrowser": "Memo saved to Memory",
+    "memory.toast.reloadFailed": "Could not reload MEMORY.md from disk",
+    "memory.toast.verifiedMatch": "Verified: disk MEMORY.md matches your change",
+    "memory.toast.verifiedDiff": "Disk MEMORY.md differs — retry or reload",
+    "memory.toast.linked": "Linked memory → {target}",
+    "memory.toast.autoLinked": "Auto-linked memory → {target}",
+    "memory.toast.unlinked": "Switched to standalone ~/.sleepbanana/memory",
+    "memory.toast.promptSaved": "Saved /{name} template",
+    "memory.toast.promptSaveFailed": "Could not save prompt template",
+    "memory.toast.promptRemoved": "Removed /{name} template",
+    "memory.toast.revealNeedBridge": "Install Local Bridge to open ~/.sleepbanana"
   }
 }

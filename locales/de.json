@@ -4,7 +4,7 @@
     "name": "German",
     "nativeName": "Deutsch",
     "dir": "ltr",
-    "version": "0.43.14",
+    "version": "0.43.15",
     "author": "SleepBanana Core"
   },
   "messages": {
@@ -1698,6 +1698,33 @@
     "harness.refuse.toastDeleteRepair": "Nicht gelöscht ({code}). Ausführen: {cmd}",
     "harness.refuse.toastNotDispatched": "Anfrage nicht gestartet — sicher erneut versuchen",
     "harness.refuse.toastUncertain": "Ergebnis unbekannt — vor erneutem Versuch neu laden",
-    "harness.refuse.toastDeleted": "Sitzung gelöscht"
+    "harness.refuse.toastDeleted": "Sitzung gelöscht",
+    "memory.err.title": "Speicher nicht gesichert",
+    "memory.err.readTitle": "Speicher unlesbar",
+    "memory.err.lockBusy": "Speicher ist belegt. Gleich erneut versuchen.",
+    "memory.err.lockStuck": "Speichersperre hängt. Halter beenden oder ausführen:",
+    "memory.err.upgradeBridge": "Local Bridge vor Änderungen an MEMORY.md aktualisieren.",
+    "memory.err.unavailable": "Local Bridge nicht verfügbar. MEMORY.md unverändert.",
+    "memory.err.uncertain": "Speicherergebnis unbekannt. Erst neu laden, dann erneut versuchen.",
+    "memory.err.casConflict": "MEMORY.md wurde extern geändert. Entwurf behalten — neu laden oder kopieren.",
+    "memory.err.baseHashRequired": "MEMORY.md vor dem Speichern neu laden (Basis-Hash fehlt).",
+    "memory.err.browserStorageFailed": "Speicher konnte im Browser nicht gesichert werden.",
+    "memory.err.recheckBtn": "Neu lesen & prüfen",
+    "memory.err.retryBtn": "Erneut versuchen",
+    "memory.err.reloadBtn": "Von Disk laden",
+    "memory.toast.savedDisk": "MEMORY.md gespeichert (ab nächster Sitzung aktiv)",
+    "memory.toast.savedBrowser": "Speicher gesichert (Browser-Speicher)",
+    "memory.toast.memoSavedDisk": "Notiz in MEMORY.md gespeichert",
+    "memory.toast.memoSavedBrowser": "Notiz im Speicher gesichert",
+    "memory.toast.reloadFailed": "MEMORY.md konnte nicht neu geladen werden",
+    "memory.toast.verifiedMatch": "Geprüft: MEMORY.md stimmt mit deiner Änderung überein",
+    "memory.toast.verifiedDiff": "MEMORY.md weicht ab — erneut versuchen oder neu laden",
+    "memory.toast.linked": "Speicher verknüpft → {target}",
+    "memory.toast.autoLinked": "Speicher automatisch verknüpft → {target}",
+    "memory.toast.unlinked": "Zurück auf eigenständiges ~/.sleepbanana/memory",
+    "memory.toast.promptSaved": "Vorlage /{name} gespeichert",
+    "memory.toast.promptSaveFailed": "Prompt-Vorlage konnte nicht gespeichert werden",
+    "memory.toast.promptRemoved": "Vorlage /{name} entfernt",
+    "memory.toast.revealNeedBridge": "Local Bridge installieren, um ~/.sleepbanana zu öffnen"
   }
 }

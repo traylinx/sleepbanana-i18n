@@ -4,7 +4,7 @@
     "name": "Spanish",
     "nativeName": "Español",
     "dir": "ltr",
-    "version": "0.43.14",
+    "version": "0.43.15",
     "author": "SleepBanana Core"
   },
   "messages": {
@@ -1698,6 +1698,33 @@
     "harness.refuse.toastDeleteRepair": "No eliminado ({code}). Ejecuta: {cmd}",
     "harness.refuse.toastNotDispatched": "La solicitud no se inició — seguro reintentar",
     "harness.refuse.toastUncertain": "Resultado desconocido — recarga para verificar antes de reintentar",
-    "harness.refuse.toastDeleted": "Sesión eliminada"
+    "harness.refuse.toastDeleted": "Sesión eliminada",
+    "memory.err.title": "Memoria no guardada",
+    "memory.err.readTitle": "Memoria ilegible",
+    "memory.err.lockBusy": "Memoria ocupada. Reintenta en un momento.",
+    "memory.err.lockStuck": "Bloqueo de memoria atascado. Cierra el proceso o ejecuta:",
+    "memory.err.upgradeBridge": "Actualiza Local Bridge antes de modificar MEMORY.md.",
+    "memory.err.unavailable": "Local Bridge no disponible. MEMORY.md en disco sin cambios.",
+    "memory.err.uncertain": "Resultado desconocido. Vuelve a leer del disco antes de reintentar.",
+    "memory.err.casConflict": "MEMORY.md cambió en disco. Borrador conservado — recárgalo o cópialo.",
+    "memory.err.baseHashRequired": "Recarga MEMORY.md antes de guardar (falta el hash base).",
+    "memory.err.browserStorageFailed": "No se pudo guardar la memoria en el navegador.",
+    "memory.err.recheckBtn": "Releer y verificar",
+    "memory.err.retryBtn": "Reintentar",
+    "memory.err.reloadBtn": "Recargar del disco",
+    "memory.toast.savedDisk": "MEMORY.md guardado (activo en la próxima sesión)",
+    "memory.toast.savedBrowser": "Memoria guardada (almacenamiento del navegador)",
+    "memory.toast.memoSavedDisk": "Nota guardada en MEMORY.md",
+    "memory.toast.memoSavedBrowser": "Nota guardada en Memoria",
+    "memory.toast.reloadFailed": "No se pudo recargar MEMORY.md del disco",
+    "memory.toast.verifiedMatch": "Verificado: MEMORY.md en disco coincide con tu cambio",
+    "memory.toast.verifiedDiff": "MEMORY.md en disco difiere — reintenta o recarga",
+    "memory.toast.linked": "Memoria vinculada → {target}",
+    "memory.toast.autoLinked": "Memoria vinculada automáticamente → {target}",
+    "memory.toast.unlinked": "De vuelta a ~/.sleepbanana/memory independiente",
+    "memory.toast.promptSaved": "Plantilla /{name} guardada",
+    "memory.toast.promptSaveFailed": "No se pudo guardar la plantilla",
+    "memory.toast.promptRemoved": "Plantilla /{name} eliminada",
+    "memory.toast.revealNeedBridge": "Instala Local Bridge para abrir ~/.sleepbanana"
   }
 }

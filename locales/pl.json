@@ -4,7 +4,7 @@
     "name": "Polish",
     "nativeName": "Polski",
     "dir": "ltr",
-    "version": "0.43.14",
+    "version": "0.43.15",
     "author": "SleepBanana Core"
   },
   "messages": {
@@ -1698,6 +1698,33 @@
     "harness.refuse.toastDeleteRepair": "Nie usunięto ({code}). Uruchom: {cmd}",
     "harness.refuse.toastNotDispatched": "Żądanie nie wystartowało — można bezpiecznie ponowić",
     "harness.refuse.toastUncertain": "Wynik nieznany — odśwież przed ponowieniem",
-    "harness.refuse.toastDeleted": "Sesja usunięta"
+    "harness.refuse.toastDeleted": "Sesja usunięta",
+    "memory.err.title": "Pamięć nie zapisana",
+    "memory.err.readTitle": "Pamięć nieczytelna",
+    "memory.err.lockBusy": "Pamięć zajęta. Spróbuj ponownie za chwilę.",
+    "memory.err.lockStuck": "Blokada pamięci utknęła. Zamknij proces lub uruchom:",
+    "memory.err.upgradeBridge": "Zaktualizuj Local Bridge przed modyfikacją MEMORY.md.",
+    "memory.err.unavailable": "Local Bridge niedostępny. Plik MEMORY.md bez zmian.",
+    "memory.err.uncertain": "Wynik zapisu nieznany. Odczytaj plik przed ponowieniem.",
+    "memory.err.casConflict": "MEMORY.md zmieniono na dysku. Szkic zachowany — przeładuj lub skopiuj.",
+    "memory.err.baseHashRequired": "Przeładuj MEMORY.md przed zapisem (brak skrótu bazowego).",
+    "memory.err.browserStorageFailed": "Nie udało się zapisać pamięci w przeglądarce.",
+    "memory.err.recheckBtn": "Odczytaj i sprawdź",
+    "memory.err.retryBtn": "Ponów",
+    "memory.err.reloadBtn": "Wczytaj z dysku",
+    "memory.toast.savedDisk": "Zapisano MEMORY.md (aktywne w kolejnej sesji)",
+    "memory.toast.savedBrowser": "Zapisano pamięć (pamięć przeglądarki)",
+    "memory.toast.memoSavedDisk": "Notatka zapisana w MEMORY.md",
+    "memory.toast.memoSavedBrowser": "Notatka zapisana w pamięci",
+    "memory.toast.reloadFailed": "Nie udało się przeładować MEMORY.md z dysku",
+    "memory.toast.verifiedMatch": "Zweryfikowano: MEMORY.md na dysku zawiera zmianę",
+    "memory.toast.verifiedDiff": "MEMORY.md na dysku różni się — ponów lub przeładuj",
+    "memory.toast.linked": "Połączono pamięć → {target}",
+    "memory.toast.autoLinked": "Automatycznie połączono pamięć → {target}",
+    "memory.toast.unlinked": "Powrót do samodzielnego ~/.sleepbanana/memory",
+    "memory.toast.promptSaved": "Zapisano szablon /{name}",
+    "memory.toast.promptSaveFailed": "Nie udało się zapisać szablonu promptu",
+    "memory.toast.promptRemoved": "Usunięto szablon /{name}",
+    "memory.toast.revealNeedBridge": "Zainstaluj Local Bridge, aby otworzyć ~/.sleepbanana"
   }
 }
