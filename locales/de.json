@@ -1775,6 +1775,8 @@
     "memory.toast.promptSaved": "Vorlage /{name} gespeichert",
     "memory.toast.promptSaveFailed": "Prompt-Vorlage konnte nicht gespeichert werden",
     "memory.toast.promptRemoved": "Vorlage /{name} entfernt",
-    "memory.toast.revealNeedBridge": "Local Bridge installieren, um ~/.sleepbanana zu öffnen"
+    "memory.toast.revealNeedBridge": "Local Bridge installieren, um ~/.sleepbanana zu öffnen",
+    "apps.editIn": "In {app} bearbeiten",
+    "apps.openErr": "Konnte nicht in {app} öffnen"
   }
 }

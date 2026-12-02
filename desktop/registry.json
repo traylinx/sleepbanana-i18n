@@ -3,8 +3,8 @@
   "repo": "traylinx/sleepbanana-i18n",
   "branch": "main",
   "surface": "desktop",
-  "canonicalKeys": 17386,
-  "updatedAt": "2026-11-30",
+  "canonicalKeys": 17456,
+  "updatedAt": "2026-12-03",
   "locales": [
     {
       "code": "en",
@@ -16,7 +16,7 @@
       "version": "1.2.6",
       "author": "SleepBanana Core",
       "coveragePct": 100,
-      "translatedKeys": 17386
+      "translatedKeys": 17456
     },
     {
       "code": "es",
@@ -28,7 +28,7 @@
       "version": "1.2.6",
       "author": "SleepBanana Core",
       "coveragePct": 100,
-      "translatedKeys": 17386
+      "translatedKeys": 17456
     },
     {
       "code": "fr",
@@ -40,7 +40,7 @@
       "version": "1.2.6",
       "author": "SleepBanana Core",
       "coveragePct": 100,
-      "translatedKeys": 17386
+      "translatedKeys": 17456
     },
     {
       "code": "ja",
@@ -52,7 +52,7 @@
       "version": "1.2.6",
       "author": "SleepBanana Core",
       "coveragePct": 100,
-      "translatedKeys": 17386
+      "translatedKeys": 17456
     },
     {
       "code": "ko",
@@ -64,7 +64,7 @@
       "version": "1.2.6",
       "author": "SleepBanana Core",
       "coveragePct": 100,
-      "translatedKeys": 17386
+      "translatedKeys": 17456
     },
     {
       "code": "pt",
@@ -76,7 +76,7 @@
       "version": "1.2.6",
       "author": "SleepBanana Core",
       "coveragePct": 100,
-      "translatedKeys": 17386
+      "translatedKeys": 17456
     },
     {
       "code": "zh",
@@ -88,7 +88,7 @@
       "version": "1.2.6",
       "author": "SleepBanana Core",
       "coveragePct": 100,
-      "translatedKeys": 17386
+      "translatedKeys": 17456
     },
     {
       "code": "de",
@@ -97,8 +97,8 @@
       "dir": "ltr",
       "bundled": false,
       "file": "desktop/de.json",
-      "coveragePct": 8,
-      "translatedKeys": 1465,
+      "coveragePct": 9,
+      "translatedKeys": 1535,
       "version": "1.2.3",
       "author": "SleepBanana Community"
     },
@@ -109,8 +109,8 @@
       "dir": "ltr",
       "bundled": false,
       "file": "desktop/pl.json",
-      "coveragePct": 8,
-      "translatedKeys": 1465,
+      "coveragePct": 9,
+      "translatedKeys": 1535,
       "version": "1.2.3",
       "author": "SleepBanana Community"
     }

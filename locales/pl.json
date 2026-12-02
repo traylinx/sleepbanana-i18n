@@ -1775,6 +1775,8 @@
     "memory.toast.promptSaved": "Zapisano szablon /{name}",
     "memory.toast.promptSaveFailed": "Nie udało się zapisać szablonu promptu",
     "memory.toast.promptRemoved": "Usunięto szablon /{name}",
-    "memory.toast.revealNeedBridge": "Zainstaluj Local Bridge, aby otworzyć ~/.sleepbanana"
+    "memory.toast.revealNeedBridge": "Zainstaluj Local Bridge, aby otworzyć ~/.sleepbanana",
+    "apps.editIn": "Edytuj w {app}",
+    "apps.openErr": "Nie można otworzyć w {app}"
   }
 }

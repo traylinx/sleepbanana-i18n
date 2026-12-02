@@ -1775,6 +1775,8 @@
     "memory.toast.promptSaved": "Plantilla /{name} guardada",
     "memory.toast.promptSaveFailed": "No se pudo guardar la plantilla",
     "memory.toast.promptRemoved": "Plantilla /{name} eliminada",
-    "memory.toast.revealNeedBridge": "Instala Local Bridge para abrir ~/.sleepbanana"
+    "memory.toast.revealNeedBridge": "Instala Local Bridge para abrir ~/.sleepbanana",
+    "apps.editIn": "Editar en {app}",
+    "apps.openErr": "No se pudo abrir en {app}"
   }
 }

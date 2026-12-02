@@ -1775,6 +1775,8 @@
     "memory.toast.promptSaved": "已保存 /{name} 模板",
     "memory.toast.promptSaveFailed": "无法保存提示模板",
     "memory.toast.promptRemoved": "已删除 /{name} 模板",
-    "memory.toast.revealNeedBridge": "安装 Local Bridge 以打开 ~/.sleepbanana"
+    "memory.toast.revealNeedBridge": "安装 Local Bridge 以打开 ~/.sleepbanana",
+    "apps.editIn": "在 {app} 中编辑",
+    "apps.openErr": "无法在 {app} 中打开"
   }
 }

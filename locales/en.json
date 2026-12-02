@@ -1775,6 +1775,8 @@
     "memory.toast.promptSaved": "Saved /{name} template",
     "memory.toast.promptSaveFailed": "Could not save prompt template",
     "memory.toast.promptRemoved": "Removed /{name} template",
-    "memory.toast.revealNeedBridge": "Install Local Bridge to open ~/.sleepbanana"
+    "memory.toast.revealNeedBridge": "Install Local Bridge to open ~/.sleepbanana",
+    "apps.editIn": "Edit in {app}",
+    "apps.openErr": "Could not open in {app}"
   }
 }
