@@ -3153,7 +3153,12 @@
       "systemBadge": "System",
       "reconfirmCancelled": "Erneute Bestätigung abgebrochen",
       "actionCancelled": "Aktion abgebrochen",
-      "rollbackFailed": "Zurücksetzen fehlgeschlagen"
+      "rollbackFailed": "Zurücksetzen fehlgeschlagen",
+      "managedStorage": "Verwalteter Speicher: {{used}} MiB / {{cap}} MiB",
+      "managedAppSize": "{{size}} MiB",
+      "uninstall": "Deinstallieren",
+      "uninstallFailed": "{{appId}} konnte nicht deinstalliert werden",
+      "confirmUninstall": "{{appId}} und gespeicherte Versionen deinstallieren"
     }
   }
 }

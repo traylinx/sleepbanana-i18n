@@ -21736,7 +21736,12 @@
       "systemBadge": "System",
       "reconfirmCancelled": "Re-confirmation cancelled",
       "actionCancelled": "Action cancelled",
-      "rollbackFailed": "Rollback failed"
+      "rollbackFailed": "Rollback failed",
+      "managedStorage": "관리 저장소: {{used}} MiB / {{cap}} MiB",
+      "managedAppSize": "{{size}} MiB",
+      "uninstall": "제거",
+      "uninstallFailed": "{{appId}}을(를) 제거할 수 없습니다",
+      "confirmUninstall": "{{appId}} 및 보관된 버전 제거"
     }
   }
 }

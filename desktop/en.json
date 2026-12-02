@@ -21736,7 +21736,12 @@
       "systemBadge": "System",
       "reconfirmCancelled": "Re-confirmation cancelled",
       "actionCancelled": "Action cancelled",
-      "rollbackFailed": "Rollback failed"
+      "rollbackFailed": "Rollback failed",
+      "managedStorage": "Managed storage: {{used}} MiB / {{cap}} MiB",
+      "managedAppSize": "{{size}} MiB",
+      "uninstall": "Uninstall",
+      "uninstallFailed": "Could not uninstall {{appId}}",
+      "confirmUninstall": "Uninstall {{appId}} and its retained versions"
     }
   }
 }

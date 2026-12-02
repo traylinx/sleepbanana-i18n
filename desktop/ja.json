@@ -21736,7 +21736,12 @@
       "systemBadge": "System",
       "reconfirmCancelled": "Re-confirmation cancelled",
       "actionCancelled": "Action cancelled",
-      "rollbackFailed": "Rollback failed"
+      "rollbackFailed": "Rollback failed",
+      "managedStorage": "管理ストレージ: {{used}} MiB / {{cap}} MiB",
+      "managedAppSize": "{{size}} MiB",
+      "uninstall": "アンインストール",
+      "uninstallFailed": "{{appId}} をアンインストールできませんでした",
+      "confirmUninstall": "{{appId}} と保持されたバージョンをアンインストール"
     }
   }
 }

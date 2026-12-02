@@ -3,7 +3,7 @@
   "repo": "traylinx/sleepbanana-i18n",
   "branch": "main",
   "surface": "desktop",
-  "canonicalKeys": 17456,
+  "canonicalKeys": 17461,
   "updatedAt": "2026-12-03",
   "locales": [
     {
@@ -16,7 +16,7 @@
       "version": "1.2.6",
       "author": "SleepBanana Core",
       "coveragePct": 100,
-      "translatedKeys": 17456
+      "translatedKeys": 17461
     },
     {
       "code": "es",
@@ -28,7 +28,7 @@
       "version": "1.2.6",
       "author": "SleepBanana Core",
       "coveragePct": 100,
-      "translatedKeys": 17456
+      "translatedKeys": 17461
     },
     {
       "code": "fr",
@@ -40,7 +40,7 @@
       "version": "1.2.6",
       "author": "SleepBanana Core",
       "coveragePct": 100,
-      "translatedKeys": 17456
+      "translatedKeys": 17461
     },
     {
       "code": "ja",
@@ -52,7 +52,7 @@
       "version": "1.2.6",
       "author": "SleepBanana Core",
       "coveragePct": 100,
-      "translatedKeys": 17456
+      "translatedKeys": 17461
     },
     {
       "code": "ko",
@@ -64,7 +64,7 @@
       "version": "1.2.6",
       "author": "SleepBanana Core",
       "coveragePct": 100,
-      "translatedKeys": 17456
+      "translatedKeys": 17461
     },
     {
       "code": "pt",
@@ -76,7 +76,7 @@
       "version": "1.2.6",
       "author": "SleepBanana Core",
       "coveragePct": 100,
-      "translatedKeys": 17456
+      "translatedKeys": 17461
     },
     {
       "code": "zh",
@@ -88,7 +88,7 @@
       "version": "1.2.6",
       "author": "SleepBanana Core",
       "coveragePct": 100,
-      "translatedKeys": 17456
+      "translatedKeys": 17461
     },
     {
       "code": "de",
@@ -98,7 +98,7 @@
       "bundled": false,
       "file": "desktop/de.json",
       "coveragePct": 9,
-      "translatedKeys": 1535,
+      "translatedKeys": 1540,
       "version": "1.2.3",
       "author": "SleepBanana Community"
     },
@@ -110,7 +110,7 @@
       "bundled": false,
       "file": "desktop/pl.json",
       "coveragePct": 9,
-      "translatedKeys": 1535,
+      "translatedKeys": 1540,
       "version": "1.2.3",
       "author": "SleepBanana Community"
     }

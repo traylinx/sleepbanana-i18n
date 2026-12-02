@@ -3153,7 +3153,12 @@
       "systemBadge": "Systemowa",
       "reconfirmCancelled": "Anulowano ponowne potwierdzenie",
       "actionCancelled": "Akcja anulowana",
-      "rollbackFailed": "Nie udało się przywrócić wersji"
+      "rollbackFailed": "Nie udało się przywrócić wersji",
+      "managedStorage": "Zarządzana pamięć: {{used}} MiB / {{cap}} MiB",
+      "managedAppSize": "{{size}} MiB",
+      "uninstall": "Odinstaluj",
+      "uninstallFailed": "Nie można odinstalować {{appId}}",
+      "confirmUninstall": "Odinstaluj {{appId}} oraz zachowane wersje"
     }
   }
 }

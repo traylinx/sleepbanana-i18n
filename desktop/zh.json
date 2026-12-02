@@ -21736,7 +21736,12 @@
       "systemBadge": "系统",
       "reconfirmCancelled": "已取消重新确认",
       "actionCancelled": "操作已取消",
-      "rollbackFailed": "回滚失败"
+      "rollbackFailed": "回滚失败",
+      "managedStorage": "受管存储：{{used}} MiB / {{cap}} MiB",
+      "managedAppSize": "{{size}} MiB",
+      "uninstall": "卸载",
+      "uninstallFailed": "无法卸载 {{appId}}",
+      "confirmUninstall": "卸载 {{appId}} 及其保留版本"
     }
   }
 }
