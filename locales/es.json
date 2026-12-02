@@ -1384,6 +1384,8 @@
     "action.say.view.activity.open": "Abrir actividad de acciones y confianza",
     "action.say.view.settings.open": "Abrir configuración",
     "action.say.view.help.open": "Abrir centro de ayuda",
+    "action.say.help.search": "Buscar en las guías sin conexión de SleepBanana",
+    "action.say.help.read": "Leer una guía sin conexión de SleepBanana",
     "action.say.view.localOpen.open": "Abrir diálogo de carpeta/archivo local",
     "action.say.view.quickOpen.open": "Abrir selector rápido de archivos",
     "action.say.view.findReplace.open": "Abrir buscar y reemplazar en editor",

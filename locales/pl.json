@@ -1384,6 +1384,8 @@
     "action.say.view.activity.open": "Otwórz dziennik aktywności i zaufania",
     "action.say.view.settings.open": "Otwórz ustawienia",
     "action.say.view.help.open": "Otwórz centrum pomocy",
+    "action.say.help.search": "Przeszukaj wbudowane poradniki SleepBanana",
+    "action.say.help.read": "Odczytaj wbudowany poradnik SleepBanana",
     "action.say.view.localOpen.open": "Otwórz okno lokalnego folderu/pliku",
     "action.say.view.quickOpen.open": "Otwórz szybkie otwieranie plików",
     "action.say.view.findReplace.open": "Otwórz znajdź i zamień w edytorze",

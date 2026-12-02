@@ -1384,6 +1384,8 @@
     "action.say.view.activity.open": "Open Action Activity & Trust modal",
     "action.say.view.settings.open": "Open Settings",
     "action.say.view.help.open": "Open Help Center",
+    "action.say.help.search": "Search SleepBanana offline help guides",
+    "action.say.help.read": "Read a SleepBanana offline help guide",
     "action.say.view.localOpen.open": "Open Local Folder/File dialog",
     "action.say.view.quickOpen.open": "Open Quick File Switcher",
     "action.say.view.findReplace.open": "Open Editor Find & Replace",

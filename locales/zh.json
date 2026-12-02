@@ -1384,6 +1384,8 @@
     "action.say.view.activity.open": "打开操作活动与信任窗口",
     "action.say.view.settings.open": "打开设置",
     "action.say.view.help.open": "打开帮助中心",
+    "action.say.help.search": "搜索 SleepBanana 离线帮助指南",
+    "action.say.help.read": "阅读 SleepBanana 离线帮助指南",
     "action.say.view.localOpen.open": "打开本地文件夹/文件对话框",
     "action.say.view.quickOpen.open": "打开快速文件切换",
     "action.say.view.findReplace.open": "打开编辑器查找与替换",

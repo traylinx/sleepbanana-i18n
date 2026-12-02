@@ -1384,6 +1384,8 @@
     "action.say.view.activity.open": "Aktionsverlauf & Vertrauen öffnen",
     "action.say.view.settings.open": "Einstellungen öffnen",
     "action.say.view.help.open": "Hilfecenter öffnen",
+    "action.say.help.search": "Offline-Hilfeanleitungen von SleepBanana durchsuchen",
+    "action.say.help.read": "Eine Offline-Hilfeanleitung von SleepBanana lesen",
     "action.say.view.localOpen.open": "Lokalen Ordner-/Dateidialog öffnen",
     "action.say.view.quickOpen.open": "Schnellöffnung für Dateien öffnen",
     "action.say.view.findReplace.open": "Suchen & Ersetzen im Editor öffnen",
