@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "repo": "traylinx/sleepbanana-i18n",
   "branch": "main",
-  "canonicalKeys": 1738,
-  "updatedAt": "2026-12-02T04:17:10.416Z",
+  "canonicalKeys": 1766,
+  "updatedAt": "2026-12-02",
   "locales": [
     {
       "code": "en",
@@ -13,8 +13,8 @@
       "bundled": true,
       "file": "locales/en.json",
       "coveragePct": 100,
-      "translatedKeys": 1738,
-      "version": "0.43.17",
+      "translatedKeys": 1766,
+      "version": "0.43.19",
       "author": "SleepBanana Core"
     },
     {
@@ -25,8 +25,8 @@
       "bundled": true,
       "file": "locales/pl.json",
       "coveragePct": 100,
-      "translatedKeys": 1738,
-      "version": "0.43.17",
+      "translatedKeys": 1766,
+      "version": "0.43.19",
       "author": "SleepBanana Core"
     },
     {
@@ -37,8 +37,8 @@
       "bundled": true,
       "file": "locales/es.json",
       "coveragePct": 100,
-      "translatedKeys": 1738,
-      "version": "0.43.17",
+      "translatedKeys": 1766,
+      "version": "0.43.19",
       "author": "SleepBanana Core"
     },
     {
@@ -49,8 +49,8 @@
       "bundled": true,
       "file": "locales/de.json",
       "coveragePct": 100,
-      "translatedKeys": 1738,
-      "version": "0.43.17",
+      "translatedKeys": 1766,
+      "version": "0.43.19",
       "author": "SleepBanana Core"
     },
     {
@@ -61,8 +61,8 @@
       "bundled": false,
       "file": "locales/zh.json",
       "coveragePct": 100,
-      "translatedKeys": 1738,
-      "version": "0.43.17",
+      "translatedKeys": 1766,
+      "version": "0.43.19",
       "author": "SleepBanana Community"
     },
     {
@@ -74,7 +74,7 @@
       "file": "locales/fr.json",
       "coveragePct": 18,
       "translatedKeys": 321,
-      "version": "0.43.17",
+      "version": "0.43.2",
       "author": "SleepBanana Community"
     },
     {
@@ -86,7 +86,7 @@
       "file": "locales/ja.json",
       "coveragePct": 18,
       "translatedKeys": 321,
-      "version": "0.43.17",
+      "version": "0.43.2",
       "author": "SleepBanana Community"
     },
     {
@@ -98,7 +98,7 @@
       "file": "locales/ko.json",
       "coveragePct": 18,
       "translatedKeys": 321,
-      "version": "0.43.17",
+      "version": "0.43.2",
       "author": "SleepBanana Community"
     },
     {
@@ -110,7 +110,7 @@
       "file": "locales/pt.json",
       "coveragePct": 18,
       "translatedKeys": 321,
-      "version": "0.43.17",
+      "version": "0.43.2",
       "author": "SleepBanana Community"
     }
   ]
