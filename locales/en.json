@@ -4,7 +4,7 @@
     "name": "English",
     "nativeName": "English",
     "dir": "ltr",
-    "version": "0.43.25",
+    "version": "0.43.27",
     "author": "SleepBanana Core"
   },
   "messages": {
@@ -1777,6 +1777,25 @@
     "memory.toast.promptRemoved": "Removed /{name} template",
     "memory.toast.revealNeedBridge": "Install Local Bridge to open ~/.sleepbanana",
     "apps.editIn": "Edit in {app}",
-    "apps.openErr": "Could not open in {app}"
+    "apps.openErr": "Could not open in {app}",
+    "popupAttention.heading": "Agents needing you",
+    "popupAttention.revealing": "Showing in Desktop...",
+    "popupAttention.revealed": "Shown in Desktop.",
+    "popupAttention.busy": "Desktop is busy. Close the dialog and try again.",
+    "popupAttention.noWindow": "No Desktop window is open.",
+    "popupAttention.stale": "This item is no longer available.",
+    "popupAttention.rateLimited": "Too many requests. Try again in a minute.",
+    "popupAttention.unavailable": "Could not show this item in Desktop.",
+    "popupAttention.status.working": "Working",
+    "popupAttention.status.monitoring": "Monitoring",
+    "popupAttention.status.blocked": "Blocked",
+    "popupAttention.status.waiting": "Waiting",
+    "popupAttention.status.done": "Done",
+    "popupAttention.status.failed": "Failed",
+    "popupAttention.status.interrupted": "Interrupted",
+    "popupAttention.status.unconfirmed": "Unconfirmed",
+    "popupAttention.status.unverifiable": "Unverifiable",
+    "popupAttention.status.idle": "Idle",
+    "popupAttention.status.unknown": "Unknown"
   }
 }

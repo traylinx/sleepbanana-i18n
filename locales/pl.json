@@ -4,7 +4,7 @@
     "name": "Polish",
     "nativeName": "Polski",
     "dir": "ltr",
-    "version": "0.43.25",
+    "version": "0.43.27",
     "author": "SleepBanana Core"
   },
   "messages": {
@@ -1777,6 +1777,25 @@
     "memory.toast.promptRemoved": "Usunięto szablon /{name}",
     "memory.toast.revealNeedBridge": "Zainstaluj Local Bridge, aby otworzyć ~/.sleepbanana",
     "apps.editIn": "Edytuj w {app}",
-    "apps.openErr": "Nie można otworzyć w {app}"
+    "apps.openErr": "Nie można otworzyć w {app}",
+    "popupAttention.heading": "Agenci wymagający uwagi",
+    "popupAttention.revealing": "Pokazywanie w aplikacji Desktop...",
+    "popupAttention.revealed": "Pokazano w aplikacji Desktop.",
+    "popupAttention.busy": "Aplikacja Desktop jest zajęta. Zamknij okno dialogowe i spróbuj ponownie.",
+    "popupAttention.noWindow": "Żadne okno aplikacji Desktop nie jest otwarte.",
+    "popupAttention.stale": "Ta pozycja nie jest już dostępna.",
+    "popupAttention.rateLimited": "Zbyt wiele żądań. Spróbuj ponownie za minutę.",
+    "popupAttention.unavailable": "Nie udało się pokazać tej pozycji w aplikacji Desktop.",
+    "popupAttention.status.working": "Pracuje",
+    "popupAttention.status.monitoring": "Monitoruje",
+    "popupAttention.status.blocked": "Zablokowany",
+    "popupAttention.status.waiting": "Czeka",
+    "popupAttention.status.done": "Zakończono",
+    "popupAttention.status.failed": "Niepowodzenie",
+    "popupAttention.status.interrupted": "Przerwano",
+    "popupAttention.status.unconfirmed": "Niepotwierdzony",
+    "popupAttention.status.unverifiable": "Nie można zweryfikować",
+    "popupAttention.status.idle": "Bezczynny",
+    "popupAttention.status.unknown": "Nieznany"
   }
 }
