@@ -3158,7 +3158,15 @@
       "managedAppSize": "{{size}} MiB",
       "uninstall": "Deinstallieren",
       "uninstallFailed": "{{appId}} konnte nicht deinstalliert werden",
-      "confirmUninstall": "{{appId}} und gespeicherte Versionen deinstallieren"
+      "confirmUninstall": "{{appId}} und gespeicherte Versionen deinstallieren",
+      "pendingApprovals": "Ausstehende Genehmigungen: {{count}}",
+      "pendingApprovalEntry": "{{appId}}: {{summary}}",
+      "pickApp": "App anhängen",
+      "pickerAppId": "@{{appId}}",
+      "inventoryUnavailable": "App-Inventar nicht verfügbar",
+      "enableDriver": "KI-Treiber unter Apps aktivieren",
+      "sr05Posture": "SleepBanana-Apps laufen hinter dem eingeschränkten MCP-Gate; ändernde Aktionen erfordern eine Genehmigung.",
+      "appChipTooltip": "@{{appId}} — eingeschränkt hinter dem SleepBanana MCP-Gate"
     }
   }
 }

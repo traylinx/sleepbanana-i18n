@@ -21742,7 +21742,15 @@
       "managedAppSize": "{{size}} MiB",
       "uninstall": "Désinstaller",
       "uninstallFailed": "Impossible de désinstaller {{appId}}",
-      "confirmUninstall": "Désinstaller {{appId}} et ses versions conservées"
+      "confirmUninstall": "Désinstaller {{appId}} et ses versions conservées",
+      "pendingApprovals": "Approbations en attente : {{count}}",
+      "pendingApprovalEntry": "{{appId}} : {{summary}}",
+      "pickApp": "Joindre une application",
+      "pickerAppId": "@{{appId}}",
+      "inventoryUnavailable": "Inventaire des applications indisponible",
+      "enableDriver": "Activez un pilote IA dans Apps",
+      "sr05Posture": "Les apps SleepBanana s'exécutent derrière la passerelle MCP confinée ; les modifications exigent une approbation.",
+      "appChipTooltip": "@{{appId}} — confiné derrière la passerelle MCP SleepBanana"
     }
   }
 }

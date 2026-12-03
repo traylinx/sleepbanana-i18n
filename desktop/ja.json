@@ -21741,7 +21741,15 @@
       "managedAppSize": "{{size}} MiB",
       "uninstall": "アンインストール",
       "uninstallFailed": "{{appId}} をアンインストールできませんでした",
-      "confirmUninstall": "{{appId}} と保持されたバージョンをアンインストール"
+      "confirmUninstall": "{{appId}} と保持されたバージョンをアンインストール",
+      "pendingApprovals": "保留中の承認: {{count}}",
+      "pendingApprovalEntry": "{{appId}}: {{summary}}",
+      "pickApp": "アプリを添付",
+      "pickerAppId": "@{{appId}}",
+      "inventoryUnavailable": "アプリ一覧を利用できません",
+      "enableDriver": "Apps で AI ドライバーを有効にしてください",
+      "sr05Posture": "SleepBanana アプリは隔離された MCP ゲート経由で実行され、変更操作には承認が必要です。",
+      "appChipTooltip": "@{{appId}} — SleepBanana MCP ゲートで隔離されています"
     }
   }
 }

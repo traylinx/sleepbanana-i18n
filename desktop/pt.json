@@ -21741,7 +21741,15 @@
       "managedAppSize": "{{size}} MiB",
       "uninstall": "Desinstalar",
       "uninstallFailed": "Não foi possível desinstalar {{appId}}",
-      "confirmUninstall": "Desinstalar {{appId}} e suas versões retidas"
+      "confirmUninstall": "Desinstalar {{appId}} e suas versões retidas",
+      "pendingApprovals": "Aprovações pendentes: {{count}}",
+      "pendingApprovalEntry": "{{appId}}: {{summary}}",
+      "pickApp": "Anexar app",
+      "pickerAppId": "@{{appId}}",
+      "inventoryUnavailable": "Inventário de apps indisponível",
+      "enableDriver": "Ative um driver de IA em Apps",
+      "sr05Posture": "Os apps do SleepBanana rodam atrás do gate MCP confinado; operações de escrita exigem aprovação.",
+      "appChipTooltip": "@{{appId}} — confinado atrás do gate MCP do SleepBanana"
     }
   }
 }

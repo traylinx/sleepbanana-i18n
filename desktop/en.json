@@ -21741,7 +21741,15 @@
       "managedAppSize": "{{size}} MiB",
       "uninstall": "Uninstall",
       "uninstallFailed": "Could not uninstall {{appId}}",
-      "confirmUninstall": "Uninstall {{appId}} and its retained versions"
+      "confirmUninstall": "Uninstall {{appId}} and its retained versions",
+      "pendingApprovals": "Pending approvals: {{count}}",
+      "pendingApprovalEntry": "{{appId}}: {{summary}}",
+      "pickApp": "Attach app",
+      "pickerAppId": "@{{appId}}",
+      "inventoryUnavailable": "App inventory unavailable",
+      "enableDriver": "Enable an AI driver in Apps",
+      "sr05Posture": "SleepBanana apps run behind the confined MCP gate; mutating operations require approval.",
+      "appChipTooltip": "@{{appId}} — confined behind SleepBanana MCP gate"
     }
   }
 }

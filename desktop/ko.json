@@ -21741,7 +21741,15 @@
       "managedAppSize": "{{size}} MiB",
       "uninstall": "제거",
       "uninstallFailed": "{{appId}}을(를) 제거할 수 없습니다",
-      "confirmUninstall": "{{appId}} 및 보관된 버전 제거"
+      "confirmUninstall": "{{appId}} 및 보관된 버전 제거",
+      "pendingApprovals": "대기 중인 승인: {{count}}",
+      "pendingApprovalEntry": "{{appId}}: {{summary}}",
+      "pickApp": "앱 첨부",
+      "pickerAppId": "@{{appId}}",
+      "inventoryUnavailable": "앱 목록을 사용할 수 없습니다",
+      "enableDriver": "Apps에서 AI 드라이버를 활성화하세요",
+      "sr05Posture": "SleepBanana 앱은 격리된 MCP 게이트 뒤에서 실행되며 변경 작업에는 승인이 필요합니다.",
+      "appChipTooltip": "@{{appId}} — SleepBanana MCP 게이트로 격리됨"
     }
   }
 }
