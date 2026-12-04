@@ -1,4 +1,53 @@
 {
+  "workspaceSurface": {
+    "retryWithDraft": "Send or clear your draft before retrying.",
+    "retryBusy": "Wait until the conversation is ready to retry.",
+    "assistant": "Assistant",
+    "retry": "Retry",
+    "retryHint": "Send the original prompt again.",
+    "idle": "Idle",
+    "loading": "Loading",
+    "unavailable": "Unavailable",
+    "noUsage": "No usage",
+    "awakeMode": "Keep awake: {{mode}}",
+    "floatingTitle": "Floating Workspace",
+    "floatingStart": "What would you like to open?"
+  },
+  "appStoreCopy": {
+    "readWorkspace": "Read workspace files",
+    "writeWorkspace": "Write workspace files",
+    "writeClipboard": "Write to the clipboard",
+    "localSummary": "A local app for opening files.",
+    "verified_oss": "Verified open source",
+    "official": "Official",
+    "custom": "Custom",
+    "team_catalog": "Team catalog",
+    "confined_mcp": "Workspace-limited MCP",
+    "unconfined_mcp": "Unrestricted MCP",
+    "script_exec": "Runs scripts",
+    "open_only": "Opens files only",
+    "web_wasm_app": "Web app",
+    "read": "Read",
+    "write": "Write",
+    "wordcraft": "Edit Word documents and track changes. The assistant can work only with files in your workspace.",
+    "photocraft": "Edit layered photos and Photoshop files. The assistant can work only with files in your workspace.",
+    "pdfcraft": "Inspect PDFs, extract content, and split or merge documents.",
+    "gridcraft": "Open and edit Excel or CSV spreadsheets. Assistant tools are not available for this app.",
+    "unknown": "Not specified",
+    "auditHelp": "Installation through the App Store is unavailable until the security review is complete."
+  },
+  "quickCommandLaunch": {
+    "target": "Run in",
+    "tab": "New tab",
+    "popup": "Popup",
+    "background": "Background",
+    "split": "Split right",
+    "size": "Popup size",
+    "shortcuts": "Quick Commands",
+    "unavailable": "Cannot run this command in the selected workspace.",
+    "exited": "{{label}} exited with code {{code}}.",
+    "shortcutHint": "Assign a shortcut in Settings → Shortcuts."
+  },
   "csv": {
     "detectingDelimiter": "Detecting delimiter…",
     "indexProgress": "Indexing CSV… {{percent}}%",
@@ -382,6 +431,14 @@
         "terminalControlledHint": "Set by terminal interface.",
         "terminalControlledTooltip": "Matching your terminal interface. Turn off Match terminal interface to change this."
       },
+      "windowTitle": {
+        "template": "Window title template",
+        "hint": "Use {repo}, {worktree}, {branch}, or {tab}. Leave blank to show only SleepBanana.",
+        "privacy": "Hide workspace details in the window title",
+        "privacyHint": "Show only SleepBanana without changing your template.",
+        "invalid": "Invalid placeholder: {{placeholder}}.",
+        "tooLong": "Use at most {{limit}} characters."
+      },
       "appFont": {
         "title": "App Font"
       },
@@ -549,22 +606,7 @@
     "sidebar": {
       "showDeveloperSettings": "Show Developer Settings"
     },
-    "general": {
-      "workspaceMode": {
-        "defaultMode": {
-          "label": "Default Workspace Mode",
-          "description": "Studio opens into calm docs and local folders. Dev opens with Console, Git, and coding agents. Switch anytime with Cmd+Shift+D."
-        },
-        "showDevTools": {
-          "label": "Show Developer Tools in Studio",
-          "description": "Show the Studio / Dev mode switch and quick Console controls in the Studio titlebar."
-        },
-        "title": "Workspace Mode",
-        "description": "Choose how SleepBanana opens and whether developer controls appear in Studio.",
-        "studio": "Studio",
-        "dev": "Dev"
-      }
-    },
+    "general": {},
     "intelligence": {
       "title": "Private AI Brain & Smart Token Saver",
       "description": "Runs 100% locally on this device and auto-connects native token compression to your installed AI tools.",
@@ -572,7 +614,209 @@
       "tokensSavedLabel": "Tokens saved",
       "compressionsLabel": "Outputs compressed",
       "connectedToolsLabel": "Auto-wired AI tools",
-      "noneDetected": "Auto-connects when detected"
+      "unmanagedToolStatus": "registered, not managed by SleepBanana",
+      "noneDetected": "Auto-connects when detected",
+      "localDescription": "View local token compression activity and MCP registrations on this device.",
+      "registeredTools": "Registered AI tools",
+      "noRegistrations": "No registrations detected"
+    },
+    "mobile": {
+      "openPage": "Open Mobile"
+    },
+    "plugins": {
+      "allowAppCapture": "Allow local screenshots (app shot)",
+      "appCaptureDescription": "Allow local CLI agents to capture SleepBanana window or plugin screenshots with {{command}}. Off by default; every capture displays a visible notification."
+    },
+    "navigation": {
+      "remoteServers": "Remote Servers"
+    },
+    "agentHooks": {
+      "serverUnavailable": "Hook server unavailable",
+      "migrationIssuesLabel": "Hook migration issues",
+      "migrationIssuesTitle": "Some managed agent hooks need repair",
+      "repair": "Repair",
+      "repairing": "Repairing…"
+    },
+    "wiring": {
+      "seen": "Installed",
+      "chosen": "Chosen",
+      "connected": "Connected",
+      "declined": "Declined",
+      "authorized": "Authorized",
+      "notAuthorized": "Not authorized",
+      "failed": "Failed",
+      "configured": "Configured",
+      "live": "Live",
+      "unsupported": "Not supported",
+      "stepState": "{{authorization}} · {{state}}",
+      "hooks": "Hooks",
+      "headroomMcp": "Headroom MCP",
+      "council": "Council",
+      "retryStep": "Retry {{capability}}",
+      "retrySucceeded": "{{capability}} is configured for {{agent}}.",
+      "retry": "Retry",
+      "connectSucceeded": "{{agent}} connected.",
+      "connect": "Connect",
+      "launchOpenCode": "Start OpenCode in a fresh SleepBanana pane to set up its hooks.",
+      "newSession": "Start a new CLI session in a fresh SleepBanana pane to use configured hooks and MCP servers.",
+      "detected": "Detected agents",
+      "notFound": "Not found",
+      "unknown": "Presence unknown",
+      "title": "Local agent connections",
+      "description": "Connect an installed CLI to its supported hooks and Headroom MCP server. Council enrollment is separate.",
+      "refresh": "Refresh",
+      "scanning": "Scanning for local agents…",
+      "scanComplete": "Scan complete.",
+      "scanUnknown": "Scan could not confirm local agents.",
+      "noScan": "No scan results yet.",
+      "readOnly": "Agent connection settings are read-only.",
+      "autoConnect": "Connect new AI tools automatically",
+      "autoDescription": "Allow supported hooks and Headroom MCP for newly detected tools only. Existing tools, declined tools and council membership are unchanged.",
+      "empty": "No local agents detected.",
+      "readFailed": "Could not load agent connections.",
+      "actionReason": "Could not complete the request: {{reason}}",
+      "actionFailed": "Could not complete the request. Refresh to check the current status.",
+      "councilFailed": "Could not confirm the council change. Refresh to check membership.",
+      "retryCouncil": "Retry council enrollment",
+      "memoryTitleRecommended": "Shared memory (Recommended)",
+      "memoryLabel": "Shared memory",
+      "memoryOnboardingDescription": "Allow this CLI to read your shared Makakoo memory using a scoped pointer only. Off by default.",
+      "memoryWhatChanges": "What changes?",
+      "memoryFilesAndEntries": "Files and entries",
+      "memorySlotUnavailable": "Path unavailable",
+      "memoryEntryLabel": "Entry: {{entry}}",
+      "memoryInstructionFile": "Instruction file: {{path}}",
+      "memoryReadScope": "Memory paths these agents will read",
+      "memoryInstalledReadScope": "Currently readable by installed pointer",
+      "memoryProposedReadScope": "Proposed memory paths (after connect or update)",
+      "memoryPersistsAfterDisconnect": "Remains after disconnect",
+      "memoryPersistsNote": "Disconnecting removes the memory pointer only. Previously saved memory is not erased.",
+      "memoryResidualWiring": "Existing unmanaged wiring (left untouched)",
+      "memoryConnected": "Shared memory connected for {{agent}}.",
+      "memoryConnectFailed": "Could not connect shared memory for {{agent}}: {{reason}}",
+      "memoryPreviewChangedReviewAgain": "Shared memory details changed. Review \"What changes?\" again before connecting {{agent}}.",
+      "memoryDisconnected": "Shared memory disconnected for {{agent}}. Previously saved memory remains on disk.",
+      "memoryDisconnectedWithResidual": "Shared memory disconnected for {{agent}}. Previously saved memory remains on disk, and existing unmanaged wiring was left untouched.",
+      "memoryDisconnectIssue": "Shared memory consent revoked for {{agent}}, but pointer cleanup reported: {{reason}}",
+      "memoryDisconnectNotRevoked": "Could not revoke shared memory consent for {{agent}} (consent may still be active): {{reason}}",
+      "memoryNotManaged": "Shared memory for {{agent}} is not managed by SleepBanana. No files were changed.",
+      "memoryNotManagedConsentCleared": "Shared memory consent cleared for {{agent}}. This wiring is not managed by SleepBanana, so no external files were changed.",
+      "memoryDisconnect": "Disconnect",
+      "memoryDisconnecting": "Disconnecting…",
+      "memoryRetryCleanup": "Retry cleanup",
+      "memoryRetryingCleanup": "Retrying cleanup…",
+      "memoryCleanupPending": "Pointer cleanup is still pending. Retry cleanup to finish removing the pointer.",
+      "memoryCleanupPendingWithReason": "Pointer cleanup is still pending: {{reason}}",
+      "memoryPersistenceUnknown": "Persistence status is unknown because verification did not complete.",
+      "memoryRefreshAfterActionFailed": "Status refresh failed. Refresh to verify the latest state.",
+      "memoryConsentAuthorized": "Consent: Authorized",
+      "memoryConsentNotAuthorized": "Consent: Not authorized",
+      "memoryConsentRevokedCleanupPending": "Consent: Not authorized · Cleanup pending",
+      "memoryVerifiedUnavailable": "Verified status: Unavailable",
+      "memoryVerifiedError": "Verified status: Unavailable ({{code}})",
+      "memoryVerifiedConfigured": "Verified status: Configured",
+      "memoryVerifiedOutOfDate": "Verified status: Out of date",
+      "memoryVerifiedMissing": "Verified status: Not installed",
+      "memoryVerifiedRevoked": "Verified status: Disconnected",
+      "memoryVerifiedRevokedBlockPresent": "Verified status: Pointer still present",
+      "memoryVerifiedConflict": "Verified status: Conflict",
+      "memoryVerifiedNotOwned": "Verified status: Unmanaged entry present",
+      "memoryVerifiedRefused": "Verified status: Refused",
+      "memoryVerifiedUnsupported": "Verified status: Not supported",
+      "councilState": {
+        "conflict": "Config conflict",
+        "notEnrolled": "Not enrolled",
+        "unavailable": "Unavailable",
+        "upgradeToRemove": "Upgrade to Lope {{minVersion}} or newer to remove this agent from the council."
+      },
+      "reason": {
+        "fallback": "Not available on this host",
+        "hostHooksUnsupported": "Hooks are not supported by this CLI.",
+        "hostHeadroomUnsupported": "Headroom MCP is not supported by this CLI.",
+        "hostCouncilUnsupported": "Council enrollment is not supported for this CLI.",
+        "hostMemoryUnsupported": "Shared memory is not supported by this CLI.",
+        "lopeTooOld": "Requires Lope {{minVersion}} or newer to manage council enrollment.",
+        "lopeTooOldWithVersion": "Requires Lope {{minVersion}} or newer to manage council enrollment. Lope {{version}} is installed.",
+        "lopeUnavailable": "No compatible Lope installation was found.",
+        "codexMemoryUnsupported": "Codex does not load a global shared memory file.",
+        "memoryUnpinned": "Shared memory requires a pinned Makakoo setup.",
+        "memoryPreviewChanged": "Shared memory details changed. Review changes again before connecting.",
+        "notManagedBySleepBanana": "This configuration is not managed by SleepBanana.",
+        "upgradeGrandfathered": "Kept from an earlier SleepBanana setup.",
+        "corruptRecordQuarantined": "Previous agent settings could not be read and were reset.",
+        "choiceRecordMissing": "Agent connection preferences have not been initialized yet.",
+        "unsupportedSchemaVersion": "Saved agent preferences use a newer format than this app supports.",
+        "choiceRecordCorrupt": "Saved agent preferences could not be read.",
+        "agentNotRecorded": "This agent has not been scanned yet.",
+        "agentDeclined": "Connection was declined for this agent.",
+        "agentOnlySeen": "Not connected yet.",
+        "baselineNotSeeded": "Waiting for the initial agent scan to complete.",
+        "connectionUnavailable": "Agent connection service is currently unavailable.",
+        "councilRequiresEnrollment": "Use the council control below to manage enrollment.",
+        "stepNotAuthorized": "Connect this agent before retrying this capability.",
+        "hooksRequireFreshPane": "Start this agent in a fresh SleepBanana pane to activate hooks.",
+        "connectionNotConfirmed": "Connection could not be confirmed. Refresh to check the current status.",
+        "userRevoked": "Connection was revoked.",
+        "supersededByNewerDecision": "Superseded by a newer change.",
+        "invalidHost": "Unrecognized agent host.",
+        "symlinkOutsideApprovedRoots": "Refused to write outside approved configuration folders.",
+        "shellHydrationFailed": "Could not load the shell environment for this check.",
+        "localAgentDetectionFailed": "Local agent scan failed.",
+        "hookInspectionFailed": "Could not inspect existing hooks.",
+        "scanUnknown": "Scan could not confirm local agents.",
+        "memoryPreviewIncomplete": "Shared memory preview is incomplete.",
+        "verifyTimeout": "Verification timed out.",
+        "verifyAborted": "Verification was canceled.",
+        "unexpectedVerifyExitCode": "Verification failed unexpectedly."
+      }
+    },
+    "install": {
+      "availableToInstall": "Available to install",
+      "notInstalled": "Not installed",
+      "installAction": "Install",
+      "officialInstructions": "Official instructions",
+      "npmInstructionsLink": "Official instructions (npm: {{pkg}})",
+      "brewMissingHint": "Homebrew (brew) is required to run the reviewed {{agent}} installer. SleepBanana does not install Homebrew.",
+      "platformUnsupportedHint": "Automated installation is not available on this platform. Use the official instructions.",
+      "methodNative": "Native installer",
+      "methodBrew": "Homebrew",
+      "methodBrewMissing": "Homebrew (brew) is not installed on this machine. SleepBanana does not install Homebrew.",
+      "methodPlatformUnsupported": "This reviewed method is only supported on macOS.",
+      "methodUnavailable": "This install method is not currently available.",
+      "chooseMethod": "Reviewed install method",
+      "runsVendorScript": "Runs the vendor's script",
+      "vendorScriptDomainDisclaimer": "This runs the vendor’s documented primary install script. The source domain identifies the initial script URL only and does not restrict redirects, downloaded dependencies, or subprocess network traffic.",
+      "previewMethodLabel": "Reviewed method",
+      "previewSourceLabel": "Source and official documentation",
+      "previewInvocationLabel": "Exact executable and arguments",
+      "previewCwdLabel": "Working directory",
+      "previewPrerequisitesLabel": "Prerequisites",
+      "previewNextLabel": "What happens next",
+      "previewNextExecution": "SleepBanana runs this command once locally without shell interpolation, elevation, or background retries and streams output live in this window.",
+      "previewNextVerify": "After exit, SleepBanana independently verifies the {{executable}} executable before offering Connect. Installing does not authorize hooks, MCP, memory, or council.",
+      "previewNextSignIn": "Sign-in is separate: launch the CLI in an external terminal to sign in. Installer output in this window is redacted and not saved to transcripts or diagnostics.",
+      "instructionsOnlyHeading": "Instructions-only methods",
+      "dialogTitle": "Install {{agent}}",
+      "dialogPreviewDescription": "Review the exact local command and source before running.",
+      "dialogRunningDescription": "Output streams live below and is not saved to transcripts or diagnostics.",
+      "dialogFinishedDescription": "Review the verification result below. Live output is cleared when you close this dialog.",
+      "runningCwd": "cwd: {{cwd}}",
+      "liveOutputHeading": "Live output (not saved)",
+      "waitingForOutput": "Waiting for installer output…",
+      "noOutputCaptured": "No output produced.",
+      "verifyingStatus": "Independently verifying {{executable}}…",
+      "runningStatus": "Running reviewed installer…",
+      "verifiedHeading": "{{agent}} installed and independently verified.",
+      "postInstallSignInNote": "Sign in separately by launching {{executable}} in an external terminal. Installer output is not saved to transcripts or diagnostics.",
+      "unverifiedHeading": "Installer exited, but {{executable}} could not be independently verified.",
+      "cancelledHeading": "Installation cancelled.",
+      "failedHeading": "Installation did not complete.",
+      "openOfficialInstructions": "Open official instructions",
+      "cancel": "Cancel",
+      "run": "Run",
+      "cancelling": "Cancelling…",
+      "stopInstall": "Cancel install",
+      "close": "Close"
     }
   },
   "menu": {
@@ -794,6 +1038,19 @@
         "insecureOrigin": "SleepBanana refused to pair from this page: it is plain http on another machine, so anyone on the network path could replace it and take the pairing code. Open the web client over https, at localhost on this computer, or through an SSH tunnel. To allow it anyway, the server operator can restart SleepBanana with SLEEPBANANA_ALLOW_INSECURE_WEB_PAIRING=1.",
         "deviceDowngraded": "This SleepBanana server no longer supports this browser’s sign-in key (it may have been downgraded). Update the server, or pair this browser again.",
         "unauthorized": "Unauthorized. Pair this web client again."
+      },
+      "preload": {
+        "api": {
+          "web": {
+            "native": {
+              "chat": {
+                "api": {
+                  "workspaceImageAttachmentAdmissionIsOnly": "Workspace image attachment admission is only supported in the Desktop app."
+                }
+              }
+            }
+          }
+        }
       }
     },
     "store": {
@@ -983,6 +1240,13 @@
             }
           }
         }
+      },
+      "community": {
+        "language": {
+          "packs": {
+            "8a2aada797": "Community languages are unavailable in this runtime."
+          }
+        }
       }
     },
     "lib": {
@@ -1146,6 +1410,15 @@
           "emulator": {
             "tab": {
               "bf4f2a8a72": "Could not start the emulator. Check iOS or Android emulator setup and try another device."
+            }
+          }
+        },
+        "knowledge": {
+          "view": {
+            "tab": {
+              "0c4096bd2c": "Open a folder or project first to launch workspace knowledge views.",
+              "dc2923a0f4": "Open a folder or project first to create today’s daily note.",
+              "22fb2d60fe": "Could not create {{relativePath}}: {{value2}}"
             }
           }
         }
@@ -1487,6 +1760,24 @@
             }
           }
         }
+      },
+      "ask": {
+        "operator": {
+          "help": {
+            "1831c967d8": "Open a folder or project first so Operator has a workspace to run in."
+          }
+        }
+      },
+      "send": {
+        "content": {
+          "selection": {
+            "to": {
+              "operator": {
+                "couldNotOpenOperatorChatFor": "Could not open Operator chat for this selection."
+              }
+            }
+          }
+        }
       }
     },
     "hooks": {
@@ -1539,7 +1830,9 @@
         "ef223fbb6b": "A device tried to connect but is not paired",
         "11992d0337": "If this was your phone or another SleepBanana client, re-pair it from Settings → Mobile.",
         "6573cfe955": "Open Mobile Settings",
-        "unresolvedTerminalWorktreeOwner": "Terminal creation is unavailable because the worktree owner could not be resolved"
+        "unresolvedTerminalWorktreeOwner": "Terminal creation is unavailable because the worktree owner could not be resolved",
+        "directExposureUpgradeTitle": "Direct local network access is now off by default",
+        "directExposureUpgradeDescription": "Phones, paired desktops and CLIs, and the Web Client now require choosing a network interface in Settings → Mobile. SleepBanana Relay continues to work."
       },
       "useSettingsNavigationMetadata": {
         "4a728cd56b": "New features that are still taking shape. Give them a try.",
@@ -1664,6 +1957,16 @@
                 }
               }
             }
+          },
+          "settings": {
+            "sidebar": {
+              "ipc": {
+                "bridge": {
+                  "9d01708fbb": "Safe reset: {{value1}} plugin{{value2}} disabled.",
+                  "8fd4196a26": "Screenshot taken by {{value1}}{{targetText}}"
+                }
+              }
+            }
           }
         }
       },
@@ -1695,10 +1998,9 @@
       "FirstLaunchBanner": {
         "b9e1b966c7": "Dismiss notice",
         "94cc673726": "Got it",
-        "fc5cc29955": "Opt out",
         "d1deebb050": "Privacy policy",
-        "958d2cc31b": "Anonymous counts of which features you use help us prioritize what to build. No file contents, prompts, terminal output, or anything that identifies you. Change anytime in Settings -> Privacy & Telemetry.",
-        "9784b4d7bc": "Help us decide what to build next",
+        "958d2cc31b": "Dismissing this notice keeps telemetry off and sends nothing. You can opt in anytime in Settings -> Privacy & Telemetry to share anonymous feature counts (no file contents, prompts, terminal output, or identifying data).",
+        "9784b4d7bc": "Anonymous usage data is off by default",
         "fcbee32f08": "Telemetry notice"
       },
       "GitHubItemDialog": {
@@ -2010,7 +2312,7 @@
         "76a95f7f47": "Create",
         "f05d237049": "Add a project first",
         "f9eaa9e12d": "Add project",
-        "6ca6ff404e": "SLEEPBANANA",
+        "6ca6ff404e": "SleepBanana",
         "520304a067": "SleepBanana logo",
         "ce44fad849": "Missing dependencies",
         "c1cf168479": "Hide",
@@ -2423,7 +2725,22 @@
         "4725b0e931": "Quick Open scan too large (",
         "b227d88520": "{{value0}} files found",
         "995be8ea22": "Copy",
-        "cf144856dc": "Copied"
+        "cf144856dc": "Copied",
+        "680e409479": "Search Brain",
+        "742aa3e723": "Ask Harvey",
+        "b2f8369242": "Plan sprint",
+        "c81de1130d": "Build sprint",
+        "910b811889": "Search Makakoo Brain journals, pages, and memories",
+        "7a26c8a605": "Ask your cognitive persona a question",
+        "5b4cc93256": "Negotiate sprint plan in current worktree",
+        "64fb22f34c": "Build sprint in child worktree",
+        "bb3dbcaeef": "Search Brain notes... (Enter to open)",
+        "0b6c6c5383": "Ask Harvey a question... (Enter to ask)",
+        "7629d4c286": "Type sprint goal... (Enter to plan)",
+        "a2b6994dce": "Build sprint in new worktree... (Enter to build)",
+        "a5da3c4462": "Plan",
+        "7ec9cc139d": "Build",
+        "a9f45b8e4f": "Ask"
       },
       "SelectedTextCopyMenu": {
         "9b40d7b018": "Copy"
@@ -3555,6 +3872,23 @@
               }
             }
           }
+        },
+        "mode": {
+          "FirstLaunchModePickerModal": {
+            "933c163e4b": "SleepBanana",
+            "d665e80b86": "Workspace Setup",
+            "7f85297919": "How do you mostly work?",
+            "9a4185a764": "Switch any folder between Product Studio and Developer Mode anytime with",
+            "2d3f61f125": "Cmd+Shift+D",
+            "81dfd223bb": "Close workspace mode picker",
+            "3d39bc34b1": "Product, Docs & Knowledge",
+            "5eff9dfe53": "Calm local workspace for Markdown notes, Excel spreadsheets, Word docs, Kanban boards, slides, Knowledge Graph, and instant local search.",
+            "c4dbbd4e82": "Engineering, Code & Agents",
+            "1ee49d7ab6": "Minimal development UI with persistent Console, Git worktrees, AI coding agents, code diffs, Focus mode, plus 1-click Product Studio access."
+          },
+          "WorkspaceModeTogglePill": {
+            "bd6d7a5d0e": "Aa"
+          }
         }
       },
       "ui": {
@@ -3839,7 +4173,10 @@
                 "internalHostMismatch": "Drop files from the same host as this terminal.",
                 "b4cf68e889": "Skipped {{value0}} {{value1}}.",
                 "writeTimeout": "File drop cancelled: terminal did not accept the path before the safety timeout.",
-                "writeRejected": "File drop cancelled: terminal could not accept the path."
+                "writeRejected": "File drop cancelled: terminal could not accept the path.",
+                "recipientChanged": "Files not sent: the terminal changed before they could be attached.",
+                "recipientUnfenced": "Files not sent: this terminal connection cannot verify the receiving program.",
+                "unsafeName": "Files not sent: a file name contains characters that are unsafe to type into a terminal."
               }
             }
           },
@@ -3879,6 +4216,7 @@
           "TerminalSshReconnectOverlay": {
             "authFailed": "Authentication failed for {{value0}}. Connect again to continue this terminal session.",
             "reconnectFailed": "The SSH connection to {{value0}} failed. Connect again to continue this terminal session.",
+            "reconnectRetrying": "Lost the connection to {{value0}}. Retrying automatically, next try in about {{value1}}.",
             "connecting": "Connecting to {{value0}}. This terminal will resume after the host is available.",
             "connected": "SSH is connected.",
             "disconnected": "This terminal is waiting for {{value0}}. Connect to continue this SSH session.",
@@ -3943,6 +4281,23 @@
           },
           "WslHostUnavailableBanner": {
             "turnOn": "Turn on"
+          },
+          "ConsoleHistoryPopover": {
+            "2a9d8f2527": "Search command history...",
+            "0945eca6e5": "All",
+            "992c112af5": "This Folder",
+            "ca96657663": "Close (Esc)",
+            "02fe2d937d": "Searching history...",
+            "bf1fb57c1c": "No matching commands yet.",
+            "145910f7bf": "Last exit code: {{value1}}",
+            "54cc2e8a6a": "Unpin command",
+            "623d19eb57": "Pin command",
+            "662418e000": "Delete command from history",
+            "0b9539a4b5": "↵ Insert · ⇧↵ Insert & Run · ↑↓ Navigate",
+            "bc83fb132a": "Esc Close"
+          },
+          "TerminalSelectionOperatorItems": {
+            "addedTerminalExcerptToReviewNotes": "Added terminal excerpt to review notes"
           }
         }
       },
@@ -3975,6 +4330,14 @@
           },
           "TabGroupDropOverlay": {
             "paneColumnLabel": "New split"
+          },
+          "TabGroupOpenTabsMenu": {
+            "c960410bb6": "TERM",
+            "c13785ac50": "AGENT",
+            "7589f73f46": "WEB"
+          },
+          "TabOverviewModal": {
+            "accd3ffd2a": "Esc"
           }
         },
         "bar": {
@@ -4162,6 +4525,23 @@
                   "8a580f88cf": "iphone",
                   "7ecdc5ef08": "ipad",
                   "14965cc123": "mobile"
+                }
+              }
+            },
+            "bar": {
+              "static": {
+                "create": {
+                  "menu": {
+                    "9f76f14ea0": "Project Home",
+                    "d51aa24d36": "Knowledge Graph",
+                    "78f2d67dfe": "Alt+G",
+                    "fca5c98131": "Kanban Board",
+                    "41f7b3adbf": "Alt+K",
+                    "9f724ff666": "Vault Search",
+                    "0c78865da5": "Notes Tasks",
+                    "a495ed2ae9": "Alt+T",
+                    "8b57844c7a": "AI Research & Reviews"
+                  }
                 }
               }
             }
@@ -6107,7 +6487,9 @@
           "d396773ef0": "checking",
           "f8a2c91d4e": "Milestones",
           "b7e4d2a19c": "Onboarding",
-          "c4f8e1b72a": "X"
+          "c4f8e1b72a": "X",
+          "8e7c095bf8": "Projects & Workspaces Guide",
+          "319c82007d": "Ask Operator for Help"
         },
         "SidebarToolbar": {
           "87d0064026": "Workspace board moved to the bottom bar",
@@ -7126,6 +7508,18 @@
           "outsideDistro": "Pick a folder inside {{value0}}.",
           "underDistro": "This host can only add folders under \\\\wsl.localhost\\{{value0}}.",
           "windowsDrive": "Folders on a Windows drive stay on this computer. Choose this computer as the host to add one."
+        },
+        "SidebarTaskNavButton": {
+          "tasks": "Tasks"
+        },
+        "use": {
+          "active": {
+            "markdown": {
+              "document": {
+                "cfc46f1073": "File reader unavailable in this window."
+              }
+            }
+          }
         }
       },
       "shared": {
@@ -7634,7 +8028,12 @@
           "a3f8c2d1e0b4": "Imported {{value0}} cookies from {{value1}} ({{value2}}) into {{value3}}.",
           "b4e9d3f2a1c5": "Imported {{value0}} cookies from {{value1}} into {{value2}}.",
           "c5a273a809": "From {{value0}}",
-          "b5c0479e21": "Unmodified user agent"
+          "b5c0479e21": "Unmodified user agent",
+          "agentValueAccessEnabled": "Agents can read cookie values in \"{{value0}}\".",
+          "agentValueAccessDisabled": "Cookie values redacted for agents in \"{{value0}}\".",
+          "agentValueAccessTitle": "Allow agents to read raw cookie values for this profile (default: redacted)",
+          "agentValueAccessOn": "Values Visible",
+          "agentValueAccessOff": "Values Redacted"
         },
         "BrowserUseComputerUseNotice": {
           "15b5e680ba": "Open Computer Use",
@@ -8069,6 +8468,10 @@
           "bf46474e33": "Show a confirmation before deleting a shared artifact. Anyone holding its public link loses access.",
           "externalWorktrees": "External worktrees",
           "externalWorktreesDescription": "Choose whether worktrees created outside SleepBanana appear by default.",
+          "newWorkspaceStartupSurfaceLabel": "When a new workspace opens",
+          "newWorkspaceStartupSurfaceDescription": "Choose whether a newly opened workspace starts with Operator or a terminal.",
+          "newWorkspaceStartupSurfaceOperator": "Open Operator",
+          "newWorkspaceStartupSurfaceTerminal": "Start a terminal",
           "show": "Show",
           "hide": "Hide"
         },
@@ -9025,7 +9428,12 @@
           "browserLinkLabel": "Browser link",
           "accessLinkLabel": "Access link",
           "accessLinkHelp": "Paste this into Add server on the other SleepBanana.",
-          "staleAddressCreate": "The connection address changed. Create a new link for {{address}}."
+          "staleAddressCreate": "The connection address changed. Create a new link for {{address}}.",
+          "bindHostLabel": "Local listen address",
+          "bindHostLoopback": "127.0.0.1 (This computer only — recommended)",
+          "bindHostMissing": "Saved listen address {{address}} is no longer available; using 127.0.0.1 until you choose another interface.",
+          "directAccessConflict": "Direct access is on for {{address}}; change it in Settings → Mobile.",
+          "customTunnelWarning": "A public tunnel exposes this computer’s pre-authentication WebSocket endpoint. Keep the local listen address on 127.0.0.1 unless another host on your LAN proxies the tunnel."
         },
         "Settings": {
           "3bf149e873": "Project Settings > {{value0}}",
@@ -9690,7 +10098,8 @@
           "cd9fe37556": "Microphone permission granted",
           "openAiKeyName": "Your OpenAI transcription key",
           "dictationShortcutDescription": "Press {{shortcut}} to dictate text into any focused pane.",
-          "dictationModesDescription": "Toggle: press {{shortcut}} once to start, again to stop. Hold: dictate while {{shortcut}} is held."
+          "dictationModesDescription": "Toggle: press {{shortcut}} once to start, again to stop. Hold: dictate while {{shortcut}} is held.",
+          "couldNotUpdateProviderLanguage": "Could not update provider language."
         },
         "WorktreeSymlinksSection": {
           "1c1e35b219": "Remove {{value0}}",
@@ -9844,6 +10253,7 @@
         "agents": {
           "search": {
             "2814401339": "installed",
+            "3723392432": "brain",
             "719f53350c": "path",
             "839e82c81f": "detect",
             "f622b8eb2a": "linux",
@@ -9912,7 +10322,14 @@
             "yolo": "yolo",
             "manual": "manual",
             "skip": "skip",
-            "checks": "checks"
+            "checks": "checks",
+            "fa7b480bee": "headroom",
+            "9deb7cef88": "token",
+            "63b0b0df60": "compression",
+            "ed45460e76": "mcp",
+            "059d610dbc": "memory",
+            "8c87321ea3": "makakoo",
+            "f210af9aac": "lope"
           }
         },
         "appearance": {
@@ -12136,6 +12553,19 @@
           "usagePercentageDisplayUsed": "Used",
           "usagePercentageDisplayRemaining": "Remaining"
         },
+        "TerminalConsoleAssistSection": {
+          "pa9eb4r001": "Show agent controls in the pane bar",
+          "pa9eb4r002": "Attach, mic, and agent actions in each pane bar. Hides the agent group only; split, history, and close stay.",
+          "4ef6b77b90": "Inline Command Autocomplete",
+          "44c9bdd016": "Show subtle inline ghost-text suggestions from command history, local paths, git branches, and package scripts at bare shell prompts.",
+          "1e31db305e": "Ghost-text suggestions from history and local paths (Right accepts, Alt+Right accepts word, auto-yields to TUIs and zsh-autosuggestions).",
+          "4609999194": "Console History Search",
+          "a84aa93c0e": "Enable searchable command history popover with folder scoping, pinning, and secret scrubbing (Cmd+Shift+H).",
+          "5482bfa666": "Fuzzy searchable command history across tabs with This Folder / All toggle (Cmd+Shift+H or pane header History button).",
+          "c859af05d8": "Use Ctrl+R for Console History",
+          "f89737bf6b": "Open SleepBanana Console History on Ctrl+R at bare shell prompts. Turn off if you use fzf, atuin, or mcfly.",
+          "3cc87d961c": "Opens history popover at bare shell prompts (never inside vim, tmux, or AI agents). Turn off if you use fzf, atuin, or mcfly."
+        },
         "TerminalInteractionSection": {
           "567633ff50": "Right-click pastes the clipboard into the terminal. Control-click to open the context menu.",
           "c64497148a": "Right-click pastes the clipboard. Control-click opens the context menu."
@@ -13502,6 +13932,129 @@
           "manualDeleteWarning": "Only do this if no other machine sharing this home runs SleepBanana for this profile.",
           "close": "Close",
           "reclaimedNotStarted": "The lock was cleared, but SleepBanana’s server did not start."
+        },
+        "VoiceHoldModifierSetting": {
+          "description": "Hold the key to dictate into the focused field and release to stop. Pressing any other key while holding it cancels, so typing is unaffected.",
+          "label": "Hold a modifier to dictate",
+          "off": "Off",
+          "rightOption": "Right Option (Right Alt)"
+        },
+        "VoiceLiveModelSection": {
+          "description": "Shows live text from a local streaming model while the selected model writes the final transcript.",
+          "needsModel": "Download a streaming model above to see live text while you speak.",
+          "off": "Off",
+          "title": "Live preview"
+        },
+        "VoiceProviderSection": {
+          "clear": "Clear key",
+          "cloudNote": "Cloud endpoints receive your dictation audio. Loopback endpoints stay on this machine. Local models stay the default.",
+          "endpoint": "Endpoint",
+          "key": "API key",
+          "keyBound": "The key is kept by the app, bound to this endpoint, and deleted if the endpoint host changes.",
+          "keyConfigured": "API key configured",
+          "keyName": "Your voice provider key",
+          "keyOptional": "Optional",
+          "keyRequired": "Required for this provider",
+          "language": "Language (optional, for example en-US)",
+          "model": "Model",
+          "saved": "Saved",
+          "title": "OpenAI-compatible transcription endpoint",
+          "update": "Save",
+          "use": "Save and use",
+          "addVoiceAPI": "+ Add Voice API",
+          "delete": "Delete",
+          "edit": "Edit",
+          "useProvider": "Use",
+          "active": "Active",
+          "dictationAudioIsSentToThe": "Dictation audio is sent to the endpoint you choose.",
+          "flexibleVoiceProviders": "Flexible Voice Providers",
+          "couldNotDeleteTheVoiceProvider": "Could not delete the voice provider."
+        },
+        "VoicePolishSection": {
+          "description": "Sends the final text, never live partials, to a chat model that fixes punctuation and mis-hearings. If it fails, your original text is used.",
+          "model": "Polish model",
+          "modelPlaceholder": "Chat model id",
+          "needsProvider": "Set up a voice provider above first. Polish sends the final text to it.",
+          "provider": "Polish provider",
+          "title": "Polish transcript"
+        },
+        "CommunityLanguagesControl": {
+          "64efda1af3": "https://github.com/traylinx/sleepbanana-i18n/blob/main/desktop/de.json"
+        },
+        "NotificationSoundSection": {
+          "18ab1e64a4": "Needs-Input Alert Sound",
+          "70520852bd": "Optional distinct sound played when an agent waits for approval or input.",
+          "9d5706d56d": "Same as finished sound",
+          "38a7803f75": "Mute Sound by Agent",
+          "0926c69604": "Keep banners active while silencing desktop sounds for selected agents."
+        },
+        "VoiceActiveEngine": {
+          "noEngineSelected": "No engine selected",
+          "activeEngine": "Active engine"
+        },
+        "VoiceLanguagePicker": {
+          "noMatchingLanguage": "No matching language",
+          "searchLanguages": "Search languages…",
+          "filterLanguages": "Filter languages",
+          "chooseDictationLanguage": "Choose dictation language",
+          "dictationLanguage": "Dictation language"
+        },
+        "VoiceProviderEditorDialog": {
+          "saveUse": "Save & Use",
+          "testFetchModels": "Test & Fetch Models",
+          "testing": "Testing…",
+          "clearStoredKey": "Clear stored key",
+          "requiredForTranscription": "Required for transcription",
+          "keyConfiguredLeaveBlankToKeep": "Key configured · leave blank to keep",
+          "apiKey": "API Key",
+          "baseURL": "Base URL",
+          "displayName": "Display Name",
+          "useAnOpenAICompatibleTranscriptionEndpoint": "Use an OpenAI-compatible transcription endpoint. Keys stay in the app and are bound to the endpoint origin.",
+          "addVoiceAPI": "Add Voice API",
+          "editVoiceAPI": "Edit Voice API",
+          "couldNotReadKeyStatus": "Could not read key status.",
+          "providerTestFailed": "Provider test failed.",
+          "couldNotSaveThisProviderCheck": "Could not save this provider. Check the URL, model, and key.",
+          "couldNotClearTheStoredKey": "Could not clear the stored key.",
+          "countModelsReturnedChooseOneOr": "{{count}} models returned. Choose one or enter a transcription model ID."
+        },
+        "VoiceSpeechModelSection": {
+          "free": "FREE ·",
+          "browseFreeModels": "Browse free models",
+          "downloadOnceAndDictateOffline": "Download once and dictate offline.",
+          "freeLocalModels": "Free Local Models",
+          "otherLanguages": "Other Languages",
+          "streamingLive": "Streaming Live",
+          "recommendedFreeFast": "Recommended Free (Fast)"
+        },
+        "VoiceUserModels": {
+          "addLocalModelFolder": "+ Add Local Model Folder",
+          "chooseFolder": "Choose folder…",
+          "chooseATrustedONNXModelFolder": "Choose a trusted ONNX model folder. Removing it here leaves its files on disk.",
+          "modelFamily": "Model family",
+          "displayName": "Display name",
+          "localModelDisplayName": "Local model display name",
+          "remove": "Remove",
+          "unavailable": " · Unavailable",
+          "localModelChangeFailed": "Local model change failed."
+        },
+        "MobileDirectAccessSection": {
+          "statusListening": "Listening on {{address}}",
+          "statusStandby": "Standby (0 open ports)",
+          "statusUnavailable": "Interface unavailable",
+          "statusOff": "Off (0 open ports)",
+          "enableFailed": "Could not enable direct LAN access on the selected interface.",
+          "disableFailed": "Could not disable direct LAN access.",
+          "upgradeTitle": "Direct local network access is now off by default",
+          "upgradeDescription": "Direct connections for phones, paired desktops and CLIs, and the Web Client stay off until you pick a network interface. SleepBanana Relay continues to work automatically.",
+          "upgradeReenable": "Re-enable on {{address}}",
+          "dismiss": "Dismiss",
+          "toggleLabel": "Local network direct access",
+          "toggleDescription": "Listen on a selected IPv4 interface for direct LAN or Tailscale connections. Stays closed when off or when no direct device is paired.",
+          "interfaceLabel": "IPv4 interface",
+          "noInterfaces": "No IPv4 interfaces found",
+          "interfaceUnavailableHelp": "Saved interface {{address}} is currently unavailable. Direct listening remains stopped until it returns or you pick another IPv4 interface.",
+          "switchInterface": "Switch to {{address}}"
         }
       },
       "right": {
@@ -13653,7 +14206,9 @@
             "d95e30fe28": "Refresh Explorer",
             "6026b16950": "Collapse All",
             "693cbeadd0": "Search",
-            "c1f3f3ec70": "Search file contents"
+            "c1f3f3ec70": "Search file contents",
+            "newFile": "New File",
+            "newFolder": "New Folder"
           },
           "FileExplorerTreeStatus": {
             "ce03835e1f": "No files in this workspace",
@@ -16994,6 +17549,107 @@
         },
         "useMarkdownDocuments": {
           "listFailed": "Failed to list Markdown documents."
+        },
+        "EditorMarkdownFileSurface": {
+          "e8e7d80ff4": "Open this file inside a workspace folder to browse version history."
+        },
+        "EditorPanelHeaderExtensionTools": {
+          "7d6f1b569f": "word",
+          "a7f844052a": "words",
+          "e4597df17c": "min",
+          "5b9f0986cf": "Reading appearance",
+          "4a65cf1983": "Aa",
+          "82fc9b7cc7": "Back to document",
+          "8588ca9e07": "Present as slides",
+          "d2319b2cb0": "Open as Kanban board",
+          "bb5cb3a8f1": "Versions",
+          "23a18a9e3a": "Ask Operator about this file",
+          "5fe1aa3f15": "Saving...",
+          "6ae8c3263d": "Save"
+        },
+        "KnowledgeKanbanBoard": {
+          "7d62c1e547": "Workspace file bridge is unavailable.",
+          "70f571eff6": "Could not open {{selectedPath}}: {{value2}}",
+          "534ebc7d8a": "Could not save {{selectedPath}}: {{value2}}",
+          "cb6559c55f": "Reload",
+          "a56e4ad0aa": "Saved {{selectedPath}}",
+          "e4312037d4": "No Markdown files in this workspace yet.",
+          "25c7f9d670": "Board",
+          "8f53bed982": "Unsaved changes",
+          "f27bcaa76c": "● unsaved",
+          "d28ac6cb38": "Open in editor",
+          "c962f2af02": "Could not load board:",
+          "3601b54e3b": "Loading board..."
+        },
+        "ProjectHomeStatsSection": {
+          "f424fa41af": "HEAD"
+        },
+        "UnifiedKnowledgeViewSurface": {
+          "2bcfbf7d00": "Could not read {{relativePath}}: {{value2}}",
+          "939004d09b": "{{relativePath}} changed since last index. Refreshed tasks - try again.",
+          "3feece3980": "Could not update {{relativePath}}: {{value2}}",
+          "a97cf92f97": "Open a folder or project to use",
+          "eaefda392a": "Could not index this workspace:",
+          "e95ce3376b": "Indexing workspace notes...",
+          "0c7891d4b8": "Loading",
+          "bc5bc7a0b9": "Open a folder or project to view Project Home.",
+          "a3dca3a9c8": "Loading Project Home...",
+          "7f21edc5af": "note",
+          "1f44f7aa5b": "notes",
+          "2e1c4b568e": "Re-index workspace"
+        },
+        "UnifiedOfficeViewer": {
+          "9967d0af22": "Markdown export is unavailable for this file.",
+          "d273199e92": "Could not export Markdown copy: {{value1}}",
+          "978bf9722a": "Created {{value1}}",
+          "ead1a4cea6": "Open this file inside a workspace folder to preview it.",
+          "adbd10f692": "Loading viewer..."
+        },
+        "ContentReviewNotesChip": {
+          "deleteReviewNote": "Delete review note",
+          "editReviewNote": "Edit review note",
+          "copyCompiledNotes": "Copy compiled notes",
+          "copiedReviewNotesPrompt": "Copied review notes prompt",
+          "notesCount": "Notes ({{count}})",
+          "thisFileCount": "This file ({{count}})",
+          "allCount": "All ({{count}})"
+        },
+        "DocumentSelectionChatPopover": {
+          "closeNoteComposer": "Close note composer",
+          "note": "Note",
+          "noteComposerPlaceholder": "Add review note for Operator…",
+          "escapeKey": "Esc",
+          "askNow": "Ask now",
+          "addNoteEnter": "Add note ↵"
+        },
+        "csv": {
+          "CsvViewer": {
+            "analyze": "Analyze"
+          },
+          "use": {
+            "csv": {
+              "selection": {
+                "operator": {
+                  "actions": {
+                    "addedTableSelectionToReviewNotes": "Added table selection to review notes"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "monaco": {
+          "selection": {
+            "bar": {
+              "widget": {
+                "addReviewNote": "Add review note",
+                "askOperatorAboutSelection": "Ask Operator about selection",
+                "couldNotSaveReviewNote": "Could not save review note.",
+                "reached200ReviewNotesLimitFor": "Reached 200 review notes limit for this workspace.",
+                "reached50ReviewNotesLimitFor": "Reached 50 review notes limit for this file."
+              }
+            }
+          }
         }
       },
       "diff": {
@@ -17030,7 +17686,10 @@
           "2d5b9fabf9": "Microphone access denied. Grant access in system settings, then restart SleepBanana.",
           "5d2c3e7ae3": "No speech detected.",
           "micFallback": "Selected microphone unavailable. Using system default.",
-          "micDisconnected": "Microphone disconnected. Dictation stopped."
+          "micDisconnected": "Microphone disconnected. Dictation stopped.",
+          "limitReached": "Dictation reached the 10 minute limit and was stopped.",
+          "liveUnavailable": "Live preview is unavailable. The final text will still be transcribed.",
+          "startupTruncated": "Slow startup: the first {{value0}} s of speech were not captured."
         },
         "DictationIndicator": {
           "335e1bc6cb": "Stop dictation",
@@ -17039,7 +17698,18 @@
           "3de5a129e7": "Listening",
           "4977162383": "Too loud",
           "25f2b7a6a5": "Speaking"
-        }
+        },
+        "DictationGlobalPill": {
+          "c10ud0b4d9": "Audio is sent to a cloud transcription service",
+          "c10ud3a7e1": "Cloud",
+          "ca9ce1a4f2": "Cancel dictation"
+        },
+        "DictationStripExtras": {
+          "languageToggle": "Switch to your previous dictation language"
+        },
+        "noTranscript": "Dictation produced no text.",
+        "retry": "Retry",
+        "richDraftNotice": "Rich Input was closed. Dictation was added to its draft."
       },
       "dashboard": {
         "DashboardAgentChildDisclosure": {
@@ -17442,6 +18112,19 @@
                     "downloads": {
                       "8683b84b9e": "Browser page is not ready for file drops.",
                       "22272f2784": "Drop files over the browser page, not the toolbar."
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "assemble": {
+            "chrome": {
+              "browser": {
+                "selection": {
+                  "operator": {
+                    "actions": {
+                      "addedBrowserExcerptToReviewNotes": "Added browser excerpt to review notes"
                     }
                   }
                 }
@@ -17981,6 +18664,12 @@
           "useFreshSessions": "Use fresh sessions",
           "helper": "Added to this host's default arguments for each fresh session.",
           "detailLabel": "Extra arguments"
+        },
+        "runActive": {
+          "message": "A run of this automation is still active.",
+          "messageWithNumber": "A run of this automation is still active (run #{{runNumber}}).",
+          "openActiveRun": "Open active run",
+          "skippedFold": "Skipped: the previous run of this automation was still active."
         }
       },
       "agent": {
@@ -18673,6 +19362,15 @@
             "failed": "Chat could not be started.",
             "unknown": "Chat connection could not be confirmed.",
             "retry": "Retry"
+          },
+          "use": {
+            "native": {
+              "chat": {
+                "dictation": {
+                  "00c2e3177c": "Open Voice Settings"
+                }
+              }
+            }
           }
         }
       },
@@ -18860,6 +19558,860 @@
         "cancelled": "This plain SSH terminal was closed before it started.",
         "terminalUnavailable": "SleepBanana couldn’t open a terminal here.",
         "openHint": "Keeps you working on the host while SleepBanana can’t set up there."
+      },
+      "scheduledTasks": {
+        "title": "Scheduled Tasks & Automations",
+        "close": "Close",
+        "readOnly": "Read-Only",
+        "sanchoTitle": "Makakoo SANCHO Scheduled Runner",
+        "sanchoReading": "Reading status…",
+        "sanchoActive": "Active, {{count}} registered tasks",
+        "sanchoActiveOne": "Active, 1 registered task",
+        "sanchoRawOutput": "Raw output",
+        "ownerLocal": "Local",
+        "ownerSsh": "SSH: {{target}}",
+        "ownerOrphan": "Orphan",
+        "running": "Running",
+        "enabled": "Enabled",
+        "disabled": "Disabled",
+        "nextRun": "Next: {{when}}",
+        "lastRun": "Last: {{status}}",
+        "empty": "No local automations configured.",
+        "loadError": "Failed to load automations.",
+        "openHint": "Click an automation to open it on the Automations page.",
+        "sanchoUnavailable": "SANCHO status unavailable.",
+        "sanchoLoadError": "Failed to read SANCHO status."
+      },
+      "brain": {
+        "CouncilConfirmSheet": {
+          "195246bef9": "Validators",
+          "fc7dee524d": "Default Lope ensemble",
+          "a2dabf8dff": "Timeout / Concurrency",
+          "d9b11ba7a8": "m timeout ·",
+          "24564007b9": "/ 2 active slots",
+          "958d5bc74f": "• Runs quietly in a watched terminal; report opens without stealing focus when done.",
+          "cc57a79328": "• Custom validator providers execute inside workspace cwd:",
+          "faee47e845": "• Note: hand-typed terminal Lope commands can bypass the 2-slot cap.",
+          "618ee6cdab": "Two Council/Build slots are active. Wait for a run to finish before starting.",
+          "485b2b5722": "Council Lens",
+          "82072d0909": "Include Brain context",
+          "4145c9d74a": "(--brain-context)",
+          "46660cc2a5": "Branch or topic query for Brain context",
+          "f9053ebc8f": "Remember findings in Lope store",
+          "8e9bfef820": "(--remember)",
+          "8014f861a8": "Log summary bullet to Brain journal",
+          "a3b440d5ac": "(--brain-log)",
+          "1f3858dc10": "Starting…",
+          "63a335f314": "Start Council"
+        },
+        "CouncilJobsPopover": {
+          "41a1386221": "working",
+          "e2105f4c30": "done",
+          "af49c514fe": "lost-to-restart",
+          "01dc0dd65c": "failed",
+          "8b12dc97d6": "Report path: {{value1}}",
+          "06f850e4ae": "Failed to re-run job.",
+          "f4f5df25e9": "Re-run · {{value1}}",
+          "859ff6d3da": "Started re-run ({{value1}}).",
+          "36cb716fd8": "Council, Plan & Build Jobs",
+          "90ed4c130c": "Watched and recent Lope runs. Jobs interrupted by reboot stay stopped until you click Re-run.",
+          "32ab6d1282": "Loading jobs…",
+          "4cc54eb2ed": "No Council, Plan, or Build jobs recorded yet.",
+          "6f54abeca8": "Workspace",
+          "ed8064660a": "Report",
+          "cf58efd277": "Starting…",
+          "ae6667102c": "Re-run",
+          "aed458fa22": "Close",
+          "7c6f1c6c53": "Refresh"
+        },
+        "DoctorDialog": {
+          "8d30a5ba7e": "Doctor repair integration not available.",
+          "3bab60a1cd": "{{label}} completed.",
+          "3e3e3a26d4": "{{label}} failed.",
+          "2278ae6085": "Repair error: {{value1}}",
+          "0d4f6a526c": "SleepBanana Doctor — System Diagnostics",
+          "e3ef2c5539": "Live substrate health across Makakoo OS, Brain FTS, Lope, Companion daemon, and unmanaged leases.",
+          "2a409c526c": "Probing local substrate…",
+          "c80b2bb3f2": "Makakoo OS",
+          "049064f131": "Missing",
+          "d1863ffd92": "Brain FTS",
+          "6ce20b1839": "Ready",
+          "88f915f11c": "Not initialized",
+          "0a5df975c3": "Lope Engine",
+          "6f215a17b4": "Companion Daemon",
+          "1fe3557029": "Running",
+          "6e0199e977": "Stopped",
+          "a117b409f6": "Terminal Host",
+          "b15574bee3": "Running (PID {{value1}})",
+          "e962cc389c": "Not running",
+          "3cc0d59e8f": "Lope sprint leases (unmanaged)",
+          "9e869b8dc1": "Suggested Repairs",
+          "2af41de403": "1-Click Repairs",
+          "40cca0c70f": "Starting…",
+          "1fe39b791b": "Start companion",
+          "b2308ea05f": "Writing…",
+          "96323ef133": "Re-write Homebrew shims",
+          "94f58a2c2f": "Running…",
+          "8f90043f6c": "Re-run makakoo infect",
+          "030dd0dd13": "Close",
+          "01a02a1d8e": "Refresh"
+        },
+        "EditorHeaderSleepBananaControls": {
+          "b817d9d41d": "Switched to Document Mode (Rich/Preview default, business lenses)",
+          "60b6361fc3": "Switched to Developer Mode",
+          "37748d0b2e": "SleepBanana Council is available in the desktop app.",
+          "14399e781b": "{{tabLabel}} started{{skippedMsg}} [{{value3}}].",
+          "edfd109eac": "Selection touches {{value1}} text files (cap is 40).",
+          "d6e764afc4": "Failed to start Council review.",
+          "372d184120": "Council review failed: {{value1}}",
+          "225927845a": "Toggle Document / Developer Mode",
+          "ea63561e10": "Document",
+          "0c8936c939": "Developer",
+          "f774fa21a0": "Document Mode (Rich/Preview default, business lenses, background terminal). Click for Developer Mode.",
+          "5325ea1789": "Developer Mode. Click for Document Mode.",
+          "efb4e47048": "Council Actions",
+          "4a5084f8a6": "Council",
+          "eeedd3008b": "Council Lenses",
+          "b9d03c99b2": "Council this document",
+          "92f676ab3a": "Council this file",
+          "9bbd3d63e0": "Council open tabs",
+          "b9583a4771": "Council this branch",
+          "64f1d01c7f": "Deliberate (ADR / PRD / RFC)…",
+          "bdb4392fca": "Makakoo Pattern on this file…",
+          "106b46146b": "Findings & Hotspots…",
+          "de7e294bbe": "Validator Team & Ask/Vote…",
+          "5d52fcd07d": "Jobs & Re-run…",
+          "5a35527b70": "Not available on SSH worktree {{value1}}"
+        },
+        "GrabSleepBananaActions": {
+          "b5c4bdf315": "No source file reported by the page build",
+          "b3b5b27070": "SleepBanana Council is available in the desktop app.",
+          "27f1e265cd": "Council · {{value1}}",
+          "3d36385c57": "Council review started for element.",
+          "a966b02487": "Two Council slots are currently busy.",
+          "7060caba41": "Failed to start Council review.",
+          "d3440b10e1": "Council review failed: {{value1}}",
+          "f7ee62708c": "Remember this screen",
+          "85cb898f00": "Council this element"
+        },
+        "GrantFolderAccessDialog": {
+          "ecb9a97d9d": "Unexpected grant response.",
+          "3b42554105": "Granted folder access to {{targetPath}} for {{duration}}.",
+          "46508f7fa5": "Permission grant failed.",
+          "33561ada87": "Permission grant error: {{msg}}",
+          "bc31d57561": "Grant Folder Access",
+          "7f303c1493": "Temporarily grant Makakoo OS and agent tools read/write access to a specific folder. Offers 4 durations: 30 minutes, 1 hour, 24 hours, or 7 days.",
+          "1117a79ebf": "Target Directory",
+          "93e70ecb62": "/path/to/folder",
+          "a24baaddad": "Duration",
+          "14ac7ba7f3": "30 Minutes",
+          "274bf1bb1a": "1 Hour",
+          "e7b4dd9cb7": "24 Hours",
+          "748fdab7c1": "7 Days",
+          "7ca41cbb9a": "Reason (Optional)",
+          "be247203d2": "e.g. Sprint test assets",
+          "ac74b6ecd4": "Close",
+          "60d5be70dd": "Granting…",
+          "9ab69c756a": "Grant Access ({{duration}})"
+        },
+        "LopeDeliberateDialog": {
+          "769d4b85bb": "ADR",
+          "036fe7848e": "PRD",
+          "480ff92bb2": "RFC",
+          "b3e7d048b6": "Build vs Buy",
+          "e7313c1a81": "Migration Plan",
+          "935ed8c992": "Incident Review",
+          "68d6fc54ad": "Open a workspace first to run a Council deliberation.",
+          "2dfb8cd967": "Council Deliberation is available in the desktop app.",
+          "63ef6a1e24": "Describe the decision scenario or select the active file.",
+          "0abfb88b11": "Failed to start deliberation.",
+          "6ae0e253c1": "Deliberate · {{value1}}",
+          "cd7068399c": "Council deliberation started ({{value1}} · {{depth}}).",
+          "710d823df8": "Deliberation error: {{value1}}",
+          "babb50c285": "Lope Council Deliberation",
+          "e7ae9bf5cc": "7-stage adversarial council (independent positions, anonymized critique, synthesis, minority report). Pure reasoning — no source files modified.",
+          "303e3955ae": "Template",
+          "d07a74551f": "Depth",
+          "7a2c3230b3": "Use active file:",
+          "ef31df60b0": "Decision scenario",
+          "32e34614a2": "Describe the architectural question, constraints, and options to evaluate...",
+          "9f87fe0eb5": "Optional --brain-context query",
+          "096a34bcf2": "Log decision to Makakoo Brain",
+          "27ceb3e6e7": "Starting…",
+          "e482f9525c": "Start {{value1}} Deliberation"
+        },
+        "LopeMemoryDialog": {
+          "6227f1c032": "Finding removed from Lope memory.",
+          "e206f679b8": "Failed to forget finding.",
+          "86b3990510": "Lope Finding Memory & Hotspots",
+          "3adbd734b6": "SQLite store populated by Council reviews with",
+          "2642a9e994": "--remember",
+          "1d2c1aedb1": "Search stored findings by message substring...",
+          "0cbc0cc12f": "Search",
+          "97cb4065ef": "Hotspot Files (",
+          "95ff397230": "No hotspot files recorded yet.",
+          "78df0da07c": "finding(s) ·",
+          "b357b91bf1": "detections · score",
+          "7c24187c0f": "Findings for {{selectedFile}}",
+          "a80a3e0559": "Matching Findings ({{value1}})",
+          "da35bc005d": "Click a hotspot file or run a search query.",
+          "06e75f5d4d": "· seen",
+          "8440631ce5": "Forget finding",
+          "f3d4447562": "Validators:"
+        },
+        "LopeTeamDialog": {
+          "68fa4865aa": "enabled",
+          "8cee044054": "disabled",
+          "6337a7ec51": "Failed to update {{value1}}.",
+          "352f1ca782": "Open a workspace first to run multi-model Ask / Vote.",
+          "bcb36c6445": "Enter a question or proposal.",
+          "8d921187df": "Failed to start council command.",
+          "30d289527d": "Lope Council Team & Multi-Model Verbs",
+          "ca517be0fe": "Enable, disable, smoke-test validators, or fan out a question/vote across every model.",
+          "d3ac1bbe61": "Validator Team (",
+          "3b06da2f5b": "active)",
+          "a0f015776a": "Multi-Model Ask / Vote",
+          "fa6cf6bdb4": "Run Team Health Check",
+          "ba70a917ab": "primary",
+          "779c43d140": "Test",
+          "4e27c987e3": "Disable",
+          "d86c6afb64": "Enable",
+          "f53c5312db": "Ask All Models (--synth)",
+          "2ed873eb73": "Multi-Model Vote",
+          "57bebf9839": "Ask every active validator the same question...",
+          "2f346114ce": "State the proposal for every validator to vote on...",
+          "8e8e2fa981": "Comma-separated options, e.g. A, B, C",
+          "8bdbb685b1": "Optional --brain-context query",
+          "751c9504ee": "Starting…",
+          "35559fb7e6": "Ask Council",
+          "40fb55dc4e": "Start Council Vote"
+        },
+        "MakakooHubDialog": {
+          "2948ef4eaa": "Default",
+          "6105a2a209": "Caveman",
+          "7bc217e01b": "Harvey Rigor",
+          "3b5505f8f1": "CoT",
+          "3f140ec968": "ToT",
+          "3ffb695268": "ReAct",
+          "03061a1acd": "Provide input text or check active file.",
+          "5e8ef082c4": "Pattern execution failed.",
+          "1623b1ef22": "Makakoo memory consolidation (dream) complete.",
+          "4a03edb825": "Dream failed.",
+          "2f60baef04": "Makakoo OS Hub",
+          "f8f2b27595": "Run installed Makakoo patterns, inspect OKF/Obsidian Brain sources, and run dream consolidation.",
+          "e9c0630933": "Patterns (",
+          "c0ab0524ed": "Brain Sources (",
+          "247c1a9c46": ") & Dream",
+          "ccba586438": "Input file:",
+          "893bd058eb": "Paste text to process with the selected Makakoo pattern...",
+          "e36f6f6e80": "Copied pattern output.",
+          "2e892f85d8": "Running…",
+          "27aba6cf16": "Run {{selectedPattern}}",
+          "f4200b15eb": "canonical",
+          "fd7f94e92d": "writable",
+          "d192d15206": "read-only",
+          "b3b61ba40f": "Memory Promotions & Dream Consolidation",
+          "0a9176fe74": "(no promotion candidates)",
+          "4c9790abee": "Run Dream"
+        },
+        "QuickOpenSleepBananaSection": {
+          "164108a393": "Searching Brain notes...",
+          "6bf7078c44": "Type a phrase to search Makakoo Brain journals and pages.",
+          "10fb9153b1": "No matching Brain entries found.",
+          "f948add971": "score:",
+          "001b5cafe3": "Asking Harvey (timeout 120s)...",
+          "28421dac10": "Ask Harvey: \"{{value1}}\"",
+          "afbce25eba": "(gateway 127.0.0.1:18080 unreachable)",
+          "904e8a23dc": "Starting Plan negotiation...",
+          "bdaf67e307": "Plan sprint: \"{{value1}}\"",
+          "92d98bbb75": "domain:",
+          "40161490c6": "Domain:",
+          "49bd3d300d": "Brain context",
+          "77ae81232f": "Creating child worktree and starting Build...",
+          "52095ae3bc": "Build sprint in new worktree: {{value1}}",
+          "2073b9bfa0": "Build sprint in new worktree (disabled)",
+          "1876b2c94f": "Preconditions not met",
+          "9c0753580c": "Creates child worktree and runs lope implement without modifying parent.",
+          "acfadfcc14": "Brain: Ask Harvey…",
+          "8c407bb3e2": "Query model via Makakoo",
+          "f3e91abac7": "Not available on SSH worktree {{value1}}",
+          "ab57f6ac69": "Brain: Remember…",
+          "eeed30b072": "Not available on SSH worktree",
+          "737f79da2b": "Append note to today's journal",
+          "897409f964": "Makakoo: Grant folder access…",
+          "8baa35ff00": "30m, 1h, 24h, 7d temporary folder grant",
+          "a19abc0e1b": "SleepBanana: Doctor",
+          "628966ed31": "Diagnostics, unmanaged leases & 1-click repairs",
+          "021ed17de4": "SleepBanana: Council & Build Jobs…",
+          "400690b244": "Active/completed runs & lost-to-restart Re-run",
+          "34b8ca24b0": "SleepBanana: Scheduled Tasks & SANCHO",
+          "1de1fff544": "SleepBanana automations + read-only Makakoo SANCHO status",
+          "139e6ca700": "Lope: Plan sprint…",
+          "01b0471126": "Negotiate sprint goal (--domain",
+          "d207b3081c": "Lope: Build sprint in new worktree…",
+          "1d38aa68b9": "Build preconditions not met",
+          "eecd889179": "Implement",
+          "6e217a2785": "sprint"
+        },
+        "QuickOpenSleepBananaV2Commands": {
+          "710576efa9": "Lope: Council Deliberation (ADR / PRD / RFC)…",
+          "aba9fee1b7": "7-stage adversarial decision council",
+          "b0a4410241": "Lope: Finding Memory & Hotspots…",
+          "f5ac2cba21": "SQLite findings, recurring hotspots & search",
+          "37be4a2ea7": "Lope: Validator Team & Multi-Model Ask / Vote…",
+          "76d2a64e00": "Toggle models, smoke-test, health, ask & vote",
+          "e450b7b44a": "Makakoo: Patterns, Brain Sources & Dream…",
+          "94368ad91b": "Run patterns, view OKF/Obsidian sources & consolidate"
+        },
+        "RememberSheet": {
+          "2250822311": "Failed to save note to journal.",
+          "4522479fc6": "SleepBanana main process integration not available.",
+          "d84c0a3836": "Notes remembered to journal.",
+          "0b50e266fb": "Refused secret: {{value1}}",
+          "2a5057e3a6": "Remember failed: {{value1}}",
+          "64787dacdb": "Remember to Brain",
+          "0b6e59b4fa": "Appends one searchable bullet to today's Makakoo Brain journal and triggers sync.",
+          "5c2147fca5": "Topic",
+          "cec790a36a": "e.g. SleepBanana UI or Architecture",
+          "efa53d2b59": "Summary (1–3 sentences)",
+          "ca972d85f4": "What did you decide or observe? (Markdown bullet summary)",
+          "bca4d45349": "Destination",
+          "53fa40cde2": "Include current branch name (",
+          "6ceeb388e8": "Saving...",
+          "c222431eeb": "Remember"
+        },
+        "ReviewNotesSleepBananaItems": {
+          "f9cf2bdadf": "SleepBanana Council is available in the desktop app.",
+          "087bee7e25": "Council · {{value1}}",
+          "e056b25119": "Council review started in watched terminal.",
+          "b7598326d7": "Two Council slots are currently busy.",
+          "061228802f": "Failed to start Council review.",
+          "b27c85b567": "Council review failed: {{value1}}",
+          "4c4ce4c5cd": "Council these notes",
+          "00f8943875": "Not available on SSH worktree",
+          "697b1a8868": "Remember these notes"
+        },
+        "sleepbanana": {
+          "bridge": {
+            "695b3498b5": "SleepBanana integration unavailable."
+          }
+        },
+        "use": {
+          "quick": {
+            "open": {
+              "sleepbanana": {
+                "actions": {
+                  "9da28c1c8f": "Plan · {{value1}}",
+                  "f6003efe2c": "Plan negotiation recorded: {{value1}}",
+                  "edaa6a12ea": "Build · Child Worktree",
+                  "860b78e804": "Build recorded in child worktree: {{value1}}"
+                },
+                "probes": {
+                  "96ccb5efd1": "SleepBanana Brain search integration not available."
+                }
+              }
+            }
+          }
+        }
+      },
+      "help": {
+        "HelpCenterNav": {
+          "677e99efcb": "Search guides... (/)",
+          "330d28ebd3": "Search SleepBanana help guides",
+          "b396eb8003": "Clear search",
+          "62e6b263f1": "Help guides",
+          "06a0430b64": "Ask Operator instead",
+          "11d96a03a2": "Quick Ask Operator",
+          "noGuideMatchedQuery": "No guide matched “{{query}}”."
+        },
+        "HelpCenterPage": {
+          "a609fda9bf": "Close Help Center",
+          "94580996f9": "Back to workspace · Esc",
+          "facdee4861": "Help Center",
+          "5418a24064": "Ask Operator anything about SleepBanana...",
+          "0ac2e835b2": "Ask Operator for help",
+          "ec1f5cb0c5": "Ask Operator",
+          "ba65e1466c": "Shortcuts",
+          "123468dda8": "Guide",
+          "e8b61daa68": "Ask Operator about this guide",
+          "ddfcdeab81": "Still have a question? Ask SleepBanana Operator.",
+          "e186f9948b": "Operator uses these built-in offline guides to give step-by-step answers inside your workspace.",
+          "offlineCountGuides": "Offline · {{count}} guides"
+        }
+      },
+      "product": {
+        "studio": {
+          "CsvTableStudioPanel": {
+            "e21a67abd4": "rows ×",
+            "844a6eb546": "cols)",
+            "4e030de129": "Row",
+            "cce9b33c75": "Col",
+            "c956ee6508": "Export .md",
+            "fabb7f0c45": "Save",
+            "8bd2f98d11": "Move column left",
+            "2f6eadd6be": "Move column right",
+            "d542a3cd1c": "Duplicate row",
+            "8d75e870c3": "Delete row"
+          },
+          "ExternalConflictBanner": {
+            "358a946701": "{{value1}} was moved or deleted.",
+            "0449754fe4": "{{value1}} changed in another app.",
+            "0973b5fab6": "Reload to inspect the latest file or save a Markdown copy.",
+            "ee83a5af27": "Reload, compare changes, or save a copy so nothing is lost.",
+            "4e8558a54f": "Reload",
+            "7d0e07194d": "Hide Changes",
+            "da1d031391": "Compare",
+            "72f346ce8c": "Save Markdown Copy",
+            "b3dedfede2": "Save Copy",
+            "24fc9e2a87": "Dismiss conflict banner",
+            "f16f303a1f": "SAVED ",
+            "a590d605d6": "YOURS "
+          },
+          "HybridSearchPanel": {
+            "573349b304": "Search notes & docs... ({{value1}})",
+            "7dcdb02489": "Summarizing...",
+            "7f3a5eb7fd": "AI Summary",
+            "34ff26fb9e": "Type to search across titles, headings, tags, and content. Press",
+            "40f1629631": "Cmd+Enter",
+            "c3cf0d7bf1": "for an AI summary.",
+            "6741db3017": "No matches found for “",
+            "0d0b4d3cfd": "”. Try AI Summary for a broader answer.",
+            "91a965dc41": "Line"
+          },
+          "KanbanStudioPanel": {
+            "13747c2a41": "Kanban Board (",
+            "2dfedec7e7": "columns ·",
+            "b8fdbdf2b7": "cards)",
+            "02247162a5": "New column (e.g. In Progress [3])",
+            "b40aedcce7": "Column",
+            "adf1df78e8": "Save",
+            "d4c9121afc": "No Kanban columns in this document yet.",
+            "4276e87554": "Add a column above (or write",
+            "64604a3220": "## Todo",
+            "1ed014ac4d": "headings with",
+            "fab3c61e6e": "tasks).",
+            "4ecb430ebf": "Delete column {{value1}}",
+            "6abfc0cad6": "Toggle task",
+            "d2a2748e72": "Move card left",
+            "b086b98bf6": "Move card right",
+            "339b9a9e4a": "Delete card",
+            "a6f0236ba0": "Add card (!high @2026-12-01)",
+            "b3282920bc": "Add card to {{value1}}"
+          },
+          "KnowledgeGraphPanel": {
+            "b55dfb0e6f": "Knowledge Graph (",
+            "419cf52ed1": "notes |",
+            "2690d46762": "links)",
+            "e22b65c737": "Highlight note...",
+            "bff992e138": "Highlight note in graph",
+            "e1428f1aab": "Tags",
+            "d7ba6e1b4b": "Hide unlinked",
+            "e88bf7624c": "Reset view",
+            "7a54b8e3dd": "Interactive knowledge graph canvas. Use plus, minus, or zero to zoom and reset.",
+            "873544a2c3": "{{value1}} | {{value2}} links (click to open)",
+            "15918f35d0": "Tag | {{value1}} notes",
+            "b456990e74": "Unlinked reference",
+            "b3baae2c1a": "Knowledge graph notes"
+          },
+          "MarkdownStudioPanel": {
+            "fb4bd931e7": "Copied Markdown",
+            "029c03e812": "Copied file path",
+            "4b5277a8d5": "MD",
+            "c76a262903": "Unsaved",
+            "cdc5c0f519": "Document view mode",
+            "f7c3c7cbc3": "Preview",
+            "29269a4a61": "Edit",
+            "69b9045919": "Split",
+            "18ccd28587": "Source",
+            "c721620afb": "Copy Markdown",
+            "55bdb7697b": "Copy MD",
+            "124d22c2bf": "Copy file path",
+            "faa6211700": "Path",
+            "1379df6205": "Open file in system app / Finder",
+            "23587906bf": "Finder",
+            "7477d32cbe": "Reading appearance",
+            "301ab92c59": "Aa",
+            "a1503cca2b": "Properties",
+            "4e1e896294": "Tables (",
+            "0aaaf51b9d": "Save",
+            "80a91499be": "Loading rich editor...",
+            "a961e960a3": "Edit {{fileName}}",
+            "04c72ccf1c": "Rendering document..."
+          },
+          "OfficeArchiveViewerPanel": {
+            "2816482958": "Select any file in the archive to inspect its contents.",
+            "23a1656468": "Loading",
+            "fa4059f51d": "Could not open",
+            "e3b8886247": "headings",
+            "1c1b5b191d": "Export Markdown copy",
+            "6097569553": "Outline",
+            "c4372d4db4": "entries)",
+            "626873e965": "Select an .xlsx, .docx, or .zip file to preview."
+          },
+          "OfficeXlsxSheetView": {
+            "c53827bcdb": "No worksheets found in",
+            "77c88a39f6": "of",
+            "5f123c721a": "rows)",
+            "19db526fa6": "Search sheet...",
+            "cabc7fc77e": "Search spreadsheet rows",
+            "7e531ae1ee": "CSV",
+            "4c20b2faf8": "Export Markdown copy",
+            "53a8d9e020": "Column {{value1}}",
+            "1b0be417e7": "Showing",
+            "ae6d67864f": "rows (",
+            "e16f889ffb": "more available)",
+            "c0cf4e6109": "Load",
+            "6e3d2fd180": "more rows",
+            "1ba4dda4c8": "Show all {{value1}} rows",
+            "65a70a4736": "Load {{value1}} rows"
+          },
+          "ProductStudioActivePanel": {
+            "a6e2983353": "Select a Markdown file to open Markdown Studio.",
+            "180521216f": "Select a .csv or .tsv file from the left list to open the Table Editor.",
+            "e3571bc366": "Select an .xlsx, .docx, or .zip file from the left list to open the Viewer."
+          },
+          "ProductStudioFolderTree": {
+            "9dce036460": "No matching files found.",
+            "08be0ca2ca": "No notes, spreadsheets, or Office files found in this folder."
+          },
+          "ProductStudioSidebar": {
+            "ac2c1213c2": "Docs",
+            "2b9aee8075": "Kanban",
+            "9080007bf2": "Tasks",
+            "85fd67348a": "Graph",
+            "456755fda1": "Search",
+            "a7f0a53e84": "Tables",
+            "2906c74790": "Slides",
+            "36628e5d20": "Office & ZIP",
+            "431328ea5c": "Versions",
+            "438b8f1e07": "AI Reviews",
+            "f6f891df6f": "Toggle sidebar",
+            "c484ad1fef": "Toggle sidebar (",
+            "6ec0955e55": "SleepBanana",
+            "0d1a88dca3": "Refresh workspace documents",
+            "20701001fc": "Refresh folder (",
+            "f860634c51": "files)",
+            "49e6cc6a56": "Toggle Console",
+            "8b69962759": "Console",
+            "0edd69c4ac": "Quick Console (Ctrl+`)",
+            "49fc121fcd": "Open Settings",
+            "6684cc5ee3": "Settings (Cmd+,)",
+            "d6497428ad": "Filter files...",
+            "a23f9208f3": "Filter files",
+            "bb69d127f9": "Open Folder",
+            "5b2dedd2ca": "Automations & Agents",
+            "07cb96bb97": "Agents",
+            "251f7b3799": "Skills",
+            "136948c468": "Mobile Companion",
+            "bb2214b4fa": "Settings"
+          },
+          "ProductStudioSurface": {
+            "e0bc3b44b4": "Open a folder first to refresh files."
+          },
+          "ProductStudioWorkspaceSwitcher": {
+            "f8ff7e6401": "Opened {{value1}}",
+            "d93f8bdbb7": "Switch folder",
+            "9585f27692": "Folders",
+            "4a7c410bb9": "No folders added yet",
+            "ff9ffada8a": "Open Folder...",
+            "524f8251d1": "Open folder",
+            "53314cfde8": "Open local folder"
+          },
+          "SlidesStudioPanel": {
+            "bbcef932b3": "— Slide",
+            "c0d2977e24": "Notes",
+            "d9fb03dfcc": "Speaker Notes"
+          },
+          "StudioAppPagesHost": {
+            "f152b8b3c5": "Back to Docs",
+            "602c432ed4": "Loading"
+          },
+          "StudioConsoleDrawer": {
+            "0e69dc7ffa": "Shell 1",
+            "5ac71d971a": "Shell {{n}}",
+            "a8d3bd3c44": "Integrated Studio Console",
+            "5c7c67f496": "Resize console height",
+            "3f218b98f0": "Console",
+            "a9946772c3": "(exited)",
+            "4b7b8f01d2": "Close {{value1}}",
+            "0830f409da": "New shell tab",
+            "b07a5c2b6a": "Dock Console at bottom",
+            "d0cb2bed23": "Move Console to main tab",
+            "46f99a445b": "Bottom",
+            "8aa57d8c71": "Tab",
+            "dba7cb52d9": "Clear terminal",
+            "f8494eebdd": "Restore console height",
+            "7f706a297d": "Maximize console height",
+            "87a00fda98": "Kill all console tabs",
+            "29888b8f22": "Close console and stop shells",
+            "be7e2e7d50": "Hide console",
+            "f6d8c12faa": "Hide console (Ctrl+`)"
+          },
+          "StudioLeftSidebar": {
+            "515fd74513": "Files",
+            "4fa67083d8": "Outline",
+            "1e004e98db": "Agents",
+            "546c106f26": "Automations, Tasks, Skills & SleepBanana Mobile",
+            "5d85933c8f": "SleepBanana",
+            "d291df5758": "Sidebar sections",
+            "a6548ec57e": "Search across files",
+            "f7cb648425": "Search notes & docs",
+            "2219a3479d": "Filter files...",
+            "bf61a02340": "Filter headings...",
+            "df37ddc828": "Filter files",
+            "3b412ae878": "Filter headings",
+            "10a0434278": "No headings in this document.",
+            "0f8413d502": "Resize sidebar"
+          },
+          "StudioLeftSidebarFooter": {
+            "1734373580": "Switch to Dark theme",
+            "1a212f4ade": "{{value1}} words | {{value2}}m",
+            "cf2c950d4c": "SleepBanana",
+            "71d88b584b": "Toggle Operator",
+            "5a56cfa055": "Operator (Cmd+Shift+O)",
+            "c50574db57": "Toggle Console",
+            "3e562ec70c": "Console (Ctrl+`)",
+            "1465958fb7": "Settings",
+            "816e57378e": "Settings (Cmd+,)",
+            "9828aa65e0": "Switch to light theme",
+            "d320d6145a": "Switch to dark theme",
+            "c43bc17f6a": "Switch to Light theme"
+          },
+          "StudioLiveAgentPane": {
+            "f0d844a8a6": "Claude Code",
+            "fdd251a8e8": "Codex",
+            "d575aa906a": "Active agent sessions",
+            "cc1d1d1a1c": "Session {{value1}}",
+            "ab71ff9879": "No active session",
+            "d46aa742ac": "New {{value1}} session",
+            "72229d570a": "New",
+            "8434c0d474": "Open this same session in full Dev Mode",
+            "b3bf406611": "Dev",
+            "d566349d47": "Start live",
+            "9f00323f21": "in",
+            "32cf93b87d": "Ask {{value1}} to edit or review {{value2}}...",
+            "08459a4758": "Ask {{value1}} anything in {{workspaceName}}...",
+            "e2436dd86d": "Start",
+            "369dde4557": "Use Harvey Quick Chat",
+            "1d122106ab": "Open Quick Console"
+          },
+          "StudioMarkdownFormatBar": {
+            "5547189d6c": "Heading 1",
+            "af49530722": "Heading",
+            "e87e655513": "Heading 2",
+            "18400c0c92": "Section",
+            "26237dc15b": "Heading 3",
+            "b22a04ca05": "Subsection",
+            "6d85550110": "Bold (Cmd+B)",
+            "849f93552a": "bold text",
+            "4913e4547a": "Italic (Cmd+I)",
+            "4bb951f059": "italic text",
+            "e356a134c2": "Strikethrough",
+            "f7ccd8a0cb": "text",
+            "b8b7e491aa": "Inline code",
+            "c1b2a6d255": "code",
+            "9efab9c276": "Bullet list",
+            "a50c20e2c8": "List item",
+            "4222b66671": "Numbered list",
+            "9b98a5c3ad": "Step",
+            "92d7264e55": "Checklist",
+            "3c4af59fe2": "Task item",
+            "c7ab8e7f85": "Blockquote",
+            "5a862db72b": "Callout quote",
+            "17df4d4f75": "Code block",
+            "4f118d7a3a": "Link",
+            "1207cbe20d": "link text",
+            "3cf9ea78c6": "Insert table",
+            "8e29783f48": "Horizontal divider",
+            "5b46648eb1": "Markdown formatting toolbar"
+          },
+          "StudioMarkdownMetaDrawers": {
+            "87cd881480": "Properties",
+            "d6d758d665": "Delete property {{value1}}",
+            "fe6ccdd921": "Key (e.g. status)",
+            "ea687303e1": "Text",
+            "c8bf110fe6": "Tags",
+            "9ee857e375": "Date",
+            "6656c4a939": "Checkbox",
+            "c94f336a26": "Number",
+            "45bb25b682": "List",
+            "021a6d939f": "Value",
+            "331f56f04a": "Add",
+            "bbd2335a65": "Table",
+            "2154621a59": "rows)",
+            "0cdcc44eba": "Close table editor"
+          },
+          "StudioQuickStartCard": {
+            "a514699247": "SleepBanana",
+            "66efb35a01": "All tabs closed. Pick a file from the sidebar, launch Console (Claude, Codex, shell), or open Operator.",
+            "ffaa5b9423": "This folder has no Markdown notes, spreadsheets, Office docs, or ZIP archives yet. Open Console, start Operator, or pick another folder.",
+            "75cbd0040a": "Open any local folder to read and edit notes, spreadsheets, Word docs, Kanban boards, slides, Operator, and Console.",
+            "2e73d068a2": "Open Console",
+            "9b690ac91d": "Open Operator",
+            "282a815e99": "Open Folder",
+            "59fd48690a": "Refresh"
+          },
+          "StudioReadingAppearancePopover": {
+            "ed68f22fe3": "px"
+          },
+          "StudioSidebarAgentList": {
+            "be40dc259f": "Live Agents",
+            "32a155b61e": "New agent session",
+            "1ef429894c": "Start a new AI agent session",
+            "751f43d660": "Start Claude Code or Codex..."
+          },
+          "StudioSidebarToolsPane": {
+            "5e7c4ee91b": "Automations",
+            "d69ed965e2": "Tasks",
+            "250f1f0f5e": "Skills",
+            "34b8f600d6": "SleepBanana Mobile"
+          },
+          "StudioTabBar": {
+            "def92857e3": "Open tabs",
+            "d3af995d9a": "Operator (click to focus or dock split)",
+            "1d87c233a4": "Open Operator",
+            "1895badeb2": "Operator",
+            "1d6cf8926b": "Close Operator",
+            "e7ee30993c": "Console tab (run Claude, Codex, or shell; toggle Bottom dock inside)",
+            "0642149fa9": "Console",
+            "27f0eac8bd": "Close Console",
+            "3fbdd8d184": "Unsaved changes",
+            "754a04c5f7": "Close {{value1}}",
+            "49aaedc9b3": "Open folder"
+          },
+          "StudioTopbar": {
+            "ce3c7130e8": "Knowledge Graph",
+            "e36b018468": "Kanban Board",
+            "8c93d48914": "Slides",
+            "c4743cbe13": "Doc Checklists",
+            "cda7c72a9e": "Version History",
+            "d957d22172": "Toggle sidebar",
+            "725cb3126b": "Toggle sidebar (",
+            "26d6314619": "Back",
+            "771a6ea8d5": "Forward",
+            "fbc0541bad": "Workspace Home",
+            "8aee84dd73": "Search workspace",
+            "9538113377": "Search notes & docs",
+            "cf9e0407ef": "Views",
+            "c2bae757d5": "Refresh folder",
+            "f755326979": "Toggle Operator",
+            "a530a286fc": "Operator",
+            "c7051877f9": "Toggle Operator assistant (Cmd+Shift+O)",
+            "ce630cfa10": "Toggle Console",
+            "12de5a7a1f": "Console",
+            "07edf17721": "Integrated Console (Ctrl+`)",
+            "eb086bc11e": "Settings",
+            "106802ca36": "Settings (Cmd+,)"
+          },
+          "TasksStudioPanel": {
+            "e3b5936043": "Workspace Tasks (",
+            "0a9fd2f2f8": "open /",
+            "a51e295af5": "total)",
+            "2b6c408fdf": "Filter tasks, files, #tags...",
+            "995a326254": "No matching tasks across workspace Markdown documents.",
+            "b298362ade": "Toggle workspace task"
+          },
+          "VersionsAndActivityPanels": {
+            "69b7f333eb": "Manual snapshot",
+            "07d36f9f87": "Saved version snapshot.",
+            "e84b4c2bf0": "Restored \"{{value1}}\". Previous state saved automatically.",
+            "987ff66319": "Restore failed: {{value1}}",
+            "ee1862d9cd": "Versions (",
+            "74263c597a": "Save Snapshot",
+            "7cd6cec014": "Select a document to view its saved versions.",
+            "ea1ad26ac5": "No saved versions yet. Versions are created automatically when you save in Studio.",
+            "b8b1a5269e": "Unknown time",
+            "4799f5a101": "History",
+            "f1665b0ab7": "Snapshot",
+            "111610eaaf": "Restore",
+            "98090e9696": "Select a version on the left to inspect its snapshot before restoring.",
+            "23dcbd1e3c": "Started review ({{value1}}).",
+            "17c893492e": "Could not start review.",
+            "afc2632192": "AI Research & Reviews",
+            "44877ab5d5": "Search your saved knowledge or ask multiple AI models for a second opinion.",
+            "50692f3de9": "Refresh",
+            "ec4e910fbf": "Knowledge Search",
+            "2fa04614c3": "Search past decisions, notes, and journals...",
+            "5765cde9d9": "Search",
+            "e5de7f0be2": "Multi-Model Reviews",
+            "0dc60f0977": "Ask a question for a multi-model review...",
+            "89711a42f8": "Ask",
+            "7e9a524de2": "No recent reviews yet.",
+            "0d75fb2f04": "done"
+          },
+          "use": {
+            "product": {
+              "studio": {
+                "workspace": {
+                  "5773fc637c": "Reloaded {{value1}} (updated in another app)",
+                  "3f70f5411a": "Studio save",
+                  "1028747d00": "Saved {{value1}}",
+                  "ce54cd4c17": "Conflict detected - file changed externally",
+                  "9ce44dccfc": "Reloaded {{value1}}",
+                  "43dc890dea": "Use Export Markdown copy in the viewer to save a copy.",
+                  "e1a7990331": "Saved copy {{value1}}"
+                }
+              }
+            },
+            "studio": {
+              "surface": {
+                "actions": {
+                  "b2aade40e5": "Created {{value1}}"
+                }
+              },
+              "tab": {
+                "console": {
+                  "state": {
+                    "61e69e74f9": "Could not open folder."
+                  }
+                }
+              }
+            }
+          },
+          "InlineStudioRenameInput": {
+            "renameName": "Rename {{name}}"
+          }
+        }
+      },
+      "scheduled": {
+        "tasks": {
+          "ScheduledTasksPanel": {
+            "6f5d9e4d44": "Task name cannot be empty.",
+            "6c11455f2b": "Refused: Task name \"{{trimmed}}\" collides with a Makakoo SANCHO task (FR27).",
+            "4448d4796c": "Created SleepBanana scheduled task \"{{trimmed}}\" (starts disabled).",
+            "35acc1c6e0": "Makakoo SANCHO tasks are read-only in SleepBanana (FR27).",
+            "0fca24e2f4": "Scheduled Tasks & Automations",
+            "ed0c2fb3b3": "New Automation",
+            "c2e482b473": "Close",
+            "d7b081e62e": "Makakoo SANCHO Scheduled Runner",
+            "dc711b2093": "Read-Only",
+            "cfefd4b1f8": "Status:",
+            "f514702e48": "{{sanchoTaskCount}} registered tasks",
+            "0067941022": "Passive inspection",
+            "c3476b5504": "Add New SleepBanana Automation",
+            "52a6079c35": "Name",
+            "ddbfa68dd5": "Task name",
+            "a99497c837": "Cron Schedule",
+            "959c360169": "Create (Disabled by Default)",
+            "eb3e8f3b57": "Makakoo SANCHO",
+            "8d35310a4e": "SleepBanana",
+            "2fee0d1d87": "Read-only",
+            "ef0b38f15d": "Enabled",
+            "01ee8807d2": "Disabled",
+            "081d825765": "Unified view of SleepBanana automations and Makakoo SANCHO read-only scheduled runner."
+          }
+        }
+      },
+      "shortcuts": {
+        "ShortcutCheatSheetModal": {
+          "1ea46b99af": "Keyboard shortcuts",
+          "45d6d8f294": "Keyboard Shortcuts",
+          "1a81331442": "Close keyboard shortcuts",
+          "125cd7e96c": "Filter shortcuts by action, keyword, or key...",
+          "8b37f8f7ee": "Filter keyboard shortcuts",
+          "fa9dd8161a": "No shortcuts matching \"",
+          "905b1289ad": "\""
+        }
       }
     },
     "i18n": {
@@ -18940,6 +20492,15 @@
       "webPairingRefused": {
         "title": "SleepBanana refused this browser",
         "retry": "Try again"
+      }
+    },
+    "attention": {
+      "attention": {
+        "jump": {
+          "11078921f9": "No recent notification target",
+          "e04de58c6a": "Last notified pane is no longer available",
+          "757f03dcc4": "Last notified pane is no longer open"
+        }
       }
     }
   },
@@ -19284,6 +20845,7 @@
         "sessionAttachmentsFailed": "{{agent}} chat could not open. Use Retry in the chat, then attach the files again.",
         "pasteUnavailable": "Can't paste — this chat isn't accepting input right now.",
         "model": "Model",
+        "notReported": "Not reported",
         "effort": "Effort",
         "fastMode": "Fast mode",
         "speed": "Speed",
@@ -19342,7 +20904,19 @@
           "medium": "Med",
           "xhigh": "XHigh"
         },
-        "imageUnavailable": "Preview unavailable"
+        "imageUnavailable": "Preview unavailable",
+        "placeholderWithFile": "Ask {{agent}} about {{file}}… (/ commands, @ files)",
+        "placeholderForAgent": "Ask {{agent}}… (/ commands, @ files)",
+        "scopeAwaitingFolder": "Resolving folder…",
+        "activeFileUnsafePathDropped": "Sent without the active file reference because its path contains control characters.",
+        "insertCommand": "Insert command",
+        "mentionFile": "Mention file",
+        "stopShort": "Stop",
+        "newSession": "New",
+        "options": "Options",
+        "provider": "Provider",
+        "sessions": "Sessions",
+        "removeSelection": "Remove staged selection"
       },
       "tool": {
         "exitCode": "exit {{value0}}",
@@ -19773,7 +21347,8 @@
         "workspaceUnavailable": "This chat's workspace isn't loaded yet. Try /resume again in a moment.",
         "replaceTitle": "Replace this chat?",
         "replaceDescription": "Resuming “{{title}}” here will stop what {{agent}} is doing in this chat.",
-        "replace": "Replace"
+        "replace": "Replace",
+        "unsupportedAgent": "Session History isn't available for this agent."
       },
       "hostPermission": {
         "checkAgain": "Check again",
@@ -19785,7 +21360,33 @@
       "imagePreview": {
         "fileActions": "File actions",
         "linkActions": "Link actions"
-      }
+      },
+      "starters": {
+        "agent": "the agent",
+        "summary": {
+          "title": "Summarize",
+          "description": "Purpose and key takeaways",
+          "prompt": "Summarize this workspace and point me to the most useful places to start."
+        },
+        "tasks": {
+          "title": "Action items",
+          "description": "Next steps and open questions",
+          "prompt": "Identify the next steps and open questions in this workspace."
+        },
+        "critique": {
+          "title": "Critique",
+          "description": "Gaps and opportunities to improve",
+          "prompt": "Review this workspace for gaps or ambiguities and explain what you would improve first."
+        },
+        "edit": {
+          "title": "Propose an edit",
+          "description": "One focused change to review",
+          "prompt": "Propose one focused edit to improve this workspace. Explain the change before applying it."
+        },
+        "heading": "Ask {{agent}} about {{workspace}}",
+        "subtitle": "Choose a prompt to edit, or write your own below."
+      },
+      "providerSwitchFailed": "Could not switch chat provider. Your current draft was preserved."
     },
     "tab": {
       "bar": {
@@ -19801,6 +21402,10 @@
         "EditorFileTabContextMenu": {
           "closeOthers": "Close Others"
         },
+        "copyLayout": "Copy tab layout",
+        "invalidLayout": "Invalid tab layout. A single pane will open instead.",
+        "layoutCopied": "Tab layout copied",
+        "layoutCopyFailed": "Could not copy tab layout",
         "CopyTabIdMenuItem": {
           "copied": "Tab ID copied",
           "failed": "Could not copy tab ID",
@@ -20131,11 +21736,31 @@
       }
     },
     "terminalPane": {
+      "bar": {
+        "dictateSetup": "Set up dictation in Settings > Voice",
+        "showAgentControls": "Show agent controls",
+        "hideAgentControls": "Hide agent controls",
+        "attach": "Attach file",
+        "attachNoImage": "No image on the clipboard.",
+        "commandHistory": "Command History (Cmd+Shift+H)",
+        "dictate": "Start dictation",
+        "mention": "Mention file",
+        "moreActions": "More pane actions",
+        "richInput": "Rich Input",
+        "continueOnPhone": "Continue on phone",
+        "continueOnPhoneFailed": "Could not reach your phone. Check Settings > Mobile.",
+        "model": "Model"
+      },
       "TerminalContextMenu": {
         "copySessionId": "Copy Session ID",
         "copySessionIdSuccess": "Session ID copied",
         "copySessionIdError": "Unable to copy session ID"
-      }
+      },
+      "historyInsertRefused": "Command not inserted because the shell prompt is no longer active.",
+      "askOperatorSelection": "Ask Operator",
+      "explainSelection": "Explain selection",
+      "diagnoseSelection": "Diagnose error",
+      "addReviewNote": "+ Add review note"
     },
     "settings": {
       "TerminalInteraction": {
@@ -20277,6 +21902,76 @@
       "stepDownload": "Download",
       "stepUnpack": "Unpack",
       "stepCheck": "Check"
+    },
+    "richInput": {
+      "image": {
+        "noImage": "No image on the clipboard.",
+        "remove": "Remove image"
+      },
+      "keysHint": "Enter to send · Shift+Enter for a new line · Esc to close",
+      "mic": "Dictate",
+      "notice": {
+        "cliLineKept": "Kept your Rich Input draft. The terminal line has its own text and was left alone.",
+        "copy": "Copy",
+        "copyOrClearManually": "The terminal line was not fully cleared. Copy the text or clear the line manually.",
+        "foreignDraft": "A draft written for another agent is kept here. It is not sent to this one.",
+        "insertAppends": "Insert appends to whatever is on the terminal line.",
+        "restartedAgent": "The agent restarted. Your draft is restored and was not sent.",
+        "terminalChanged": "The terminal changed, so its line was left alone."
+      },
+      "placeholder": "Write to the agent",
+      "send": {
+        "blocked": "The agent is waiting on a permission prompt.",
+        "bodyOnLine": "The text is on the agent's line without Enter.",
+        "draftKept": "Your draft is kept.",
+        "failed": "The agent did not accept the text.",
+        "imagesDelivered": "{{count}} image(s) were already attached and cannot be unsent: {{paths}}.",
+        "inputChanged": "You typed in the terminal while sending. Nothing was submitted or cleared.",
+        "lineNotEmpty": "The agent's input line is not empty. Clear it in the terminal, then send again.",
+        "lineUnverified": "Could not read the agent's input line, so nothing was sent.",
+        "needsBracketedPaste": "This agent is not in paste mode, so multi-line or tab text can't be inserted safely.",
+        "terminalChanged": "The terminal changed before the text could be sent.",
+        "tooLarge": "The text is too large to send."
+      }
+    },
+    "tabBar": {
+      "quickChat": {
+        "label": "New Chat",
+        "loading": "Loading providers…",
+        "unavailable": "No active chat provider configured",
+        "launching": "Opening chat…"
+      }
+    },
+    "browser": {
+      "askOperatorSelection": "Ask Operator",
+      "explainSelection": "Explain selection",
+      "addReviewNote": "+ Add review note"
+    },
+    "crashReport": {
+      "serverUnavailable404": "Crash reporting server is currently unavailable — click Copy Details to share diagnostics manually."
+    },
+    "editor": {
+      "selectionCopied": "Copied selection",
+      "reviewNoteAdded": "Added review note",
+      "selectionActions": "Selection AI actions",
+      "selection": {
+        "stageOne": "Stage {{count}} note in Operator",
+        "stageMany": "Stage {{count}} notes in Operator",
+        "addNote": "Add note ↵",
+        "askNow": "Ask now",
+        "reviewNotePlaceholder": "Add review note for Operator…",
+        "askOperator": "⌘ Ask Operator",
+        "note": "+ Note"
+      }
+    },
+    "sidebar": {
+      "feedback": {
+        "deliveryUnavailable": "Feedback wasn't sent — the feedback service is currently unavailable. Your message is preserved below; copy it or retry.",
+        "deliveryFailed": "Feedback wasn't sent. Your message is preserved below — copy it or retry.",
+        "copyFeedback": "Copy feedback",
+        "copied": "Copied",
+        "retry": "Retry"
+      }
     }
   },
   "dashboardPopout": {
@@ -20458,6 +22153,7 @@
     }
   },
   "quickOpen": {
+    "clearQuery": "Clear search",
     "moreMatchesAvailable": "More matches may be available. Refine your search to narrow the results.",
     "recentValidationFailed": "Recent files could not be checked: {{error}}"
   },
@@ -20479,6 +22175,25 @@
     },
     "unlinkedPr": {
       "status": "PR #{{number}} unlinked"
+    },
+    "compare": {
+      "changeBase": "Compare"
+    },
+    "empty": {
+      "notRepoTitle": "Not a Git repository"
+    },
+    "repoInfo": {
+      "openOnHost": "Open on {{host}}",
+      "openRepo": "Open repository",
+      "tracking": "Tracking {{upstream}}",
+      "upToDate": "Up to date",
+      "localBranch": "Local branch",
+      "noRemote": "Local repository · No remote",
+      "aheadBehind": "{{ahead}} ahead · {{behind}} behind",
+      "pullRequests": "PRs",
+      "forkOf": "Fork of",
+      "copy": "Copy",
+      "copied": "Copied"
     }
   },
   "agentsSidebarIntro": {
@@ -20523,6 +22238,10 @@
       "stopped": "stopped",
       "failed": "failed",
       "finished": "finished"
+    },
+    "continueOnPhone": {
+      "body": "Tap to open this pane.",
+      "title": "Continue on your phone"
     }
   },
   "sessionSearch": {
@@ -20621,9 +22340,15 @@
   },
   "common": {
     "retry": "Retry",
-    "cancel": "Cancel"
+    "cancel": "Cancel",
+    "copy": "Copy"
   },
   "terminal": {
+    "scrollback": {
+      "open": "Open Scrollback in Editor",
+      "truncated": "Only the most recent 10 MiB of scrollback was opened.",
+      "failed": "Could not open terminal scrollback."
+    },
     "sessionSaveFailure": {
       "title": "Could not save terminal session",
       "capacity": "The device saving this terminal reported full storage or an exceeded storage quota. Free space on that device, then try again.",
@@ -20677,6 +22402,10 @@
       "dialogTitle": "Why claude here doesn't use the selected account",
       "dialogDescription": "SleepBanana now keeps each Claude account in its own folder, and claude in a new terminal follows the account you select.",
       "dialogCause": "Terminals opened before this update don't, so claude here signs in with System default's login. Open a new terminal to use the selected account."
+    },
+    "agentHookV2RestartBanner": {
+      "title": "Restart this agent to keep status updates",
+      "body": "SleepBanana upgraded local agent hooks to a private socket while this agent was already running."
     },
     "claudeDiffPanelNotice": {
       "title": "Claude Code can open its own diff panel beside the chat in wide terminals. That panel is Claude's, not SleepBanana's.",
@@ -20926,7 +22655,8 @@
       "toggle": "Toggle search details",
       "active": "{{count}} active"
     },
-    "noResults": "No results. Try another search or adjust your filters."
+    "noResults": "No results. Try another search or adjust your filters.",
+    "searching": "Searching files…"
   },
   "workspaceDeletion": {
     "preferenceSaveFailed": "Could not save deletion preference",
@@ -21292,6 +23022,9 @@
       "productFolder": {
         "title": "Open or create a folder",
         "subtitle": "Choose a local folder for your notes, spreadsheets, and docs, or create a new one to open in Studio."
+      },
+      "agent": {
+        "subtitle": "Select one or more CLI agents, pick your default, or continue without one. You can add agents any time in Settings → Agents."
       }
     },
     "productFolder": {
@@ -21315,7 +23048,8 @@
     },
     "theme": {
       "productHintPrefix": "More appearance options, including App Font and zoom, live in",
-      "productHintPath": "Settings -> Appearance"
+      "productHintPath": "Settings -> Appearance",
+      "paletteHeading": "SleepBanana Palettes"
     },
     "workspaceMode": {
       "product": {
@@ -21345,7 +23079,8 @@
       "memoryIndexed": "Index ready",
       "councilTitle": "Multi-Model Council",
       "councilDescription": "Never rely on a single AI blindspot. Review documents, plans, or code from multiple independent perspectives.",
-      "councilDetected": "{{count}} AI tools ready",
+      "councilDetected": "AI tools detected: {{count}}",
+      "noCouncilConfigured": "No council configured",
       "syncTitle": "One Memory Everywhere",
       "syncDescription": "Your context stays in sync across documents, terminals, browser, and every AI agent you use.",
       "privateLocalReady": "Private · Local",
@@ -21358,6 +23093,51 @@
       "compressionNative": "Native · Zero cloud",
       "compressionSavedBadge": "{{tokens}} tokens saved ({{percent}}%)",
       "compressionConnectedBadge": "Auto-wired · {{count}} AI tools"
+    },
+    "agents": {
+      "recommended": {
+        "codex": {
+          "label": "Codex",
+          "prerequisites": "Requires a ChatGPT account or OpenAI API key. Runs locally via the codex CLI."
+        },
+        "claude": {
+          "label": "Claude Code",
+          "prerequisites": "Requires a Claude account, Console API key, or supported cloud provider. Runs locally via the claude CLI."
+        },
+        "gemini": {
+          "label": "Gemini CLI",
+          "prerequisites": "Requires an eligible Google account, a Code Assist account, Gemini API key, or Vertex AI. Needs Homebrew or Node.js 20+."
+        },
+        "opencode": {
+          "label": "OpenCode",
+          "prerequisites": "Connect your own model provider via API key, OAuth, or a local runtime such as Ollama. Runs locally via the opencode CLI."
+        }
+      },
+      "selectAgent": "Select {{agent}}",
+      "installedBadge": "Installed",
+      "defaultBadge": "Default",
+      "setAsDefault": "Set as default",
+      "setDefaultFor": "Set {{agent}} as default",
+      "connectConfigures": "Connect configures: {{capabilities}}.",
+      "capabilityFailedWithReason": "{{capability}} failed: {{reason}}",
+      "capabilityFailed": "{{capability}} failed.",
+      "continueWithNoneNotice": "You can add agents any time in Settings → Agents.",
+      "selectionSummary": "Selected: {{count}}",
+      "defaultSummary": "Default: {{agent}}",
+      "noDefaultSummary": "Default: None selected",
+      "openSettings": "Settings → Agents",
+      "skip": "Skip",
+      "continueWithNone": "Continue with none",
+      "recommendedHeading": "Recommended",
+      "moreHeading": "More agents",
+      "searchMorePlaceholder": "Search more agents…",
+      "searchMoreAria": "Search more agents",
+      "noMoreMatches": "No matching agents.",
+      "leaveTitle": "Leave onboarding for Settings?",
+      "leaveDescription": "Your choices will be saved and the onboarding wizard will close.",
+      "leaveAction": "Save and open Settings",
+      "lastSeenBadge": "Last seen installed",
+      "geminiSignIn": "Official sign-in requirements"
     }
   },
   "resourceManager": {
@@ -21506,7 +23286,18 @@
       "exitFocusTooltip": "Exit Focus mode ({{shortcut}})",
       "focusTooltip": "Focus mode ({{shortcut}})",
       "settings": "Settings",
-      "settingsTooltip": "Settings ({{shortcut}})"
+      "settingsTooltip": "Settings ({{shortcut}})",
+      "toggleTerminal": "Toggle Terminal",
+      "hideTerminal": "Hide Terminal",
+      "terminalInFolder": "Terminal in active folder",
+      "dailyNotes": "Daily Notes",
+      "globalToolsAria": "Workspace tools"
+    },
+    "appMenu": {
+      "ariaLabel": "SleepBanana menu",
+      "about": "About SleepBanana",
+      "reviewChanges": "Review Changes",
+      "showAppName": "Show App Name"
     },
     "views": {
       "knowledgeGraph": "Knowledge Graph",
@@ -21544,6 +23335,7 @@
       "fontMono": "Mono",
       "fontReadable": "Readable",
       "theme": "Theme",
+      "themeDescription": "Pick a color theme or follow your operating system automatically.",
       "themeAuto": "Auto",
       "colorTheme": "Color theme",
       "widthStd": "Std",
@@ -21577,7 +23369,27 @@
       "gitChangedShortcutTooltip": "{{label}} ({{count}} changed - {{shortcut}})",
       "gitChangedTooltip": "{{label}} ({{count}} changed)",
       "morePanels": "More workspace panels",
-      "apps": "Apps"
+      "gitChangedCount": "{{count}} changed",
+      "gitClean": "clean",
+      "moreTools": "More tools",
+      "allFilterPill": "All",
+      "docsFilterPill": "Docs",
+      "brandAboutTitle": "SleepBanana — Help & About",
+      "openFolderInOs": "Open \"{{name}}\" in {{manager}}",
+      "renameFileMac": "Rename (↩)",
+      "renameFile": "Rename (Enter)",
+      "hideConsole": "Hide Console",
+      "toggleConsole": "Console",
+      "askOperator": "Ask Operator",
+      "dailyNote": "Today's Daily Note",
+      "hideTerminal": "Hide Terminal",
+      "toggleTerminal": "Terminal",
+      "apps": "Apps",
+      "closeSidebar": "Close sidebar",
+      "workspaceToolsGroup": "Workspace tools",
+      "supportGroup": "Help & support",
+      "gitCardTooltip": "Open Source Control ({{branch}})",
+      "gitCardTooltipWithRepo": "Open Source Control ({{repo}} · {{branch}})"
     },
     "outline": {
       "openLauncherTitle": "Open {{label}}",
@@ -21668,6 +23480,18 @@
       "openProjectHome": "Open Project Home",
       "noActiveWorkspace": "Select a workspace to open Project Home."
     },
+    "lazyChunk": {
+      "description": "This part of SleepBanana could not load its code, usually because SleepBanana was updated while this window was open. Reload the window to recover; unsaved work is backed up first.",
+      "reloadWindow": "Reload window",
+      "reloadRefused": "Could not reload the window because unsaved work could not be backed up or the reload was blocked. Save your work, then try again.",
+      "reloadSlow": "The window is taking longer than expected to reload. If nothing happens, try again."
+    },
+    "brand": {
+      "wordmark": "SleepBanana"
+    },
+    "help": {
+      "quickQuestions": "Quick questions"
+    },
     "apps": {
       "aiReady": "AI-Ready",
       "auditBinary": "Binary SHA-256",
@@ -21724,10 +23548,10 @@
       "viewportHint": "Experimental · Connect Blender over loopback only.",
       "webApps": "Web Apps",
       "webLaunchFailed": "This web app could not be opened.",
-      "customAdded": "Registered {{name}} (open-only)",
+      "customAdded": "Registered {{name}} for opening files",
       "customRemoved": "Removed {{appId}}",
-      "addCustomHeading": "Add Custom Local App (open-only)",
-      "customOpenOnlyNote": "Custom apps always default strictly to open-only and require main-owned confirmation.",
+      "addCustomHeading": "Add a local app",
+      "customOpenOnlyNote": "Custom apps can open files but cannot run assistant tools. You must confirm before adding an app.",
       "reconfirmCustom": "Re-confirm Custom Apps",
       "addCustomBtn": "Add Custom App",
       "searchPlaceholder": "Filter apps by name or extension (.docx, .blend)...",
@@ -21742,7 +23566,7 @@
       "dryRunTitle": "Factory Dry-Run Preview",
       "applyFactory": "Apply to Active Workspace",
       "noInstalledApps": "No external apps detected yet. Install audited apps from Discover or click Rescan.",
-      "revokedWarning": "Blocked by SleepBananas security kill-switch (revokedArtifactSha256). Driver and file launch disabled.",
+      "revokedWarning": "Blocked by SleepBanana security kill-switch (revokedArtifactSha256). Driver and file launch disabled.",
       "rollback": "Rollback",
       "driverOn": "AI Driver: On",
       "driverOff": "AI Driver: Off",
@@ -21755,7 +23579,7 @@
       "driverDisabled": "AI driver disabled for {{appId}}",
       "handlerUpdated": "Default handler for {{ext}} updated",
       "rollbackSuccess": "Rolled back {{appId}} to v{{version}}",
-      "pageTitle": "SleepBananas App Store",
+      "pageTitle": "SleepBanana App Store",
       "pageSubtitle": "Audited, version-pinned external apps, AI drivers, and Factory templates (sleepbananas.com)",
       "rescan": "Rescan",
       "refreshCatalog": "Refresh Catalog",
@@ -21766,11 +23590,11 @@
       "tabFactories": "Factories",
       "tabCustom": "Custom",
       "openInApp": "Open in {{app}}",
-      "findAppInStore": "Find App in SleepBananas Store",
+      "findAppInStore": "Find App in SleepBanana App Store",
       "editInAppTooltip": "Edit in {{app}}",
       "editInApp": "Edit in {{app}}",
       "removeAppChip": "Remove @{{appId}}",
-      "settingsCardTitle": "SleepBananas App Store & Drivers",
+      "settingsCardTitle": "SleepBanana App Store & Drivers",
       "settingsCardDesc": "Manage external apps (WordCraft, PdfCraft, Blender, editors), default file handlers, AI drivers, and Factory Templates.",
       "openStore": "Open Apps",
       "customRequired": "App ID and display name are required",
@@ -21805,6 +23629,342 @@
       "enableDriver": "Enable an AI driver in Apps",
       "sr05Posture": "SleepBanana apps run behind the confined MCP gate; mutating operations require approval.",
       "appChipTooltip": "@{{appId}} — confined behind SleepBanana MCP gate"
+    },
+    "operatorActions": {
+      "approvalTitle": "Action approval required",
+      "levelRead": "Read",
+      "levelChange": "Change",
+      "levelDelete": "Delete",
+      "targetsLabel": "Resolved targets",
+      "argumentsLabel": "Approved arguments",
+      "confusableWarning": "Contains non-ASCII or confusable characters; inspect exact code points below.",
+      "codePointsLabel": "Code points",
+      "rememberScopeHint": "Applies to {{actionId}} across all sessions and workspaces in this profile.",
+      "guardedStorageHint": "Session-only approval storage is active on this platform; persistent rules are disabled.",
+      "neverRememberHint": "This action always requires explicit approval and cannot be remembered.",
+      "approve": "Approve",
+      "approveAndRemember": "Approve and do not ask again",
+      "deny": "Deny",
+      "cancel": "Cancel",
+      "pendingTitle": "Pending approvals ({{count}})",
+      "pendingEmpty": "No actions waiting for approval.",
+      "popoutNeedsInputTitle": "Approval waiting in main window",
+      "popoutNeedsInputBody": "Review and approve pending operator actions from the main SleepBanana window.",
+      "popoutSwitchToMain": "Switch to main window",
+      "activityTitle": "Operator activity",
+      "activityEmpty": "No operator actions recorded for this session.",
+      "appliedNotRecorded": "Applied, not recorded",
+      "undoStep": "Undo step",
+      "undoTask": "Undo task",
+      "trustRulesTitle": "Saved approval rules",
+      "trustRulesEmpty": "No saved profile approval rules.",
+      "revokeRule": "Revoke",
+      "catalogTitle": "Action catalog",
+      "catalogDisabledBadge": "Disabled (pending Spec 19)",
+      "catalog": {
+        "filesListDirectory": "List directory contents",
+        "desktopStatus": "Read desktop status summary",
+        "activityList": "List recent action activity",
+        "activityUndoStep": "Undo one recorded action step",
+        "activityUndoTask": "Undo all steps in an action task",
+        "filesRenameFile": "Rename a closed local file (disabled pending Spec 19)"
+      },
+      "authorityOffLabel": "Tools: Off",
+      "authorityGuardedLabel": "Tools: Guarded",
+      "authorityGuardedNotice": "Guarded governs the SleepBanana tool path only; it is not an OS sandbox, and later human or hook execution of edited files is outside the guard.",
+      "authorityUnrestrictedLabel": "Tools: Unrestricted",
+      "authorityUnrestrictedNotice": "Unrestricted mode allows shell, auto, or full-access actions outside SleepBanana tool approvals.",
+      "authorityProtectedLabel": "Tools: Protected"
+    }
+  },
+  "council": {
+    "team": {
+      "askStarted": "Council Ask started in terminal.",
+      "voteStarted": "Council Vote started in terminal.",
+      "addToCouncil": "Add to council",
+      "addingToCouncil": "Adding…",
+      "removeFromCouncil": "Remove",
+      "inCouncil": "In council",
+      "noCouncilConfigured": "No council configured",
+      "lopeTooOld": "Council enrollment is unavailable ({{reason}}). Lope {{version}} is installed; Lope 2.0.3 or newer is required.",
+      "lopeTooOldUnknown": "Council enrollment is unavailable ({{reason}}). Lope 2.0.3 or newer is required.",
+      "lopeUnavailable": "Council enrollment is unavailable because no compatible Lope binary was found.",
+      "configConflict": "Council config conflict: existing Lope config is invalid or unreadable and was left untouched.",
+      "configConflictWithReason": "Council config conflict: {{reason}}. Existing file was left untouched.",
+      "legacyStarterNotice": "A legacy SleepBanana starter config was detected. Adding a member will import it through Lope while keeping existing members.",
+      "verifiedAdded": "{{name}} added to council and verified.",
+      "verifiedRemoved": "{{name}} removed from council.",
+      "notVerified": "Could not verify council membership for {{name}}.",
+      "conflictUpdate": "Council config conflict while updating {{name}}; existing file was left untouched.",
+      "enrollmentTitle": "Council enrollment",
+      "enrollmentDescription": "Explicitly add proven local AI CLIs to your Lope council. Nothing is enrolled automatically.",
+      "noProvenAgentsDetected": "No proven council CLIs detected yet."
+    },
+    "selection": {
+      "overForty": "Selection touches over 40 text files (cap is 40)."
+    }
+  },
+  "productStudio": {
+    "activity": {
+      "reviewStartedActive": "Started review (active)."
+    }
+  },
+  "brain": {
+    "remember": {
+      "secretDetected": "Secret detected"
+    }
+  },
+  "action": {
+    "say": {
+      "files": {
+        "listDirectory": "List directory contents",
+        "renameFile": "Rename a closed local file (disabled pending Spec 19)"
+      },
+      "desktop": {
+        "status": "Read desktop status summary"
+      },
+      "activity": {
+        "list": "List recent action activity",
+        "undoStep": "Undo one recorded action step",
+        "undoTask": "Undo all steps in an action task"
+      },
+      "help": {
+        "search": "Search desktop help",
+        "read": "Read a desktop help article",
+        "open": "Open a help document",
+        "featureTour": {
+          "open": "Start the feature tour"
+        },
+        "setupGuide": {
+          "open": "Open the setup guide"
+        }
+      },
+      "workspace": {
+        "list": "List workspace projects",
+        "open": "Open a workspace",
+        "rename": "Rename a workspace",
+        "home": {
+          "stats": "Read workspace statistics"
+        },
+        "mode": {
+          "read": "Read the workspace mode"
+        },
+        "openSettings": "Show settings (optional pane id)",
+        "board": {
+          "toggle": "Show/hide the workspace board"
+        }
+      },
+      "file": {
+        "read": "Read a saved file",
+        "open": "Open a file"
+      },
+      "document": {
+        "file": {
+          "read": "Read the saved file for a tab"
+        },
+        "preview": {
+          "open": "Open a markdown preview"
+        }
+      },
+      "search": {
+        "text": "Search workspace text",
+        "notes": "List workspace notes"
+      },
+      "tasks": {
+        "list": "List tasks in a saved file"
+      },
+      "template": {
+        "list": "List workspace templates"
+      },
+      "history": {
+        "list": "List saved file versions"
+      },
+      "vault": {
+        "index": {
+          "refresh": "Refresh the workspace index"
+        }
+      },
+      "view": {
+        "slides": {
+          "open": "Open document slides"
+        },
+        "theme": {
+          "set": "Set the theme"
+        },
+        "statusBar": {
+          "set": "Set status bar visibility"
+        },
+        "chrome": {
+          "set": "Set workspace controls visibility"
+        },
+        "agentDashboard": {
+          "toggle": "Show/hide agent overview"
+        },
+        "tasks": {
+          "open": "Show tasks"
+        },
+        "navigation": {
+          "toggle": "Show/hide workspace navigation"
+        },
+        "inspector": {
+          "toggle": "Show/hide the inspector area"
+        },
+        "files": {
+          "show": "Show the file tree"
+        },
+        "search": {
+          "show": "Show workspace search"
+        },
+        "sourceControl": {
+          "show": "Show source control"
+        },
+        "checks": {
+          "show": "Show PR checks"
+        },
+        "ports": {
+          "show": "Show workspace ports"
+        },
+        "sleepingWorkspaces": {
+          "toggle": "Show/hide sleeping workspaces"
+        },
+        "floatingWorkspace": {
+          "toggle": "Show/hide floating workspace",
+          "maximize": "Maximize floating workspace",
+          "minimize": "Minimize floating workspace"
+        }
+      },
+      "tabs": {
+        "list": "List workspace tabs",
+        "focus": "Focus a tab",
+        "close": "Close a tab",
+        "rename": "Rename a tab",
+        "pin": "Change tab pinning",
+        "color": {
+          "set": "Set a tab color"
+        },
+        "move": "Move a tab",
+        "split": "Split a tab"
+      },
+      "app": {
+        "shortcuts": {
+          "show": "Show keyboard shortcuts"
+        },
+        "about": {
+          "show": "Show About"
+        }
+      },
+      "worktree": {
+        "list": "List worktrees",
+        "show": "Show worktree"
+      },
+      "repo": {
+        "list": "List repositories",
+        "show": "Show repository"
+      },
+      "git": {
+        "status": "Read Git status",
+        "diff": "Read file diff",
+        "log": "Read commit history",
+        "branch": {
+          "list": "List local branches",
+          "checkout": "Check out a branch"
+        },
+        "commit": "Commit staged changes",
+        "stage": "Stage a file",
+        "unstage": "Unstage a file",
+        "discard": "Discard file changes",
+        "remote": {
+          "fetch": "Fetch Git refs",
+          "pull": "Pull Git changes"
+        },
+        "commitShow": "Read file diff for a commit"
+      },
+      "terminal": {
+        "list": "List workspace terminals",
+        "read": "Read terminal output",
+        "create": "Create a blank terminal",
+        "split": "Split a blank terminal",
+        "focus": "Focus a terminal",
+        "close": "Close a terminal",
+        "rename": "Rename a terminal pane",
+        "clear": "Clear a terminal buffer"
+      },
+      "agent": {
+        "list": "List registered agents",
+        "status": "Read agent session status"
+      },
+      "automation": {
+        "list": "List automation metadata",
+        "show": "Show automation metadata"
+      },
+      "ports": {
+        "list": "List ports for the workspace repository"
+      },
+      "github": {
+        "workItems": {
+          "list": "List GitHub work items",
+          "show": "Read GitHub work item"
+        },
+        "issue": {
+          "create": "Create a GitHub issue",
+          "comment": "Post a GitHub issue comment"
+        }
+      },
+      "gitlab": {
+        "mergeRequests": {
+          "list": "List GitLab merge requests"
+        }
+      },
+      "linear": {
+        "issues": {
+          "search": "Search Linear issues"
+        },
+        "issue": {
+          "create": "Create a Linear issue"
+        }
+      },
+      "jira": {
+        "issues": {
+          "search": "Search Jira issues"
+        },
+        "issue": {
+          "create": "Create a Jira issue"
+        }
+      },
+      "browser": {
+        "open": "Open a web page in a workspace",
+        "navigate": "Navigate a browser tab",
+        "back": "Go back in a browser tab",
+        "reload": "Reload a browser tab",
+        "read": "Read a browser tab",
+        "history": {
+          "show": "Show browser history"
+        }
+      },
+      "brain": {
+        "ask": "Ask the Brain"
+      },
+      "council": {
+        "jobs": "List council jobs",
+        "job": "Read council job status"
+      },
+      "memory": {
+        "sessions": {
+          "search": "Search session memory"
+        },
+        "lope": {
+          "stats": "Read Lope memory statistics",
+          "hotspots": "List Lope memory hotspots",
+          "file": "Read Lope findings for a file"
+        }
+      },
+      "orchestration": {
+        "runs": {
+          "list": "List orchestration runs"
+        },
+        "inbox": "Read orchestration mailbox",
+        "send": "Send an orchestration mailbox message"
+      }
     }
   }
 }

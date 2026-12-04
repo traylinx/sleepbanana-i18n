@@ -1,4 +1,16 @@
 {
+  "quickCommandLaunch": {
+    "target": "运行位置",
+    "tab": "新标签页",
+    "popup": "弹出窗口",
+    "background": "后台",
+    "split": "向右拆分",
+    "size": "弹出窗口大小",
+    "shortcuts": "快捷命令",
+    "unavailable": "无法在所选工作区中运行此命令。",
+    "exited": "{{label}} 已退出，退出码为 {{code}}。",
+    "shortcutHint": "请在“设置 → 快捷键”中分配快捷键。"
+  },
   "app": {
     "saving": {
       "delayedTitle": "配置存储操作耗时比平时更长",
@@ -155,6 +167,14 @@
         "sharper": "更清晰",
         "terminalControlledHint": "由终端界面设置。",
         "terminalControlledTooltip": "正在匹配终端外观。要更改此项，请关闭“匹配终端外观”。"
+      },
+      "windowTitle": {
+        "template": "窗口标题模板",
+        "hint": "可使用 {repo}、{worktree}、{branch} 或 {tab}。留空时仅显示 SleepBanana。",
+        "privacy": "在窗口标题中隐藏工作区详情",
+        "privacyHint": "仅显示 SleepBanana，不更改模板。",
+        "invalid": "无效的占位符：{{placeholder}}。",
+        "tooLong": "最多可输入 {{limit}} 个字符。"
       },
       "appFont": {
         "title": "应用字体"
@@ -323,22 +343,7 @@
     "sidebar": {
       "showDeveloperSettings": "显示开发者设置"
     },
-    "general": {
-      "workspaceMode": {
-        "defaultMode": {
-          "label": "默认工作区模式",
-          "description": "Studio 专注文档与本地文件夹，Dev 提供控制台、Git 与编程智能体。随时按 Cmd+Shift+D 切换。"
-        },
-        "showDevTools": {
-          "label": "在 Studio 中显示开发者工具",
-          "description": "在 Studio 标题栏显示 Studio / Dev 切换按钮与快捷控制台入口。"
-        },
-        "title": "工作区模式",
-        "description": "选择 SleepBanana 的打开方式，以及是否在 Studio 中显示开发者控件。",
-        "studio": "Studio",
-        "dev": "Dev"
-      }
-    },
+    "general": {},
     "intelligence": {
       "title": "私密 AI 大脑与智能 Token 节省器",
       "description": "在本设备 100% 本地运行，并自动将原生 Token 压缩连接到你已安装的 AI 工具。",
@@ -346,7 +351,209 @@
       "tokensSavedLabel": "已节省 Tokens",
       "compressionsLabel": "已压缩输出",
       "connectedToolsLabel": "自动连接的 AI 工具",
-      "noneDetected": "检测到工具后自动连接"
+      "noneDetected": "检测到工具后自动连接",
+      "localDescription": "查看此设备上的本地令牌压缩活动和 MCP 注册情况。",
+      "registeredTools": "已注册的 AI 工具",
+      "noRegistrations": "未检测到注册项",
+      "unmanagedToolStatus": "已注册，非 SleepBanana 管理"
+    },
+    "wiring": {
+      "seen": "已发现",
+      "chosen": "已选择",
+      "connected": "已连接",
+      "declined": "已拒绝",
+      "authorized": "已授权",
+      "notAuthorized": "未授权",
+      "failed": "失败",
+      "configured": "已配置",
+      "live": "运行中",
+      "unsupported": "不支持",
+      "stepState": "{{authorization}} · {{state}}",
+      "hooks": "钩子",
+      "headroomMcp": "Headroom MCP",
+      "council": "评议会",
+      "retryStep": "重试{{capability}}",
+      "retrySucceeded": "已为 {{agent}} 配置{{capability}}。",
+      "retry": "重试",
+      "connectSucceeded": "已连接 {{agent}}。",
+      "connect": "连接",
+      "launchOpenCode": "在新的 SleepBanana 窗格中启动 OpenCode 以设置钩子。",
+      "newSession": "在新的 SleepBanana 窗格中启动 CLI 会话，即可使用已配置的钩子和 MCP 服务器。",
+      "detected": "已检测到的智能体",
+      "notFound": "未找到",
+      "unknown": "存在状态未知",
+      "title": "本地智能体连接",
+      "description": "将已安装的 CLI 连接到支持的钩子和 Headroom MCP 服务器。加入评议会需要单独操作。",
+      "refresh": "刷新",
+      "scanning": "正在扫描本地智能体…",
+      "scanComplete": "扫描完成。",
+      "scanUnknown": "扫描未能确认本地智能体是否存在。",
+      "noScan": "暂无扫描结果。",
+      "readOnly": "智能体连接设置为只读。",
+      "autoConnect": "自动连接新的 AI 工具",
+      "autoDescription": "仅允许新检测到的工具使用支持的钩子和 Headroom MCP。现有工具、已拒绝的工具和评议会成员均不受影响。",
+      "empty": "未检测到本地智能体。",
+      "readFailed": "无法加载智能体连接。",
+      "actionReason": "无法完成请求：{{reason}}",
+      "actionFailed": "无法完成请求。请刷新以查看当前状态。",
+      "councilFailed": "无法确认评议会变更。请刷新以核实成员名单。",
+      "retryCouncil": "重新申请加入评议会",
+      "memoryTitleRecommended": "共享记忆（推荐）",
+      "memoryLabel": "共享记忆",
+      "memoryOnboardingDescription": "仅通过限定范围的指针允许此 CLI 读取你的共享 Makakoo 记忆。默认关闭。",
+      "memoryWhatChanges": "将更改哪些内容？",
+      "memoryFilesAndEntries": "文件与条目",
+      "memorySlotUnavailable": "路径不可用",
+      "memoryEntryLabel": "条目：{{entry}}",
+      "memoryInstructionFile": "指令文件：{{path}}",
+      "memoryReadScope": "这些智能体将读取的记忆路径",
+      "memoryInstalledReadScope": "已安装指针当前可读取的路径",
+      "memoryProposedReadScope": "拟议的记忆路径（连接或更新后）",
+      "memoryPersistsAfterDisconnect": "断开连接后保留的内容",
+      "memoryPersistsNote": "断开连接仅移除记忆指针，不会删除此前保存的记忆。",
+      "memoryResidualWiring": "现有的非托管配置（保持不变）",
+      "memoryConnected": "已为 {{agent}} 连接共享记忆。",
+      "memoryConnectFailed": "无法为 {{agent}} 连接共享记忆：{{reason}}",
+      "memoryPreviewChangedReviewAgain": "共享记忆详情已更改。在连接 {{agent}} 之前，请再次查看“将更改哪些内容？”。",
+      "memoryDisconnected": "已为 {{agent}} 断开共享记忆。此前保存的记忆仍保留在磁盘上。",
+      "memoryDisconnectedWithResidual": "已为 {{agent}} 断开共享记忆。此前保存的记忆仍保留在磁盘上，现有的非托管配置保持不变。",
+      "memoryDisconnectIssue": "已撤销 {{agent}} 的共享记忆同意，但指针清理报告：{{reason}}",
+      "memoryDisconnectNotRevoked": "无法撤销 {{agent}} 的共享记忆同意（同意可能仍然有效）：{{reason}}",
+      "memoryNotManaged": "{{agent}} 的共享记忆并非由 SleepBanana 托管，未修改任何文件。",
+      "memoryNotManagedConsentCleared": "已清除 {{agent}} 的共享记忆同意。此配置并非由 SleepBanana 托管，因此未修改任何外部文件。",
+      "memoryDisconnect": "断开连接",
+      "memoryDisconnecting": "正在断开连接…",
+      "memoryRetryCleanup": "重试清理",
+      "memoryRetryingCleanup": "正在重试清理…",
+      "memoryCleanupPending": "指针清理仍处于待处理状态。请重试清理以完成移除。",
+      "memoryCleanupPendingWithReason": "指针清理仍处于待处理状态：{{reason}}",
+      "memoryPersistenceUnknown": "由于验证未能完成，保留状态未知。",
+      "memoryRefreshAfterActionFailed": "状态刷新失败。请刷新以确认最新状态。",
+      "memoryConsentAuthorized": "同意：已授权",
+      "memoryConsentNotAuthorized": "同意：未授权",
+      "memoryConsentRevokedCleanupPending": "同意：未授权 · 待清理",
+      "memoryVerifiedUnavailable": "验证状态：不可用",
+      "memoryVerifiedError": "验证状态：不可用（{{code}}）",
+      "memoryVerifiedConfigured": "验证状态：已配置",
+      "memoryVerifiedOutOfDate": "验证状态：已过期",
+      "memoryVerifiedMissing": "验证状态：未安装",
+      "memoryVerifiedRevoked": "验证状态：已断开",
+      "memoryVerifiedRevokedBlockPresent": "验证状态：指针仍然存在",
+      "memoryVerifiedConflict": "验证状态：冲突",
+      "memoryVerifiedNotOwned": "验证状态：存在非托管条目",
+      "memoryVerifiedRefused": "验证状态：已拒绝",
+      "memoryVerifiedUnsupported": "验证状态：不支持",
+      "councilState": {
+        "conflict": "配置冲突",
+        "notEnrolled": "未加入",
+        "unavailable": "不可用",
+        "upgradeToRemove": "要将此智能体移出评议会，请将 Lope 升级至 {{minVersion}} 或更高版本。"
+      },
+      "reason": {
+        "fallback": "当前主机不支持",
+        "hostHooksUnsupported": "此 CLI 不支持钩子。",
+        "hostHeadroomUnsupported": "此 CLI 不支持 Headroom MCP。",
+        "hostCouncilUnsupported": "此 CLI 不支持加入评议会。",
+        "hostMemoryUnsupported": "此 CLI 不支持共享记忆。",
+        "lopeTooOld": "管理评议会成员资格需要 Lope {{minVersion}} 或更高版本。",
+        "lopeTooOldWithVersion": "管理评议会成员资格需要 Lope {{minVersion}} 或更高版本。当前安装的是 Lope {{version}}。",
+        "lopeUnavailable": "未找到兼容的 Lope 版本。",
+        "codexMemoryUnsupported": "Codex 不会加载全局共享记忆文件。",
+        "memoryUnpinned": "共享记忆需要使用固定版本的 Makakoo 环境。",
+        "memoryPreviewChanged": "共享记忆的详情已变更。请在连接前重新查看变更内容。",
+        "notManagedBySleepBanana": "此配置不由 SleepBanana 管理。",
+        "upgradeGrandfathered": "已保留先前的 SleepBanana 设置。",
+        "corruptRecordQuarantined": "无法读取原有智能体设置，已将其重置。",
+        "choiceRecordMissing": "尚未初始化智能体连接偏好设置。",
+        "unsupportedSchemaVersion": "已保存的智能体偏好设置使用了此应用尚不支持的新格式。",
+        "choiceRecordCorrupt": "无法读取已保存的智能体偏好设置。",
+        "agentNotRecorded": "尚未扫描此智能体。",
+        "agentDeclined": "此智能体的连接请求已被拒绝。",
+        "agentOnlySeen": "尚未连接。",
+        "baselineNotSeeded": "正在等待首次智能体扫描完成。",
+        "connectionUnavailable": "智能体连接服务暂时不可用。",
+        "councilRequiresEnrollment": "请在下方的评议会设置中管理成员资格。",
+        "stepNotAuthorized": "请先连接此智能体，再重试此功能。",
+        "hooksRequireFreshPane": "请在新的 SleepBanana 窗格中启动此智能体，以启用钩子。",
+        "connectionNotConfirmed": "无法确认连接。请刷新以查看当前状态。",
+        "userRevoked": "连接已撤销。",
+        "supersededByNewerDecision": "已被更新的变更取代。",
+        "invalidHost": "无法识别智能体主机。",
+        "symlinkOutsideApprovedRoots": "已拒绝向获准的配置文件夹以外的位置写入内容。",
+        "shellHydrationFailed": "无法为此次检查加载 命令行 环境。",
+        "localAgentDetectionFailed": "本地智能体扫描失败。",
+        "hookInspectionFailed": "无法检查现有钩子。",
+        "scanUnknown": "扫描未能确认本地智能体是否存在。",
+        "memoryPreviewIncomplete": "共享记忆预览不完整。",
+        "verifyTimeout": "验证超时。",
+        "verifyAborted": "验证已取消。",
+        "unexpectedVerifyExitCode": "验证因意外错误而失败。"
+      }
+    },
+    "install": {
+      "availableToInstall": "可安装",
+      "notInstalled": "未安装",
+      "installAction": "安装",
+      "officialInstructions": "官方说明",
+      "npmInstructionsLink": "官方说明（npm：{{pkg}}）",
+      "brewMissingHint": "运行经过审核的 {{agent}} 安装程序需要 Homebrew（brew）。SleepBanana 不会安装 Homebrew。",
+      "platformUnsupportedHint": "此平台不支持自动安装。请参阅官方说明。",
+      "methodNative": "原生安装程序",
+      "methodBrew": "Homebrew",
+      "methodBrewMissing": "此计算机未安装 Homebrew（brew）。SleepBanana 不会安装 Homebrew。",
+      "methodPlatformUnsupported": "此审核过的方法仅支持 macOS。",
+      "methodUnavailable": "此安装方式目前不可用。",
+      "chooseMethod": "经过审核的安装方式",
+      "runsVendorScript": "运行供应商脚本",
+      "vendorScriptDomainDisclaimer": "这将运行供应商文档指定的主安装脚本。来源域名仅标识脚本的初始网址，并不限制重定向、下载的依赖项或子进程的网络流量。",
+      "previewMethodLabel": "经过审核的方法",
+      "previewSourceLabel": "来源与官方文档",
+      "previewInvocationLabel": "实际执行的程序和参数",
+      "previewCwdLabel": "工作目录",
+      "previewPrerequisitesLabel": "前提条件",
+      "previewNextLabel": "后续步骤",
+      "previewNextExecution": "SleepBanana 会在本机执行此命令一次，不进行 shell 插值、提权或后台重试，并在此窗口实时显示输出。",
+      "previewNextVerify": "命令结束后，SleepBanana 会独立验证可执行文件 {{executable}}，再提供连接选项。安装并不授权钩子、MCP、记忆或委员会。",
+      "previewNextSignIn": "登录是单独的步骤：请直接启动 CLI 登录。SleepBanana 不收集、记录或保存登录输出或安装过程记录。",
+      "instructionsOnlyHeading": "仅提供说明的方法",
+      "dialogTitle": "安装 {{agent}}",
+      "dialogPreviewDescription": "运行前请核对实际执行的本地命令及其来源。",
+      "dialogRunningDescription": "输出在下方实时显示，不会保存到记录或诊断信息中。",
+      "dialogFinishedDescription": "请查看下方的验证结果。关闭此对话框后，实时输出将被清除。",
+      "runningCwd": "工作目录：{{cwd}}",
+      "liveOutputHeading": "实时输出（不保存）",
+      "waitingForOutput": "正在等待安装程序输出…",
+      "noOutputCaptured": "没有输出。",
+      "verifyingStatus": "正在独立验证 {{executable}}…",
+      "runningStatus": "正在运行经过审核的安装程序…",
+      "verifiedHeading": "{{agent}} 已安装并通过独立验证。",
+      "postInstallSignInNote": "请在新的终端窗格中启动 {{executable}} 单独登录。SleepBanana 不会收集登录输出。",
+      "unverifiedHeading": "安装程序已退出，但无法独立验证 {{executable}}。",
+      "cancelledHeading": "已取消安装。",
+      "failedHeading": "安装未完成。",
+      "openOfficialInstructions": "打开官方说明",
+      "cancel": "取消",
+      "run": "运行",
+      "cancelling": "正在取消…",
+      "stopInstall": "取消安装",
+      "close": "关闭"
+    },
+    "mobile": {
+      "openPage": "打开移动端"
+    },
+    "plugins": {
+      "allowAppCapture": "允许本地截图（app shot）",
+      "appCaptureDescription": "允许本地 CLI 智能体使用 {{command}} 截取 SleepBanana 窗口或插件画面。此功能默认关闭，每次截图都会显示通知。"
+    },
+    "navigation": {
+      "remoteServers": "远程服务器"
+    },
+    "agentHooks": {
+      "serverUnavailable": "钩子服务器不可用",
+      "migrationIssuesLabel": "钩子迁移问题",
+      "migrationIssuesTitle": "部分受管智能体的钩子需要修复",
+      "repair": "修复",
+      "repairing": "正在修复…"
     }
   },
   "menu": {
@@ -568,6 +775,19 @@
         "insecureOrigin": "SleepBanana 拒绝从此页面配对：它是另一台机器上的纯 http 页面，因此网络路径上的任何人都可以替换它并取走配对码。请通过 https、本机的 localhost 或 SSH 隧道打开 Web 客户端。如需仍然允许，服务器操作员可以使用 SLEEPBANANA_ALLOW_INSECURE_WEB_PAIRING=1 重新启动 SleepBanana。",
         "deviceDowngraded": "此 SleepBanana 服务器不再支持此浏览器的登录密钥（可能已被降级）。请更新服务器，或重新配对此浏览器。",
         "unauthorized": "未授权。请重新配对此 Web 客户端。"
+      },
+      "preload": {
+        "api": {
+          "web": {
+            "native": {
+              "chat": {
+                "api": {
+                  "workspaceImageAttachmentAdmissionIsOnly": "仅桌面应用支持向工作区添加图片附件。"
+                }
+              }
+            }
+          }
+        }
       }
     },
     "store": {
@@ -757,6 +977,13 @@
             }
           }
         }
+      },
+      "community": {
+        "language": {
+          "packs": {
+            "8a2aada797": "当前运行环境无法使用社区语言包。"
+          }
+        }
       }
     },
     "lib": {
@@ -920,6 +1147,15 @@
           "emulator": {
             "tab": {
               "bf4f2a8a72": "无法启动模拟器。请检查 iOS 或 Android 模拟器设置，然后尝试其他设备。"
+            }
+          }
+        },
+        "knowledge": {
+          "view": {
+            "tab": {
+              "0c4096bd2c": "请先打开文件夹或项目，再打开工作区知识视图。",
+              "dc2923a0f4": "要创建今天的每日笔记，请先打开文件夹或项目。",
+              "22fb2d60fe": "无法创建 {{relativePath}}：{{value2}}"
             }
           }
         }
@@ -1261,6 +1497,24 @@
             }
           }
         }
+      },
+      "ask": {
+        "operator": {
+          "help": {
+            "1831c967d8": "请先打开文件夹或项目，为 Operator 提供运行所需的工作区。"
+          }
+        }
+      },
+      "send": {
+        "content": {
+          "selection": {
+            "to": {
+              "operator": {
+                "couldNotOpenOperatorChatFor": "无法为所选内容打开 Operator 聊天。"
+              }
+            }
+          }
+        }
       }
     },
     "hooks": {
@@ -1313,7 +1567,9 @@
         "ef223fbb6b": "有设备尝试连接但未配对",
         "11992d0337": "如果这是您的手机或其他 SleepBanana 客户端，请从设置 → 移动端重新配对。",
         "6573cfe955": "打开移动端设置",
-        "unresolvedTerminalWorktreeOwner": "由于无法解析工作树所有者，终端创建不可用"
+        "unresolvedTerminalWorktreeOwner": "由于无法解析工作树所有者，终端创建不可用",
+        "directExposureUpgradeTitle": "本地网络直连现已默认关闭",
+        "directExposureUpgradeDescription": "手机、已配对的桌面端和 CLI 以及网页客户端如需直连，请先在“设置 → 移动端”中选择网络接口。SleepBanana Relay 仍可正常使用。"
       },
       "useSettingsNavigationMetadata": {
         "4a728cd56b": "仍在完善中的新功能。尝试一下。",
@@ -1438,6 +1694,16 @@
                 }
               }
             }
+          },
+          "settings": {
+            "sidebar": {
+              "ipc": {
+                "bridge": {
+                  "9d01708fbb": "安全重置：已禁用 {{value1}} 个插件{{value2}}。",
+                  "8fd4196a26": "{{value1}} 已截图{{targetText}}"
+                }
+              }
+            }
           }
         }
       },
@@ -1465,10 +1731,9 @@
       "FirstLaunchBanner": {
         "b9e1b966c7": "关闭通知",
         "94cc673726": "知道了",
-        "fc5cc29955": "退出",
         "d1deebb050": "隐私政策",
-        "958d2cc31b": "您使用的功能的匿名计数有助于我们确定要构建的内容的优先级。没有文件内容、提示、终端输出或任何可以识别您身份的内容。随时在“设置”->“隐私和遥测”中进行更改。",
-        "9784b4d7bc": "帮助我们决定下一步要构建什么",
+        "958d2cc31b": "关闭此通知将保持遥测关闭且不会发送任何内容。您可以随时在“设置”->“隐私和遥测”中选择加入，以共享匿名功能计数（不包含文件内容、提示、终端输出或任何可识别身份的数据）。",
+        "9784b4d7bc": "匿名使用数据默认关闭",
         "fcbee32f08": "遥测通知"
       },
       "GitHubItemDialog": {
@@ -2193,7 +2458,22 @@
         "4725b0e931": "快速打开扫描太大（",
         "b227d88520": "找到 {{value0}} 文件",
         "995be8ea22": "复制",
-        "cf144856dc": "已复制"
+        "cf144856dc": "已复制",
+        "680e409479": "搜索 Brain",
+        "742aa3e723": "询问 Harvey",
+        "b2f8369242": "规划冲刺",
+        "c81de1130d": "实施冲刺",
+        "910b811889": "搜索 Makakoo Brain 中的日志、页面和记忆",
+        "7a26c8a605": "向你的认知助手提问",
+        "5b4cc93256": "在当前工作树中协商冲刺计划",
+        "64fb22f34c": "在子工作树中实施冲刺",
+        "bb3dbcaeef": "搜索 Brain 笔记…（按 Enter 打开）",
+        "0b6c6c5383": "向 Harvey 提问…（按 Enter 发送）",
+        "7629d4c286": "输入冲刺目标…（按 Enter 开始规划）",
+        "a2b6994dce": "在新工作树中实施冲刺…（按 Enter 开始）",
+        "a5da3c4462": "规划",
+        "7ec9cc139d": "构建",
+        "a9f45b8e4f": "询问"
       },
       "SelectedTextCopyMenu": {
         "9b40d7b018": "复制"
@@ -3281,6 +3561,23 @@
               }
             }
           }
+        },
+        "mode": {
+          "FirstLaunchModePickerModal": {
+            "933c163e4b": "SleepBanana",
+            "d665e80b86": "工作区设置",
+            "7f85297919": "你平时主要如何工作？",
+            "9a4185a764": "随时使用以下快捷键为任意文件夹切换产品工作室和开发者模式：",
+            "2d3f61f125": "Cmd+Shift+D",
+            "81dfd223bb": "关闭工作区模式选择器",
+            "3d39bc34b1": "产品、文档与知识",
+            "5eff9dfe53": "在不受干扰的本地工作区中处理 Markdown 笔记、Excel 表格、Word 文档、看板、幻灯片和知识图谱，随时快速搜索本地内容。",
+            "c4dbbd4e82": "工程、代码与智能体",
+            "1ee49d7ab6": "简洁的开发界面，提供常驻控制台、Git 工作树、AI 编程智能体、代码差异和专注模式，还可一键进入产品工作室。"
+          },
+          "WorkspaceModeTogglePill": {
+            "bd6d7a5d0e": "Aa"
+          }
         }
       },
       "ui": {
@@ -3544,7 +3841,10 @@
                 "internalHostMismatch": "请拖放与此终端位于同一主机的文件。",
                 "b4cf68e889": "已跳过 {{value0}} {{value1}}。",
                 "writeTimeout": "文件拖放已取消：终端在安全超时前未接受路径。",
-                "writeRejected": "文件拖放已取消：终端无法接受路径。"
+                "writeRejected": "文件拖放已取消：终端无法接受路径。",
+                "recipientChanged": "文件未发送：附加前终端已发生变化。",
+                "recipientUnfenced": "文件未发送：此终端连接无法验证接收程序。",
+                "unsafeName": "文件未发送：文件名包含不宜输入终端的字符。"
               }
             }
           },
@@ -3584,6 +3884,7 @@
           "TerminalSshReconnectOverlay": {
             "authFailed": "{{value0}} 身份验证失败。请重新连接以继续此终端会话。",
             "reconnectFailed": "与 {{value0}} 的 SSH 连接失败。请重新连接以继续此终端会话。",
+            "reconnectRetrying": "与 {{value0}} 的连接已断开。将在约 {{value1}}后自动重试。",
             "connecting": "正在连接到 {{value0}}。主机可用后，此终端将恢复。",
             "connected": "SSH 已连接。",
             "disconnected": "此终端正在等待 {{value0}}。请连接以继续此 SSH 会话。",
@@ -3669,6 +3970,23 @@
           },
           "WslHostUnavailableBanner": {
             "turnOn": "开启"
+          },
+          "ConsoleHistoryPopover": {
+            "2a9d8f2527": "搜索命令历史…",
+            "0945eca6e5": "全部",
+            "992c112af5": "此文件夹",
+            "ca96657663": "关闭（Esc）",
+            "02fe2d937d": "正在搜索历史记录…",
+            "bf1fb57c1c": "暂无匹配的命令。",
+            "145910f7bf": "上次退出码：{{value1}}",
+            "54cc2e8a6a": "取消固定命令",
+            "623d19eb57": "固定命令",
+            "662418e000": "从历史记录中删除命令",
+            "0b9539a4b5": "↵ 插入 · ⇧↵ 插入并运行 · ↑↓ 选择",
+            "bc83fb132a": "Esc 关闭"
+          },
+          "TerminalSelectionOperatorItems": {
+            "addedTerminalExcerptToReviewNotes": "已将终端摘录添加到评审笔记"
           }
         }
       },
@@ -3701,6 +4019,14 @@
           },
           "TabGroupDropOverlay": {
             "paneColumnLabel": "新建拆分"
+          },
+          "TabGroupOpenTabsMenu": {
+            "c960410bb6": "终端",
+            "c13785ac50": "智能体",
+            "7589f73f46": "网页"
+          },
+          "TabOverviewModal": {
+            "accd3ffd2a": "Esc"
           }
         },
         "bar": {
@@ -3888,6 +4214,23 @@
                   "8a580f88cf": "iPhone",
                   "7ecdc5ef08": "iPad",
                   "14965cc123": "移动端"
+                }
+              }
+            },
+            "bar": {
+              "static": {
+                "create": {
+                  "menu": {
+                    "9f76f14ea0": "项目主页",
+                    "d51aa24d36": "知识图谱",
+                    "78f2d67dfe": "Alt+G",
+                    "fca5c98131": "看板",
+                    "41f7b3adbf": "Alt+K",
+                    "9f724ff666": "搜索笔记库",
+                    "0c78865da5": "笔记任务",
+                    "a495ed2ae9": "Alt+T",
+                    "8b57844c7a": "AI 研究与评审"
+                  }
                 }
               }
             }
@@ -5795,7 +6138,9 @@
           "d396773ef0": "检查中",
           "f8a2c91d4e": "里程碑",
           "b7e4d2a19c": "入门引导",
-          "c4f8e1b72a": "X"
+          "c4f8e1b72a": "X",
+          "8e7c095bf8": "项目与工作区指南",
+          "319c82007d": "向 Operator 寻求帮助"
         },
         "SidebarToolbar": {
           "19e32d0e5f": "打开文件夹选择器以添加项目",
@@ -6852,6 +7197,18 @@
           "outsideDistro": "请选择 {{value0}} 内的文件夹。",
           "underDistro": "此主机只能添加 \\\\wsl.localhost\\{{value0}} 下的文件夹。",
           "windowsDrive": "Windows 驱动器上的文件夹保留在此计算机上。请选择此计算机作为主机以添加。"
+        },
+        "SidebarTaskNavButton": {
+          "tasks": "任务"
+        },
+        "use": {
+          "active": {
+            "markdown": {
+              "document": {
+                "cfc46f1073": "当前窗口无法使用文件读取器。"
+              }
+            }
+          }
         }
       },
       "shared": {
@@ -7345,7 +7702,12 @@
           "a3f8c2d1e0b4": "已从 {{value1}} ({{value2}}) 导入 {{value0}} 个 Cookie 到 {{value3}}。",
           "b4e9d3f2a1c5": "已从 {{value1}} 导入 {{value0}} 个 Cookie 到 {{value2}}。",
           "c5a273a809": "从 {{value0}}",
-          "b5c0479e21": "未修改的用户代理"
+          "b5c0479e21": "未修改的用户代理",
+          "agentValueAccessEnabled": "智能体可以读取“{{value0}}”中的 Cookie 值。",
+          "agentValueAccessDisabled": "“{{value0}}”中的 Cookie 值已对智能体隐藏。",
+          "agentValueAccessTitle": "允许智能体读取此配置中的原始 Cookie 值（默认隐藏）",
+          "agentValueAccessOn": "值可见",
+          "agentValueAccessOff": "值已隐藏"
         },
         "BrowserUseComputerUseNotice": {
           "15b5e680ba": "开放计算机使用",
@@ -7781,7 +8143,11 @@
           "hide": "隐藏",
           "31e300af1c": "删除工件之前询问",
           "fb29a73a17": "在删除共享工件并断开其公共链接之前显示确认对话框。",
-          "bf46474e33": "在删除共享工件之前显示确认信息。任何持有其公共链接的人都会失去访问权限。"
+          "bf46474e33": "在删除共享工件之前显示确认信息。任何持有其公共链接的人都会失去访问权限。",
+          "newWorkspaceStartupSurfaceLabel": "打开新工作区时",
+          "newWorkspaceStartupSurfaceDescription": "选择在新工作区中启动 Operator 还是终端。",
+          "newWorkspaceStartupSurfaceOperator": "打开 Operator",
+          "newWorkspaceStartupSurfaceTerminal": "启动终端"
         },
         "GhosttyImportModal": {
           "9d3e56ca36": "应用更改",
@@ -8693,7 +9059,12 @@
           "browserLinkLabel": "浏览器链接",
           "accessLinkLabel": "访问链接",
           "accessLinkHelp": "将其粘贴到另一个 SleepBanana 的“添加服务器”中。",
-          "staleAddressCreate": "连接地址已更改。请为 {{address}} 创建新链接。"
+          "staleAddressCreate": "连接地址已更改。请为 {{address}} 创建新链接。",
+          "bindHostLabel": "本地监听地址",
+          "bindHostLoopback": "127.0.0.1（仅限本机，推荐）",
+          "bindHostMissing": "已保存的监听地址 {{address}} 不再可用。选用其他接口前，将使用 127.0.0.1。",
+          "directAccessConflict": "{{address}} 已启用直连。可在“设置 → 移动端”中更改。",
+          "customTunnelWarning": "公共隧道会对外暴露本机未经身份验证即可访问的 WebSocket 端点。除非局域网内的另一台主机为隧道提供代理，否则请将本地监听地址保持为 127.0.0.1。"
         },
         "Settings": {
           "3bf149e873": "项目设置 > {{value0}}",
@@ -9354,7 +9725,8 @@
           "6fa734ed95": "删除 {{value0}}",
           "openAiKeyName": "您的 OpenAI 转录密钥",
           "dictationShortcutDescription": "按 {{shortcut}} 可将文本听写到当前聚焦的任意窗格中。",
-          "dictationModesDescription": "切换：按一次 {{shortcut}} 开始，再按一次停止。按住：按住 {{shortcut}} 期间进行听写。"
+          "dictationModesDescription": "切换：按一次 {{shortcut}} 开始，再按一次停止。按住：按住 {{shortcut}} 期间进行听写。",
+          "couldNotUpdateProviderLanguage": "无法更新提供方语言。"
         },
         "WorktreeSymlinksSection": {
           "1c1e35b219": "删除 {{value0}}",
@@ -9508,6 +9880,7 @@
         "agents": {
           "search": {
             "2814401339": "已安装",
+            "3723392432": "Brain",
             "719f53350c": "路径",
             "839e82c81f": "检测",
             "f622b8eb2a": "操作系统",
@@ -9576,7 +9949,14 @@
             "ff457e1e7b": "守护进程",
             "9f3becc4e8": "共享",
             "34337ed5c7": "隔离",
-            "9a84e65118": "智能体概览"
+            "9a84e65118": "智能体概览",
+            "fa7b480bee": "headroom",
+            "9deb7cef88": "token",
+            "63b0b0df60": "压缩",
+            "ed45460e76": "mcp",
+            "059d610dbc": "记忆",
+            "8c87321ea3": "makakoo",
+            "f210af9aac": "lope"
           }
         },
         "appearance": {
@@ -13228,6 +13608,142 @@
           "manualDeleteWarning": "仅在共享此主目录的其他机器均未以此配置文件运行 SleepBanana 时才执行此操作。",
           "close": "关闭",
           "reclaimedNotStarted": "锁已清除，但 SleepBanana 服务器未能启动。"
+        },
+        "TerminalConsoleAssistSection": {
+          "pa9eb4r001": "在窗格栏中显示智能体控件",
+          "pa9eb4r002": "在每个窗格栏中显示附加、麦克风和智能体操作。仅隐藏智能体分组，拆分、历史和关闭仍会保留。",
+          "4ef6b77b90": "行内命令自动补全",
+          "44c9bdd016": "在普通 命令行 提示符下，根据命令历史、本地路径、Git 分支和软件包脚本，以浅色文字显示补全建议。",
+          "1e31db305e": "根据历史记录和本地路径显示浅色补全建议。按 Right 接受整条建议，按 Alt+Right 接受一个词。使用终端交互界面或 zsh-autosuggestions 时会自动让出补全功能。",
+          "4609999194": "控制台历史搜索",
+          "a84aa93c0e": "启用命令历史搜索浮窗，支持按文件夹筛选、固定命令和清除敏感信息（Cmd+Shift+H）。",
+          "5482bfa666": "跨标签页模糊搜索命令历史，可在“此文件夹”和“全部”之间切换（按 Cmd+Shift+H 或点击窗格顶部的历史按钮）。",
+          "c859af05d8": "使用 Ctrl+R 打开控制台历史",
+          "f89737bf6b": "在普通 命令行 提示符下按 Ctrl+R 打开 SleepBanana 控制台历史。如使用 fzf、atuin 或 mcfly，请关闭此选项。",
+          "3cc87d961c": "在普通 命令行 提示符下打开历史浮窗，在 vim、tmux 或 AI 智能体内不会打开。如使用 fzf、atuin 或 mcfly，请关闭此选项。"
+        },
+        "VoiceHoldModifierSetting": {
+          "description": "按住该键即可向当前焦点所在的输入框听写，松开即停止。按住时按下任何其他键都会取消，因此不影响正常输入。",
+          "label": "按住修饰键进行听写",
+          "off": "关闭",
+          "rightOption": "右 Option（右 Alt）"
+        },
+        "VoiceLiveModelSection": {
+          "description": "在所选模型生成最终转写的同时，显示本地流式模型的实时文本。",
+          "needsModel": "在上方下载流式模型，即可在说话时看到实时文本。",
+          "off": "关闭",
+          "title": "实时预览"
+        },
+        "VoiceProviderSection": {
+          "clear": "清除密钥",
+          "cloudNote": "云端端点会接收你的听写音频。环回端点仅在本机运行。默认仍使用本地模型。",
+          "endpoint": "端点",
+          "key": "API 密钥",
+          "keyBound": "密钥由应用保存并与此端点绑定；端点主机变更时会被删除。",
+          "keyConfigured": "API 密钥已配置",
+          "keyName": "你的语音服务提供方密钥",
+          "keyOptional": "可选",
+          "keyRequired": "此提供方必填",
+          "language": "语言（可选，例如 en-US）",
+          "model": "模型",
+          "saved": "已保存",
+          "title": "兼容 OpenAI 的转写端点",
+          "update": "保存",
+          "use": "保存并使用",
+          "addVoiceAPI": "+ 添加语音 API",
+          "delete": "删除",
+          "edit": "编辑",
+          "useProvider": "使用",
+          "active": "当前",
+          "dictationAudioIsSentToThe": "听写音频会发送到你选择的端点。",
+          "flexibleVoiceProviders": "自定义语音服务提供方",
+          "couldNotDeleteTheVoiceProvider": "无法删除语音服务提供方。"
+        },
+        "VoicePolishSection": {
+          "description": "仅将最终文本（绝不包括实时中间结果）发送给聊天模型，用于修正标点和误识别。如果失败，将使用你的原始文本。",
+          "model": "润色模型",
+          "modelPlaceholder": "聊天模型 ID",
+          "needsProvider": "请先在上方设置语音服务提供方。润色会将最终文本发送给它。",
+          "provider": "润色提供方",
+          "title": "润色转写文本"
+        },
+        "CommunityLanguagesControl": {
+          "64efda1af3": "https://github.com/traylinx/sleepbanana-i18n/blob/main/desktop/de.json"
+        },
+        "NotificationSoundSection": {
+          "18ab1e64a4": "等待输入提示音",
+          "70520852bd": "智能体等待批准或输入时，可播放单独的提示音。",
+          "9d5706d56d": "与完成提示音相同",
+          "38a7803f75": "按智能体静音",
+          "0926c69604": "为所选智能体关闭桌面提示音，仍显示通知横幅。"
+        },
+        "VoiceActiveEngine": {
+          "noEngineSelected": "未选择引擎",
+          "activeEngine": "当前引擎"
+        },
+        "VoiceLanguagePicker": {
+          "noMatchingLanguage": "没有匹配的语言",
+          "searchLanguages": "搜索语言…",
+          "filterLanguages": "筛选语言",
+          "chooseDictationLanguage": "选择听写语言",
+          "dictationLanguage": "听写语言"
+        },
+        "VoiceProviderEditorDialog": {
+          "saveUse": "保存并使用",
+          "testFetchModels": "测试并获取模型",
+          "testing": "测试...",
+          "clearStoredKey": "清除已保存的密钥",
+          "requiredForTranscription": "转写需要此项",
+          "keyConfiguredLeaveBlankToKeep": "已配置密钥 · 留空以保留",
+          "apiKey": "API 密钥",
+          "baseURL": "基础 URL",
+          "displayName": "显示名称",
+          "useAnOpenAICompatibleTranscriptionEndpoint": "使用兼容 OpenAI 的转写端点。密钥保存在应用内，仅用于该端点所属的源。",
+          "addVoiceAPI": "添加语音 API",
+          "editVoiceAPI": "编辑语音 API",
+          "couldNotReadKeyStatus": "无法读取密钥状态。",
+          "providerTestFailed": "提供方测试失败。",
+          "couldNotSaveThisProviderCheck": "无法保存此提供方。请检查 URL、模型和密钥。",
+          "couldNotClearTheStoredKey": "无法清除已保存的密钥。",
+          "countModelsReturnedChooseOneOr": "已返回 {{count}} 个模型。请选择一个，或输入转写模型 ID。"
+        },
+        "VoiceSpeechModelSection": {
+          "free": "免费 ·",
+          "browseFreeModels": "浏览免费模型",
+          "downloadOnceAndDictateOffline": "下载一次即可离线听写。",
+          "freeLocalModels": "免费本地模型",
+          "otherLanguages": "其他语言",
+          "streamingLive": "实时流式识别",
+          "recommendedFreeFast": "推荐免费模型（快速）"
+        },
+        "VoiceUserModels": {
+          "addLocalModelFolder": "+ 添加本地模型文件夹",
+          "chooseFolder": "选择文件夹…",
+          "chooseATrustedONNXModelFolder": "请选择可信的 ONNX 模型文件夹。在此移除不会删除磁盘上的文件。",
+          "modelFamily": "模型系列",
+          "displayName": "显示名称",
+          "localModelDisplayName": "本地模型显示名称",
+          "remove": "移除",
+          "unavailable": " · 不可用",
+          "localModelChangeFailed": "更改本地模型失败。"
+        },
+        "MobileDirectAccessSection": {
+          "statusListening": "正在监听 {{address}}",
+          "statusStandby": "待机（开放端口：0）",
+          "statusUnavailable": "接口不可用",
+          "statusOff": "已关闭（开放端口：0）",
+          "enableFailed": "无法在所选接口上启用局域网直连。",
+          "disableFailed": "无法关闭局域网直连。",
+          "upgradeTitle": "本地网络直连现已默认关闭",
+          "upgradeDescription": "选择网络接口前，手机、已配对的桌面端和 CLI 以及网页客户端均无法直连。SleepBanana Relay 仍会自动运行。",
+          "upgradeReenable": "在 {{address}} 上重新启用",
+          "dismiss": "关闭",
+          "toggleLabel": "本地网络直连",
+          "toggleDescription": "在所选 IPv4 接口上监听来自局域网或 Tailscale 的直连请求。关闭此功能或没有已配对的直连设备时，不会开放端口。",
+          "interfaceLabel": "IPv4 接口",
+          "noInterfaces": "未找到 IPv4 接口",
+          "interfaceUnavailableHelp": "已保存的接口 {{address}} 当前不可用。该接口恢复或你选择其他 IPv4 接口之前，直连监听将保持停止状态。",
+          "switchInterface": "切换到 {{address}}"
         }
       },
       "right": {
@@ -13379,7 +13895,9 @@
             "d95e30fe28": "刷新文件管理器",
             "6026b16950": "全部折叠",
             "693cbeadd0": "搜索",
-            "c1f3f3ec70": "搜索文件内容"
+            "c1f3f3ec70": "搜索文件内容",
+            "newFile": "新建文件",
+            "newFolder": "新建文件夹"
           },
           "FileExplorerTreeStatus": {
             "ce03835e1f": "此工作区中没有文件",
@@ -16720,6 +17238,107 @@
         },
         "EditorPanelActionsMenu": {
           "fileActions": "文件操作"
+        },
+        "EditorMarkdownFileSurface": {
+          "e8e7d80ff4": "请在工作区文件夹中打开此文件以浏览版本历史。"
+        },
+        "EditorPanelHeaderExtensionTools": {
+          "7d6f1b569f": "词",
+          "a7f844052a": "词",
+          "e4597df17c": "分钟",
+          "5b9f0986cf": "阅读显示设置",
+          "4a65cf1983": "Aa",
+          "82fc9b7cc7": "返回文档",
+          "8588ca9e07": "放映幻灯片",
+          "d2319b2cb0": "以看板形式打开",
+          "bb5cb3a8f1": "版本",
+          "23a18a9e3a": "向 Operator 询问此文件",
+          "5fe1aa3f15": "保存中...",
+          "6ae8c3263d": "保存"
+        },
+        "KnowledgeKanbanBoard": {
+          "7d62c1e547": "工作区文件桥接服务不可用。",
+          "70f571eff6": "无法打开 {{selectedPath}}：{{value2}}",
+          "534ebc7d8a": "无法保存 {{selectedPath}}：{{value2}}",
+          "cb6559c55f": "重新加载",
+          "a56e4ad0aa": "已保存 {{selectedPath}}",
+          "e4312037d4": "此工作区中还没有 Markdown 文件。",
+          "25c7f9d670": "看板",
+          "8f53bed982": "未保存的更改",
+          "f27bcaa76c": "● 未保存",
+          "d28ac6cb38": "在编辑器中打开",
+          "c962f2af02": "无法加载看板：",
+          "3601b54e3b": "正在加载看板…"
+        },
+        "ProjectHomeStatsSection": {
+          "f424fa41af": "HEAD"
+        },
+        "UnifiedKnowledgeViewSurface": {
+          "2bcfbf7d00": "无法读取 {{relativePath}}：{{value2}}",
+          "939004d09b": "{{relativePath}} 在上次索引后已更改。任务已刷新，请重试。",
+          "3feece3980": "无法更新 {{relativePath}}：{{value2}}",
+          "a97cf92f97": "请先打开文件夹或项目，再使用",
+          "eaefda392a": "无法为此工作区建立索引：",
+          "e95ce3376b": "正在为工作区笔记建立索引…",
+          "0c7891d4b8": "加载中",
+          "bc5bc7a0b9": "请打开文件夹或项目以查看项目主页。",
+          "a3dca3a9c8": "正在加载项目主页...",
+          "7f21edc5af": "笔记",
+          "1f44f7aa5b": "笔记",
+          "2e1c4b568e": "重新索引工作区"
+        },
+        "UnifiedOfficeViewer": {
+          "9967d0af22": "此文件不支持导出为 Markdown。",
+          "d273199e92": "无法导出 Markdown 副本：{{value1}}",
+          "978bf9722a": "已创建 {{value1}}",
+          "ead1a4cea6": "请在工作区文件夹中打开此文件以预览。",
+          "adbd10f692": "正在加载查看器…"
+        },
+        "ContentReviewNotesChip": {
+          "deleteReviewNote": "删除评审笔记",
+          "editReviewNote": "编辑评审笔记",
+          "copyCompiledNotes": "复制汇总后的笔记",
+          "copiedReviewNotesPrompt": "已复制评审笔记提示词",
+          "notesCount": "笔记（{{count}}）",
+          "thisFileCount": "此文件（{{count}}）",
+          "allCount": "全部（{{count}}）"
+        },
+        "DocumentSelectionChatPopover": {
+          "closeNoteComposer": "关闭笔记编辑框",
+          "note": "笔记",
+          "noteComposerPlaceholder": "添加供 Operator 使用的评审笔记…",
+          "escapeKey": "Esc",
+          "askNow": "立即提问",
+          "addNoteEnter": "添加笔记 ↵"
+        },
+        "csv": {
+          "CsvViewer": {
+            "analyze": "分析"
+          },
+          "use": {
+            "csv": {
+              "selection": {
+                "operator": {
+                  "actions": {
+                    "addedTableSelectionToReviewNotes": "已将表格选区添加到评审笔记"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "monaco": {
+          "selection": {
+            "bar": {
+              "widget": {
+                "addReviewNote": "添加评审笔记",
+                "askOperatorAboutSelection": "向 Operator 询问所选内容",
+                "couldNotSaveReviewNote": "无法保存评审笔记。",
+                "reached200ReviewNotesLimitFor": "此工作区的评审笔记已达 200 条上限。",
+                "reached50ReviewNotesLimitFor": "此文件的评审笔记已达 50 条上限。"
+              }
+            }
+          }
         }
       },
       "diff": {
@@ -16756,7 +17375,10 @@
           "2d5b9fabf9": "麦克风访问被拒绝。在系统设置中授予访问权限，然后重新启动 SleepBanana。",
           "5d2c3e7ae3": "未检测到语音。",
           "micFallback": "所选麦克风不可用。使用系统默认值。",
-          "micDisconnected": "麦克风已断开。听写停止了。"
+          "micDisconnected": "麦克风已断开。听写停止了。",
+          "limitReached": "听写已达到 10 分钟上限，已停止。",
+          "liveUnavailable": "实时预览不可用。最终文本仍会转写。",
+          "startupTruncated": "启动较慢：前 {{value0}} 秒的语音未被录入。"
         },
         "DictationIndicator": {
           "335e1bc6cb": "停止听写",
@@ -16765,7 +17387,18 @@
           "3de5a129e7": "正在聆听",
           "4977162383": "音量过大",
           "25f2b7a6a5": "正在说话"
-        }
+        },
+        "DictationGlobalPill": {
+          "c10ud0b4d9": "音频会发送到云端转写服务",
+          "c10ud3a7e1": "云端",
+          "ca9ce1a4f2": "取消听写"
+        },
+        "DictationStripExtras": {
+          "languageToggle": "切换到上一个听写语言"
+        },
+        "noTranscript": "听写未生成任何文本。",
+        "retry": "重试",
+        "richDraftNotice": "Rich Input 已关闭，听写内容已添加到其草稿中。"
       },
       "dashboard": {
         "DashboardAgentChildDisclosure": {
@@ -17168,6 +17801,19 @@
                     "downloads": {
                       "8683b84b9e": "浏览器页面尚未准备好进行文件删除。",
                       "22272f2784": "将文件拖放到浏览器页面上，而不是工具栏上。"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "assemble": {
+            "chrome": {
+              "browser": {
+                "selection": {
+                  "operator": {
+                    "actions": {
+                      "addedBrowserExcerptToReviewNotes": "已将浏览器摘录添加到评审笔记"
                     }
                   }
                 }
@@ -17707,6 +18353,12 @@
           "useFreshSessions": "使用新会话",
           "helper": "每次新会话时附加到此主机的默认参数之后。",
           "detailLabel": "额外参数"
+        },
+        "runActive": {
+          "message": "此自动化的某次运行仍在进行中。",
+          "messageWithNumber": "此自动化的某次运行仍在进行中（运行 #{{runNumber}}）。",
+          "openActiveRun": "打开活动运行",
+          "skippedFold": "已跳过：此自动化的上一次运行仍处于活动状态。"
         }
       },
       "agent": {
@@ -18454,6 +19106,15 @@
             "failed": "无法开始聊天。",
             "unknown": "无法确认聊天连接。",
             "retry": "重试"
+          },
+          "use": {
+            "native": {
+              "chat": {
+                "dictation": {
+                  "00c2e3177c": "打开语音设置"
+                }
+              }
+            }
           }
         }
       },
@@ -18634,6 +19295,860 @@
         "cancelled": "此普通 SSH 终端在启动前已关闭。",
         "terminalUnavailable": "SleepBanana 无法在此处打开终端。",
         "openHint": "在 SleepBanana 无法在该主机上完成设置时，仍可让你继续在主机上工作。"
+      },
+      "scheduledTasks": {
+        "title": "定时任务与自动化",
+        "close": "关闭",
+        "readOnly": "只读",
+        "sanchoTitle": "Makakoo SANCHO 定时运行器",
+        "sanchoReading": "正在读取状态…",
+        "sanchoActive": "运行中，已注册 {{count}} 个任务",
+        "sanchoActiveOne": "运行中，已注册 1 个任务",
+        "sanchoRawOutput": "原始输出",
+        "ownerLocal": "本地",
+        "ownerSsh": "SSH: {{target}}",
+        "ownerOrphan": "孤立",
+        "running": "运行中",
+        "enabled": "已启用",
+        "disabled": "已禁用",
+        "nextRun": "下次：{{when}}",
+        "lastRun": "上次：{{status}}",
+        "empty": "未配置本地自动化。",
+        "loadError": "加载自动化失败。",
+        "openHint": "点击自动化以在“自动化”页面中打开。",
+        "sanchoUnavailable": "SANCHO 状态不可用。",
+        "sanchoLoadError": "读取 SANCHO 状态失败。"
+      },
+      "brain": {
+        "CouncilConfirmSheet": {
+          "195246bef9": "验证模型",
+          "fc7dee524d": "Lope 默认模型组合",
+          "a2dabf8dff": "超时 / 并发数",
+          "d9b11ba7a8": "分钟后超时 ·",
+          "24564007b9": "/ 2 个运行名额已占用",
+          "958d5bc74f": "• 在受监控的终端中静默运行。完成后自动打开报告，不会抢占焦点。",
+          "cc57a79328": "• 自定义验证服务在以下工作区目录中运行：",
+          "faee47e845": "• 注意：在终端中手动输入 Lope 命令可能不受 2 个并发名额限制。",
+          "618ee6cdab": "评议会和构建的 2 个名额均已占用。请等待其中一个任务结束后再开始。",
+          "485b2b5722": "评议视角",
+          "82072d0909": "包含 Brain 上下文",
+          "4145c9d74a": "(--brain-context)",
+          "46660cc2a5": "用于查找 Brain 上下文的分支或主题",
+          "f9053ebc8f": "将发现的问题存入 Lope",
+          "8e9bfef820": "(--remember)",
+          "8014f861a8": "将摘要作为列表项写入 Brain 日志",
+          "a3b440d5ac": "(--brain-log)",
+          "1f3858dc10": "正在启动…",
+          "63a335f314": "启动评议会"
+        },
+        "CouncilJobsPopover": {
+          "41a1386221": "工作中",
+          "e2105f4c30": "完成",
+          "af49c514fe": "因重启而中断",
+          "01dc0dd65c": "失败",
+          "8b12dc97d6": "报告路径：{{value1}}",
+          "06f850e4ae": "无法重新运行任务。",
+          "f4f5df25e9": "重新运行 · {{value1}}",
+          "859ff6d3da": "已开始重新运行（{{value1}}）。",
+          "36cb716fd8": "评议、规划和构建任务",
+          "90ed4c130c": "查看受监控及最近的 Lope 运行记录。因重启而中断的任务会保持停止状态，直至你点击“重新运行”。",
+          "32ab6d1282": "正在加载任务…",
+          "4cc54eb2ed": "暂无评议、规划或构建任务记录。",
+          "6f54abeca8": "工作区",
+          "ed8064660a": "报告",
+          "cf58efd277": "正在启动…",
+          "ae6667102c": "重新运行",
+          "aed458fa22": "关闭",
+          "7c6f1c6c53": "刷新"
+        },
+        "DoctorDialog": {
+          "8d30a5ba7e": "诊断工具的修复功能不可用。",
+          "3bab60a1cd": "{{label}} 已完成。",
+          "3e3e3a26d4": "{{label}} 失败。",
+          "2278ae6085": "修复错误：{{value1}}",
+          "0d4f6a526c": "SleepBanana 诊断工具 — 系统诊断",
+          "e3ef2c5539": "实时查看 Makakoo OS、Brain FTS、Lope、伴侣守护进程以及非托管租约的运行状态。",
+          "2a409c526c": "正在检查本地运行环境…",
+          "c80b2bb3f2": "Makakoo OS",
+          "049064f131": "缺失",
+          "d1863ffd92": "Brain FTS",
+          "6ce20b1839": "就绪",
+          "88f915f11c": "未初始化",
+          "0a5df975c3": "Lope 引擎",
+          "6f215a17b4": "伴侣守护进程",
+          "1fe3557029": "运行中",
+          "6e0199e977": "已停止",
+          "a117b409f6": "终端主机",
+          "b15574bee3": "运行中（PID {{value1}}）",
+          "e962cc389c": "未运行",
+          "3cc0d59e8f": "Lope 冲刺租约（非托管）",
+          "9e869b8dc1": "建议的修复操作",
+          "2af41de403": "一键修复",
+          "40cca0c70f": "正在启动…",
+          "1fe39b791b": "启动伴侣服务",
+          "b2308ea05f": "正在写入…",
+          "96323ef133": "重写 Homebrew 转接脚本",
+          "94f58a2c2f": "正在运行…",
+          "8f90043f6c": "重新运行 makakoo infect",
+          "030dd0dd13": "关闭",
+          "01a02a1d8e": "刷新"
+        },
+        "EditorHeaderSleepBananaControls": {
+          "b817d9d41d": "已切换到文档模式（默认使用富文本/预览视图，提供业务评审视角）",
+          "60b6361fc3": "已切换到开发者模式",
+          "37748d0b2e": "SleepBanana 评议会可在桌面应用中使用。",
+          "14399e781b": "已启动 {{tabLabel}}{{skippedMsg}} [{{value3}}]。",
+          "edfd109eac": "所选内容涉及 {{value1}} 个文本文件（上限为 40 个）。",
+          "d6e764afc4": "无法启动评议会评审。",
+          "372d184120": "评议会评审失败：{{value1}}",
+          "225927845a": "切换文档模式 / 开发者模式",
+          "ea63561e10": "文档",
+          "0c8936c939": "开发者",
+          "f774fa21a0": "文档模式（默认使用富文本/预览视图，提供业务评审视角和后台终端）。点击切换到开发者模式。",
+          "5325ea1789": "开发者模式。点击切换到文档模式。",
+          "efb4e47048": "评议会操作",
+          "4a5084f8a6": "评议会",
+          "eeedd3008b": "评议视角",
+          "b9d03c99b2": "提交此文档供评议",
+          "92f676ab3a": "提交此文件供评议",
+          "9bbd3d63e0": "评议打开的标签页",
+          "b9583a4771": "评议此分支",
+          "64f1d01c7f": "审议（ADR / PRD / RFC）…",
+          "bdb4392fca": "对此文件运行 Makakoo 模式…",
+          "106b46146b": "评审发现与问题集中区…",
+          "de7e294bbe": "验证团队与提问/投票…",
+          "5d52fcd07d": "任务与重新运行…",
+          "5a35527b70": "在 SSH 工作树 {{value1}} 上不可用"
+        },
+        "GrabSleepBananaActions": {
+          "b5c4bdf315": "页面构建未报告源文件",
+          "b3b5b27070": "SleepBanana 评议会可在桌面应用中使用。",
+          "27f1e265cd": "评议会 · {{value1}}",
+          "3d36385c57": "已开始评议此元素。",
+          "a966b02487": "评议会的两个名额均已占用。",
+          "7060caba41": "无法启动评议会评审。",
+          "d3440b10e1": "评议会评审失败：{{value1}}",
+          "f7ee62708c": "记住此屏幕",
+          "85cb898f00": "评议此元素"
+        },
+        "GrantFolderAccessDialog": {
+          "ecb9a97d9d": "收到意外的授权响应。",
+          "3b42554105": "已授予 {{targetPath}} 文件夹的访问权限，有效期为 {{duration}}。",
+          "46508f7fa5": "授权失败。",
+          "33561ada87": "授权错误：{{msg}}",
+          "bc31d57561": "授予文件夹访问权限",
+          "7f303c1493": "临时允许 Makakoo OS 和智能体工具读写指定文件夹。有效期可选 30 分钟、1 小时、24 小时或 7 天。",
+          "1117a79ebf": "目标目录",
+          "93e70ecb62": "/path/to/folder",
+          "a24baaddad": "有效期",
+          "14ac7ba7f3": "30 分钟",
+          "274bf1bb1a": "1 小时",
+          "e7b4dd9cb7": "24 小时",
+          "748fdab7c1": "7 天",
+          "7ca41cbb9a": "原因（选填）",
+          "be247203d2": "例如：冲刺测试素材",
+          "ac74b6ecd4": "关闭",
+          "60d5be70dd": "正在授权…",
+          "9ab69c756a": "授予访问权限（{{duration}}）"
+        },
+        "LopeDeliberateDialog": {
+          "769d4b85bb": "ADR",
+          "036fe7848e": "PRD",
+          "480ff92bb2": "RFC",
+          "b3e7d048b6": "自建还是采购",
+          "e7313c1a81": "迁移计划",
+          "935ed8c992": "事件复盘",
+          "68d6fc54ad": "请先打开工作区，再启动评议会审议。",
+          "2dfb8cd967": "评议会审议可在桌面应用中使用。",
+          "63ef6a1e24": "请描述决策情境，或选择当前文件。",
+          "0abfb88b11": "无法启动审议。",
+          "6ae0e253c1": "审议 · {{value1}}",
+          "cd7068399c": "已启动评议会审议（{{value1}} · {{depth}}）。",
+          "710d823df8": "审议出错：{{value1}}",
+          "babb50c285": "Lope 评议会审议",
+          "e7ae9bf5cc": "通过七个阶段展开辩论，包括独立陈述、匿名评议、综合意见及少数意见报告。只进行推理，不修改源文件。",
+          "303e3955ae": "模板",
+          "d07a74551f": "审议深度",
+          "7a2c3230b3": "使用当前文件：",
+          "ef31df60b0": "决策情境",
+          "32e34614a2": "描述要评估的架构问题、约束条件和备选方案…",
+          "9f87fe0eb5": "--brain-context 查询（选填）",
+          "096a34bcf2": "将决策记录到 Makakoo Brain",
+          "27ceb3e6e7": "正在启动…",
+          "e482f9525c": "开始{{value1}}审议"
+        },
+        "LopeMemoryDialog": {
+          "6227f1c032": "已从 Lope 记忆中移除此条发现。",
+          "e206f679b8": "无法移除此条发现。",
+          "86b3990510": "Lope 评审发现与问题集中区",
+          "3adbd734b6": "评议会使用以下选项将评审发现写入 SQLite：",
+          "2642a9e994": "--remember",
+          "1d2c1aedb1": "按消息片段搜索已保存的评审发现…",
+          "0cbc0cc12f": "搜索",
+          "97cb4065ef": "问题集中出现的文件（",
+          "95ff397230": "暂无问题集中出现的文件记录。",
+          "78df0da07c": "条发现 ·",
+          "b357b91bf1": "次检出 · 得分",
+          "7c24187c0f": "{{selectedFile}} 的评审发现",
+          "a80a3e0559": "匹配的评审发现（{{value1}}）",
+          "da35bc005d": "点击问题集中的文件，或输入查询内容。",
+          "06e75f5d4d": "· 出现次数",
+          "8440631ce5": "移除此条发现",
+          "f3d4447562": "验证模型："
+        },
+        "LopeTeamDialog": {
+          "68fa4865aa": "已启用",
+          "8cee044054": "已禁用",
+          "6337a7ec51": "无法更新 {{value1}}。",
+          "352f1ca782": "请先打开工作区，再向多个模型提问或发起投票。",
+          "bcb36c6445": "请输入问题或提案。",
+          "8d921187df": "无法启动评议会命令。",
+          "30d289527d": "Lope 评议团队与多模型操作",
+          "ca517be0fe": "可启用、禁用或测试验证模型，也可向所有模型提问或发起投票。",
+          "d3ac1bbe61": "验证团队（",
+          "3b06da2f5b": "个已启用）",
+          "a0f015776a": "多模型提问 / 投票",
+          "fa6cf6bdb4": "检查团队运行状态",
+          "ba70a917ab": "主要",
+          "779c43d140": "测试",
+          "4e27c987e3": "禁用",
+          "d86c6afb64": "启用",
+          "f53c5312db": "询问所有模型（--synth）",
+          "2ed873eb73": "多模型投票",
+          "57bebf9839": "向所有已启用的验证模型提出同一个问题…",
+          "2f346114ce": "输入要交由所有验证模型投票的提案…",
+          "8e8e2fa981": "使用逗号分隔选项，例如 A, B, C",
+          "8bdbb685b1": "--brain-context 查询（选填）",
+          "751c9504ee": "正在启动…",
+          "35559fb7e6": "询问评议会",
+          "40fb55dc4e": "发起评议会投票"
+        },
+        "MakakooHubDialog": {
+          "2948ef4eaa": "默认",
+          "6105a2a209": "原始人风格",
+          "7bc217e01b": "Harvey 严谨审查",
+          "3b5505f8f1": "思维链（CoT）",
+          "3f140ec968": "思维树（ToT）",
+          "3ffb695268": "ReAct",
+          "03061a1acd": "请输入文本，或勾选当前文件。",
+          "5e8ef082c4": "模式运行失败。",
+          "1623b1ef22": "Makakoo 已完成记忆整合（梦境）。",
+          "4a03edb825": "梦境运行失败。",
+          "2f60baef04": "Makakoo OS 中心",
+          "f8f2b27595": "运行已安装的 Makakoo 模式、检查 OKF/Obsidian 的 Brain 来源，并通过梦境整合记忆。",
+          "e9c0630933": "模式（",
+          "c0ab0524ed": "Brain 来源（",
+          "247c1a9c46": "）与梦境",
+          "ccba586438": "输入文件：",
+          "893bd058eb": "粘贴要使用所选 Makakoo 模式处理的文本…",
+          "e36f6f6e80": "已复制模式输出。",
+          "2e892f85d8": "正在运行…",
+          "27aba6cf16": "运行 {{selectedPattern}}",
+          "f4200b15eb": "权威来源",
+          "fd7f94e92d": "可写",
+          "d192d15206": "只读",
+          "b3b61ba40f": "记忆提升与梦境整合",
+          "0a9176fe74": "（没有待提升的记忆）",
+          "4c9790abee": "运行梦境"
+        },
+        "QuickOpenSleepBananaSection": {
+          "164108a393": "正在搜索 Brain 笔记…",
+          "6bf7078c44": "输入短语以搜索 Makakoo Brain 日志和页面。",
+          "10fb9153b1": "未找到匹配的 Brain 条目。",
+          "f948add971": "得分：",
+          "001b5cafe3": "正在询问 Harvey（120 秒后超时）…",
+          "28421dac10": "询问 Harvey：“{{value1}}”",
+          "afbce25eba": "（无法连接到网关 127.0.0.1:18080）",
+          "904e8a23dc": "正在开始计划协商…",
+          "bdaf67e307": "规划冲刺：“{{value1}}”",
+          "92d98bbb75": "领域：",
+          "40161490c6": "领域：",
+          "49bd3d300d": "Brain 上下文",
+          "77ae81232f": "正在创建子工作树并开始实施…",
+          "52095ae3bc": "在新工作树中实施冲刺：{{value1}}",
+          "2073b9bfa0": "在新工作树中实施冲刺（已禁用）",
+          "1876b2c94f": "未满足前提条件",
+          "9c0753580c": "创建子工作树并运行 lope implement，不修改父工作树。",
+          "acfadfcc14": "Brain：询问 Harvey…",
+          "8c407bb3e2": "通过 Makakoo 询问模型",
+          "f3e91abac7": "在 SSH 工作树 {{value1}} 上不可用",
+          "ab57f6ac69": "Brain：记住…",
+          "eeed30b072": "在 SSH 工作树上不可用",
+          "737f79da2b": "将笔记追加到今天的日志",
+          "897409f964": "Makakoo：授予文件夹访问权限…",
+          "8baa35ff00": "临时授予文件夹权限（30 分钟、1 小时、24 小时或 7 天）",
+          "a19abc0e1b": "SleepBanana：诊断工具",
+          "628966ed31": "诊断、非托管租约与一键修复",
+          "021ed17de4": "SleepBanana：评议与构建任务…",
+          "400690b244": "查看运行中及已完成的任务，重新运行因重启而中断的任务",
+          "34b8ca24b0": "SleepBanana：定时任务与 SANCHO",
+          "1de1fff544": "SleepBanana 自动化与 Makakoo SANCHO 状态（只读）",
+          "139e6ca700": "Lope：规划冲刺…",
+          "01b0471126": "协商冲刺目标（--domain",
+          "d207b3081c": "Lope：在新工作树中实施冲刺…",
+          "1d38aa68b9": "未满足实施的前提条件",
+          "eecd889179": "实施",
+          "6e217a2785": "冲刺"
+        },
+        "QuickOpenSleepBananaV2Commands": {
+          "710576efa9": "Lope：评议会审议（ADR / PRD / RFC）…",
+          "aba9fee1b7": "分七个阶段展开辩论并作出决策",
+          "b0a4410241": "Lope：评审发现与问题集中区…",
+          "f5ac2cba21": "搜索 SQLite 中的评审发现及问题反复出现的文件",
+          "37be4a2ea7": "Lope：验证团队与多模型提问 / 投票…",
+          "76d2a64e00": "切换模型、运行基本测试、检查状态、提问和投票",
+          "e450b7b44a": "Makakoo：模式、Brain 来源与梦境…",
+          "94368ad91b": "运行模式、查看 OKF/Obsidian 来源并整合记忆"
+        },
+        "RememberSheet": {
+          "2250822311": "无法将笔记保存到日志。",
+          "4522479fc6": "SleepBanana 主进程集成不可用。",
+          "d84c0a3836": "笔记已记入日志。",
+          "0b50e266fb": "已拒绝敏感信息：{{value1}}",
+          "2a5057e3a6": "无法记住内容：{{value1}}",
+          "64787dacdb": "存入 Brain 记忆",
+          "0b6e59b4fa": "在今天的 Makakoo Brain 日志中追加一条可搜索的记录，并启动同步。",
+          "5c2147fca5": "主题",
+          "cec790a36a": "例如：SleepBanana 界面或架构",
+          "efa53d2b59": "摘要（1 至 3 句话）",
+          "ca972d85f4": "你做出了什么决定，或观察到了什么？请用 Markdown 列表项概括。",
+          "bca4d45349": "保存位置",
+          "53fa40cde2": "包含当前分支名（",
+          "6ceeb388e8": "保存中...",
+          "c222431eeb": "记住"
+        },
+        "ReviewNotesSleepBananaItems": {
+          "f9cf2bdadf": "SleepBanana 评议会可在桌面应用中使用。",
+          "087bee7e25": "评议会 · {{value1}}",
+          "e056b25119": "已在受监控的终端中启动评议会评审。",
+          "b7598326d7": "评议会的两个名额均已占用。",
+          "061228802f": "无法启动评议会评审。",
+          "b27c85b567": "评议会评审失败：{{value1}}",
+          "4c4ce4c5cd": "提交这些笔记供评议",
+          "00f8943875": "在 SSH 工作树上不可用",
+          "697b1a8868": "记住这些笔记"
+        },
+        "sleepbanana": {
+          "bridge": {
+            "695b3498b5": "SleepBanana 集成不可用。"
+          }
+        },
+        "use": {
+          "quick": {
+            "open": {
+              "sleepbanana": {
+                "actions": {
+                  "9da28c1c8f": "规划 · {{value1}}",
+                  "f6003efe2c": "已记录计划协商结果：{{value1}}",
+                  "edaa6a12ea": "实施 · 子工作树",
+                  "860b78e804": "已在子工作树中记录实施结果：{{value1}}"
+                },
+                "probes": {
+                  "96ccb5efd1": "SleepBanana Brain 搜索集成不可用。"
+                }
+              }
+            }
+          }
+        }
+      },
+      "help": {
+        "HelpCenterNav": {
+          "677e99efcb": "搜索指南…（/）",
+          "330d28ebd3": "搜索 SleepBanana 帮助指南",
+          "b396eb8003": "清除搜索",
+          "62e6b263f1": "帮助指南",
+          "06a0430b64": "改问 Operator",
+          "11d96a03a2": "快速询问 Operator",
+          "noGuideMatchedQuery": "没有与“{{query}}”匹配的指南。"
+        },
+        "HelpCenterPage": {
+          "a609fda9bf": "关闭帮助中心",
+          "94580996f9": "返回工作区 · Esc",
+          "facdee4861": "帮助中心",
+          "5418a24064": "向 Operator 提出有关 SleepBanana 的问题…",
+          "0ac2e835b2": "向 Operator 求助",
+          "ec1f5cb0c5": "询问 Operator",
+          "ba65e1466c": "快捷键",
+          "123468dda8": "指南",
+          "e8b61daa68": "向 Operator 询问本指南",
+          "ddfcdeab81": "还有疑问？请询问 SleepBanana Operator。",
+          "e186f9948b": "Operator 会参考这些内置离线指南，直接在工作区中分步解答。",
+          "offlineCountGuides": "离线 · {{count}} 篇指南"
+        }
+      },
+      "product": {
+        "studio": {
+          "CsvTableStudioPanel": {
+            "e21a67abd4": "行 ×",
+            "844a6eb546": "列）",
+            "4e030de129": "行",
+            "cce9b33c75": "列",
+            "c956ee6508": "导出为 .md",
+            "fabb7f0c45": "保存",
+            "8bd2f98d11": "向左移动列",
+            "2f6eadd6be": "向右移动列",
+            "d542a3cd1c": "复制此行",
+            "8d75e870c3": "删除行"
+          },
+          "ExternalConflictBanner": {
+            "358a946701": "{{value1}} 已移动或删除。",
+            "0449754fe4": "其他应用已更改 {{value1}}。",
+            "0973b5fab6": "请重新加载以查看最新文件，或保存 Markdown 副本。",
+            "ee83a5af27": "请重新加载、比较更改或保存副本，以免丢失内容。",
+            "4e8558a54f": "重新加载",
+            "7d0e07194d": "隐藏更改",
+            "da1d031391": "比较",
+            "72f346ce8c": "保存 Markdown 副本",
+            "b3dedfede2": "保存副本",
+            "24fc9e2a87": "关闭冲突提示",
+            "f16f303a1f": "已保存版本 ",
+            "a590d605d6": "你的版本 "
+          },
+          "HybridSearchPanel": {
+            "573349b304": "搜索笔记和文档…（{{value1}}）",
+            "7dcdb02489": "正在生成摘要…",
+            "7f3a5eb7fd": "AI 摘要",
+            "34ff26fb9e": "输入内容以搜索标题、小标题、标签和正文。按",
+            "40f1629631": "Cmd+Enter",
+            "c3cf0d7bf1": "生成 AI 摘要。",
+            "6741db3017": "未找到匹配结果：“",
+            "0d0b4d3cfd": "”。试试 AI 摘要，获取更全面的解答。",
+            "91a965dc41": "行"
+          },
+          "KanbanStudioPanel": {
+            "13747c2a41": "看板（",
+            "2dfedec7e7": "列 ·",
+            "b8fdbdf2b7": "张卡片）",
+            "02247162a5": "新建列（例如：进行中 [3]）",
+            "b40aedcce7": "列",
+            "adf1df78e8": "保存",
+            "d4c9121afc": "此文档尚无看板列。",
+            "4276e87554": "请在上方添加一列（或使用",
+            "64604a3220": "## Todo",
+            "1ed014ac4d": "这样的标题，下面添加",
+            "fab3c61e6e": "任务）。",
+            "4ecb430ebf": "删除列 {{value1}}",
+            "6abfc0cad6": "切换任务完成状态",
+            "d2a2748e72": "卡片左移",
+            "b086b98bf6": "卡片右移",
+            "339b9a9e4a": "删除卡片",
+            "a6f0236ba0": "添加卡片（!high @2026-12-01）",
+            "b3282920bc": "向 {{value1}} 添加卡片"
+          },
+          "KnowledgeGraphPanel": {
+            "b55dfb0e6f": "知识图谱（",
+            "419cf52ed1": "篇笔记 |",
+            "2690d46762": "个链接）",
+            "e22b65c737": "高亮笔记…",
+            "bff992e138": "在图谱中高亮笔记",
+            "e1428f1aab": "标签",
+            "d7ba6e1b4b": "隐藏未关联的笔记",
+            "e88bf7624c": "重置视图",
+            "7a54b8e3dd": "交互式知识图谱画布。使用加号放大、减号缩小、零恢复默认视图。",
+            "873544a2c3": "{{value1}} | {{value2}} 个链接（点击打开）",
+            "15918f35d0": "标签 | {{value1}} 篇笔记",
+            "b456990e74": "未链接的引用",
+            "b3baae2c1a": "知识图谱中的笔记"
+          },
+          "MarkdownStudioPanel": {
+            "fb4bd931e7": "已复制 Markdown",
+            "029c03e812": "已复制文件路径",
+            "4b5277a8d5": "MD",
+            "c76a262903": "未保存",
+            "cdc5c0f519": "文档视图模式",
+            "f7c3c7cbc3": "预览",
+            "29269a4a61": "编辑",
+            "69b9045919": "分屏",
+            "18ccd28587": "源码",
+            "c721620afb": "复制 Markdown",
+            "55bdb7697b": "复制 MD",
+            "124d22c2bf": "复制文件路径",
+            "faa6211700": "路径",
+            "1379df6205": "在系统应用 / 访达中打开",
+            "23587906bf": "访达",
+            "7477d32cbe": "阅读显示设置",
+            "301ab92c59": "Aa",
+            "a1503cca2b": "属性",
+            "4e1e896294": "表格（",
+            "0aaaf51b9d": "保存",
+            "80a91499be": "正在加载富文本编辑器…",
+            "a961e960a3": "编辑 {{fileName}}",
+            "04c72ccf1c": "正在渲染文档…"
+          },
+          "OfficeArchiveViewerPanel": {
+            "2816482958": "选择压缩包内的任一文件即可查看其内容。",
+            "23a1656468": "加载中",
+            "fa4059f51d": "无法打开",
+            "e3b8886247": "个标题",
+            "1c1b5b191d": "导出 Markdown 副本",
+            "6097569553": "大纲",
+            "c4372d4db4": "个条目）",
+            "626873e965": "请选择 .xlsx、.docx 或 .zip 文件进行预览。"
+          },
+          "OfficeXlsxSheetView": {
+            "c53827bcdb": "未找到工作表，文件：",
+            "77c88a39f6": "/",
+            "5f123c721a": "行）",
+            "19db526fa6": "搜索工作表…",
+            "cabc7fc77e": "搜索电子表格中的行",
+            "7e531ae1ee": "CSV",
+            "4c20b2faf8": "导出 Markdown 副本",
+            "53a8d9e020": "第 {{value1}} 列",
+            "1b0be417e7": "显示中",
+            "ae6d67864f": "行（另有",
+            "e16f889ffb": "行可加载）",
+            "c0cf4e6109": "再加载",
+            "6e3d2fd180": "行",
+            "1ba4dda4c8": "显示全部 {{value1}} 行",
+            "65a70a4736": "加载 {{value1}} 行"
+          },
+          "ProductStudioActivePanel": {
+            "a6e2983353": "请选择 Markdown 文件以打开 Markdown 工作室。",
+            "180521216f": "Select a .csv or .tsv file from the left list to open the Table Editor.",
+            "e3571bc366": "请从左侧列表中选择 .xlsx、.docx 或 .zip 文件以打开查看器。"
+          },
+          "ProductStudioFolderTree": {
+            "9dce036460": "未找到匹配的文件。",
+            "08be0ca2ca": "此文件夹中没有笔记、电子表格或 Office 文件。"
+          },
+          "ProductStudioSidebar": {
+            "ac2c1213c2": "文档",
+            "2b9aee8075": "看板",
+            "9080007bf2": "任务",
+            "85fd67348a": "图谱",
+            "456755fda1": "搜索",
+            "a7f0a53e84": "表格",
+            "2906c74790": "幻灯片",
+            "36628e5d20": "Office 和 ZIP",
+            "431328ea5c": "版本",
+            "438b8f1e07": "AI 评审",
+            "f6f891df6f": "切换侧边栏",
+            "c484ad1fef": "切换侧边栏（",
+            "6ec0955e55": "SleepBanana",
+            "0d1a88dca3": "刷新工作区文档",
+            "20701001fc": "刷新文件夹（",
+            "f860634c51": "个文件）",
+            "49e6cc6a56": "切换控制台",
+            "8b69962759": "控制台",
+            "0edd69c4ac": "快速控制台（Ctrl+`）",
+            "49fc121fcd": "打开设置",
+            "6684cc5ee3": "设置（Cmd+,）",
+            "d6497428ad": "筛选文件…",
+            "a23f9208f3": "筛选文件",
+            "bb69d127f9": "打开文件夹",
+            "5b2dedd2ca": "自动化与智能体",
+            "07cb96bb97": "智能体",
+            "251f7b3799": "技能",
+            "136948c468": "移动伴侣",
+            "bb2214b4fa": "设置"
+          },
+          "ProductStudioSurface": {
+            "e0bc3b44b4": "请先打开文件夹，再刷新文件列表。"
+          },
+          "ProductStudioWorkspaceSwitcher": {
+            "f8ff7e6401": "已打开 {{value1}}",
+            "d93f8bdbb7": "切换文件夹",
+            "9585f27692": "文件夹",
+            "4a7c410bb9": "尚未添加文件夹",
+            "ff9ffada8a": "打开文件夹…",
+            "524f8251d1": "打开文件夹",
+            "53314cfde8": "打开本地文件夹"
+          },
+          "SlidesStudioPanel": {
+            "bbcef932b3": "— 幻灯片",
+            "c0d2977e24": "笔记",
+            "d9fb03dfcc": "演讲者备注"
+          },
+          "StudioAppPagesHost": {
+            "f152b8b3c5": "返回文档",
+            "602c432ed4": "加载中"
+          },
+          "StudioConsoleDrawer": {
+            "0e69dc7ffa": "命令行 1",
+            "5ac71d971a": "命令行 {{n}}",
+            "a8d3bd3c44": "工作室集成控制台",
+            "5c7c67f496": "调整控制台高度",
+            "3f218b98f0": "控制台",
+            "a9946772c3": "（已退出）",
+            "4b7b8f01d2": "关闭 {{value1}}",
+            "0830f409da": "新建命令行标签页",
+            "b07a5c2b6a": "将控制台停靠在底部",
+            "d0cb2bed23": "将控制台移至主标签页",
+            "46f99a445b": "底部",
+            "8aa57d8c71": "标签页",
+            "dba7cb52d9": "清空终端",
+            "f8494eebdd": "恢复控制台高度",
+            "7f706a297d": "最大化控制台高度",
+            "87a00fda98": "终止所有控制台标签页",
+            "29888b8f22": "关闭控制台并停止命令行进程",
+            "be7e2e7d50": "隐藏控制台",
+            "f6d8c12faa": "隐藏控制台（Ctrl+`）"
+          },
+          "StudioLeftSidebar": {
+            "515fd74513": "文件",
+            "4fa67083d8": "大纲",
+            "1e004e98db": "智能体",
+            "546c106f26": "自动化、任务、技能与 SleepBanana 移动端",
+            "5d85933c8f": "SleepBanana",
+            "d291df5758": "侧边栏分区",
+            "a6548ec57e": "跨文件搜索",
+            "f7cb648425": "搜索笔记和文档",
+            "2219a3479d": "筛选文件…",
+            "bf61a02340": "筛选标题…",
+            "df37ddc828": "筛选文件",
+            "3b412ae878": "筛选标题",
+            "10a0434278": "此文档没有标题。",
+            "0f8413d502": "调整侧边栏宽度"
+          },
+          "StudioLeftSidebarFooter": {
+            "1734373580": "切换到深色主题",
+            "1a212f4ade": "{{value1}} 词 | {{value2}} 分钟",
+            "cf2c950d4c": "SleepBanana",
+            "71d88b584b": "切换 Operator 显示状态",
+            "5a56cfa055": "Operator（Cmd+Shift+O）",
+            "c50574db57": "切换控制台",
+            "3e562ec70c": "控制台（Ctrl+`）",
+            "1465958fb7": "设置",
+            "816e57378e": "设置（Cmd+,）",
+            "9828aa65e0": "切换到浅色主题",
+            "d320d6145a": "切换到深色主题",
+            "c43bc17f6a": "切换到浅色主题"
+          },
+          "StudioLiveAgentPane": {
+            "f0d844a8a6": "Claude Code",
+            "fdd251a8e8": "Codex",
+            "d575aa906a": "活跃智能体会话",
+            "cc1d1d1a1c": "会话 {{value1}}",
+            "ab71ff9879": "没有活跃会话",
+            "d46aa742ac": "新建 {{value1}} 会话",
+            "72229d570a": "新建",
+            "8434c0d474": "在完整开发者模式下打开此会话",
+            "b3bf406611": "开发",
+            "d566349d47": "启动实时会话",
+            "9f00323f21": "在",
+            "32cf93b87d": "让 {{value1}} 编辑或评审 {{value2}}…",
+            "08459a4758": "在 {{workspaceName}} 中向 {{value1}} 提问…",
+            "e2436dd86d": "开始",
+            "369dde4557": "使用 Harvey 快速聊天",
+            "1d122106ab": "打开快速控制台"
+          },
+          "StudioMarkdownFormatBar": {
+            "5547189d6c": "标题 1",
+            "af49530722": "标题",
+            "e87e655513": "标题 2",
+            "18400c0c92": "章节",
+            "26237dc15b": "标题 3",
+            "b22a04ca05": "小节",
+            "6d85550110": "加粗（Cmd+B）",
+            "849f93552a": "粗体文本",
+            "4913e4547a": "斜体（Cmd+I）",
+            "4bb951f059": "斜体文本",
+            "e356a134c2": "删除线",
+            "f7ccd8a0cb": "文本",
+            "b8b7e491aa": "内联代码",
+            "c1b2a6d255": "代码",
+            "9efab9c276": "项目符号列表",
+            "a50c20e2c8": "列表项",
+            "4222b66671": "编号列表",
+            "9b98a5c3ad": "步骤",
+            "92d7264e55": "清单",
+            "3c4af59fe2": "任务项",
+            "c7ab8e7f85": "块引用",
+            "5a862db72b": "提示引文",
+            "17df4d4f75": "代码块",
+            "4f118d7a3a": "链接",
+            "1207cbe20d": "链接文本",
+            "3cf9ea78c6": "插入表格",
+            "8e29783f48": "水平分隔线",
+            "5b46648eb1": "Markdown 格式工具栏"
+          },
+          "StudioMarkdownMetaDrawers": {
+            "87cd881480": "属性",
+            "d6d758d665": "删除属性 {{value1}}",
+            "fe6ccdd921": "键（例如 status）",
+            "ea687303e1": "文字",
+            "c8bf110fe6": "标签",
+            "9ee857e375": "日期",
+            "6656c4a939": "复选框",
+            "c94f336a26": "数字",
+            "45bb25b682": "列表",
+            "021a6d939f": "值",
+            "331f56f04a": "添加",
+            "bbd2335a65": "表格",
+            "2154621a59": "行）",
+            "0cdcc44eba": "关闭表格编辑器"
+          },
+          "StudioQuickStartCard": {
+            "a514699247": "SleepBanana",
+            "66efb35a01": "所有标签页均已关闭。请从侧边栏选择文件，或打开控制台（Claude、Codex 或命令行）或 Operator。",
+            "ffaa5b9423": "此文件夹中还没有 Markdown 笔记、电子表格、Office 文档或 ZIP 压缩包。请打开控制台、启动 Operator，或选择其他文件夹。",
+            "75cbd0040a": "打开本地文件夹即可读写笔记、电子表格、Word 文档、看板和幻灯片，也可使用 Operator 和控制台。",
+            "2e73d068a2": "打开控制台",
+            "9b690ac91d": "打开 Operator",
+            "282a815e99": "打开文件夹",
+            "59fd48690a": "刷新"
+          },
+          "StudioReadingAppearancePopover": {
+            "ed68f22fe3": "像素"
+          },
+          "StudioSidebarAgentList": {
+            "be40dc259f": "运行中的智能体",
+            "32a155b61e": "新建智能体会话",
+            "1ef429894c": "启动新的 AI 智能体会话",
+            "751f43d660": "启动 Claude Code 或 Codex…"
+          },
+          "StudioSidebarToolsPane": {
+            "5e7c4ee91b": "自动化",
+            "d69ed965e2": "任务",
+            "250f1f0f5e": "技能",
+            "34b8f600d6": "SleepBanana Mobile"
+          },
+          "StudioTabBar": {
+            "def92857e3": "打开的标签页",
+            "d3af995d9a": "Operator（点击聚焦或停靠为分栏）",
+            "1d87c233a4": "打开 Operator",
+            "1895badeb2": "Operator",
+            "1d6cf8926b": "关闭 Operator",
+            "e7ee30993c": "控制台标签页（运行 Claude、Codex 或命令行；可在标签页内切换底部停靠）",
+            "0642149fa9": "控制台",
+            "27f0eac8bd": "关闭控制台",
+            "3fbdd8d184": "未保存的更改",
+            "754a04c5f7": "关闭 {{value1}}",
+            "49aaedc9b3": "打开文件夹"
+          },
+          "StudioTopbar": {
+            "ce3c7130e8": "知识图谱",
+            "e36b018468": "看板",
+            "8c93d48914": "幻灯片",
+            "c4743cbe13": "文档清单",
+            "cda7c72a9e": "版本历史",
+            "d957d22172": "切换侧边栏",
+            "725cb3126b": "切换侧边栏（",
+            "26d6314619": "返回",
+            "771a6ea8d5": "前进",
+            "fbc0541bad": "工作区主页",
+            "8aee84dd73": "搜索工作区",
+            "9538113377": "搜索笔记和文档",
+            "cf9e0407ef": "视图",
+            "c2bae757d5": "刷新文件夹",
+            "f755326979": "切换 Operator 显示状态",
+            "a530a286fc": "Operator",
+            "c7051877f9": "切换 Operator 助手显示状态（Cmd+Shift+O）",
+            "ce630cfa10": "切换控制台",
+            "12de5a7a1f": "控制台",
+            "07edf17721": "集成控制台（Ctrl+`）",
+            "eb086bc11e": "设置",
+            "106802ca36": "设置（Cmd+,）"
+          },
+          "TasksStudioPanel": {
+            "e3b5936043": "工作区任务（",
+            "0a9fd2f2f8": "项未完成 / 共",
+            "a51e295af5": "项）",
+            "2b6c408fdf": "筛选任务、文件、#标签…",
+            "995a326254": "工作区的 Markdown 文档中没有匹配的任务。",
+            "b298362ade": "切换工作区任务的完成状态"
+          },
+          "VersionsAndActivityPanels": {
+            "69b7f333eb": "手动快照",
+            "07d36f9f87": "已保存版本快照。",
+            "e84b4c2bf0": "已还原“{{value1}}”。原状态已自动保存。",
+            "987ff66319": "还原失败：{{value1}}",
+            "ee1862d9cd": "版本（",
+            "74263c597a": "保存快照",
+            "7cd6cec014": "请选择文档以查看已保存的版本。",
+            "ea1ad26ac5": "尚无已保存的版本。在工作室中保存文档时会自动创建版本。",
+            "b8b1a5269e": "未知时间",
+            "4799f5a101": "历史记录",
+            "f1665b0ab7": "快照",
+            "111610eaaf": "恢复",
+            "98090e9696": "还原前，请在左侧选择版本以查看其快照。",
+            "23dcbd1e3c": "已启动评审（{{value1}}）。",
+            "17c893492e": "无法启动评审。",
+            "afc2632192": "AI 研究与评审",
+            "44877ab5d5": "搜索已保存的知识，或向多个 AI 模型征求不同意见。",
+            "50692f3de9": "刷新",
+            "ec4e910fbf": "知识搜索",
+            "2fa04614c3": "搜索过往决策、笔记和日志…",
+            "5765cde9d9": "搜索",
+            "e5de7f0be2": "多模型评审",
+            "0dc60f0977": "输入要由多个模型评审的问题…",
+            "89711a42f8": "询问",
+            "7e9a524de2": "暂无近期评审。",
+            "0d75fb2f04": "完成"
+          },
+          "use": {
+            "product": {
+              "studio": {
+                "workspace": {
+                  "5773fc637c": "已重新加载 {{value1}}（其他应用已更新此文件）",
+                  "3f70f5411a": "工作室保存",
+                  "1028747d00": "已保存 {{value1}}",
+                  "ce54cd4c17": "已检测冲突：文件已被外部程序更改",
+                  "9ce44dccfc": "已重新加载 {{value1}}",
+                  "43dc890dea": "请使用查看器中的“导出 Markdown 副本”保存副本。",
+                  "e1a7990331": "已保存副本 {{value1}}"
+                }
+              }
+            },
+            "studio": {
+              "surface": {
+                "actions": {
+                  "b2aade40e5": "已创建 {{value1}}"
+                }
+              },
+              "tab": {
+                "console": {
+                  "state": {
+                    "61e69e74f9": "无法打开文件夹。"
+                  }
+                }
+              }
+            }
+          },
+          "InlineStudioRenameInput": {
+            "renameName": "重命名 {{name}}"
+          }
+        }
+      },
+      "scheduled": {
+        "tasks": {
+          "ScheduledTasksPanel": {
+            "6f5d9e4d44": "任务名称不能为空。",
+            "6c11455f2b": "已拒绝：任务名称“{{trimmed}}”与 Makakoo SANCHO 任务重名（FR27）。",
+            "4448d4796c": "已创建 SleepBanana 定时任务“{{trimmed}}”（初始状态为禁用）。",
+            "35acc1c6e0": "Makakoo SANCHO 任务在 SleepBanana 中为只读（FR27）。",
+            "0fca24e2f4": "定时任务与自动化",
+            "ed0c2fb3b3": "新建自动化",
+            "c2e482b473": "关闭",
+            "d7b081e62e": "Makakoo SANCHO 定时运行器",
+            "dc711b2093": "只读",
+            "cfefd4b1f8": "状态：",
+            "f514702e48": "已注册 {{sanchoTaskCount}} 个任务",
+            "0067941022": "仅查看状态",
+            "c3476b5504": "添加 SleepBanana 自动化",
+            "52a6079c35": "名称",
+            "ddbfa68dd5": "任务名称",
+            "a99497c837": "Cron 计划",
+            "959c360169": "创建（默认禁用）",
+            "eb3e8f3b57": "Makakoo SANCHO",
+            "8d35310a4e": "SleepBanana",
+            "2fee0d1d87": "只读",
+            "ef0b38f15d": "启用",
+            "01ee8807d2": "已禁用",
+            "081d825765": "在同一视图中查看 SleepBanana 自动化和只读的 Makakoo SANCHO 定时运行器。"
+          }
+        }
+      },
+      "shortcuts": {
+        "ShortcutCheatSheetModal": {
+          "1ea46b99af": "键盘快捷键",
+          "45d6d8f294": "键盘快捷键",
+          "1a81331442": "关闭键盘快捷键",
+          "125cd7e96c": "按操作、关键词或按键筛选快捷键…",
+          "8b37f8f7ee": "筛选键盘快捷键",
+          "fa9dd8161a": "没有匹配的快捷键：“",
+          "905b1289ad": "”"
+        }
       }
     },
     "i18n": {
@@ -18714,6 +20229,15 @@
       "webPairingRefused": {
         "title": "SleepBanana 拒绝了此浏览器",
         "retry": "重试"
+      }
+    },
+    "attention": {
+      "attention": {
+        "jump": {
+          "11078921f9": "近期没有通知目标",
+          "e04de58c6a": "最近收到通知的窗格已不可用",
+          "757f03dcc4": "最近收到通知的窗格已关闭"
+        }
       }
     }
   },
@@ -19023,7 +20547,20 @@
           "xhigh": "极高"
         },
         "sessionAttachmentsFailed": "{{agent}} 聊天无法打开。在聊天中使用“重试”，然后再次附加文件。",
-        "sessionAttachmentsStarting": "正在打开 {{agent}} 聊天。请等待聊天打开后再重新附加文件。"
+        "sessionAttachmentsStarting": "正在打开 {{agent}} 聊天。请等待聊天打开后再重新附加文件。",
+        "placeholderWithFile": "就 {{file}} 询问 {{agent}}…（/ 命令，@ 文件）",
+        "placeholderForAgent": "询问 {{agent}}…（/ 命令，@ 文件）",
+        "scopeAwaitingFolder": "正在解析文件夹…",
+        "activeFileUnsafePathDropped": "由于活动文件的路径包含控制字符，已在不附带该文件引用的情况下发送。",
+        "insertCommand": "插入命令",
+        "mentionFile": "提及文件",
+        "stopShort": "停止",
+        "newSession": "新建",
+        "options": "选项",
+        "provider": "提供方",
+        "sessions": "会话",
+        "notReported": "未报告",
+        "removeSelection": "移除待发送的选区"
       },
       "tool": {
         "running": "正在运行…",
@@ -19492,7 +21029,8 @@
         "workspaceUnavailable": "此聊天的工作区尚未加载。请稍后再试一次 /resume。",
         "replaceTitle": "替换此聊天？",
         "replaceDescription": "在此恢复“{{title}}”将停止 {{agent}} 在此聊天中正在进行的工作。",
-        "replace": "替换"
+        "replace": "替换",
+        "unsupportedAgent": "此智能体不支持会话历史。"
       },
       "antigravitySignIn": {
         "sentence": "尚未登录 Antigravity。请在<settings>设置 → 账户 → Antigravity</settings>中登录，然后重新发送消息。"
@@ -19510,7 +21048,33 @@
       "explicitChatSsh": "无法通过 SSH 进行聊天。请改为在终端中打开智能体。",
       "explicitChatWsl": "WSL 中无法使用聊天功能。请改为在终端中打开智能体。",
       "explicitChatUnavailable": "此工作区无法运行聊天。检查智能体安装或在终端中打开它。",
-      "structuredSessionTerminalNotVisible": "SleepBanana 已在终端中打开 {{value0}}，但启动完成后无法在此处显示。您的聊天草稿已保留。"
+      "structuredSessionTerminalNotVisible": "SleepBanana 已在终端中打开 {{value0}}，但启动完成后无法在此处显示。您的聊天草稿已保留。",
+      "starters": {
+        "agent": "智能体",
+        "summary": {
+          "title": "生成摘要",
+          "description": "目的和要点",
+          "prompt": "请概括这个工作区，并指出最适合入手的地方。"
+        },
+        "tasks": {
+          "title": "待办事项",
+          "description": "后续步骤与待解决的问题",
+          "prompt": "请指出这个工作区的后续步骤和待解决的问题。"
+        },
+        "critique": {
+          "title": "评析",
+          "description": "不足与改进机会",
+          "prompt": "请检查这个工作区有无遗漏或含糊之处，并说明你会先改进什么。"
+        },
+        "edit": {
+          "title": "提出修改建议",
+          "description": "一项可供审核的具体修改",
+          "prompt": "请提出一项能改善这个工作区的具体修改，并在实施前说明改动内容。"
+        },
+        "heading": "向 {{agent}} 询问 {{workspace}}",
+        "subtitle": "选择提示词进行编辑，或在下方自行输入。"
+      },
+      "providerSwitchFailed": "无法切换聊天提供方。已保留当前草稿。"
     },
     "tab": {
       "bar": {
@@ -19526,6 +21090,10 @@
         "EditorFileTabContextMenu": {
           "closeOthers": "关闭其他"
         },
+        "copyLayout": "复制标签页布局",
+        "invalidLayout": "标签页布局无效，将打开单个窗格。",
+        "layoutCopied": "已复制标签页布局",
+        "layoutCopyFailed": "无法复制标签页布局",
         "CopyTabIdMenuItem": {
           "copied": "已复制标签页 ID",
           "failed": "无法复制标签页 ID",
@@ -19845,7 +21413,27 @@
         "copySessionId": "复制会话 ID",
         "copySessionIdSuccess": "已复制会话 ID",
         "copySessionIdError": "复制会话 ID 失败"
-      }
+      },
+      "bar": {
+        "dictateSetup": "请在“设置 > 语音”中设置听写",
+        "showAgentControls": "显示智能体控件",
+        "hideAgentControls": "隐藏智能体控件",
+        "attach": "附加文件",
+        "attachNoImage": "剪贴板中没有图片。",
+        "commandHistory": "命令历史（Cmd+Shift+H）",
+        "dictate": "开始听写",
+        "mention": "提及文件",
+        "moreActions": "更多窗格操作",
+        "richInput": "Rich Input",
+        "continueOnPhone": "在手机上继续",
+        "continueOnPhoneFailed": "无法连接到你的手机。请检查“设置 > 移动端”。",
+        "model": "模型"
+      },
+      "historyInsertRefused": "由于 shell 提示符已不再处于活动状态，未插入命令。",
+      "askOperatorSelection": "询问 Operator",
+      "explainSelection": "解释所选内容",
+      "diagnoseSelection": "诊断错误",
+      "addReviewNote": "+ 添加评审笔记"
     },
     "onboarding": {
       "flow": {
@@ -20051,6 +21639,76 @@
       "stepDownload": "下载",
       "stepUnpack": "解压",
       "stepCheck": "检查"
+    },
+    "richInput": {
+      "image": {
+        "noImage": "剪贴板中没有图片。",
+        "remove": "移除图片"
+      },
+      "keysHint": "Enter 发送 · Shift+Enter 换行 · Esc 关闭",
+      "mic": "听写",
+      "notice": {
+        "cliLineKept": "已保留你的 Rich Input 草稿。终端行已有其他文本，未作改动。",
+        "copy": "复制",
+        "copyOrClearManually": "终端行未完全清除。请复制文本或手动清除该行。",
+        "foreignDraft": "此处保留了为另一个智能体撰写的草稿，不会发送给当前智能体。",
+        "insertAppends": "插入会追加到终端行中已有内容之后。",
+        "restartedAgent": "智能体已重启。你的草稿已恢复，且未发送。",
+        "terminalChanged": "终端已变化，因此未改动其输入行。"
+      },
+      "placeholder": "写给智能体",
+      "send": {
+        "blocked": "智能体正在等待权限确认。",
+        "bodyOnLine": "文本已在智能体的输入行中，但未按 Enter。",
+        "draftKept": "你的草稿已保留。",
+        "failed": "智能体未接受该文本。",
+        "imagesDelivered": "已附加 {{count}} 张图片，无法撤回：{{paths}}。",
+        "inputChanged": "发送期间你在终端中输入了内容。未提交或清除任何内容。",
+        "lineNotEmpty": "智能体的输入行不为空。请在终端中清除后再发送。",
+        "lineUnverified": "无法读取智能体的输入行，因此未发送任何内容。",
+        "needsBracketedPaste": "此智能体未处于粘贴模式，无法安全插入多行或含制表符的文本。",
+        "terminalChanged": "文本发送前终端已发生变化。",
+        "tooLarge": "文本过大，无法发送。"
+      }
+    },
+    "sidebar": {
+      "feedback": {
+        "deliveryUnavailable": "反馈未发送——反馈服务当前不可用。您的内容仍保留在下方，可复制或重试。",
+        "deliveryFailed": "反馈未发送。您的内容已保留在下方，可复制或重试。",
+        "copyFeedback": "复制反馈",
+        "copied": "已复制",
+        "retry": "重试"
+      }
+    },
+    "tabBar": {
+      "quickChat": {
+        "label": "新建聊天",
+        "loading": "正在加载提供方…",
+        "unavailable": "尚未配置可用的聊天提供方",
+        "launching": "正在打开聊天…"
+      }
+    },
+    "browser": {
+      "askOperatorSelection": "询问 Operator",
+      "explainSelection": "解释所选内容",
+      "addReviewNote": "+ 添加评审笔记"
+    },
+    "crashReport": {
+      "serverUnavailable404": "崩溃报告服务器暂时不可用。可点击“复制详情”手动分享诊断信息。"
+    },
+    "editor": {
+      "selectionCopied": "已复制所选内容",
+      "reviewNoteAdded": "已添加评审笔记",
+      "selectionActions": "针对选区的 AI 操作",
+      "selection": {
+        "stageOne": "在 Operator 中备好 {{count}} 条笔记",
+        "stageMany": "在 Operator 中备好 {{count}} 条笔记",
+        "addNote": "添加笔记 ↵",
+        "askNow": "立即提问",
+        "reviewNotePlaceholder": "添加供 Operator 使用的评审笔记…",
+        "askOperator": "⌘ 询问 Operator",
+        "note": "+ 笔记"
+      }
     }
   },
   "dashboardPopout": {
@@ -20342,6 +22000,10 @@
       "stopped": "已停止",
       "failed": "已失败",
       "finished": "已完成"
+    },
+    "continueOnPhone": {
+      "body": "点按以打开此窗格。",
+      "title": "在你的手机上继续"
     }
   },
   "sidebar": {
@@ -20447,7 +22109,8 @@
   },
   "quickOpen": {
     "moreMatchesAvailable": "可能会有更多比赛。优化您的搜索以缩小结果范围。",
-    "recentValidationFailed": "无法检查最近的文件：{{error}}"
+    "recentValidationFailed": "无法检查最近的文件：{{error}}",
+    "clearQuery": "清除搜索"
   },
   "checksPanel": {
     "unlinked": {
@@ -20467,6 +22130,25 @@
       "unstagedChangesDescription": "这将恢复对此文件的未暂存更改。此操作无法撤消。",
       "unstagedSelectionIncludingUntrackedDescription": "这将还原未暂存的更改，并永久删除此选择中的任何未跟踪文件。此操作无法撤销。",
       "unstagedFilesIncludingUntrackedDescription": "这将还原未暂存的更改，并永久删除这 {{count}} 个文件中的任何未跟踪文件。此操作无法撤销。"
+    },
+    "compare": {
+      "changeBase": "比较"
+    },
+    "empty": {
+      "notRepoTitle": "不是 Git 仓库"
+    },
+    "repoInfo": {
+      "openOnHost": "在 {{host}} 上打开",
+      "openRepo": "打开仓库",
+      "tracking": "正在跟踪 {{upstream}}",
+      "upToDate": "已是最新",
+      "localBranch": "本地分支",
+      "noRemote": "本地仓库 · 无远程仓库",
+      "aheadBehind": "领先 {{ahead}} 个提交 · 落后 {{behind}} 个提交",
+      "pullRequests": "PR",
+      "forkOf": "派生自",
+      "copy": "复制",
+      "copied": "已复制"
     }
   },
   "rendererRecovery": {
@@ -20585,7 +22267,8 @@
   },
   "common": {
     "retry": "重试",
-    "cancel": "取消"
+    "cancel": "取消",
+    "copy": "复制"
   },
   "fileExplorer": {
     "root": {
@@ -20783,6 +22466,11 @@
     "failed": "无法打开文件。"
   },
   "terminal": {
+    "scrollback": {
+      "open": "在编辑器中打开终端历史输出",
+      "truncated": "仅打开了最近的 10 MiB 终端历史输出。",
+      "failed": "无法打开终端历史输出。"
+    },
     "sessionSaveFailure": {
       "title": "无法保存终端会话",
       "capacity": "保存该终端的设备报告存储空间已满或超出存储配额。该设备上有可用空间，然后重试。",
@@ -20885,6 +22573,10 @@
       "gotIt": "知道了",
       "title": "Claude Code 可以在宽终端中的聊天旁边打开自己的差异面板。该面板是 Claude 的，而不是 SleepBanana 的。",
       "body": "要隐藏该面板，请在 Claude Code 中输入 /diff。Claude 会在后续会话中记住此选择。"
+    },
+    "agentHookV2RestartBanner": {
+      "title": "请重启此智能体以继续接收状态更新",
+      "body": "在此智能体运行期间，SleepBanana 已将本地智能体钩子切换至专用套接字。"
     }
   },
   "fileSearch": {
@@ -20893,7 +22585,8 @@
       "toggle": "切换搜索详情",
       "active": "{{count}} 个已启用"
     },
-    "noResults": "没有结果。请尝试其他搜索或调整筛选条件。"
+    "noResults": "没有结果。请尝试其他搜索或调整筛选条件。",
+    "searching": "正在搜索文件…"
   },
   "csv": {
     "detectingDelimiter": "正在检测分隔符…",
@@ -21232,6 +22925,9 @@
       "productFolder": {
         "title": "打开或创建文件夹",
         "subtitle": "选择一个本地文件夹来存放你的笔记、表格和文档，或创建一个新文件夹立即开始。"
+      },
+      "agent": {
+        "subtitle": "选择一个或多个 CLI 代理、指定默认代理，或不选择直接继续。你随时可以在 设置 → 代理 中添加代理。"
       }
     },
     "workspaceMode": {
@@ -21262,7 +22958,7 @@
       "memoryIndexed": "索引就绪",
       "councilTitle": "多模型议会",
       "councilDescription": "不再依赖单一 AI 盲区，从多个独立视角同时评审文档、方案或代码。",
-      "councilDetected": "{{count}} 个 AI 工具就绪",
+      "councilDetected": "检测到的 AI 工具：{{count}}",
       "syncTitle": "处处同步的统一记忆",
       "syncDescription": "你的上下文在文档、终端、浏览器以及你使用的每个 AI 智能体间实时同步。",
       "privateLocalReady": "私密 · 本地",
@@ -21274,7 +22970,8 @@
       "compressionDescription": "在本地自动精简大型日志、文件和工具输出中的重复冗余内容——响应更快，消耗更少 Token。",
       "compressionNative": "原生引擎 · 零云端",
       "compressionSavedBadge": "已节省 {{tokens}} tokens ({{percent}}%)",
-      "compressionConnectedBadge": "已自动连接 · {{count}} 个 AI 工具"
+      "compressionConnectedBadge": "已自动连接 · {{count}} 个 AI 工具",
+      "noCouncilConfigured": "未配置评议会"
     },
     "productFolder": {
       "nameRequired": "请输入新文件夹的名称。",
@@ -21297,7 +22994,53 @@
     },
     "theme": {
       "productHintPrefix": "更多外观选项（包括应用字体和缩放）位于",
-      "productHintPath": "设置 -> 外观"
+      "productHintPath": "设置 -> 外观",
+      "paletteHeading": "SleepBanana 命令面板"
+    },
+    "agents": {
+      "recommended": {
+        "codex": {
+          "label": "Codex",
+          "prerequisites": "需要 ChatGPT 账号或 OpenAI API 密钥。通过 codex CLI 在本地运行。"
+        },
+        "claude": {
+          "label": "Claude Code",
+          "prerequisites": "需要 Claude 账号、Console API 密钥或受支持的云服务提供商。通过 claude CLI 在本地运行。"
+        },
+        "gemini": {
+          "label": "Gemini CLI",
+          "prerequisites": "需要 符合条件的 Google 账号、Code Assist 账号、Gemini API 密钥或 Vertex AI。需要 Homebrew 或 Node.js 20+。"
+        },
+        "opencode": {
+          "label": "OpenCode",
+          "prerequisites": "通过 API 密钥、OAuth 或 Ollama 等本地运行时连接你自己的模型提供商。通过 opencode CLI 在本地运行。"
+        }
+      },
+      "selectAgent": "选择 {{agent}}",
+      "installedBadge": "已安装",
+      "defaultBadge": "默认",
+      "setAsDefault": "设为默认",
+      "setDefaultFor": "将 {{agent}} 设为默认",
+      "connectConfigures": "连接将配置：{{capabilities}}。",
+      "capabilityFailedWithReason": "{{capability}} 失败：{{reason}}",
+      "capabilityFailed": "{{capability}} 失败。",
+      "continueWithNoneNotice": "你随时可以在 设置 → 代理 中添加代理。",
+      "selectionSummary": "已选择：{{count}}",
+      "defaultSummary": "默认：{{agent}}",
+      "noDefaultSummary": "默认：未选择",
+      "openSettings": "设置 → 代理",
+      "skip": "跳过",
+      "continueWithNone": "不选择并继续",
+      "recommendedHeading": "推荐",
+      "moreHeading": "更多代理",
+      "searchMorePlaceholder": "搜索更多代理…",
+      "searchMoreAria": "搜索更多代理",
+      "noMoreMatches": "没有匹配的代理。",
+      "leaveTitle": "退出入门向导并打开设置？",
+      "leaveDescription": "你的选择将被保存，入门向导将关闭。",
+      "leaveAction": "保存并打开设置",
+      "lastSeenBadge": "上次检测时已安装",
+      "geminiSignIn": "官方登录要求"
     }
   },
   "resourceManager": {
@@ -21506,7 +23249,12 @@
       "exitFocusTooltip": "退出专注模式 ({{shortcut}})",
       "focusTooltip": "专注模式 ({{shortcut}})",
       "settings": "设置",
-      "settingsTooltip": "设置 ({{shortcut}})"
+      "settingsTooltip": "设置 ({{shortcut}})",
+      "toggleTerminal": "切换终端显示状态",
+      "hideTerminal": "隐藏终端",
+      "terminalInFolder": "当前文件夹中的终端",
+      "dailyNotes": "每日笔记",
+      "globalToolsAria": "工作区工具"
     },
     "views": {
       "knowledgeGraph": "知识图谱",
@@ -21555,7 +23303,8 @@
       "zoomIn": "放大",
       "font": "字体",
       "focus": "专注",
-      "fullscreen": "全屏"
+      "fullscreen": "全屏",
+      "themeDescription": "选择颜色主题，或自动跟随操作系统。"
     },
     "sidebar": {
       "agentsViewModeAria": "Agents 视图模式",
@@ -21577,7 +23326,27 @@
       "gitChangedShortcutTooltip": "{{label}}（{{count}} 项变更 - {{shortcut}}）",
       "gitChangedTooltip": "{{label}}（{{count}} 项变更）",
       "morePanels": "更多面板",
-      "apps": "应用"
+      "apps": "应用",
+      "gitChangedCount": "{{count}} 项已更改",
+      "gitClean": "无更改",
+      "moreTools": "更多工具",
+      "allFilterPill": "全部",
+      "docsFilterPill": "文档",
+      "brandAboutTitle": "SleepBanana — 帮助与关于",
+      "openFolderInOs": "使用 {{manager}} 打开“{{name}}”",
+      "renameFileMac": "重命名（↩）",
+      "renameFile": "重命名（Enter）",
+      "hideConsole": "隐藏控制台",
+      "toggleConsole": "控制台",
+      "askOperator": "询问 Operator",
+      "dailyNote": "今日笔记",
+      "hideTerminal": "隐藏终端",
+      "toggleTerminal": "终端",
+      "closeSidebar": "关闭侧边栏",
+      "workspaceToolsGroup": "工作区工具",
+      "supportGroup": "帮助与支持",
+      "gitCardTooltip": "打开源代码管理（{{branch}}）",
+      "gitCardTooltipWithRepo": "打开源代码管理（{{repo}} · {{branch}}）"
     },
     "outline": {
       "openLauncherTitle": "打开 {{label}}",
@@ -21667,6 +23436,12 @@
       "activeWorkspace": "当前",
       "openProjectHome": "打开项目主页",
       "noActiveWorkspace": "选择一个工作区以打开项目主页。"
+    },
+    "lazyChunk": {
+      "description": "SleepBanana 的这一部分无法加载其代码，通常是因为此窗口打开期间 SleepBanana 已更新。重新加载窗口即可恢复；未保存的工作会先备份。",
+      "reloadWindow": "重新加载窗口",
+      "reloadRefused": "无法重新加载窗口，因为未保存的工作无法备份，或重新加载被阻止。请保存工作后重试。",
+      "reloadSlow": "窗口重新加载所需时间比预期更长。如果没有反应，请重试。"
     },
     "apps": {
       "aiReady": "支持 AI",
@@ -21805,6 +23580,391 @@
       "enableDriver": "请在 Apps 中启用 AI 驱动",
       "sr05Posture": "SleepBanana 应用运行在受限 MCP 网关之后；写入或修改操作需要审批。",
       "appChipTooltip": "@{{appId}} — 受 SleepBanana MCP 网关隔离保护"
+    },
+    "operatorActions": {
+      "approvalTitle": "需要操作批准",
+      "levelRead": "读取",
+      "levelChange": "更改",
+      "levelDelete": "删除",
+      "targetsLabel": "解析目标",
+      "argumentsLabel": "已批准参数",
+      "confusableWarning": "包含非 ASCII 或易混淆字符；请检查下方的精确码位。",
+      "codePointsLabel": "码位",
+      "rememberScopeHint": "对本配置文件中所有会话和工作区的 {{actionId}} 生效。",
+      "guardedStorageHint": "当前平台启用了仅限会话的批准存储；持久化规则已禁用。",
+      "neverRememberHint": "此操作始终需要明确批准，无法记住。",
+      "approve": "批准",
+      "approveAndRemember": "批准且不再询问",
+      "deny": "拒绝",
+      "cancel": "取消",
+      "pendingTitle": "待批准操作 ({{count}})",
+      "pendingEmpty": "当前没有等待批准的操作。",
+      "popoutNeedsInputTitle": "主窗口中有待处理批准",
+      "popoutNeedsInputBody": "请在 SleepBanana 主窗口中查看并批准待处理的助手操作。",
+      "popoutSwitchToMain": "切换到主窗口",
+      "activityTitle": "助手操作记录",
+      "activityEmpty": "本会话尚未记录任何助手操作。",
+      "appliedNotRecorded": "已应用，未记录",
+      "undoStep": "撤销此步骤",
+      "undoTask": "撤销整个任务",
+      "trustRulesTitle": "已保存的批准规则",
+      "trustRulesEmpty": "尚无已保存的配置文件批准规则。",
+      "revokeRule": "撤销规则",
+      "catalogTitle": "操作目录",
+      "catalogDisabledBadge": "已禁用（等待 Spec 19）",
+      "catalog": {
+        "filesListDirectory": "列出目录内容",
+        "desktopStatus": "读取桌面状态摘要",
+        "activityList": "列出最近的操作活动",
+        "activityUndoStep": "撤销一条已记录的操作步骤",
+        "activityUndoTask": "撤销任务中的全部步骤",
+        "filesRenameFile": "重命名已关闭的本地文件（等待 Spec 19，已禁用）"
+      },
+      "authorityOffLabel": "工具：已关闭",
+      "authorityGuardedLabel": "工具：受控",
+      "authorityGuardedNotice": "受控模式仅约束 SleepBanana 工具路径，并非操作系统沙箱；后续由人工或钩子执行已编辑文件的行为不在保护范围内。",
+      "authorityUnrestrictedLabel": "工具：无限制",
+      "authorityUnrestrictedNotice": "无限制模式允许 shell、自动或完全访问操作绕过 SleepBanana 工具审批。",
+      "authorityProtectedLabel": "工具：受保护"
+    },
+    "appMenu": {
+      "ariaLabel": "SleepBanana 菜单",
+      "about": "关于 SleepBanana",
+      "reviewChanges": "查看更改",
+      "showAppName": "显示应用名称"
+    },
+    "brand": {
+      "wordmark": "SleepBanana"
+    },
+    "help": {
+      "quickQuestions": "快速提问"
     }
+  },
+  "action": {
+    "say": {
+      "files": {
+        "listDirectory": "List directory contents",
+        "renameFile": "Rename a closed local file (disabled pending Spec 19)"
+      },
+      "desktop": {
+        "status": "Read desktop status summary"
+      },
+      "activity": {
+        "list": "List recent action activity",
+        "undoStep": "Undo one recorded action step",
+        "undoTask": "Undo all steps in an action task"
+      },
+      "help": {
+        "search": "Search desktop help",
+        "read": "Read a desktop help article",
+        "open": "Open a help document",
+        "featureTour": {
+          "open": "Start the feature tour"
+        },
+        "setupGuide": {
+          "open": "Open the setup guide"
+        }
+      },
+      "workspace": {
+        "list": "List workspace projects",
+        "open": "Open a workspace",
+        "rename": "Rename a workspace",
+        "home": {
+          "stats": "Read workspace statistics"
+        },
+        "mode": {
+          "read": "Read the workspace mode"
+        },
+        "openSettings": "Show settings (optional pane id)",
+        "board": {
+          "toggle": "Show/hide the workspace board"
+        }
+      },
+      "file": {
+        "read": "Read a saved file",
+        "open": "Open a file"
+      },
+      "document": {
+        "file": {
+          "read": "Read the saved file for a tab"
+        },
+        "preview": {
+          "open": "Open a markdown preview"
+        }
+      },
+      "search": {
+        "text": "Search workspace text",
+        "notes": "List workspace notes"
+      },
+      "tasks": {
+        "list": "List tasks in a saved file"
+      },
+      "template": {
+        "list": "List workspace templates"
+      },
+      "history": {
+        "list": "List saved file versions"
+      },
+      "vault": {
+        "index": {
+          "refresh": "Refresh the workspace index"
+        }
+      },
+      "view": {
+        "slides": {
+          "open": "Open document slides"
+        },
+        "theme": {
+          "set": "Set the theme"
+        },
+        "statusBar": {
+          "set": "Set status bar visibility"
+        },
+        "chrome": {
+          "set": "Set workspace controls visibility"
+        },
+        "agentDashboard": {
+          "toggle": "Show/hide agent overview"
+        },
+        "tasks": {
+          "open": "Show tasks"
+        },
+        "navigation": {
+          "toggle": "Show/hide workspace navigation"
+        },
+        "inspector": {
+          "toggle": "Show/hide the inspector area"
+        },
+        "files": {
+          "show": "Show the file tree"
+        },
+        "search": {
+          "show": "Show workspace search"
+        },
+        "sourceControl": {
+          "show": "Show source control"
+        },
+        "checks": {
+          "show": "Show PR checks"
+        },
+        "ports": {
+          "show": "Show workspace ports"
+        },
+        "sleepingWorkspaces": {
+          "toggle": "Show/hide sleeping workspaces"
+        },
+        "floatingWorkspace": {
+          "toggle": "Show/hide floating workspace",
+          "maximize": "Maximize floating workspace",
+          "minimize": "Minimize floating workspace"
+        }
+      },
+      "tabs": {
+        "list": "List workspace tabs",
+        "focus": "Focus a tab",
+        "close": "Close a tab",
+        "rename": "Rename a tab",
+        "pin": "Change tab pinning",
+        "color": {
+          "set": "Set a tab color"
+        },
+        "move": "Move a tab",
+        "split": "Split a tab"
+      },
+      "app": {
+        "shortcuts": {
+          "show": "Show keyboard shortcuts"
+        },
+        "about": {
+          "show": "Show About"
+        }
+      },
+      "worktree": {
+        "list": "List worktrees",
+        "show": "Show worktree"
+      },
+      "repo": {
+        "list": "List repositories",
+        "show": "Show repository"
+      },
+      "git": {
+        "status": "Read Git status",
+        "diff": "Read file diff",
+        "log": "Read commit history",
+        "branch": {
+          "list": "List local branches",
+          "checkout": "Check out a branch"
+        },
+        "commit": "Commit staged changes",
+        "stage": "Stage a file",
+        "unstage": "Unstage a file",
+        "discard": "Discard file changes",
+        "remote": {
+          "fetch": "Fetch Git refs",
+          "pull": "Pull Git changes"
+        },
+        "commitShow": "Read file diff for a commit"
+      },
+      "terminal": {
+        "list": "List workspace terminals",
+        "read": "Read terminal output",
+        "create": "Create a blank terminal",
+        "split": "Split a blank terminal",
+        "focus": "Focus a terminal",
+        "close": "Close a terminal",
+        "rename": "Rename a terminal pane",
+        "clear": "Clear a terminal buffer"
+      },
+      "agent": {
+        "list": "List registered agents",
+        "status": "Read agent session status"
+      },
+      "automation": {
+        "list": "List automation metadata",
+        "show": "Show automation metadata"
+      },
+      "ports": {
+        "list": "List ports for the workspace repository"
+      },
+      "github": {
+        "workItems": {
+          "list": "List GitHub work items",
+          "show": "Read GitHub work item"
+        },
+        "issue": {
+          "create": "Create a GitHub issue",
+          "comment": "Post a GitHub issue comment"
+        }
+      },
+      "gitlab": {
+        "mergeRequests": {
+          "list": "List GitLab merge requests"
+        }
+      },
+      "linear": {
+        "issues": {
+          "search": "Search Linear issues"
+        },
+        "issue": {
+          "create": "Create a Linear issue"
+        }
+      },
+      "jira": {
+        "issues": {
+          "search": "Search Jira issues"
+        },
+        "issue": {
+          "create": "Create a Jira issue"
+        }
+      },
+      "browser": {
+        "open": "Open a web page in a workspace",
+        "navigate": "Navigate a browser tab",
+        "back": "Go back in a browser tab",
+        "reload": "Reload a browser tab",
+        "read": "Read a browser tab",
+        "history": {
+          "show": "Show browser history"
+        }
+      },
+      "brain": {
+        "ask": "Ask the Brain"
+      },
+      "council": {
+        "jobs": "List council jobs",
+        "job": "Read council job status"
+      },
+      "memory": {
+        "sessions": {
+          "search": "Search session memory"
+        },
+        "lope": {
+          "stats": "Read Lope memory statistics",
+          "hotspots": "List Lope memory hotspots",
+          "file": "Read Lope findings for a file"
+        }
+      },
+      "orchestration": {
+        "runs": {
+          "list": "List orchestration runs"
+        },
+        "inbox": "Read orchestration mailbox",
+        "send": "Send an orchestration mailbox message"
+      }
+    }
+  },
+  "council": {
+    "team": {
+      "askStarted": "已在终端中发起委员会咨询。",
+      "voteStarted": "已在终端中发起委员会投票。",
+      "addToCouncil": "加入委员会",
+      "addingToCouncil": "正在添加…",
+      "removeFromCouncil": "移除",
+      "inCouncil": "已加入委员会",
+      "noCouncilConfigured": "未配置委员会",
+      "lopeTooOld": "无法加入委员会（{{reason}}）。已安装 Lope {{version}}，需要 2.0.3 或更高版本。",
+      "lopeTooOldUnknown": "无法加入委员会（{{reason}}）。需要 Lope 2.0.3 或更高版本。",
+      "lopeUnavailable": "未找到兼容的 Lope 可执行文件，无法加入委员会。",
+      "configConflict": "委员会配置冲突：现有 Lope 配置无效或无法读取，未作更改。",
+      "configConflictWithReason": "委员会配置冲突：{{reason}}。现有文件未作更改。",
+      "legacyStarterNotice": "检测到旧版 SleepBanana 初始配置。添加成员时将通过 Lope 导入此配置，并保留现有成员。",
+      "verifiedAdded": "已将 {{name}} 加入委员会并验证成员资格。",
+      "verifiedRemoved": "已将 {{name}} 从委员会移除。",
+      "notVerified": "无法确认 {{name}} 的委员会成员资格。",
+      "conflictUpdate": "更新 {{name}} 时发生委员会配置冲突，现有文件未作更改。",
+      "enrollmentTitle": "委员会成员注册",
+      "enrollmentDescription": "手动将已验证的本地 AI CLI 加入 Lope 委员会。不会自动注册任何工具。",
+      "noProvenAgentsDetected": "尚未检测到已验证的委员会 CLI。"
+    },
+    "selection": {
+      "overForty": "所选内容涉及超过 40 个文本文件（上限为 40 个）。"
+    }
+  },
+  "productStudio": {
+    "activity": {
+      "reviewStartedActive": "已启动评审（运行中）。"
+    }
+  },
+  "brain": {
+    "remember": {
+      "secretDetected": "已检测敏感信息"
+    }
+  },
+  "workspaceSurface": {
+    "retryWithDraft": "重试前请先发送或清除草稿。",
+    "retryBusy": "请等待对话准备就绪后再重试。",
+    "assistant": "助手",
+    "retry": "重试",
+    "retryHint": "重新发送原始提示。",
+    "idle": "空闲",
+    "loading": "加载中",
+    "unavailable": "不可用",
+    "noUsage": "无用量",
+    "awakeMode": "保持唤醒：{{mode}}",
+    "floatingTitle": "浮动工作区",
+    "floatingStart": "你想打开什么？"
+  },
+  "appStoreCopy": {
+    "readWorkspace": "读取工作区文件",
+    "writeWorkspace": "写入工作区文件",
+    "writeClipboard": "写入剪贴板",
+    "localSummary": "用于打开文件的本地应用。",
+    "verified_oss": "已验证的开源",
+    "official": "官方",
+    "custom": "自定义",
+    "team_catalog": "团队目录",
+    "confined_mcp": "限于工作区的 MCP",
+    "unconfined_mcp": "不受限制的 MCP",
+    "script_exec": "运行脚本",
+    "open_only": "仅打开文件",
+    "web_wasm_app": "Web 应用",
+    "read": "读取",
+    "write": "写入",
+    "wordcraft": "编辑 Word 文档并跟踪更改。助手只能处理你工作区中的文件。",
+    "photocraft": "编辑分层照片和 Photoshop 文件。助手只能处理你工作区中的文件。",
+    "pdfcraft": "查看 PDF、提取内容，以及拆分或合并文档。",
+    "gridcraft": "打开并编辑 Excel 或 CSV 电子表格。此应用不提供助手工具。",
+    "unknown": "未指定",
+    "auditHelp": "安全审查完成前，无法通过 App Store 安装。"
   }
 }
