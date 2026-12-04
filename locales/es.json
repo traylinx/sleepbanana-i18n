@@ -4,7 +4,7 @@
     "name": "Spanish",
     "nativeName": "Español",
     "dir": "ltr",
-    "version": "0.43.27",
+    "version": "0.43.28",
     "author": "SleepBanana Core"
   },
   "messages": {
@@ -1484,6 +1484,8 @@
     "operator.voiceTitle": "Dictado por voz (clic para iniciar/detener)",
     "operator.voiceListening": "Escuchando...",
     "operator.voiceTranscribing": "Transcribiendo...",
+    "operator.voiceSaveBeforeTest": "Guarda el proveedor y los cambios en su URL o clave de API antes de probarlo.",
+    "operator.voiceTestFailed": "No se pudieron obtener los modelos. Comprueba la URL guardada, la clave de API y el permiso de acceso al sitio.",
     "operator.voiceSettingsTitle": "Dictado por voz y audio (STT)",
     "operator.memoryLabel": "Memoria",
     "operator.changedFiles": "{count} archivo(s) cambiado(s)",
@@ -1524,6 +1526,7 @@
     "selection.stageNotes": "Preparar {count} notas en Operator",
     "selection.sourceLimit": "Este archivo ya tiene 50 notas. Prepara o elimina algunas primero.",
     "selection.totalLimit": "Tienes 200 notas. Prepara o elimina algunas primero.",
+    "selection.noteLocationMissing": "El archivo ya no contiene las líneas guardadas.",
     "selection.noteFailed": "No se pudo añadir la nota.",
     "selection.noteAdded": "Nota añadida",
     "selection.popoverAria": "Acciones de selección",

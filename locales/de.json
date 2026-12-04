@@ -4,7 +4,7 @@
     "name": "German",
     "nativeName": "Deutsch",
     "dir": "ltr",
-    "version": "0.43.27",
+    "version": "0.43.28",
     "author": "SleepBanana Core"
   },
   "messages": {
@@ -1484,6 +1484,8 @@
     "operator.voiceTitle": "Sprachdiktat (Klicken zum Starten/Stoppen)",
     "operator.voiceListening": "Höre zu...",
     "operator.voiceTranscribing": "Transkribiere...",
+    "operator.voiceSaveBeforeTest": "Speichere den Anbieter sowie Änderungen an URL oder API-Schlüssel, bevor du den Test startest.",
+    "operator.voiceTestFailed": "Die Modelle konnten nicht abgerufen werden. Prüfe die gespeicherte URL, den API-Schlüssel und die Hostberechtigung.",
     "operator.voiceSettingsTitle": "Sprachdiktat & Audio (STT)",
     "operator.memoryLabel": "Speicher",
     "operator.changedFiles": "{count} Datei(en) geändert",
@@ -1524,6 +1526,7 @@
     "selection.stageNotes": "{count} Notizen in Operator bereitstellen",
     "selection.sourceLimit": "Diese Datei enthält bereits 50 Notizen. Stelle zuerst einige bereit oder entferne sie.",
     "selection.totalLimit": "Du hast 200 Notizen. Stelle zuerst einige bereit oder entferne sie.",
+    "selection.noteLocationMissing": "Die gespeicherten Zeilen sind in dieser Datei nicht mehr vorhanden.",
     "selection.noteFailed": "Notiz konnte nicht hinzugefügt werden.",
     "selection.noteAdded": "Notiz hinzugefügt",
     "selection.popoverAria": "Auswahlaktionen",

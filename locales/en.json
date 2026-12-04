@@ -4,7 +4,7 @@
     "name": "English",
     "nativeName": "English",
     "dir": "ltr",
-    "version": "0.43.27",
+    "version": "0.43.28",
     "author": "SleepBanana Core"
   },
   "messages": {
@@ -1484,6 +1484,8 @@
     "operator.voiceTitle": "Voice dictation (click to start/stop)",
     "operator.voiceListening": "Listening...",
     "operator.voiceTranscribing": "Transcribing...",
+    "operator.voiceSaveBeforeTest": "Save the provider and any changes to its URL or API key before testing.",
+    "operator.voiceTestFailed": "Could not fetch models. Check the saved URL, API key and host permission.",
     "operator.voiceSettingsTitle": "Voice & Audio Dictation (STT)",
     "operator.memoryLabel": "Memory",
     "operator.changedFiles": "Changed {count} file(s)",
@@ -1524,6 +1526,7 @@
     "selection.stageNotes": "Stage {count} notes in Operator",
     "selection.sourceLimit": "This file already has 50 notes. Stage or remove some first.",
     "selection.totalLimit": "You have 200 notes. Stage or remove some first.",
+    "selection.noteLocationMissing": "This file no longer contains the saved lines.",
     "selection.noteFailed": "Could not add this note.",
     "selection.noteAdded": "Note added",
     "selection.popoverAria": "Selection actions",
