@@ -22,7 +22,7 @@ Every language in this repository can be installed live with one click — no st
 | `fr` | French | Français | `ltr` | Community | 17% (321/1843) | [`locales/fr.json`](locales/fr.json) |
 | `ja` | Japanese | 日本語 | `ltr` | Community | 17% (321/1843) | [`locales/ja.json`](locales/ja.json) |
 | `ko` | Korean | 한국어 | `ltr` | Community | 100% (1843/1843) | [`locales/ko.json`](locales/ko.json) |
-| `pt` | Portuguese (Brazil) | Português (Brasil) | `ltr` | Community | 17% (321/1843) | [`locales/pt.json`](locales/pt.json) |
+| `pt` | Portuguese (Brazil) | Português (Brasil) | `ltr` | Community | 100% (1843/1843) | [`locales/pt.json`](locales/pt.json) |
 
 ### Desktop App (`desktop/`, 19,111 canonical keys)
 
