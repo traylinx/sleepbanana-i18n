@@ -1752,7 +1752,7 @@
     "fileAccess.step2": "Switch on \"Allow access to file URLs\", then reopen your folder or file.",
     "fileAccess.openBtn": "Open Extension Settings",
     "fileAccess.firefoxSubtitle": "Firefox blocks local files until you allow it once for SleepBanana.",
-    "fileAccess.firefoxStep1": "Open the Firefox menu, then Add-ons and themes, then SleepBanana, then Permissions and data.",
+    "fileAccess.firefoxStep1": "Open the Firefox menu, then Extensions and Themes, then SleepBanana, then Permissions and data.",
     "fileAccess.firefoxStep2": "Switch on \"Access local files on your computer\", then reopen your file or folder.",
     "emptyState.standaloneSubtitle": "Open any local folder or file to read, edit, and organize your work, or chat with Operator.",
     "emptyState.folderSubtitle": "This folder is empty. Open another folder, start chatting with Operator, or create your first note below.",
