@@ -60,9 +60,9 @@
       "dir": "ltr",
       "bundled": false,
       "file": "locales/zh.json",
-      "coveragePct": 96,
-      "translatedKeys": 1777,
-      "version": "0.43.25",
+      "coveragePct": 100,
+      "translatedKeys": 1843,
+      "version": "0.43.44",
       "author": "SleepBanana Community"
     },
     {
