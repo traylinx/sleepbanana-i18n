@@ -72,9 +72,9 @@
       "dir": "ltr",
       "bundled": false,
       "file": "locales/fr.json",
-      "coveragePct": 17,
-      "translatedKeys": 321,
-      "version": "0.43.2",
+      "coveragePct": 100,
+      "translatedKeys": 1843,
+      "version": "0.43.44",
       "author": "SleepBanana Community"
     },
     {
