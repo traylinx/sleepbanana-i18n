@@ -1825,6 +1825,13 @@
     "popupAttention.status.unconfirmed": "Niepotwierdzony",
     "popupAttention.status.unverifiable": "Nie można zweryfikować",
     "popupAttention.status.idle": "Bezczynny",
-    "popupAttention.status.unknown": "Nieznany"
+    "popupAttention.status.unknown": "Nieznany",
+    "firefoxConsent.disconnected": "Konto odłączono lokalnie. Firefox nie zezwolił na wysłanie żądania unieważnienia tokenu Google.",
+    "firefoxConsent.driveSearch": "Przeszukaj Dysk Google",
+    "firefoxConsent.foreground": "Spróbuj ponownie w otwartej karcie Operatora, aby Firefox mógł sprawdzić uprawnienia.",
+    "firefoxConsent.title": "Uprawnienia do danych w Firefoksie",
+    "firefoxConsent.remote": "Zdalne dokumenty i multimedia",
+    "firefoxConsent.denied": "Nie wysłano danych. Aby zezwolić na przesyłanie, wybierz tę funkcję w menu SleepBanana na pasku narzędzi.",
+    "firefoxConsent.retry": "Przyznano uprawnienie. Ponów czynność lub odśwież dokument."
   }
 }

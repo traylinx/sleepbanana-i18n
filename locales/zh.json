@@ -1777,6 +1777,13 @@
     "memory.toast.promptRemoved": "已删除 /{name} 模板",
     "memory.toast.revealNeedBridge": "安装 Local Bridge 以打开 ~/.sleepbanana",
     "apps.editIn": "在 {app} 中编辑",
-    "apps.openErr": "无法在 {app} 中打开"
+    "apps.openErr": "无法在 {app} 中打开",
+    "firefoxConsent.disconnected": "已在本地断开连接。Firefox 未允许发送撤销 Google 令牌的请求。",
+    "firefoxConsent.title": "Firefox 数据权限",
+    "firefoxConsent.remote": "远程文档和媒体",
+    "firefoxConsent.driveSearch": "搜索 Google 云端硬盘",
+    "firefoxConsent.foreground": "请在已打开的 Operator 标签页中重试，以便 Firefox 检查权限。",
+    "firefoxConsent.denied": "未发送数据。要允许传输，请在工具栏的 SleepBanana 菜单中选择此功能。",
+    "firefoxConsent.retry": "已授予权限。请重试或重新加载文档。"
   }
 }

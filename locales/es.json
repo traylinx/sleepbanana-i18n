@@ -1825,6 +1825,13 @@
     "popupAttention.status.unconfirmed": "Sin confirmar",
     "popupAttention.status.unverifiable": "No verificable",
     "popupAttention.status.idle": "Inactivo",
-    "popupAttention.status.unknown": "Desconocido"
+    "popupAttention.status.unknown": "Desconocido",
+    "firefoxConsent.disconnected": "Cuenta desconectada localmente. Firefox no permitió enviar la solicitud para revocar el token de Google.",
+    "firefoxConsent.driveSearch": "Buscar en Google Drive",
+    "firefoxConsent.foreground": "Repite la acción en la pestaña abierta del operador para que Firefox pueda comprobar los permisos.",
+    "firefoxConsent.title": "Permisos de datos de Firefox",
+    "firefoxConsent.remote": "Documentos y archivos multimedia remotos",
+    "firefoxConsent.denied": "No se han enviado datos. Para permitir el envío, selecciona esta función en el menú de SleepBanana de la barra de herramientas.",
+    "firefoxConsent.retry": "Permiso concedido. Repite la acción o vuelve a cargar el documento."
   }
 }
