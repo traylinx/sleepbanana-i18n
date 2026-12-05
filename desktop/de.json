@@ -793,7 +793,7 @@
       "previewPrerequisitesLabel": "Voraussetzungen",
       "previewNextLabel": "Wie es weitergeht",
       "previewNextExecution": "SleepBanana führt diesen Befehl einmal lokal aus, ohne Shell-Interpolation, Rechteerhöhung oder Wiederholungen im Hintergrund, und zeigt die Ausgabe live in diesem Fenster an.",
-      "previewNextVerify": "Nach dem Beenden prüft SleepBanana die ausführbare Datei {{executable}} unabhängig, bevor \"Verbinden\" angeboten wird. Die Installation autorisiert keine Hooks, kein MCP, kein Gedächtnis und keinen Rat.",
+      "previewNextVerify": "Nach dem Beenden prüft SleepBanana die ausführbare Datei {{executable}} unabhängig, bevor \"Verbinden\" angeboten wird. Die Installation autorisiert keine Hooks, kein MCP, kein Gedächtnis und kein Council.",
       "previewNextSignIn": "Die Anmeldung erfolgt separat: Starte die CLI in einem externen Terminal, um dich anzumelden. Die Installer-Ausgabe in diesem Fenster wird geschwärzt und nicht in Transkripten oder Diagnosen gespeichert.",
       "instructionsOnlyHeading": "Methoden nur mit Anleitung",
       "dialogTitle": "{{agent}} installieren",
@@ -12049,7 +12049,7 @@
                   "resolveConflicts": "Einen Agent für lokale Merge-Konflikte oder Konflikte im gehosteten Review starten.",
                   "customCommand": "Eigener Befehl",
                   "supportedAgents": "Unterstützte Agenten für dieses Rezept: {{value0}}.",
-                  "unsupportedSavedAgent": "{{value0}} kann dieses Textgenerierungs-Rezept nicht ausführen. Wähle unten einen der unterstützten Agents.",
+                  "unsupportedSavedAgent": "{{value0}} kann dieses Textgenerierungs-Rezept nicht ausführen. Wähle unten einen der unterstützten Agenten.",
                   "resolveComments": "Einen Agent aus ausgewählten ungelösten PR- oder MR-Kommentaren starten.",
                   "fixPushFailure": "Einen Agent starten, wenn ein pre-push-Hook oder git push fehlschlägt."
                 }
@@ -12145,7 +12145,7 @@
                 "disconnect_all": "Trennen",
                 "account_scope_prefix": "Kontobereich",
                 "2d60ec7921": "Verbinde eine Jira-Cloud-Site mit einem API-Token oder ein selbst gehostetes Jira mit einem persönlichen Zugriffstoken bzw. Benutzername und Passwort. Die Zugangsdaten werden an die ausgewählte Remote-Runtime gesendet und dort mit der von der Runtime unterstützten Verschlüsselung gespeichert.",
-                "977e360b71": "Verbinde eine Jira-Cloud-Site mit einem API-Token oder ein selbst gehostetes Jira mit einem persönlichen Zugriffstoken bzw. Benutzername und Passwort. Die Zugangsdaten werden lokal gespeichert und verschlüsselt, sofern der lokale Laufzeitspeicher das unterstützt.",
+                "977e360b71": "Verbinde eine Jira-Cloud-Site mit einem API-Token oder ein selbst gehostetes Jira mit einem persönlichen Zugriffstoken bzw. Benutzername und Passwort. Die Zugangsdaten werden lokal gespeichert und verschlüsselt, sofern der lokale Runtime-Speicher das unterstützt.",
                 "statusConnected": "verbunden",
                 "statusNotConnected": "nicht verbunden",
                 "linearTokenName": "Dein Linear-API-Token",
@@ -13016,7 +13016,7 @@
           "recheck": "Verbindung erneut prüfen",
           "skillTitle": "Linear-Agent-Skill installieren",
           "skillDescription": "Gibt Agenten /sleepbanana-linear, um Tickets zu lesen, Updates zu posten, Status zu ändern und Pull oder Merge Requests anzuhängen.",
-          "skillBlocked": "Verbinde zuerst Linear und installiere dann den Skill für Agents.",
+          "skillBlocked": "Verbinde zuerst Linear und installiere dann den Skill für Agenten.",
           "skillPanelTitle": "Linear-Skill",
           "showDescription": "Linear in die Quellenauswahl der Aufgabenseite und die Seitenleisten-Verknüpfungen aufnehmen."
         },
@@ -14985,7 +14985,7 @@
                     "launch": {
                       "a8b97d2318": "Ein KI-Agent für den Commit-Fehler wurde gestartet.",
                       "5540ff50cc": "Der Startbefehl für den Agent konnte nicht erstellt werden.",
-                      "9bbd9077a2": "Keine aktivierten KI-Agents. Konfiguriere Agenten in den Einstellungen.",
+                      "9bbd9077a2": "Keine aktivierten KI-Agenten. Konfiguriere Agenten in den Einstellungen.",
                       "d481ab22f9": "Der gespeicherte KI-Agent ist nicht verfügbar. Wähle über Start anpassen einen anderen Agent.",
                       "f2b47026e8": "Der Prompt für Commit-Fehler ist leer. Aktualisiere die KI-Einstellungen für Versionskontrolle.",
                       "4f4e0418a0": "Der Agent-Prompt konnte nicht erstellt werden.",
@@ -15000,7 +15000,7 @@
                       "4f4e0418a0": "Der Agent-Prompt konnte nicht erstellt werden.",
                       "f2b47026e8": "Der Prompt für Push-Fehler ist leer. Aktualisiere die KI-Einstellungen für Versionskontrolle.",
                       "d481ab22f9": "Der gespeicherte KI-Agent ist nicht verfügbar. Wähle über Start anpassen einen anderen Agent.",
-                      "9bbd9077a2": "Keine aktivierten KI-Agents. Konfiguriere Agenten in den Einstellungen.",
+                      "9bbd9077a2": "Keine aktivierten KI-Agenten. Konfiguriere Agenten in den Einstellungen.",
                       "5540ff50cc": "Der Startbefehl für den Agent konnte nicht erstellt werden.",
                       "a8b97d2318": "Ein KI-Agent für den Push-Fehler wurde gestartet."
                     }
@@ -15016,7 +15016,7 @@
                       "empty": "Der Prompt für Commit-Fehler ist leer. Aktualisiere die KI-Einstellungen für Versionskontrolle."
                     },
                     "d481ab22f9": "Der gespeicherte KI-Agent ist nicht verfügbar. Wähle über Start anpassen einen anderen Agent.",
-                    "9bbd9077a2": "Keine aktivierten KI-Agents. Konfiguriere Agenten in den Einstellungen.",
+                    "9bbd9077a2": "Keine aktivierten KI-Agenten. Konfiguriere Agenten in den Einstellungen.",
                     "5540ff50cc": "Der Startbefehl für den Agent konnte nicht erstellt werden.",
                     "216f762bd7": "Die Workspace-Verbindung konnte nicht ermittelt werden.",
                     "success": "Ein KI-Agent für den {{value0}}-Fehler wurde gestartet."
