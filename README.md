@@ -20,7 +20,7 @@ Every language in this repository can be installed live with one click — no st
 | `de` | German | Deutsch | `ltr` | Built-in | 100% (1843/1843) | [`locales/de.json`](locales/de.json) |
 | `zh` | Chinese (Simplified) | 中文 (简体) | `ltr` | Community | 96% (1777/1843) | [`locales/zh.json`](locales/zh.json) |
 | `fr` | French | Français | `ltr` | Community | 17% (321/1843) | [`locales/fr.json`](locales/fr.json) |
-| `ja` | Japanese | 日本語 | `ltr` | Community | 17% (321/1843) | [`locales/ja.json`](locales/ja.json) |
+| `ja` | Japanese | 日本語 | `ltr` | Community | 100% (1843/1843) | [`locales/ja.json`](locales/ja.json) |
 | `ko` | Korean | 한국어 | `ltr` | Community | 17% (321/1843) | [`locales/ko.json`](locales/ko.json) |
 | `pt` | Portuguese (Brazil) | Português (Brasil) | `ltr` | Community | 17% (321/1843) | [`locales/pt.json`](locales/pt.json) |
 
