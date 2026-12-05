@@ -35,7 +35,7 @@ Every language in this repository can be installed live with one click — no st
 | `ko` | Korean | 한국어 | `ltr` | Built-in | 100% (19111/19111) | [`desktop/ko.json`](desktop/ko.json) |
 | `pt` | Portuguese (Brazil) | Português (Brasil) | `ltr` | Built-in | 100% (19111/19111) | [`desktop/pt.json`](desktop/pt.json) |
 | `zh` | Chinese (Simplified) | 中文 (简体) | `ltr` | Built-in | 100% (19111/19111) | [`desktop/zh.json`](desktop/zh.json) |
-| `de` | German | Deutsch | `ltr` | Community | 8% (1548/19111) | [`desktop/de.json`](desktop/de.json) |
+| `de` | German | Deutsch | `ltr` | Community | 100% (19111/19111) | [`desktop/de.json`](desktop/de.json) |
 | `pl` | Polish | Polski | `ltr` | Community | 8% (1548/19111) | [`desktop/pl.json`](desktop/pl.json) |
 
 ---
