@@ -109,8 +109,8 @@
       "dir": "ltr",
       "bundled": false,
       "file": "desktop/pl.json",
-      "coveragePct": 8,
-      "translatedKeys": 1548,
+      "coveragePct": 100,
+      "translatedKeys": 19111,
       "version": "1.2.3",
       "author": "SleepBanana Community"
     }
