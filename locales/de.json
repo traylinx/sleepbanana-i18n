@@ -1825,6 +1825,13 @@
     "popupAttention.status.unconfirmed": "Unbestätigt",
     "popupAttention.status.unverifiable": "Nicht überprüfbar",
     "popupAttention.status.idle": "Inaktiv",
-    "popupAttention.status.unknown": "Unbekannt"
+    "popupAttention.status.unknown": "Unbekannt",
+    "firefoxConsent.disconnected": "Konto lokal getrennt. Firefox hat die Anfrage zum Widerrufen des Google-Tokens nicht zugelassen.",
+    "firefoxConsent.driveSearch": "Google Drive durchsuchen",
+    "firefoxConsent.foreground": "Wiederhole die Aktion im geöffneten Operator-Tab, damit Firefox die Berechtigungen prüfen kann.",
+    "firefoxConsent.title": "Datenberechtigungen in Firefox",
+    "firefoxConsent.remote": "Externe Dokumente und Medien",
+    "firefoxConsent.denied": "Keine Daten gesendet. Wähle diese Funktion im Symbolleistenmenü von SleepBanana, um die Übertragung zu erlauben.",
+    "firefoxConsent.retry": "Berechtigung erteilt. Wiederhole die Aktion oder lade das Dokument neu."
   }
 }
