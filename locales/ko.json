@@ -4,7 +4,7 @@
     "name": "Korean",
     "nativeName": "한국어",
     "dir": "ltr",
-    "version": "0.43.49",
+    "version": "0.43.57",
     "author": "SleepBanana Community"
   },
   "messages": {
@@ -871,6 +871,9 @@
     "assistant.closeAria": "Operator 닫기",
     "assistant.connectIntro": "SleepBanana Operator를 로컬 CLI, OpenRouter OAuth, switchAILocal, Ollama, LM Studio 또는 OpenAI 호환 엔드포인트에 연결하세요. 연결을 클릭하기 전에는 네트워크 요청이 전혀 발생하지 않습니다.",
     "assistant.quickPresets": "빠른 사전 설정",
+    "assistant.findNewClis": "Find new CLIs",
+    "assistant.noInstalledClis": "No installed CLIs found.",
+    "assistant.addOrManage": "Add or manage...",
     "assistant.providerLabel": "공급자",
     "assistant.selectProviderPlaceholder": "공급자 선택",
     "assistant.selectProviderDesc": "로컬 CLI, OAuth 공급자, 로컬 게이트웨이 또는 클라우드 API를 선택하세요.",

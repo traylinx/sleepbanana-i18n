@@ -4,7 +4,7 @@
     "name": "English",
     "nativeName": "English",
     "dir": "ltr",
-    "version": "0.43.49",
+    "version": "0.43.57",
     "author": "SleepBanana Core"
   },
   "messages": {
@@ -871,6 +871,9 @@
     "assistant.closeAria": "Close Operator",
     "assistant.connectIntro": "Connect SleepBanana Operator to local CLIs, OpenRouter OAuth, switchAILocal, Ollama, LM Studio, or any OpenAI-compatible endpoint. Zero network calls happen until you click Connect.",
     "assistant.quickPresets": "Quick Presets",
+    "assistant.findNewClis": "Find new CLIs",
+    "assistant.noInstalledClis": "No installed CLIs found.",
+    "assistant.addOrManage": "Add or manage...",
     "assistant.providerLabel": "Provider",
     "assistant.selectProviderPlaceholder": "Select provider",
     "assistant.selectProviderDesc": "Choose a local CLI, OAuth provider, local gateway, or cloud API.",
