@@ -4,7 +4,7 @@
     "name": "Chinese (Simplified)",
     "nativeName": "中文 (简体)",
     "dir": "ltr",
-    "version": "0.43.49",
+    "version": "0.43.57",
     "author": "SleepBanana Community"
   },
   "messages": {
@@ -871,6 +871,9 @@
     "assistant.closeAria": "关闭 Operator",
     "assistant.connectIntro": "将 SleepBanana Operator 连接到本地 CLI、OpenRouter OAuth、switchAILocal、Ollama、LM Studio 或任意兼容 OpenAI 的端点。在你点击「连接」之前不会产生任何网络请求。",
     "assistant.quickPresets": "快捷预设",
+    "assistant.findNewClis": "Find new CLIs",
+    "assistant.noInstalledClis": "No installed CLIs found.",
+    "assistant.addOrManage": "Add or manage...",
     "assistant.providerLabel": "提供商",
     "assistant.selectProviderPlaceholder": "选择提供商",
     "assistant.selectProviderDesc": "选择本地 CLI、OAuth 提供商、本地网关或云端 API。",

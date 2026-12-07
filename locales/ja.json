@@ -4,7 +4,7 @@
     "name": "Japanese",
     "nativeName": "日本語",
     "dir": "ltr",
-    "version": "0.43.49",
+    "version": "0.43.57",
     "author": "SleepBanana Community"
   },
   "messages": {
@@ -871,6 +871,9 @@
     "assistant.closeAria": "Operator を閉じる",
     "assistant.connectIntro": "SleepBanana Operator を、ローカルの CLI、OpenRouter OAuth、switchAILocal、Ollama、LM Studio、その他の OpenAI 互換エンドポイントに接続できます。「接続」をクリックするまで、ネットワーク通信は一切行われません。",
     "assistant.quickPresets": "クイックプリセット",
+    "assistant.findNewClis": "Find new CLIs",
+    "assistant.noInstalledClis": "No installed CLIs found.",
+    "assistant.addOrManage": "Add or manage...",
     "assistant.providerLabel": "プロバイダー",
     "assistant.selectProviderPlaceholder": "プロバイダーを選択",
     "assistant.selectProviderDesc": "ローカル CLI、OAuth プロバイダー、ローカルゲートウェイ、クラウド API から選んでください。",

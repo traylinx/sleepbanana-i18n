@@ -4,7 +4,7 @@
     "name": "Portuguese (Brazil)",
     "nativeName": "Português (Brasil)",
     "dir": "ltr",
-    "version": "0.43.49",
+    "version": "0.43.57",
     "author": "SleepBanana Community"
   },
   "messages": {
@@ -871,6 +871,9 @@
     "assistant.closeAria": "Fechar Operator",
     "assistant.connectIntro": "Conecte o SleepBanana Operator a CLIs locais, OAuth do OpenRouter, switchAILocal, Ollama, LM Studio ou qualquer endpoint compatível com OpenAI. Nenhuma chamada de rede acontece até você clicar em Conectar.",
     "assistant.quickPresets": "Predefinições rápidas",
+    "assistant.findNewClis": "Find new CLIs",
+    "assistant.noInstalledClis": "No installed CLIs found.",
+    "assistant.addOrManage": "Add or manage...",
     "assistant.providerLabel": "Provedor",
     "assistant.selectProviderPlaceholder": "Selecionar provedor",
     "assistant.selectProviderDesc": "Escolha uma CLI local, um provedor OAuth, um gateway local ou uma API na nuvem.",
