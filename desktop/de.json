@@ -22258,7 +22258,9 @@
         "launching": "Chat wird geöffnet..."
       },
       "moveToMainWindow": "Ins Hauptfenster verschieben",
-      "moveToFloatingWorkspace": "In schwebenden Workspace verschieben"
+      "moveToFloatingWorkspace": "In schwebenden Workspace verschieben",
+      "commandRunning": "Befehl läuft",
+      "lastCommandExited": "Letzter Befehl beendet mit Code {{code}}"
     },
     "browser": {
       "askOperatorSelection": "Operator fragen",
@@ -22930,7 +22932,18 @@
       "cancel": "Abbrechen",
       "confirm": "Neu starten und Prozesse beenden"
     },
-    "restartedInputNotSent": "Das Terminal wurde neu gestartet, während du getippt hast, daher hat es möglicherweise nicht alle Eingaben erhalten. Prüfe die neue Shell, bevor du erneut tippst."
+    "restartedInputNotSent": "Das Terminal wurde neu gestartet, während du getippt hast, daher hat es möglicherweise nicht alle Eingaben erhalten. Prüfe die neue Shell, bevor du erneut tippst.",
+    "composer": {
+      "footer": {
+        "erroredExecutionAttach": "⌘⇧L Letzten Fehler anhängen",
+        "erroredExecutionAttachWin": "Strg+Umschalt+L Letzten Fehler anhängen",
+        "slashCommand": "↵ Slash-Befehl ausführen · Esc Abbrechen",
+        "conversationContinuation": "↵ Gespräch fortsetzen · Esc Zurück zur Shell",
+        "autodetectedAiOverride": "Frage erkannt · ⌘I oder ! für Shell",
+        "autodetectedAiOverrideWin": "Frage erkannt · Alt+I oder ! für Shell",
+        "default": "↵ Ausführen · ⇧↵ Neue Zeile · Tab Ergänzen · Strg+R Suche"
+      }
+    }
   },
   "fileExplorer": {
     "root": {
@@ -24789,5 +24802,73 @@
       "board": "Kanban-Ansicht"
     },
     "popout": "In eigenem Fenster öffnen"
+  },
+  "terminalBlocks": {
+    "executionHistoryRegion": "Terminal-Ausführungsverlauf",
+    "bookmarkedExecutions": "Gespeicherte Lesezeichen",
+    "jumpBookmark": "Zu Lesezeichen {{n}} springen",
+    "filterOutput": "Blockausgabe filtern",
+    "filterPlaceholder": "Ausgabezeilen filtern…",
+    "filterRegex": "Regulärer Ausdruck",
+    "filterCase": "Groß-/Kleinschreibung beachten",
+    "filterInvert": "Treffer umkehren",
+    "contextLines": "Ktx",
+    "contextLinesLabel": "Kontextzeilen",
+    "invalidRegex": "Ungültiger Regex",
+    "copyFiltered": "Gefilterte Ausgabe kopieren",
+    "closeFilter": "Filter schließen",
+    "exitFailed": "Beendet mit Code {{code}}",
+    "exitSuccess": "Beendet mit Code 0",
+    "untitledCommand": "(Befehl)",
+    "copyCommand": "Befehl kopieren",
+    "copyOutput": "Ausgabe kopieren",
+    "copiedCommand": "Befehl kopiert",
+    "copiedOutput": "Ausgabe kopiert",
+    "outputShort": "Ausg",
+    "reinput": "Erneut eingeben",
+    "reinputWithSudo": "Mit sudo erneut eingeben",
+    "toggleBookmark": "Lesezeichen umschalten",
+    "attachToAi": "An Frage anhängen",
+    "outputTruncated": "Ausgabe auf 1.000 Zeilen / 256 KB gekürzt"
+  },
+  "terminalComposer": {
+    "inputLabel": "Terminal-Befehlseingabe",
+    "shellPlaceholder": "Befehl eingeben…",
+    "aiPlaceholder": "Nach Befehl oder Erklärung fragen…",
+    "runCommand": "Befehl ausführen",
+    "voiceDictation": "Sprachdiktat",
+    "classicPs1": "Klassisches PS1",
+    "switchedClassic": "Zu klassischem Terminal gewechselt",
+    "pendingShellReady": "Wartet auf Shell — Esc zum Abbrechen",
+    "cancelPendingDraft": "Ausstehenden Befehl abbrechen",
+    "collapsedAltScreen": "Eingabe auf klassisches Terminal reduziert",
+    "collapsedTransition": "Eingabe auf klassisches Terminal reduziert",
+    "stateUnknownWarning": "Eingabe reduziert; bitte Terminal prüfen, da der Befehlsstatus unklar ist",
+    "zeroStateTitle": "Bereit für den nächsten Befehl",
+    "unrecognizedCommandHint": "Unbekannter Befehl",
+    "inspectorFallback": "Shell-Token",
+    "completionsLabel": "Befehlsvervollständigungen",
+    "slashMenuLabel": "Slash-Befehle",
+    "mentionMenuLabel": "Kontextreferenz anhängen",
+    "workflowHints": "Umschalt+Tab Nächstes Arg · ↵ Einfügen · Esc Beenden",
+    "workflowInsert": "Einfügen",
+    "cancel": "Abbrechen",
+    "modeAsk": "Fragen",
+    "modeShell": "Shell"
+  },
+  "terminalSearch": {
+    "categories": "Suchkategorien",
+    "exitCode": "Exit-Code {{code}}",
+    "exitUnknown": "Status unbekannt",
+    "selectItem": "Eintrag auswählen für Details."
+  },
+  "terminalAi": {
+    "exchangeLabel": "Terminal-Frageansicht",
+    "escForTerminal": "← ESC für Terminal",
+    "pressEscAgain": "ESC erneut drücken zum Abbrechen & Zurückkehren",
+    "runCommand": "Ausführen ↵",
+    "confirmDangerousRun": "Gefährlichen Befehl bestätigen ↵",
+    "copyCommand": "Kopieren",
+    "editCommand": "Bearbeiten"
   }
 }

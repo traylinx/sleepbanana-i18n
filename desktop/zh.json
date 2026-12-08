@@ -21996,7 +21996,9 @@
         "launching": "正在打开聊天…"
       },
       "moveToFloatingWorkspace": "移动到浮动工作区",
-      "moveToMainWindow": "移动到主窗口"
+      "moveToMainWindow": "移动到主窗口",
+      "commandRunning": "命令运行中",
+      "lastCommandExited": "上一条命令以代码 {{code}} 退出"
     },
     "browser": {
       "askOperatorSelection": "询问 Operator",
@@ -23052,6 +23054,17 @@
     "agentHookV2RestartBanner": {
       "title": "请重启此智能体以继续接收状态更新",
       "body": "在此智能体运行期间，SleepBanana 已将本地智能体钩子切换至专用套接字。"
+    },
+    "composer": {
+      "footer": {
+        "erroredExecutionAttach": "⌘⇧L 附加最近错误",
+        "erroredExecutionAttachWin": "Ctrl+Shift+L 附加最近错误",
+        "slashCommand": "↵ 运行斜杠命令 · Esc 取消",
+        "conversationContinuation": "↵ 继续对话 · Esc 返回 Shell",
+        "autodetectedAiOverride": "已识别为提问 · ⌘I 或 ! 切换 Shell",
+        "autodetectedAiOverrideWin": "已识别为提问 · Alt+I 或 ! 切换 Shell",
+        "default": "↵ 运行 · ⇧↵ 换行 · Tab 补全 · Ctrl+R 搜索"
+      }
     }
   },
   "fileSearch": {
@@ -24789,5 +24802,73 @@
       "board": "看板"
     },
     "popout": "在独立窗口中打开"
+  },
+  "terminalBlocks": {
+    "executionHistoryRegion": "终端执行历史",
+    "bookmarkedExecutions": "已收藏的执行记录",
+    "jumpBookmark": "跳转到第 {{n}} 个书签",
+    "filterOutput": "筛选块输出",
+    "filterPlaceholder": "筛选输出行…",
+    "filterRegex": "正则表达式",
+    "filterCase": "区分大小写",
+    "filterInvert": "反转匹配",
+    "contextLines": "上下",
+    "contextLinesLabel": "上下文行数",
+    "invalidRegex": "无效正则",
+    "copyFiltered": "复制筛选结果",
+    "closeFilter": "关闭筛选",
+    "exitFailed": "退出代码 {{code}}",
+    "exitSuccess": "退出代码 0",
+    "untitledCommand": "(命令)",
+    "copyCommand": "复制命令",
+    "copyOutput": "复制输出",
+    "copiedCommand": "已复制命令",
+    "copiedOutput": "已复制输出",
+    "outputShort": "输出",
+    "reinput": "重新输入",
+    "reinputWithSudo": "使用 sudo 重新输入",
+    "toggleBookmark": "切换书签",
+    "attachToAi": "附加到提问",
+    "outputTruncated": "输出已截断至 1,000 行 / 256 KB"
+  },
+  "terminalComposer": {
+    "inputLabel": "终端命令输入区",
+    "shellPlaceholder": "输入命令…",
+    "aiPlaceholder": "询问命令或说明…",
+    "runCommand": "运行命令",
+    "voiceDictation": "语音听写",
+    "classicPs1": "经典 PS1",
+    "switchedClassic": "已切换到经典终端提示符",
+    "pendingShellReady": "等待 Shell 就绪 — 按 Esc 取消",
+    "cancelPendingDraft": "取消待执行命令",
+    "collapsedAltScreen": "输入区已收起为经典终端",
+    "collapsedTransition": "输入区已收起为经典终端",
+    "stateUnknownWarning": "输入区已收起；命令状态不确定，请检查终端",
+    "zeroStateTitle": "准备运行下一条命令",
+    "unrecognizedCommandHint": "未识别的命令",
+    "inspectorFallback": "Shell 词元",
+    "completionsLabel": "命令补全",
+    "slashMenuLabel": "斜杠命令",
+    "mentionMenuLabel": "附加引用上下文",
+    "workflowHints": "Shift+Tab 下一个参数 · ↵ 插入 · Esc 退出",
+    "workflowInsert": "插入",
+    "cancel": "取消",
+    "modeAsk": "提问",
+    "modeShell": "Shell"
+  },
+  "terminalSearch": {
+    "categories": "搜索分类",
+    "exitCode": "退出代码 {{code}}",
+    "exitUnknown": "退出状态未知",
+    "selectItem": "选择一个条目以查看详情。"
+  },
+  "terminalAi": {
+    "exchangeLabel": "终端提问视图",
+    "escForTerminal": "← 按 ESC 返回终端",
+    "pressEscAgain": "再次按 ESC 取消流式输出并返回",
+    "runCommand": "运行 ↵",
+    "confirmDangerousRun": "确认运行危险命令 ↵",
+    "copyCommand": "复制",
+    "editCommand": "编辑"
   }
 }

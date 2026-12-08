@@ -21996,7 +21996,9 @@
         "launching": "チャットを開いています…"
       },
       "moveToFloatingWorkspace": "フローティングワークスペースに移動",
-      "moveToMainWindow": "メインウィンドウに移動"
+      "moveToMainWindow": "メインウィンドウに移動",
+      "commandRunning": "コマンド実行中",
+      "lastCommandExited": "直前のコマンドがコード {{code}} で終了"
     },
     "browser": {
       "askOperatorSelection": "Operator に聞く",
@@ -23052,6 +23054,17 @@
     "agentHookV2RestartBanner": {
       "title": "状態の更新を続けるには、この Agent を再起動してください",
       "body": "この Agent の実行中に、SleepBanana がローカル Agent のフックを専用ソケットに切り替えました。"
+    },
+    "composer": {
+      "footer": {
+        "erroredExecutionAttach": "⌘⇧L 直前のエラーを添付",
+        "erroredExecutionAttachWin": "Ctrl+Shift+L 直前のエラーを添付",
+        "slashCommand": "↵ スラッシュコマンド実行 · Esc キャンセル",
+        "conversationContinuation": "↵ 会話を続ける · Esc シェルへ戻る",
+        "autodetectedAiOverride": "質問モード自動判定 · ⌘I または ! でシェル",
+        "autodetectedAiOverrideWin": "質問モード自動判定 · Alt+I または ! でシェル",
+        "default": "↵ 実行 · ⇧↵ 改行 · Tab 補完 · Ctrl+R 検索"
+      }
     }
   },
   "fileSearch": {
@@ -24789,5 +24802,73 @@
       "board": "ボード"
     },
     "popout": "別ウィンドウで開く"
+  },
+  "terminalBlocks": {
+    "executionHistoryRegion": "ターミナル実行履歴",
+    "bookmarkedExecutions": "ブックマークした実行",
+    "jumpBookmark": "ブックマーク {{n}} へ移動",
+    "filterOutput": "ブロック出力を絞り込む",
+    "filterPlaceholder": "出力行を絞り込む…",
+    "filterRegex": "正規表現",
+    "filterCase": "大文字・小文字を区別",
+    "filterInvert": "一致を反転",
+    "contextLines": "前後",
+    "contextLinesLabel": "コンテキスト行数",
+    "invalidRegex": "無効な正規表現",
+    "copyFiltered": "絞り込み結果をコピー",
+    "closeFilter": "フィルターを閉じる",
+    "exitFailed": "終了コード {{code}}",
+    "exitSuccess": "終了コード 0",
+    "untitledCommand": "(コマンド)",
+    "copyCommand": "コマンドをコピー",
+    "copyOutput": "出力をコピー",
+    "copiedCommand": "コマンドをコピーしました",
+    "copiedOutput": "出力をコピーしました",
+    "outputShort": "出力",
+    "reinput": "再入力",
+    "reinputWithSudo": "sudo で再入力",
+    "toggleBookmark": "ブックマーク切替",
+    "attachToAi": "質問に添付",
+    "outputTruncated": "出力は 1,000 行 / 256 KB で切り詰められました"
+  },
+  "terminalComposer": {
+    "inputLabel": "ターミナルコマンド入力欄",
+    "shellPlaceholder": "コマンドを入力…",
+    "aiPlaceholder": "コマンドや説明を質問…",
+    "runCommand": "コマンドを実行",
+    "voiceDictation": "音声入力",
+    "classicPs1": "クラシック PS1",
+    "switchedClassic": "クラシックターミナルに切り替えました",
+    "pendingShellReady": "シェル準備待ち — Esc でキャンセル",
+    "cancelPendingDraft": "待機中のコマンドをキャンセル",
+    "collapsedAltScreen": "入力欄をクラシックターミナルへ折りたたみました",
+    "collapsedTransition": "入力欄をクラシックターミナルへ折りたたみました",
+    "stateUnknownWarning": "入力欄を折りたたみました。コマンド状態が不明なためターミナルを確認してください",
+    "zeroStateTitle": "次のコマンドを入力できます",
+    "unrecognizedCommandHint": "認識されないコマンド",
+    "inspectorFallback": "シェルトークン",
+    "completionsLabel": "コマンド補完",
+    "slashMenuLabel": "スラッシュコマンド",
+    "mentionMenuLabel": "コンテキスト参照を添付",
+    "workflowHints": "Shift+Tab 次の引数 · ↵ 挿入 · Esc 終了",
+    "workflowInsert": "挿入",
+    "cancel": "キャンセル",
+    "modeAsk": "質問",
+    "modeShell": "シェル"
+  },
+  "terminalSearch": {
+    "categories": "検索カテゴリ",
+    "exitCode": "終了コード {{code}}",
+    "exitUnknown": "終了コード不明",
+    "selectItem": "項目を選択して詳細を表示します。"
+  },
+  "terminalAi": {
+    "exchangeLabel": "ターミナル質問ビュー",
+    "escForTerminal": "← ESC でターミナルへ",
+    "pressEscAgain": "もう一度 ESC を押して中断し戻る",
+    "runCommand": "実行 ↵",
+    "confirmDangerousRun": "危険なコマンドを再確認して実行 ↵",
+    "copyCommand": "コピー",
+    "editCommand": "編集"
   }
 }

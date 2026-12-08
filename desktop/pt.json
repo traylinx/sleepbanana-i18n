@@ -22566,7 +22566,9 @@
         "launching": "Abrindo chat…"
       },
       "moveToFloatingWorkspace": "Mover para o Espaço de trabalho flutuante",
-      "moveToMainWindow": "Mover para a Janela principal"
+      "moveToMainWindow": "Mover para a Janela principal",
+      "commandRunning": "Comando em execução",
+      "lastCommandExited": "Último comando terminou com código {{code}}"
     },
     "browser": {
       "askOperatorSelection": "Perguntar ao Operator",
@@ -22893,6 +22895,17 @@
     "agentHookV2RestartBanner": {
       "title": "Reinicie este agente para continuar recebendo atualizações de estado",
       "body": "O SleepBanana migrou os hooks dos agentes locais para um socket privado enquanto este agente estava em execução."
+    },
+    "composer": {
+      "footer": {
+        "erroredExecutionAttach": "⌘⇧L Anexar último erro",
+        "erroredExecutionAttachWin": "Ctrl+Shift+L Anexar último erro",
+        "slashCommand": "↵ Executar comando · Esc Cancelar",
+        "conversationContinuation": "↵ Continuar conversa · Esc Voltar ao shell",
+        "autodetectedAiOverride": "Pergunta detectada · ⌘I ou ! para Shell",
+        "autodetectedAiOverrideWin": "Pergunta detectada · Alt+I ou ! para Shell",
+        "default": "↵ Executar · ⇧↵ Nova linha · Tab Completar · Ctrl+R Buscar"
+      }
     }
   },
   "fileExplorer": {
@@ -24789,5 +24802,73 @@
       "board": "Quadro"
     },
     "popout": "Abrir em uma janela separada"
+  },
+  "terminalBlocks": {
+    "executionHistoryRegion": "Histórico de execução do terminal",
+    "bookmarkedExecutions": "Execuções favoritadas",
+    "jumpBookmark": "Ir para execução favoritada {{n}}",
+    "filterOutput": "Filtrar saída do bloco",
+    "filterPlaceholder": "Filtrar linhas de saída…",
+    "filterRegex": "Expressão regular",
+    "filterCase": "Diferenciar maiúsculas",
+    "filterInvert": "Inverter correspondências",
+    "contextLines": "Ctx",
+    "contextLinesLabel": "Linhas de contexto",
+    "invalidRegex": "Regex inválida",
+    "copyFiltered": "Copiar saída filtrada",
+    "closeFilter": "Fechar filtro",
+    "exitFailed": "Terminou com código {{code}}",
+    "exitSuccess": "Terminou com código 0",
+    "untitledCommand": "(comando)",
+    "copyCommand": "Copiar comando",
+    "copyOutput": "Copiar saída",
+    "copiedCommand": "Comando copiado",
+    "copiedOutput": "Saída copiada",
+    "outputShort": "Saí",
+    "reinput": "Reinserir",
+    "reinputWithSudo": "Reinserir com sudo",
+    "toggleBookmark": "Alternar favorito",
+    "attachToAi": "Anexar à pergunta",
+    "outputTruncated": "Saída truncada em 1.000 linhas / 256 KB"
+  },
+  "terminalComposer": {
+    "inputLabel": "Editor de comandos do terminal",
+    "shellPlaceholder": "Digite um comando…",
+    "aiPlaceholder": "Peça um comando ou explicação…",
+    "runCommand": "Executar comando",
+    "voiceDictation": "Ditado por voz",
+    "classicPs1": "PS1 clássico",
+    "switchedClassic": "Alternado para o terminal clássico",
+    "pendingShellReady": "Aguardando shell — Esc para cancelar",
+    "cancelPendingDraft": "Cancelar comando pendente",
+    "collapsedAltScreen": "Editor recolhido para o terminal clássico",
+    "collapsedTransition": "Editor recolhido para o terminal clássico",
+    "stateUnknownWarning": "Editor recolhido; verifique o terminal pois o estado do comando é incerto",
+    "zeroStateTitle": "Pronto para seu próximo comando",
+    "unrecognizedCommandHint": "Comando não reconhecido",
+    "inspectorFallback": "Token de shell",
+    "completionsLabel": "Autocompletar de comandos",
+    "slashMenuLabel": "Comandos com barra",
+    "mentionMenuLabel": "Anexar referência",
+    "workflowHints": "Shift+Tab Próx. arg · ↵ Inserir · Esc Sair",
+    "workflowInsert": "Inserir",
+    "cancel": "Cancelar",
+    "modeAsk": "Perguntar",
+    "modeShell": "Shell"
+  },
+  "terminalSearch": {
+    "categories": "Categorias de busca",
+    "exitCode": "Código de saída {{code}}",
+    "exitUnknown": "Saída desconhecida",
+    "selectItem": "Selecione um item para ver os detalhes."
+  },
+  "terminalAi": {
+    "exchangeLabel": "Troca de perguntas do terminal",
+    "escForTerminal": "← ESC para terminal",
+    "pressEscAgain": "Pressione ESC novamente para cancelar e voltar",
+    "runCommand": "Executar ↵",
+    "confirmDangerousRun": "Confirmar execução perigosa ↵",
+    "copyCommand": "Copiar",
+    "editCommand": "Editar"
   }
 }
