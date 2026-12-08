@@ -279,7 +279,9 @@
         "korean": "한국어",
         "japanese": "日本語",
         "spanish": "Español",
+        "german": "Deutsch",
         "french": "Français",
+        "polish": "Polski",
         "portuguese": "Português (Brasil)"
       },
       "statusBar": {
@@ -453,7 +455,7 @@
       "defaultOpensAs": "Ouvrir {{value0}} en tant que",
       "defaultOpensAsChat": "Chat",
       "defaultOpensAsCli": "CLI",
-      "defaultOpensAsScope": "S’applique aux nouvelles sessions {{value0}} lancées depuis cet ordinateur, y compris sur les hôtes associés. Correspond à son interrupteur dans Fournisseurs.",
+      "defaultOpensAsScope": "S’applique aux nouvelles sessions {{value0}} lancées depuis cet ordinateur, y compris sur les hôtes associés.",
       "save": "Enregistrer",
       "clearDefault": "Effacer l'agent par défaut",
       "customArgsBadge": "Personnalisé",
@@ -489,7 +491,35 @@
       "permissionSameAsAll": "Identique à tous les agents",
       "permissionChipRemove": "Retirer {{flag}} et utiliser les réglages propres de {{agent}}",
       "permissionChipTooltip": "Ajouté par Autorisations. Retirez-le pour utiliser les réglages propres de {{agent}}.",
-      "permissionResetsOwnChoices": "Choisir un mode ici réinitialise les agents configurés séparément."
+      "permissionResetsOwnChoices": "Choisir un mode ici réinitialise les agents configurés séparément.",
+      "dynamic": {
+        "title": "Ajouter un outil en ligne de commande",
+        "description": "Recherchez un outil dans le catalogue ou ajoutez un outil en ligne de commande déjà installé pour l’utiliser dans un terminal local.",
+        "hide": "Masquer",
+        "manage": "Ajouter ou gérer des outils en ligne de commande",
+        "scanError": "Impossible de lire la liste des outils en ligne de commande locaux. Relancez la détection.",
+        "actionError": "Impossible d’utiliser cet outil en ligne de commande. Vérifiez son chemin actuel et réessayez.",
+        "addError": "Indiquez un nom unique et la commande d’un outil installé ou le chemin absolu de son exécutable. Les outils système ne sont pas autorisés.",
+        "name": "Nom",
+        "command": "Commande ou chemin complet",
+        "add": "Ajouter un outil en ligne de commande",
+        "scan": "Relancer la détection",
+        "notFound": "Non installé",
+        "docs": "Consulter la documentation",
+        "copyError": "Impossible de copier la commande. Sélectionnez le texte et copiez-le manuellement.",
+        "copy": "Copier la commande d'installation",
+        "off": "Désactiver",
+        "on": "Activer",
+        "version": "Vérifier la version",
+        "launchError": "Impossible de lancer cet outil en ligne de commande. Sélectionnez un espace de travail local et vérifiez le fichier autorisé.",
+        "launch": "Ouvrir dans le terminal",
+        "review": "Autoriser cet exécutable ?",
+        "enableWarning": "Activer cet outil permet d’exécuter ce fichier dans un terminal local. N’autorisez qu’un fichier de confiance.",
+        "versionWarning": "Vérifier la version exécute ce fichier avec --version sous votre compte. N’autorisez qu’un fichier de confiance.",
+        "cancel": "Annuler",
+        "enable": "Autoriser et activer",
+        "check": "Autoriser et vérifier la version"
+      }
     },
     "followSymlinkedDirectoriesKeywords": {
       "symlink": "lien symbolique",
@@ -649,8 +679,11 @@
         "memoryPreviewIncomplete": "L’aperçu de la mémoire partagée est incomplet.",
         "verifyTimeout": "Le délai de vérification a expiré.",
         "verifyAborted": "La vérification a été annulée.",
-        "unexpectedVerifyExitCode": "La vérification a échoué de manière inattendue."
-      }
+        "unexpectedVerifyExitCode": "La vérification a échoué de manière inattendue.",
+        "scanTimedOut": "La vérification précédente a pris trop de temps. Actualisez pour réessayer."
+      },
+      "lastChecked": "Dernière vérification : {{time}}",
+      "connectionUnavailable": "Cet hôte ne peut pas modifier les connexions des agents."
     },
     "install": {
       "availableToInstall": "Disponible à l’installation",
@@ -716,10 +749,50 @@
       "migrationIssuesTitle": "Certains hooks d’agents gérés doivent être réparés",
       "repair": "Réparer",
       "repairing": "Réparation…"
+    },
+    "providers": {
+      "localOnly": "Gérez les serveurs de modèles locaux sur cet appareil.",
+      "featured": "Fournisseurs à découvrir",
+      "more": "Plus",
+      "search": "Rechercher d’autres fournisseurs",
+      "noMatches": "Aucun fournisseur correspondant.",
+      "turnOn": "Activer",
+      "unchecked": "Non vérifié",
+      "running": "En cours",
+      "stopped": "Non démarré",
+      "active": "Actif",
+      "details": "Détails",
+      "rescan": "Relancer la détection",
+      "hooks": "Autoriser SleepBanana à voir l’activité de cet agent",
+      "allowCapability": "Autoriser : {{capability}}",
+      "title": "Agents et fournisseurs",
+      "alreadyAllowed": "Déjà autorisé avant cette mise à jour."
+    },
+    "providerAsk": {
+      "resetFailed": "Impossible de réinitialiser les avis de consentement.",
+      "title": "Fournisseur pour les questions dans le terminal",
+      "helperDescription": "Configurez le mode local uniquement, le contexte, les avis de consentement et les options avancées de ligne de commande pour Codex et les versions non vérifiées."
+    },
+    "providerAccounts": {
+      "add": "Ajouter un compte",
+      "newSessions": "Les nouvelles sessions sur cet hôte utilisent le compte que vous sélectionnez.",
+      "cachedUsage": "Utilisation · Session : {{session}} · Semaine : {{weekly}}",
+      "cookieHelp": "). Le cookie auth permet toujours de détecter les espaces de travail, mais il ne suffit pas pour consulter les données d’utilisation.",
+      "existingClaudeLogin": "Utilisez votre connexion Claude existante sur {{value0}}."
+    },
+    "providerChat": {
+      "unavailable": "Le module de discussion n’est pas disponible sur cet hôte.",
+      "search": "Discussion avec Antigravity",
+      "searchProviders": "Fournisseurs de discussion",
+      "title": "Discussion",
+      "add": "Ajouter la discussion avec Antigravity",
+      "settingsHint": "Aussi dans Paramètres › Agents et fournisseurs › {{agent}}",
+      "addWithSize": "Ajouter la discussion avec Antigravity ({{size}} Mo, une seule fois)",
+      "signInSentence": "Vous n’êtes pas connecté à Antigravity. Connectez-vous dans <settings>Paramètres → Agents et fournisseurs → Antigravity</settings>, puis renvoyez votre message."
     }
   },
   "menu": {
-    "checkForUpdates": "Rechercher les mises à jour...",
+    "checkForUpdates": "Rechercher les mises à jour…",
     "settings": "Paramètres",
     "exploreSleepBanana": "Découvrir SleepBanana",
     "gettingStarted": "Premiers pas avec SleepBanana",
@@ -751,7 +824,170 @@
     "helpCenter": "Centre d'aide SleepBanana",
     "projectsWorkspacesGuide": "Guide Projets et Workspaces",
     "askOperatorHelp": "Demander de l'aide à Operator",
-    "safeReset": "Réinitialisation sécurisée (raccourcis par défaut, désactiver les extensions utilisateur)..."
+    "safeReset": "Réinitialisation sécurisée (raccourcis par défaut, désactiver les extensions utilisateur)...",
+    "actions": {
+      "terminal": {
+        "closePane": "Fermer le volet",
+        "splitRight": "Scinder à droite",
+        "splitLeft": "Scinder vers la gauche",
+        "splitDown": "Scinder vers le bas",
+        "splitUp": "Scinder vers le haut",
+        "focusPaneLeft": "Activer le volet de gauche",
+        "focusPaneRight": "Activer le volet de droite",
+        "focusPaneUp": "Activer le volet du haut",
+        "focusPaneDown": "Activer le volet du bas",
+        "swapPaneLeft": "Échanger avec le volet de gauche",
+        "swapPaneRight": "Échanger avec le volet de droite",
+        "swapPaneUp": "Échanger avec le volet du haut",
+        "swapPaneDown": "Échanger avec le volet du bas",
+        "resizePaneLeft": "Déplacer la bordure du volet vers la gauche",
+        "resizePaneRight": "Déplacer la bordure du volet vers la droite",
+        "resizePaneUp": "Déplacer la bordure du volet vers le haut",
+        "resizePaneDown": "Déplacer la bordure du volet vers le bas",
+        "openScrollbackInEditor": "Ouvrir l’historique du terminal dans l’éditeur",
+        "search": "Rechercher dans le volet actif",
+        "clear": "Effacer le contenu du volet actif",
+        "focusNextPane": "Activer le volet suivant",
+        "focusPreviousPane": "Activer le volet précédent",
+        "equalizePaneSizes": "Égaliser les tailles des volets",
+        "expandPane": "Développer ou réduire le volet"
+      },
+      "agent": {
+        "focusNextAttention": "Aller à l’agent suivant nécessitant une intervention",
+        "focusPreviousAttention": "Aller à l’agent précédent nécessitant une intervention",
+        "focusLastNotified": "Aller à la cible de la dernière notification",
+        "reviewChanges": "Examiner les modifications"
+      },
+      "app": {
+        "showShortcuts": "Raccourcis clavier",
+        "settings": "Paramètres…",
+        "forceReload": "Forcer le rechargement"
+      },
+      "worktree": {
+        "quickOpen": "Ouverture rapide…",
+        "palette": "Ouvrir la palette des worktrees",
+        "navigateUp": "Espace de travail précédent",
+        "navigateDown": "Espace de travail suivant",
+        "history": {
+          "back": "Reculer dans l’historique des worktrees",
+          "forward": "Avancer dans l’historique des worktrees"
+        }
+      },
+      "workspace": {
+        "create": "Nouvel espace de travail",
+        "selectByIndex": "Sélectionner un espace de travail de 1 à 9"
+      },
+      "dashboard": {
+        "toggle": "Tableau de bord des agents"
+      },
+      "voice": {
+        "dictation": "Démarrer la dictée"
+      },
+      "view": {
+        "tasks": "Ouvrir les tâches"
+      },
+      "sidebar": {
+        "left": {
+          "toggle": "Basculer la barre latérale gauche"
+        },
+        "right": {
+          "toggle": "Basculer la barre latérale droite"
+        },
+        "explorer": {
+          "toggle": "Afficher l’explorateur"
+        },
+        "search": {
+          "toggle": "Afficher la recherche"
+        },
+        "sourceControl": {
+          "toggle": "Afficher le contrôle de version"
+        },
+        "checks": {
+          "toggle": "Afficher les vérifications"
+        },
+        "ports": {
+          "toggle": "Afficher les ports"
+        },
+        "sleepingWorkspaces": {
+          "toggle": "Afficher ou masquer les espaces de travail en veille"
+        }
+      },
+      "floatingTerminal": {
+        "toggle": "Espace de travail flottant"
+      },
+      "floatingWorkspace": {
+        "minimize": "Réduire le panneau de l’espace de travail flottant",
+        "maximize": "Agrandir le panneau de l’espace de travail flottant"
+      },
+      "zoom": {
+        "in": "Zoom avant",
+        "out": "Zoom arrière",
+        "reset": "Réinitialiser la taille"
+      },
+      "tab": {
+        "openMarkdown": "Ouvrir un Markdown...",
+        "newTerminal": "Nouvel onglet de terminal",
+        "newAgent": "Nouvel agent",
+        "newBrowser": "Nouvel onglet de navigateur",
+        "newMarkdown": "Nouvel onglet Markdown",
+        "close": "Fermer l'onglet",
+        "closeAll": "Fermer tous les onglets de l'éditeur",
+        "rename": "Renommer l’onglet",
+        "reopenClosed": "Rouvrir l’onglet fermé",
+        "nextSameType": "Onglet suivant (même type)",
+        "previousSameType": "Onglet précédent (même type)",
+        "nextAllTypes": "Onglet suivant (tous types)",
+        "previousAllTypes": "Onglet précédent (tous types)",
+        "previousRecent": "Revenir à l’onglet utilisé précédemment",
+        "nextTerminal": "Onglet de terminal suivant",
+        "previousTerminal": "Onglet de terminal précédent",
+        "openQuickCommandsMenu": "Afficher ou masquer le menu des commandes rapides"
+      },
+      "editor": {
+        "find": "Rechercher…",
+        "replace": "Remplacer…",
+        "save": "Enregistrer le fichier",
+        "markdownPreview": "Afficher l’aperçu Markdown",
+        "toggleWordWrap": "Activer ou désactiver le retour à la ligne"
+      },
+      "sourceControl": {
+        "sendReviewNotes": "Envoyer les notes de relecture à l’agent"
+      },
+      "fileExplorer": {
+        "copyPath": "Copier le chemin du fichier",
+        "copyRelativePath": "Copier le chemin relatif du fichier"
+      },
+      "page": {
+        "apps": "App Store",
+        "automations": "Automatisations",
+        "skills": "Compétences",
+        "artifacts": "Artefacts",
+        "mobile": "Appareils mobiles"
+      },
+      "project": {
+        "add": "Ajouter un projet…"
+      },
+      "agents": {
+        "manage": "Ajouter ou gérer des agents…"
+      },
+      "knowledge": {
+        "home": "Accueil du projet",
+        "search": "Recherche dans le coffre",
+        "reviews": "Recherche et revues IA",
+        "today": "Note du jour",
+        "graph": "Graphe de connaissances",
+        "kanban": "Tableau Kanban",
+        "tasks": "Tâches des notes"
+      }
+    },
+    "go": "Aller",
+    "agents": "Gestion des agents",
+    "knowledge": "Connaissances",
+    "terminal": "Commandes du terminal",
+    "developer": "Développeur",
+    "defaultAgent": "Agent par défaut",
+    "indexWorkspace": "Espace de travail {{number}}",
+    "emoji": "Emoji et symboles"
   },
   "tray": {
     "openSleepBanana": "Ouvrir SleepBanana",
@@ -3908,7 +4144,9 @@
             "925f49f210": "Agrandir le volet",
             "df766809e0": "Réduire le volet",
             "cff67afad1": "Copier le contexte",
-            "15dd899676": "Ajouter à {{value0}}…"
+            "15dd899676": "Ajouter à {{value0}}…",
+            "splitLeft": "Scinder le terminal vers la gauche",
+            "splitUp": "Scinder le terminal vers le haut"
           },
           "TerminalErrorToast": {
             "e4aa243f8c": "Redémarrer le daemon",
@@ -4293,7 +4531,9 @@
             "60f958ec75": "Épingler l'onglet",
             "417722e9c2": "Détacher l'onglet",
             "splitTerminalRight": "Scinder le terminal vers la droite",
-            "splitTerminalDown": "Scinder le terminal vers le bas"
+            "splitTerminalDown": "Scinder le terminal vers le bas",
+            "splitTerminalLeft": "Scinder le terminal vers la gauche",
+            "splitTerminalUp": "Scinder le terminal vers le haut"
           },
           "TabBar": {
             "b1a132357f": "Nouvel onglet",
@@ -5395,7 +5635,8 @@
           "remoteShareNotice": "Ces skills se trouvent sur {{host}}. Ouvrez Skills sur cette machine pour les partager.",
           "viewSwitch": "Afficher",
           "searchLinks": "Rechercher des liens",
-          "deleteSkills": "Supprimer des skills…"
+          "deleteSkills": "Supprimer des skills…",
+          "subtitle": "Gérez les compétences et les liens partagés."
         },
         "SkillFreshnessNudge": {
           "titleOne": "Un skill SleepBanana installé n'est pas à jour",
@@ -6378,7 +6619,8 @@
           "keepDefaultBranch": "Sauf la branche par défaut",
           "keepDefaultBranchAria": "Garder la branche par défaut visible tout en masquant les espaces de travail en veille",
           "otherClients": "Masquer les espaces de travail d'autres clients",
-          "otherClientsAria": "Masquer les espaces de travail créés depuis d'autres clients SleepBanana sur des serveurs distants partagés"
+          "otherClientsAria": "Masquer les espaces de travail créés depuis d'autres clients SleepBanana sur des serveurs distants partagés",
+          "activeAgents": "Uniquement les espaces de travail dont les agents travaillent ou nécessitent une intervention"
         },
         "sidebarHostOptions": {
           "3e102f111c": "Tous les hôtes",
@@ -6445,7 +6687,11 @@
           "219ebf1961": "Nom de branche",
           "folderPathIdentity": "Branche / chemin de dossier",
           "cli": "SleepBanana CLI",
-          "workspaceOptions": "Options de l'espace de travail"
+          "workspaceOptions": "Options de l'espace de travail",
+          "branchOrPath": "Nom de branche / chemin du dossier",
+          "expandProjects": "Développer tous les projets",
+          "collapseProjects": "Réduire tous les projets",
+          "resetDefaults": "Rétablir les valeurs par défaut"
         },
         "SshTargetRow": {
           "4677394048": "Connexion…",
@@ -7162,7 +7408,7 @@
           "identityFileFromConfigHint": "Volontairement laissé vide : SleepBanana utilise toutes les clés résolues par ~/.ssh/config pour {{value0}}. Saisissez un chemin pour n'utiliser que cette clé.",
           "sshConfigPickerRetry": "Réessayer",
           "sshConfigPickerResolving": "Lecture…",
-          "pairingHelpShareComputer": "Créez-le dans Réglages → Serveurs SleepBanana distants → Partager cet ordinateur sur l’autre ordinateur."
+          "pairingHelpShareComputer": "Créez-le dans Paramètres → Serveurs distants → Partager cet ordinateur sur l’autre ordinateur."
         },
         "ForgetSshWorkspaceDialog": {
           "reconnectFailed": "Échec de la reconnexion",
@@ -17734,7 +17980,13 @@
               "splitChatRight": "Diviser le chat à droite",
               "splitChatRightDescription": "Ouvrez un nouveau chat dans un volet divisé à droite.",
               "splitChatDown": "Diviser la discussion",
-              "splitChatDownDescription": "Ouvrez un nouveau chat dans un volet divisé ci-dessous."
+              "splitChatDownDescription": "Ouvrez un nouveau chat dans un volet divisé ci-dessous.",
+              "terminalSplitDescription": "Ouvrez un nouveau volet à côté du terminal actif.",
+              "noActiveTerminal": "Action « {{action}} » impossible : aucun terminal shell n’est actif.",
+              "splitChatLeftDescription": "Ouvrez une nouvelle discussion dans un volet scindé à gauche.",
+              "splitChatLeft": "Scinder la discussion vers la gauche",
+              "splitChatUpDescription": "Ouvrez une nouvelle discussion dans un volet scindé au-dessus.",
+              "splitChatUp": "Scinder la discussion vers le haut"
             }
           },
           "palette": {
@@ -19128,7 +19380,8 @@
           "reconnectCopy": "Reconnectez-vous pour voir et gérer les artifacts partagés via votre compte.",
           "signInAgainAction": "Se reconnecter",
           "unconfiguredCopy": "La connexion au compte SleepBanana n'est pas encore configurée sur cette machine.",
-          "openAccountSettings": "Ouvrir les paramètres du compte"
+          "openAccountSettings": "Ouvrir les paramètres du compte",
+          "subtitle": "Gérez vos fichiers publiés et leurs liens publics."
         },
         "copySuccess": "Lien de l'artifact copié",
         "copyFailed": "Impossible de copier le lien de l'artifact",
@@ -20343,7 +20596,8 @@
       "webRuntimeSession": {
         "remoteHostDisconnected": "L'espace de travail n'est pas connecté à un hôte SleepBanana distant.",
         "splitSourceUnpublished": "Le volet n'a pas été divisé : son terminal n'a pas encore démarré sur l'hôte.",
-        "terminalCreateUnconfirmed": "SleepBanana n'a pas pu confirmer que le nouveau terminal s'est ouvert sur l'hôte."
+        "terminalCreateUnconfirmed": "SleepBanana n'a pas pu confirmer que le nouveau terminal s'est ouvert sur l'hôte.",
+        "splitOrderUnsupported": "Sur cet hôte, les terminaux ne peuvent être scindés que vers la droite ou vers le bas."
       },
       "gitlabJobTraceClient": {
         "loadFailed": "Échec du chargement du journal du job GitLab.",
@@ -21693,6 +21947,57 @@
         "shellEnvSearchVariables": "variables d'environnement",
         "shellEnvSearchPath": "PATH",
         "shellEnvSearchProxy": "proxy"
+      },
+      "smartInput": {
+        "autoDetect": {
+          "description": "Détermine localement si la saisie est une commande shell ou une requête IA. Désactivez cette option pour basculer manuellement.",
+          "label": "Détection automatique des requêtes"
+        },
+        "comingSoon": "Bientôt disponible dans une prochaine mise à jour.",
+        "denylist": {
+          "description": "Premiers mots séparés par des virgules qui restent toujours en mode Commande.",
+          "label": "Premiers mots toujours en mode commande",
+          "placeholder": "mytool, deploy"
+        },
+        "description": "Saisissez des commandes ou des demandes en langage naturel dans les volets shell.",
+        "enabled": {
+          "description": "Afficher le champ Saisie intelligente en bas des volets shell intégrés.",
+          "label": "Activer la Saisie intelligente"
+        },
+        "focusDefault": {
+          "box": "Saisie intelligente",
+          "description": "Emplacement du focus clavier à l’ouverture d’un nouveau volet shell.",
+          "label": "Focus par défaut",
+          "terminal": "Terminal"
+        },
+        "helperLevel": {
+          "description": "Choisissez le niveau de guidage fourni par les cartes de commande et le focus par défaut.",
+          "experienced": "Expérimenté",
+          "label": "Niveau d’assistance",
+          "new": "Débutant",
+          "unset": "Me demander"
+        },
+        "kw": {
+          "ai": "ai",
+          "autoDetect": "détection automatique",
+          "denylist": "liste d'exclusion",
+          "focus": "focus",
+          "helperLevel": "niveau d'assistance",
+          "smartInput": "saisie intelligente",
+          "terminal": "terminal"
+        },
+        "listWhileTyping": {
+          "label": "Suggestions pendant la saisie"
+        },
+        "tips": {
+          "label": "Barre d’astuces"
+        },
+        "title": "Saisie intelligente",
+        "triState": {
+          "auto": "Auto",
+          "off": "Désactivé",
+          "on": "Activé"
+        }
       }
     },
     "agentChildRow": {
@@ -21840,7 +22145,10 @@
         "deliveryFailed": "Le retour n'a pas été envoyé. Votre message est conservé ci-dessous — copiez-le ou réessayez.",
         "copyFeedback": "Copier le retour",
         "copied": "Copié",
-        "retry": "Réessayer"
+        "retry": "Réessayer",
+        "emailSupport": "Contacter l’assistance par e-mail",
+        "desktopPage": "SleepBanana Desktop",
+        "privacyNotice": "Avis de confidentialité"
       }
     },
     "tabBar": {
@@ -21849,7 +22157,9 @@
         "loading": "Chargement des fournisseurs…",
         "unavailable": "Aucun fournisseur de discussion actif n’est configuré",
         "launching": "Ouverture de la discussion…"
-      }
+      },
+      "moveToFloatingWorkspace": "Déplacer vers l’Espace de travail flottant",
+      "moveToMainWindow": "Déplacer vers la Fenêtre principale"
     },
     "browser": {
       "askOperatorSelection": "Interroger Operator",
@@ -21872,6 +22182,160 @@
         "askOperator": "⌘ Interroger Operator",
         "note": "+ Note"
       }
+    },
+    "dictation": {
+      "stop": "Arrêter la dictée",
+      "transcribing": "Transcription…"
+    },
+    "smartInput": {
+      "switchModeHint": "Cela ressemble à une question ? Passez à Demander",
+      "cancelEsc": "Esc pour annuler",
+      "card": {
+        "askAgain": "Redemander",
+        "confirmDanger": "Confirmer l’exécution dangereuse",
+        "copy": "Copier",
+        "done": "Exécuté",
+        "edit": "Modifier",
+        "fingerprintChanged": "Le risque de la commande a changé depuis son affichage. Vérifiez la bannière et confirmez à nouveau.",
+        "folderChanged": "Le dossier a changé : redemander ?",
+        "needsAgent": "Cela nécessite plusieurs étapes.",
+        "openAgentHere": "Ouvrir l’agent ici",
+        "recheckFailed": "Impossible de vérifier la sécurité de la commande. Veuillez réessayer.",
+        "run": "Exécuter ⏎",
+        "waitingForPrompt": "En attente de l’invite shell avant d’activer Exécuter.",
+        "whatDoesThisDo": "Que fait cette commande ?",
+        "putOnPrompt": "Insérer dans la ligne de commande ⇧⏎"
+      },
+      "chips": {
+        "branch": {
+          "ariaLabel": "Changer de branche Git (actuelle : {{branch}})",
+          "empty": "Aucune branche locale correspondante.",
+          "explanation": "Basculer vers la branche {{branch}}",
+          "filterAriaLabel": "Filtrer les branches",
+          "filterPlaceholder": "Filtrer les branches…",
+          "listAriaLabel": "Branches locales",
+          "loading": "Chargement des branches…"
+        },
+        "folder": {
+          "ariaLabel": "Changer de dossier (actuel : {{path}})",
+          "explanation": "Changer de dossier vers {{path}}"
+        },
+        "helper": {
+          "ariaLabel": "Assistant IA : {{label}}. Cliquez pour changer de fournisseur.",
+          "auto": "Auto",
+          "autoDescription": "Choisir le meilleur assistant disponible",
+          "localOnly": "Local uniquement",
+          "localityCloud": "Cloud",
+          "localityLocal": "Sur cet ordinateur",
+          "localityRouter": "Via un routeur",
+          "manage": "Gérer…",
+          "reasonDisabledByDefault": "Désactivé dans les paramètres",
+          "reasonIneligible": "Non éligible",
+          "reasonLocalOnly": "Bloqué par le mode local uniquement",
+          "reasonNoKey": "Aucune clé API",
+          "reasonNotInstalled": "Non installé",
+          "reasonUnverified": "CLI non vérifiée",
+          "reasonVersionOutOfRange": "Version non vérifiée",
+          "stateNeedsPermission": "Autorisation requise",
+          "stateNotChecked": "Non vérifié",
+          "stateReady": "Prêt",
+          "stateUnavailable": "Indisponible",
+          "reasonNoToolFreeMode": "Aucun mode sans outils vérifié",
+          "reasonUnknownVersion": "Impossible de vérifier la version de la CLI",
+          "reasonDisabledInApp": "Désactivé dans les paramètres des agents"
+        },
+        "toolbarLabel": "Puces rapides de Saisie intelligente"
+      },
+      "close": "Fermer",
+      "commandRunningNote": "Le shell est occupé — Demander fonctionne toujours ; Exécuter attend l’invite.",
+      "consent": {
+        "allow": "Autoriser",
+        "body": "Ceci envoie votre requête et les éléments que vous choisissez à {{provider}}{{account}}, via votre propre compte. Leurs conditions de confidentialité s’appliquent. Les clés et mots de passe sont masqués au préalable.",
+        "folderEntries": "Contenu du dossier",
+        "notNow": "Pas maintenant",
+        "output": "Sortie de commande",
+        "recentCommands": "Commandes récentes"
+      },
+      "error": {
+        "askInstead": "Demander plutôt à {{next}} ?",
+        "boundaryPrompt": "{{provider}} n’a pas répondu. Demander plutôt à {{next}} ?",
+        "failed": "Impossible de joindre l’assistant IA.",
+        "helper": "Assistant IA",
+        "malformed": "La réponse de l’assistant n’a pas pu être utilisée.",
+        "noOtherProviders": "Aucun autre assistant IA éligible disponible.",
+        "noProvider": "Aucun assistant IA configuré",
+        "setupAiHelper": "Configurer l’assistant IA",
+        "tryAnother": "Essayer un autre",
+        "tryProvider": "Essayer {{next}}"
+      },
+      "handoff": {
+        "copiedFallbackToast": "{{agent}} ouvert ici. Requête copiée dans le presse-papiers — collez-la pour commencer.",
+        "openAgentHere": "Ouvrir {{agent}} ici",
+        "withThisRequest": "avec cette requête"
+      },
+      "helperLevelBanner": {
+        "description": "Saisissez une commande de terminal ou posez votre question simplement. Choisissez le niveau de guidage souhaité.",
+        "experienced": "Je suis expérimenté",
+        "newUser": "Je débute avec le terminal",
+        "title": "Nouveau : saisissez simplement ce que vous voulez."
+      },
+      "keysHintAsk": "Enter pour demander · ↑/↓ historique · Esc pour le terminal",
+      "keysHintCommand": "Enter pour exécuter · ↑/↓ historique · Esc pour le terminal",
+      "loading": "Interrogation de {{provider}}…",
+      "modeChip": {
+        "ask": "Demander",
+        "askProvider": "Demander à {{provider}}",
+        "command": "Commande",
+        "switchToAsk": "Mode Commande actif. Cliquez pour passer en mode Demander.",
+        "switchToCommand": "Mode Demander actif. Cliquez pour passer en mode Commande."
+      },
+      "placeholder": "Saisissez une commande ou indiquez ce que vous voulez…",
+      "preview": {
+        "approximate": "approximatif",
+        "loading": "Création de l’aperçu…",
+        "secretsHidden": "{{count}} secrets masqués",
+        "system": "Système",
+        "user": "Utilisateur"
+      },
+      "refusal": {
+        "lineNotEmpty": "Effacez d’abord la ligne du terminal (Ctrl+U)",
+        "multiline": "Les commandes multilignes ne peuvent pas être exécutées depuis la Saisie intelligente.",
+        "notIntegrated": "La Saisie intelligente nécessite l’intégration shell de SleepBanana",
+        "shellBusy": "Le shell est occupé",
+        "unacknowledged": "La commande n’a pas été confirmée par le shell et n’a pas été relancée."
+      },
+      "risk": {
+        "changesDefault": "modifie des fichiers ou l’état",
+        "changesThings": "🟠 Modifie des éléments : {{detail}}",
+        "checking": "Vérification de la sécurité de la commande…",
+        "copyOnly": "⛔ Copie uniquement : {{reason}}",
+        "copyOnlyDefault": "la cible ne peut pas être vérifiée statiquement",
+        "dangerDefault": "action potentiellement destructrice",
+        "dangerous": "🔴 Dangereux : {{reason}}",
+        "onlyReads": "🟢 Lecture seule",
+        "userTrusted": "🟢 approuvé par l’utilisateur"
+      },
+      "switchToAskAction": "Basculer",
+      "tips": {
+        "switchMode": "Cliquez sur Commande/Demander pour basculer",
+        "hide": "Masquer les astuces",
+        "pastCommands": "↑ commandes précédentes",
+        "rightClickExplain": "Clic droit sur la sortie → Expliquer",
+        "typeWhatYouWantExample": "trouver les gros fichiers",
+        "typeWhatYouWantPrefix": "Saisissez ce que vous voulez, p. ex."
+      },
+      "viewWhatsSent": "Voir ce qui est envoyé",
+      "inlineNotSent": "Non envoyé",
+      "inlineAsk": "✨ Demander à {{provider}}",
+      "inlineAskEnter": "✨ Demander à {{provider}} (Enter)",
+      "inlineRun": "Exécuter comme commande"
+    },
+    "agentPicker": {
+      "launch": "Lancer un agent",
+      "handoff": "Ouvrir avec un agent…",
+      "manage": "Ajouter ou gérer des agents…",
+      "launchFailed": "Impossible de lancer {{agent}}.",
+      "none": "Aucun agent actif"
     }
   },
   "dashboardPopout": {
@@ -22076,6 +22540,17 @@
       "description": "L'espace de travail actif est masqué dans la barre latérale. Le révéler ajustera uniquement les filtres qui le cachent.",
       "confirm": "Ajustez les filtres et révélez",
       "cancel": "Conserver les filtres"
+    },
+    "backgroundAgents": {
+      "single": "1 sous-agent",
+      "multiple": "{{count}} sous-agents",
+      "working": "Traitement",
+      "ended": "Terminé",
+      "unknown": "Inconnu",
+      "dismiss": "Ignorer",
+      "done": "Terminé",
+      "failed": "Échec",
+      "reveal": "Afficher le dossier"
     }
   },
   "editor": {
@@ -22798,11 +23273,37 @@
       "checksPassing": "Réussi",
       "checksUnknown": "Inconnu",
       "checksNeutral": "Neutre",
-      "allReviewChecks": "Revues : {{count}} · Vérifications : {{status}}"
+      "allReviewChecks": "Revues : {{count}} · Vérifications : {{status}}",
+      "addLink": "Ajouter un lien"
     },
     "attachments": {
       "updateRuntime": "Mettez à jour le runtime distant pour modifier les liens de l'espace de travail",
       "updateRuntimeSafely": "Mettez à jour le runtime distant pour modifier les liens de l'espace de travail en toute sécurité"
+    },
+    "info": {
+      "openTerminal": "Ouvrir le terminal",
+      "stop": "Arrêter l’agent",
+      "read": "Marquer comme lu",
+      "unread": "Marquer comme non lu",
+      "reveal": "Afficher dans {{manager}}",
+      "editor": "Ouvrir dans l’éditeur",
+      "title": "Informations sur l’espace de travail",
+      "task": "Tâche",
+      "latest": "Dernière activité",
+      "less": "Afficher moins",
+      "more": "Afficher plus",
+      "model": "Modèle",
+      "effort": "Effort de raisonnement",
+      "tool": "Outil actuel",
+      "started": "Heure de début",
+      "running": "Durée d’exécution",
+      "children": "Sous-agents",
+      "host": "Hôte",
+      "path": "Chemin",
+      "git": "Git",
+      "changes": "Fichiers modifiés : {{count}}",
+      "upstream": "{{ahead}} d’avance · {{behind}} de retard",
+      "thread": "Fil de discussion de l’agent"
     }
   },
   "tabHoverCard": {
@@ -22986,7 +23487,7 @@
         "subtitle": "Choisissez un dossier local pour vos notes, feuilles de calcul et documents, ou créez-en un nouveau pour commencer."
       },
       "agent": {
-        "subtitle": "Sélectionnez un ou plusieurs agents CLI, choisissez votre agent par défaut ou continuez sans aucun. Vous pouvez ajouter des agents à tout moment dans Paramètres → Agents."
+        "subtitle": "Sélectionnez un ou plusieurs agents CLI, choisissez votre agent par défaut ou continuez sans aucun. Vous pouvez ajouter des agents à tout moment dans Paramètres → Agents et fournisseurs."
       }
     },
     "workspaceMode": {
@@ -23083,11 +23584,11 @@
       "connectConfigures": "Connecter configure : {{capabilities}}.",
       "capabilityFailedWithReason": "Échec de {{capability}} : {{reason}}",
       "capabilityFailed": "Échec de {{capability}}.",
-      "continueWithNoneNotice": "Vous pouvez ajouter des agents à tout moment dans Paramètres → Agents.",
+      "continueWithNoneNotice": "Vous pouvez ajouter des agents à tout moment dans Paramètres → Agents et fournisseurs.",
       "selectionSummary": "Sélectionnés : {{count}}",
       "defaultSummary": "Par défaut : {{agent}}",
       "noDefaultSummary": "Par défaut : Aucun sélectionné",
-      "openSettings": "Paramètres → Agents",
+      "openSettings": "Paramètres → Agents et fournisseurs",
       "skip": "Ignorer",
       "continueWithNone": "Continuer sans aucun",
       "recommendedHeading": "Recommandés",
@@ -23099,7 +23600,48 @@
       "leaveDescription": "Vos choix seront enregistrés et l’assistant de configuration se fermera.",
       "leaveAction": "Enregistrer et ouvrir les réglages",
       "lastSeenBadge": "Installé lors de la dernière détection",
-      "geminiSignIn": "Conditions de connexion officielles"
+      "geminiSignIn": "Conditions de connexion officielles",
+      "title": "Vos agents",
+      "description": "Choisissez les agents à utiliser, définissez-en un par défaut ou installez un autre agent.",
+      "rescan": "Relancer la détection",
+      "installFirst": "Installez un agent pour commencer",
+      "saveFailed": "Impossible d’enregistrer vos agents actifs.",
+      "installMore": "En installer d’autres…",
+      "installedHeading": "Agents installés",
+      "hookConsent": "Autoriser SleepBanana à voir l’activité de cet agent",
+      "installedSignInNote": "Installé localement. Une connexion peut être nécessaire au premier lancement."
+    },
+    "welcome": {
+      "title": "Par quoi souhaitez-vous commencer ?",
+      "subtitle": "Choisissez votre point de départ. Vos documents, vos terminaux et votre Cerveau IA Privé restent accessibles en un clic.",
+      "close": "Fermer la présentation",
+      "themePreviewAria": "Aperçu de l’apparence",
+      "startStudio": "Ouvrir Studio",
+      "startWithAgent": "Choisir un projet et lancer {{agent}}",
+      "startBlankTerminal": "Choisir un projet et ouvrir le terminal",
+      "pickerConfirmAgent": "Ouvrir et lancer {{agent}}",
+      "pickerConfirmBlank": "Ouvrir le dossier",
+      "continueWithoutProject": "Continuer sans projet",
+      "enteringWorkspace": "Ouverture de l’espace de travail…",
+      "agentSectionAria": "Agent de programmation",
+      "agentHeading": "Lancer un agent",
+      "blankTerminalTitle": "Terminal vierge",
+      "blankTerminalHint": "Shell simple, sans agent",
+      "noInstalledAgents": "Aucun agent de programmation local détecté. Commencez avec un terminal vierge ou dépliez le catalogue pour en installer un.",
+      "unconfirmedAgents": "Les agents locaux n’ont pas encore pu être vérifiés. Commencez avec un terminal vierge, actualisez la liste ou dépliez le catalogue.",
+      "hideCatalog": "Masquer tous les agents et toutes les connexions",
+      "showCatalog": "Tous les agents ({{count}}), installation et connexions",
+      "loadingCatalog": "Chargement du catalogue d’agents…",
+      "catalogHint": "Sélectionnez plusieurs agents, prévisualisez les installations proposées par les fournisseurs ou connectez des hooks et des serveurs MCP.",
+      "studioFolderAria": "Dossier Studio",
+      "studioFolderTitle": "Commencer avec un dossier (facultatif)",
+      "studioFolderHint": "Ouvrez ou créez un simple dossier local, ou accédez à Studio sans dossier.",
+      "moreInSettings": "Plus dans les paramètres :",
+      "settingsAppearance": "Apparence et palettes",
+      "settingsTerminal": "Terminal et Ghostty",
+      "settingsTerminalWindows": "Terminal et shell Windows",
+      "settingsGithub": "GitHub et tâches",
+      "settingsNotifications": "Réglages des notifications"
     }
   },
   "workspaceSpace": {
@@ -23305,7 +23847,9 @@
       "font": "Police",
       "focus": "Focus",
       "fullscreen": "Plein écran",
-      "themeDescription": "Choisissez un thème de couleur ou suivez automatiquement votre système d’exploitation."
+      "themeDescription": "Choisissez un thème de couleur ou suivez automatiquement votre système d’exploitation.",
+      "terminalReadingReason": "Les terminaux utilisent toujours toute la largeur et une police à chasse fixe.",
+      "readingOnly": "La largeur et la police ne s’appliquent qu’aux vues de lecture."
     },
     "sidebar": {
       "agentsViewModeAria": "Mode d’affichage des agents",
@@ -23347,7 +23891,16 @@
       "workspaceToolsGroup": "Outils de l’espace de travail",
       "supportGroup": "Aide et assistance",
       "gitCardTooltip": "Ouvrir le contrôle de code source ({{branch}})",
-      "gitCardTooltipWithRepo": "Ouvrir le contrôle de code source ({{repo}} · {{branch}})"
+      "gitCardTooltipWithRepo": "Ouvrir le contrôle de code source ({{repo}} · {{branch}})",
+      "agentsTitle": "Agents",
+      "renameProject": "Renommer le projet",
+      "renameProjectFailed": "Impossible de renommer le projet",
+      "renameProjectNamed": "Renommer {{name}}",
+      "renameWorkspace": "Renommer l’espace de travail",
+      "workspaceActions": "Actions de l’espace de travail",
+      "manageProjects": "Gérer",
+      "pluginPanelTitle": "Extension",
+      "switchWorkspace": "Changer d'espace de travail"
     },
     "outline": {
       "openLauncherTitle": "Ouvrir {{label}}",
@@ -23572,6 +24125,12 @@
       "managedAppSize": "{{size}} Mio",
       "uninstall": "Désinstaller",
       "uninstallFailed": "Impossible de désinstaller {{appId}}",
+      "hardlinkLaunch": "Lancer {{appId}} dans ce dossier ?",
+      "hardlinkCount": "Fichiers trouvés avec plusieurs liens physiques : {{total}}",
+      "hardlinkRisk": "Un fichier lié peut aussi porter un nom en dehors de ce dossier. La restriction d’accès au dossier ne fait pas la différence entre ces noms : l’application pourrait donc lire le contenu du fichier.",
+      "hardlinkIncomplete": "La vérification n’a pas couvert tout le dossier. Certains fichiers ayant plusieurs liens physiques peuvent ne pas figurer ici.",
+      "hardlinkCancel": "Annuler",
+      "hardlinkContinue": "Continuer",
       "confirmUninstall": "Désinstaller {{appId}} et supprimer ses versions conservées",
       "pendingApprovals": "Approbations en attente : {{count}}",
       "pendingApprovalEntry": "{{appId}} : {{summary}}",
@@ -23638,7 +24197,12 @@
       "wordmark": "SleepBanana"
     },
     "help": {
-      "quickQuestions": "Questions rapides"
+      "quickQuestions": "Questions rapides",
+      "searchGuides": "Rechercher des guides…"
+    },
+    "statusBar": {
+      "usageTriggerWithAttention": "{{base}}, +{{folded}} de plus, {{attention}} nécessitent votre attention",
+      "usageTriggerWithFolded": "{{base}}, +{{folded}} de plus"
     }
   },
   "action": {
@@ -23967,5 +24531,264 @@
     "gridcraft": "Ouvrez et modifiez des feuilles de calcul Excel ou CSV. Les outils de l’assistant ne sont pas disponibles pour cette app.",
     "unknown": "Non précisé",
     "auditHelp": "L’installation via l’App Store est indisponible tant que l’examen de sécurité n’est pas terminé."
+  },
+  "floatingWorkspacePopout": {
+    "connecting": "Connexion à l’Espace de travail flottant…",
+    "dockBack": "Réancrer",
+    "dockBackFailed": "Impossible de réancrer dans la fenêtre principale. Réessayez ou rouvrez-le depuis la fenêtre principale.",
+    "dockBackTooltip": "Réancrer dans la fenêtre principale",
+    "emptyState": "Aucun onglet ouvert dans l’Espace de travail flottant.",
+    "moveToMainNamed": "Déplacer l’onglet vers la Fenêtre principale ({{workspace}})",
+    "nonTerminalHint": "Cet onglet s’affiche dans la fenêtre principale de SleepBanana. Réancrez-le ou déplacez-le vers la fenêtre principale pour interagir avec lui.",
+    "recoverableError": {
+      "description": "L’Espace de travail flottant détaché n’a pas pu terminer son affichage. Réessayez pour le remonter ou réancrez-le dans la fenêtre principale.",
+      "title": "L’Espace de travail flottant a rencontré une erreur."
+    },
+    "startingTerminal": "Démarrage du terminal…",
+    "undockTooltip": "Détacher dans une fenêtre séparée"
+  },
+  "smartBlocks": {
+    "actions": "Actions de commande",
+    "askThis": "Demander ceci",
+    "changed": "Le processus à l’écoute a changé. Inspectez-le à nouveau.",
+    "copyCommand": "Copier la commande",
+    "copyOutput": "Copier la sortie",
+    "copyShown": "Copier la commande (telle qu’affichée à l’écran)",
+    "createFolder": "Créer le dossier {{folder}}",
+    "createPr": "Créer une pull request",
+    "explain": "Expliquer",
+    "explainFix": "Expliquer et corriger",
+    "explainSelection": "Que ferait ceci ?",
+    "inspect": "Inspecter le port {{port}}",
+    "inspectFailed": "Impossible d’inspecter ce port.",
+    "listener": "{{name}} · PID {{pid}}",
+    "ms": "{{ms}} ms",
+    "noListener": "Aucun processus à l’écoute trouvé.",
+    "notOwner": "Le processus à l’écoute appartient à un autre utilisateur.",
+    "owner": "Propriétaire : {{user}}",
+    "permission": "Autorisation refusée",
+    "permissionDetail": "Vérifiez les autorisations et le propriétaire du fichier, du dossier ou de la ressource avant de réessayer.",
+    "rerun": "Relancer",
+    "rerunReview": "Vérifiez cette commande avant de la relancer.",
+    "reviewCommand": "Vérifier {{command}}",
+    "seconds": "{{seconds}} s",
+    "started": "Démarré : {{startTime}}",
+    "stop": "L’arrêter",
+    "stopFailed": "Impossible d’arrêter le processus à l’écoute.",
+    "stopped": "Processus à l’écoute arrêté.",
+    "unavailable": "Sortie plus disponible"
+  },
+  "smartTerminal": {
+    "advanced": "Avancé",
+    "auto": "Auto",
+    "cli": {
+      "cancelled": "La génération de texte a été annulée.",
+      "failed": "Échec de la génération de texte.",
+      "ineligible": "Cette CLI n’est pas éligible à la génération de texte.",
+      "notFound": "L’exécutable de la CLI est introuvable.",
+      "timeout": "Délai d’attente de la CLI dépassé.",
+      "tooLarge": "La réponse de la CLI a dépassé la taille maximale."
+    },
+    "cloud": "Cloud",
+    "codex": "Activer Codex",
+    "codexWarning": "Codex peut lire des fichiers sur cet ordinateur pendant qu’il répond",
+    "defaultContext": "Contexte par défaut",
+    "desktopOnly": "Le Terminal intelligent nécessite l’application de bureau sur cet hôte.",
+    "discoveredDefault": "Valeur par défaut détectée",
+    "errors": {
+      "auth": "Le fournisseur a rejeté les identifiants.",
+      "boundary-consent": "L’assistant n’a pas répondu. Autoriser un autre fournisseur à essayer ?",
+      "cancelled": "Requête annulée.",
+      "consent-required": "Vérifiez ce qui sera envoyé avant d’autoriser ce fournisseur.",
+      "failed": "Échec de la requête auprès de l’assistant.",
+      "ineligible": "Ce fournisseur n’est pas éligible pour cette requête.",
+      "malformed": "L’assistant n’a pas renvoyé de réponse valide.",
+      "network": "Impossible de joindre le fournisseur.",
+      "no-provider": "Aucun assistant IA correspondant n’est disponible.",
+      "rate": "La limite de requêtes du fournisseur a été atteinte.",
+      "timeout": "Délai d’attente de l’assistant dépassé.",
+      "providerAuth": "{{provider}} n’est pas connecté ou a rejeté les identifiants.",
+      "providerTimeout": "{{provider}} n’a pas répondu à temps.",
+      "providerLocalTimeout": "{{provider}} n’a pas répondu à temps. Les modèles locaux peuvent être lents sur CPU. Essayez un autre assistant ou un modèle plus petit.",
+      "providerRate": "{{provider}} a atteint sa limite d’utilisation ou de requêtes.",
+      "providerNetwork": "Impossible de joindre {{provider}}.",
+      "providerIneligible": "{{provider}} n’est pas disponible pour Smart Terminal.",
+      "providerFailed": "{{provider}} n’a pas pu répondre à cette demande."
+    },
+    "folderEntries": "Noms des éléments du dossier",
+    "helper": "Assistant IA",
+    "helperDescription": "Choisissez un fournisseur, un modèle, le mode local uniquement, le contexte, les avis de consentement et les options CLI avancées pour Codex et les versions non vérifiées.",
+    "keyError": "Impossible de mettre à jour cette clé.",
+    "lmstudioUrl": "URL du serveur LM Studio",
+    "local": "Sur cet ordinateur",
+    "localOnly": "Mode local uniquement",
+    "model": "Modèle",
+    "ollamaUrl": "URL du serveur Ollama",
+    "output": "Sortie de la commande échouée",
+    "provider": "Fournisseur",
+    "providerError": "Impossible de charger les fournisseurs d’IA.",
+    "providers": "Fournisseurs d’IA",
+    "providersDescription": "Gérez les clés API des fournisseurs et les URL des serveurs locaux pour Ollama et LM Studio.",
+    "recentCommands": "Commandes récentes dans ce volet",
+    "remove": "Retirer",
+    "reset": "Réinitialiser les avis de consentement",
+    "resetDone": "Les fournisseurs redemanderont votre consentement.",
+    "router": "Via un routeur",
+    "ruleExample": "Exemple : { \"git add\": \"trust\" }. Utilisez un préfixe ou /regex/ comme clé.",
+    "rulesError": "Saisissez un objet JSON avec des préfixes ou expressions régulières valides associés à « trust ».",
+    "safety": "Sécurité (avancé)",
+    "safetyDescription": "Les règles de confiance peuvent marquer les commandes « Modifie des éléments » comme fiables. Elles ne peuvent pas marquer les commandes dangereuses comme fiables.",
+    "save": "Enregistrer",
+    "secure": "Enregistré dans le stockage sécurisé.",
+    "session": "Enregistré pour cette session uniquement : cet ordinateur ne dispose pas de stockage sécurisé des clés.",
+    "suggestArg": "Argument",
+    "suggestBranch": "Branche Git",
+    "suggestCommand": "Commande",
+    "suggestFile": "Fichier",
+    "suggestFolder": "Dossier",
+    "suggestHistory": "Commande récente",
+    "suggestIgnore": "Ne pas suggérer l’élément sélectionné (Shift+Delete)",
+    "suggestList": "Suggestions de commandes",
+    "suggestOption": "Option",
+    "suggestScript": "Script de paquet",
+    "suggestSubcommand": "Sous-commande",
+    "trustRules": "Règles de confiance",
+    "unverified": "Activer une version de CLI non vérifiée",
+    "unverifiedWarning": "Autoriser les versions en dehors de la plage texte seul vérifiée.",
+    "urlError": "Saisissez une URL HTTP ou HTTPS sans identifiants, paramètre de requête ni fragment."
+  },
+  "systemPermissions": {
+    "title": "Autorisations système",
+    "description": "Vérifiez les autorisations et les paramètres des outils exécutés sur cet ordinateur.",
+    "fix": "Corriger…",
+    "fixLabel": "Corriger : {{permission}}",
+    "labels": {
+      "win-microphone": "Accès au microphone pour les applications de bureau",
+      "win-notifications": "Notifications de SleepBanana",
+      "win-focus": "Concentration / Ne pas déranger",
+      "win-screen": "Capture d’écran",
+      "win-control": "Contrôler d’autres applications",
+      "win-folders": "Accès contrôlé aux dossiers",
+      "win-smartscreen": "SmartScreen et outils en ligne de commande téléchargés",
+      "linux-screen": "Portail de capture d’écran",
+      "linux-audio": "Entrée microphone",
+      "linux-notifications": "Service de notifications",
+      "linux-accessibility": "Bus d’accessibilité",
+      "linux-flatpak": "Bac à sable Flatpak",
+      "linux-snap": "Bac à sable Snap",
+      "linux-cli": "Outils en ligne de commande et AppImage téléchargés"
+    },
+    "steps": {
+      "win-microphone": "Ouvrez Confidentialité et sécurité → Microphone et autorisez les applications de bureau à utiliser le microphone.",
+      "win-notifications": "Dans Système → Notifications, activez les notifications de SleepBanana.",
+      "win-focus": "Dans Système → Notifications, vérifiez le mode Ne pas déranger et ses exceptions prioritaires.",
+      "win-screen": "Si la capture d’écran est bloquée sur un appareil géré, demandez à votre administrateur quelle règle s’applique.",
+      "win-control": "Si possible, lancez l’application cible sans élévation de privilèges.",
+      "win-folders": "Dans Sécurité Windows → Protection contre les ransomwares, vérifiez les activités bloquées. Autorisez une application de confiance si elle doit écrire dans un dossier protégé.",
+      "win-smartscreen": "Vérifiez l’éditeur et téléchargez une version signée depuis sa source officielle.",
+      "linux-screen": "Sous Wayland, utilisez le sélecteur d’écran du bureau. S’il ne s’affiche pas, vérifiez que le service de portail de votre environnement de bureau est installé.",
+      "linux-audio": "Ouvrez les paramètres du son, sélectionnez un périphérique d’entrée et vérifiez son niveau.",
+      "linux-notifications": "Ouvrez les paramètres de notification et activez les notifications. Sur un bureau minimal, démarrez un service de notifications pour votre session.",
+      "linux-accessibility": "Ouvrez les paramètres d’accessibilité et activez les technologies d’assistance. Wayland peut toujours limiter le contrôle des autres applications.",
+      "linux-flatpak": "Vérifiez les autorisations d’accès au microphone et aux dossiers de cette application dans les paramètres Flatpak.",
+      "linux-snap": "Ouvrez les autorisations Snap de l’application et vérifiez les connexions au microphone et aux dossiers.",
+      "linux-cli": "Si le téléchargement est fiable, vérifiez le droit d’exécution dans les propriétés du fichier. Si une AppImage signale une erreur FUSE, suivez les instructions de votre distribution pour configurer FUSE."
+    },
+    "notes": {
+      "win-screen": "Windows autorise normalement la capture d’écran sans demander de confirmation.",
+      "win-control": "L’automatisation de l’interface Windows ne demande généralement pas d’autorisation. Les applications lancées avec des privilèges élevés peuvent limiter le contrôle.",
+      "win-smartscreen": "SmartScreen ou Defender peuvent bloquer les outils non signés.",
+      "linux-screen": "Wayland utilise un portail pour choisir ce que vous partagez. X11 n’a pas besoin de ce portail.",
+      "linux-flatpak": "Flatpak peut limiter l’accès aux périphériques audio et aux dossiers.",
+      "linux-snap": "Les connexions Snap peuvent limiter l’accès aux périphériques audio et aux dossiers.",
+      "linux-cli": "Les outils en ligne de commande nécessitent le droit d’exécution. Certaines AppImage nécessitent aussi FUSE."
+    },
+    "status": {
+      "unknown": "Inconnu",
+      "enabled": "Activé",
+      "disabled": "Désactivé",
+      "available": "Disponible",
+      "unavailable": "Indisponible",
+      "note": "Informations",
+      "not-required": "Non requis",
+      "priority-only": "Priorités uniquement",
+      "alarms-only": "Alarmes uniquement",
+      "audit": "Audit uniquement",
+      "disk-only": "Modifications sur disque uniquement"
+    }
+  },
+  "projectPicker": {
+    "sources": "Sources des projets",
+    "source": {
+      "local": "Cet ordinateur",
+      "drive": "Google Drive",
+      "clone": "Cloner depuis une URL ou GitHub",
+      "ssh": "Hôte SSH",
+      "server": "Serveur SleepBanana distant"
+    },
+    "pairDrive": "Associez l’extension SleepBanana pour ouvrir des dossiers Google Drive",
+    "drivePermissionRequired": "Autorisez l’accès à Google Drive dans l’extension",
+    "driveSignedOut": "Connectez-vous à Google Drive dans l’extension",
+    "driveAdded": "Dossier ajouté. Il s’ouvre dans votre navigateur.",
+    "driveConnected": "Connecté",
+    "driveConnect": "Connecter",
+    "driveConnecting": "Connexion…",
+    "driveConnectCancelled": "Connexion annulée.",
+    "driveNextPage": "Page suivante",
+    "driveMyDrive": "Mon Drive",
+    "driveEmpty": "Aucun dossier trouvé.",
+    "driveRetry": "Réessayer",
+    "driveProfile": "Profil du navigateur",
+    "driveLoadError": "Impossible de charger les dossiers Google Drive.",
+    "driveConnectError": "Impossible de connecter le dossier Google Drive.",
+    "nameColumn": "Nom",
+    "sizeColumn": "Taille",
+    "modifiedColumn": "Modifié le",
+    "chooseFolder": "Choisir un dossier",
+    "historyAction": "Retrouver les projets utilisés avec vos agents",
+    "historyLoading": "Recherche de projets locaux…",
+    "historyError": "Impossible de parcourir l’historique des projets. Choisissez un dossier manuellement.",
+    "historyEmpty": "Aucun projet local précédent trouvé.",
+    "historyPartial": "Certains projets peuvent encore manquer. Rouvrez la liste pour vérifier ou choisissez un dossier manuellement.",
+    "historyHint": "Choisissez un dossier à ajouter. Aucune conversation ne sera importée.",
+    "historyAdded": "Déjà ajouté",
+    "historyLastUsed": "Dernière utilisation : {{date}}",
+    "staleSelection": "Le dossier sélectionné n’est plus disponible. Choisissez un autre dossier.",
+    "goHome": "Aller au dossier personnel",
+    "loading": "Chargement des dossiers…",
+    "move": "Déplacer la sélection",
+    "open": "Ouvrir",
+    "up": "Remonter d’un niveau",
+    "close": "Fermer",
+    "add": "Ajouter un projet",
+    "path": "Chemin du dossier",
+    "go": "Accéder",
+    "places": "Emplacements",
+    "home": "Dossier personnel",
+    "projects": "Projets et espaces de travail",
+    "filter": "Filtrer les dossiers",
+    "noMatch": "Aucun dossier correspondant",
+    "empty": "Aucun dossier",
+    "hidden": "Afficher les dossiers masqués",
+    "finder": "Choisir dans le Finder…",
+    "native": "Choisir un dossier…",
+    "cancel": "Annuler",
+    "folders": "Dossiers",
+    "moreFolders": "{{count}} dossiers supplémentaires. Saisissez du texte pour filtrer.",
+    "partialListing": "La recherche a dépassé le délai imparti. Seuls les dossiers disponibles sont affichés."
+  },
+  "desktopPage": {
+    "automationsDescription": "Gérez les automatisations et consultez leurs exécutions.",
+    "taskDescription": "Parcourez et gérez les tâches par source.",
+    "mobileDescription": "Associez votre téléphone à cet ordinateur.",
+    "spaceDescription": "Vérifiez l’espace de stockage des espaces de travail et libérez de la place sur le disque."
+  },
+  "agentsDashboard": {
+    "viewMode": "Vue du tableau de bord",
+    "view": {
+      "list": "Liste",
+      "board": "Tableau"
+    },
+    "popout": "Ouvrir dans une fenêtre séparée"
   }
 }

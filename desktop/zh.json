@@ -117,7 +117,9 @@
         "korean": "한국어",
         "japanese": "日本語",
         "spanish": "Español",
+        "german": "Deutsch",
         "french": "Français",
+        "polish": "Polski",
         "portuguese": "Português (Brasil)"
       },
       "statusBar": {
@@ -291,7 +293,7 @@
       "defaultOpensAs": "{{value0}} 的打开方式",
       "defaultOpensAsChat": "聊天",
       "defaultOpensAsCli": "CLI",
-      "defaultOpensAsScope": "适用于从这台电脑启动的新 {{value0}} 会话，包括在已配对主机上启动的会话。与提供方中的开关一致。",
+      "defaultOpensAsScope": "适用于从这台电脑启动的新 {{value0}} 会话，包括在已配对主机上启动的会话。",
       "save": "保存",
       "clearDefault": "清除默认智能体",
       "autoPermissions": "自动",
@@ -327,7 +329,35 @@
       "permissionSameAsAll": "与所有智能体相同",
       "permissionChipRemove": "移除 {{flag}} 并使用 {{agent}} 自身设置",
       "permissionChipTooltip": "由“权限”设置添加。移除后将改用 {{agent}} 自身设置。",
-      "permissionResetsOwnChoices": "在此选择模式会重置已单独配置的智能体。"
+      "permissionResetsOwnChoices": "在此选择模式会重置已单独配置的智能体。",
+      "dynamic": {
+        "title": "添加任意命令行工具",
+        "description": "在目录中查找工具，或添加已安装的命令行工具，以便在本地终端中使用。",
+        "hide": "隐藏",
+        "manage": "添加或管理命令行工具",
+        "scanError": "无法读取本地命令行工具列表。请重新扫描。",
+        "actionError": "无法使用此命令行工具。请检查其当前路径并重试。",
+        "addError": "请输入唯一名称，以及已安装的命令行工具的命令或可执行文件的绝对路径。不允许使用系统工具。",
+        "name": "名称",
+        "command": "命令或完整路径",
+        "add": "添加命令行工具",
+        "scan": "重新扫描",
+        "notFound": "未安装",
+        "docs": "文档",
+        "copyError": "无法复制命令。请选择文本并手动复制。",
+        "copy": "复制安装命令",
+        "off": "关闭",
+        "on": "启用",
+        "version": "检查版本",
+        "launchError": "无法启动此命令行工具。请选择本地工作区并检查已批准的文件。",
+        "launch": "在终端中打开",
+        "review": "批准此可执行文件？",
+        "enableWarning": "启用此命令行工具后，你可以在本地终端中运行该文件。请仅批准你信任的文件。",
+        "versionWarning": "检查版本时，系统会使用你的账号运行此文件并传入 --version 参数。请仅批准你信任的文件。",
+        "cancel": "取消",
+        "enable": "批准并启用",
+        "check": "批准并检查版本"
+      }
     },
     "followSymlinkedDirectoriesKeywords": {
       "symlink": "符号链接",
@@ -487,8 +517,11 @@
         "memoryPreviewIncomplete": "共享记忆预览不完整。",
         "verifyTimeout": "验证超时。",
         "verifyAborted": "验证已取消。",
-        "unexpectedVerifyExitCode": "验证因意外错误而失败。"
-      }
+        "unexpectedVerifyExitCode": "验证因意外错误而失败。",
+        "scanTimedOut": "上次检查超时。请刷新以重新检查。"
+      },
+      "lastChecked": "上次检查：{{time}}",
+      "connectionUnavailable": "无法在此主机上更改智能体连接。"
     },
     "install": {
       "availableToInstall": "可安装",
@@ -554,10 +587,50 @@
       "migrationIssuesTitle": "部分受管智能体的钩子需要修复",
       "repair": "修复",
       "repairing": "正在修复…"
+    },
+    "providers": {
+      "localOnly": "管理此设备上的本地模型服务器。",
+      "featured": "精选提供方",
+      "more": "更多",
+      "search": "搜索更多提供方",
+      "noMatches": "没有匹配的提供方。",
+      "turnOn": "开启",
+      "unchecked": "未检查",
+      "running": "运行中",
+      "stopped": "未运行",
+      "active": "当前使用",
+      "details": "详情",
+      "rescan": "重新扫描",
+      "hooks": "允许 SleepBanana 查看此智能体的活动",
+      "allowCapability": "允许{{capability}}",
+      "title": "智能体与提供方",
+      "alreadyAllowed": "在此次更新前已获准。"
+    },
+    "providerAsk": {
+      "resetFailed": "无法重置同意提示。",
+      "title": "终端问答提供方",
+      "helperDescription": "为 Codex 和未经验证的版本设置仅本地模式、上下文、同意提示和高级命令行选项。"
+    },
+    "providerAccounts": {
+      "add": "添加账号",
+      "newSessions": "此主机上的新会话将使用你选择的账号。",
+      "cachedUsage": "用量 · 会话：{{session}} · 每周：{{weekly}}",
+      "cookieHelp": "）。auth Cookie 仍可用于发现工作区，但仅凭 auth 无法获取用量数据。",
+      "existingClaudeLogin": "使用你在 {{value0}} 上现有的 Claude 登录信息。"
+    },
+    "providerChat": {
+      "unavailable": "此主机不支持聊天扩展。",
+      "search": "Antigravity 聊天",
+      "searchProviders": "聊天提供方",
+      "title": "聊天",
+      "add": "添加 Antigravity 聊天",
+      "settingsHint": "也可在“设置 › 智能体与提供方 › {{agent}}”中找到",
+      "addWithSize": "添加 Antigravity 聊天（{{size}} MB，仅需一次）",
+      "signInSentence": "尚未登录 Antigravity。请在<settings>设置 → 智能体与提供方 → Antigravity</settings>中登录，然后重新发送消息。"
     }
   },
   "menu": {
-    "checkForUpdates": "检查更新...",
+    "checkForUpdates": "检查更新…",
     "settings": "设置",
     "exploreSleepBanana": "探索 SleepBanana",
     "gettingStarted": "SleepBanana 入门",
@@ -589,7 +662,170 @@
     "helpCenter": "SleepBanana 帮助中心",
     "projectsWorkspacesGuide": "项目与工作区指南",
     "askOperatorHelp": "向 Operator 寻求帮助",
-    "safeReset": "安全重置（恢复默认快捷键、禁用用户插件）..."
+    "safeReset": "安全重置（恢复默认快捷键、禁用用户插件）...",
+    "actions": {
+      "terminal": {
+        "closePane": "关闭窗格",
+        "splitRight": "向右拆分",
+        "splitLeft": "向左拆分",
+        "splitDown": "向下拆分",
+        "splitUp": "向上拆分",
+        "focusPaneLeft": "聚焦左侧窗格",
+        "focusPaneRight": "聚焦右侧窗格",
+        "focusPaneUp": "聚焦上方窗格",
+        "focusPaneDown": "聚焦下方窗格",
+        "swapPaneLeft": "与左侧窗格交换位置",
+        "swapPaneRight": "与右侧窗格交换位置",
+        "swapPaneUp": "与上方窗格交换位置",
+        "swapPaneDown": "与下方窗格交换位置",
+        "resizePaneLeft": "向左调整窗格边界",
+        "resizePaneRight": "向右调整窗格边界",
+        "resizePaneUp": "向上调整窗格边界",
+        "resizePaneDown": "向下调整窗格边界",
+        "openScrollbackInEditor": "在编辑器中打开终端历史输出",
+        "search": "在当前窗格中搜索",
+        "clear": "清空当前窗格",
+        "focusNextPane": "聚焦下一个窗格",
+        "focusPreviousPane": "聚焦上一个窗格",
+        "equalizePaneSizes": "均衡窗格大小",
+        "expandPane": "展开或折叠窗格"
+      },
+      "agent": {
+        "focusNextAttention": "跳到下一个需要关注的智能体",
+        "focusPreviousAttention": "跳到上一个需要关注的智能体",
+        "focusLastNotified": "跳到上一条通知指向的位置",
+        "reviewChanges": "查看更改"
+      },
+      "app": {
+        "showShortcuts": "键盘快捷键",
+        "settings": "设置…",
+        "forceReload": "强制重新加载"
+      },
+      "worktree": {
+        "quickOpen": "快速打开…",
+        "palette": "打开工作树面板",
+        "navigateUp": "上一个工作区",
+        "navigateDown": "下一个工作区",
+        "history": {
+          "back": "在工作树历史记录中后退",
+          "forward": "在工作树历史记录中前进"
+        }
+      },
+      "workspace": {
+        "create": "新建工作区",
+        "selectByIndex": "选择工作区 1–9"
+      },
+      "dashboard": {
+        "toggle": "智能体仪表板"
+      },
+      "voice": {
+        "dictation": "开始听写"
+      },
+      "view": {
+        "tasks": "打开任务"
+      },
+      "sidebar": {
+        "left": {
+          "toggle": "显示/隐藏左侧边栏"
+        },
+        "right": {
+          "toggle": "显示/隐藏右侧边栏"
+        },
+        "explorer": {
+          "toggle": "显示资源管理器"
+        },
+        "search": {
+          "toggle": "显示搜索"
+        },
+        "sourceControl": {
+          "toggle": "显示源代码管理"
+        },
+        "checks": {
+          "toggle": "显示检查"
+        },
+        "ports": {
+          "toggle": "显示端口"
+        },
+        "sleepingWorkspaces": {
+          "toggle": "显示或隐藏休眠工作区"
+        }
+      },
+      "floatingTerminal": {
+        "toggle": "浮动工作区"
+      },
+      "floatingWorkspace": {
+        "minimize": "最小化浮动工作区面板",
+        "maximize": "最大化浮动工作区面板"
+      },
+      "zoom": {
+        "in": "放大",
+        "out": "缩小",
+        "reset": "重置缩放"
+      },
+      "tab": {
+        "openMarkdown": "打开 Markdown...",
+        "newTerminal": "新建终端标签页",
+        "newAgent": "新建智能体",
+        "newBrowser": "新浏览器选项卡",
+        "newMarkdown": "新建 Markdown 标签页",
+        "close": "关闭选项卡",
+        "closeAll": "关闭所有编辑器选项卡",
+        "rename": "重命名标签页",
+        "reopenClosed": "重新打开已关闭的标签页",
+        "nextSameType": "下一个标签页（同类型）",
+        "previousSameType": "上一个标签页（同类型）",
+        "nextAllTypes": "下一个标签页（所有类型）",
+        "previousAllTypes": "上一个标签页（所有类型）",
+        "previousRecent": "切换到上次使用的标签页",
+        "nextTerminal": "下一个终端标签页",
+        "previousTerminal": "上一个终端标签页",
+        "openQuickCommandsMenu": "显示或隐藏快捷命令菜单"
+      },
+      "editor": {
+        "find": "查找…",
+        "replace": "替换…",
+        "save": "保存文件",
+        "markdownPreview": "显示 Markdown 预览",
+        "toggleWordWrap": "切换自动换行"
+      },
+      "sourceControl": {
+        "sendReviewNotes": "将审查备注发送给智能体"
+      },
+      "fileExplorer": {
+        "copyPath": "复制文件路径",
+        "copyRelativePath": "复制文件相对路径"
+      },
+      "page": {
+        "apps": "应用商店",
+        "automations": "自动化",
+        "skills": "技能",
+        "artifacts": "工件",
+        "mobile": "移动端"
+      },
+      "project": {
+        "add": "添加项目…"
+      },
+      "agents": {
+        "manage": "添加或管理智能体…"
+      },
+      "knowledge": {
+        "home": "项目主页",
+        "search": "搜索笔记库",
+        "reviews": "AI 研究与评审",
+        "today": "今日笔记",
+        "graph": "知识图谱",
+        "kanban": "看板",
+        "tasks": "笔记任务"
+      }
+    },
+    "go": "前往",
+    "agents": "智能体",
+    "knowledge": "知识",
+    "terminal": "终端",
+    "developer": "开发者",
+    "defaultAgent": "默认智能体",
+    "indexWorkspace": "工作区 {{number}}",
+    "emoji": "表情与符号"
   },
   "tray": {
     "openSleepBanana": "打开 SleepBanana",
@@ -3727,7 +3963,9 @@
             "925f49f210": "展开窗格",
             "df766809e0": "折叠窗格",
             "cff67afad1": "复制上下文",
-            "15dd899676": "添加到 {{value0}}..."
+            "15dd899676": "添加到 {{value0}}...",
+            "splitLeft": "向左拆分终端",
+            "splitUp": "向上拆分终端"
           },
           "TerminalErrorToast": {
             "e4aa243f8c": "重新启动守护进程",
@@ -4112,7 +4350,9 @@
             "60f958ec75": "固定标签",
             "417722e9c2": "取消固定标签",
             "splitTerminalRight": "向右拆分终端",
-            "splitTerminalDown": "向下拆分终端"
+            "splitTerminalDown": "向下拆分终端",
+            "splitTerminalLeft": "向左拆分终端",
+            "splitTerminalUp": "向上拆分终端"
           },
           "TabBar": {
             "b1a132357f": "新标签页",
@@ -5214,7 +5454,8 @@
           "b088e0785d": "测试版",
           "7e828fb2c6": "返回",
           "ab5b777350": "已检查主目录、存储库、内置和插件技能文件夹。",
-          "0c74e7ff34": "已安装"
+          "0c74e7ff34": "已安装",
+          "subtitle": "管理技能和共享链接。"
         },
         "SkillShareSelectionControls": {
           "01c5a15e02": "共享技能",
@@ -6159,7 +6400,8 @@
           "keepDefaultBranch": "默认分支除外",
           "keepDefaultBranchAria": "隐藏休眠工作区时仍显示默认分支",
           "otherClients": "隐藏其他客户端工作区",
-          "otherClientsAria": "隐藏共享远程服务器上其他 SleepBanana 客户端创建的工作区"
+          "otherClientsAria": "隐藏共享远程服务器上其他 SleepBanana 客户端创建的工作区",
+          "activeAgents": "仅显示有智能体正在工作或需要关注的工作区"
         },
         "SidebarWorkspaceOptionsMenu": {
           "95c9754653": "智能体活动布局",
@@ -6218,7 +6460,11 @@
           "automation": "自动化",
           "folderPathIdentity": "分支 / 文件夹路径",
           "cli": "SleepBanana CLI",
-          "workspaceOptions": "工作区选项"
+          "workspaceOptions": "工作区选项",
+          "branchOrPath": "分支名称 / 文件夹路径",
+          "expandProjects": "展开所有项目",
+          "collapseProjects": "折叠所有项目",
+          "resetDefaults": "恢复默认设置"
         },
         "SshTargetRow": {
           "4677394048": "正在连接…",
@@ -7020,7 +7266,7 @@
           "identityFileFromConfigHint": "故意留空：SleepBanana 使用 ~/.ssh/config 解析为 {{value0}} 的每个密钥。键入一个路径以仅使用该键。",
           "sshConfigPickerRetry": "重试",
           "sshConfigPickerResolving": "阅读…",
-          "pairingHelpShareComputer": "在另一台电脑上通过“设置 → 远程 SleepBanana 服务器 → 共享此电脑”创建。"
+          "pairingHelpShareComputer": "在另一台电脑上通过“设置 → 远程服务器 → 共享此电脑”创建。"
         },
         "ForgetSshWorkspaceDialog": {
           "reconnectFailed": "重新连接失败",
@@ -17552,7 +17798,13 @@
               "splitChatRight": "右侧拆分聊天",
               "splitChatRightDescription": "在右侧的拆分窗格中打开新聊天。",
               "splitChatDown": "拆分聊天",
-              "splitChatDownDescription": "在下面的拆分窗格中打开新聊天。"
+              "splitChatDownDescription": "在下面的拆分窗格中打开新聊天。",
+              "terminalSplitDescription": "在当前终端旁打开一个新窗格。",
+              "noActiveTerminal": "无法执行“{{action}}”：没有活动的 shell 终端。",
+              "splitChatLeftDescription": "在左侧拆分窗格中打开新聊天。",
+              "splitChatLeft": "向左拆分聊天",
+              "splitChatUpDescription": "在上方拆分窗格中打开新聊天。",
+              "splitChatUp": "向上拆分聊天"
             }
           },
           "palette": {
@@ -18923,7 +19175,8 @@
           "reconnectCopy": "再次登录以查看和管理通过您的帐户共享的工件。",
           "signInAgainAction": "重新登录",
           "unconfiguredCopy": "此计算机上尚未配置 SleepBanana 帐户登录。",
-          "openAccountSettings": "开设账户设置"
+          "openAccountSettings": "开设账户设置",
+          "subtitle": "管理已发布的文件及其公开链接。"
         },
         "ArtifactPublishButton": {
           "a4a49da6af": "分享为工件",
@@ -20180,7 +20433,8 @@
       "webRuntimeSession": {
         "remoteHostDisconnected": "工作区未连接到远程 SleepBanana 主机。",
         "splitSourceUnpublished": "窗格未拆分：其终端尚未在主机上启动。",
-        "terminalCreateUnconfirmed": "SleepBanana 无法确认新终端是否在主机上打开。"
+        "terminalCreateUnconfirmed": "SleepBanana 无法确认新终端是否在主机上打开。",
+        "splitOrderUnsupported": "此主机仅支持向右或向下拆分终端。"
       },
       "gitlabJobTraceClient": {
         "loadFailed": "加载 GitLab 作业日志失败。",
@@ -21530,6 +21784,57 @@
         "shellEnvSearchVariables": "环境变量",
         "shellEnvSearchPath": "PATH",
         "shellEnvSearchProxy": "代理"
+      },
+      "smartInput": {
+        "autoDetect": {
+          "description": "在本地判断输入是 Shell 命令还是 AI 请求。关闭后可手动切换。",
+          "label": "自动检测请求"
+        },
+        "comingSoon": "即将在后续更新中推出。",
+        "denylist": {
+          "description": "以逗号分隔的首词列表，这些词将始终保持在命令模式。",
+          "label": "始终作为命令的首词",
+          "placeholder": "mytool, deploy"
+        },
+        "description": "在 Shell 窗格中输入命令或自然语言请求。",
+        "enabled": {
+          "description": "在集成 Shell 窗格底部显示智能输入框。",
+          "label": "启用智能输入"
+        },
+        "focusDefault": {
+          "box": "智能输入",
+          "description": "打开新 Shell 窗格时键盘焦点的默认位置。",
+          "label": "默认焦点",
+          "terminal": "终端"
+        },
+        "helperLevel": {
+          "description": "选择命令卡片和默认焦点提供的引导程度。",
+          "experienced": "有经验",
+          "label": "辅助级别",
+          "new": "新建",
+          "unset": "询问我"
+        },
+        "kw": {
+          "ai": "ai",
+          "autoDetect": "自动检测",
+          "denylist": "排除列表",
+          "focus": "焦点",
+          "helperLevel": "辅助级别",
+          "smartInput": "智能输入",
+          "terminal": "终端"
+        },
+        "listWhileTyping": {
+          "label": "输入时显示建议"
+        },
+        "tips": {
+          "label": "提示栏"
+        },
+        "title": "智能输入",
+        "triState": {
+          "auto": "自动",
+          "off": "关闭",
+          "on": "开启"
+        }
       }
     },
     "agentChildRow": {
@@ -21677,7 +21982,10 @@
         "deliveryFailed": "反馈未发送。您的内容已保留在下方，可复制或重试。",
         "copyFeedback": "复制反馈",
         "copied": "已复制",
-        "retry": "重试"
+        "retry": "重试",
+        "emailSupport": "向支持团队发送邮件",
+        "desktopPage": "SleepBanana Desktop",
+        "privacyNotice": "隐私声明"
       }
     },
     "tabBar": {
@@ -21686,7 +21994,9 @@
         "loading": "正在加载提供方…",
         "unavailable": "尚未配置可用的聊天提供方",
         "launching": "正在打开聊天…"
-      }
+      },
+      "moveToFloatingWorkspace": "移动到浮动工作区",
+      "moveToMainWindow": "移动到主窗口"
     },
     "browser": {
       "askOperatorSelection": "询问 Operator",
@@ -21709,6 +22019,160 @@
         "askOperator": "⌘ 询问 Operator",
         "note": "+ 笔记"
       }
+    },
+    "dictation": {
+      "stop": "停止听写",
+      "transcribing": "正在转录…"
+    },
+    "smartInput": {
+      "switchModeHint": "看起来像是在提问？切换到 提问",
+      "cancelEsc": "按 Esc 取消",
+      "card": {
+        "askAgain": "重新提问",
+        "confirmDanger": "确认危险运行",
+        "copy": "复制",
+        "done": "已运行",
+        "edit": "编辑",
+        "fingerprintChanged": "自显示以来，该命令的风险已发生变化。请查看横幅并再次确认。",
+        "folderChanged": "文件夹已更改：是否重新提问？",
+        "needsAgent": "此任务需要多个步骤。",
+        "openAgentHere": "在此打开智能体",
+        "recheckFailed": "无法验证命令安全性。请重试。",
+        "run": "运行 ⏎",
+        "waitingForPrompt": "正在等待 Shell 提示符，就绪后即可运行。",
+        "whatDoesThisDo": "这个命令有什么作用？",
+        "putOnPrompt": "插入命令行 ⇧⏎"
+      },
+      "chips": {
+        "branch": {
+          "ariaLabel": "切换 Git 分支（当前：{{branch}}）",
+          "empty": "没有匹配的本地分支。",
+          "explanation": "切换分支到 {{branch}}",
+          "filterAriaLabel": "筛选分支",
+          "filterPlaceholder": "筛选分支…",
+          "listAriaLabel": "本地分支",
+          "loading": "正在加载分支…"
+        },
+        "folder": {
+          "ariaLabel": "更改文件夹（当前：{{path}}）",
+          "explanation": "更改文件夹到 {{path}}"
+        },
+        "helper": {
+          "ariaLabel": "AI 助手：{{label}}。点击切换提供方。",
+          "auto": "自动",
+          "autoDescription": "选择最佳可用助手",
+          "localOnly": "仅本地",
+          "localityCloud": "云端",
+          "localityLocal": "在此计算机上",
+          "localityRouter": "通过路由器",
+          "manage": "管理…",
+          "reasonDisabledByDefault": "已在设置中禁用",
+          "reasonIneligible": "不符合条件",
+          "reasonLocalOnly": "已被仅本地模式阻止",
+          "reasonNoKey": "缺少 API 密钥",
+          "reasonNotInstalled": "未安装",
+          "reasonUnverified": "未验证的 CLI",
+          "reasonVersionOutOfRange": "版本未验证",
+          "stateNeedsPermission": "需要权限",
+          "stateNotChecked": "未检查",
+          "stateReady": "就绪",
+          "stateUnavailable": "不可用",
+          "reasonNoToolFreeMode": "没有经过验证的无工具模式",
+          "reasonUnknownVersion": "无法验证 CLI 版本",
+          "reasonDisabledInApp": "已在智能体设置中禁用"
+        },
+        "toolbarLabel": "智能输入快捷操作条"
+      },
+      "close": "关闭",
+      "commandRunningNote": "Shell 正忙 — 仍可使用提问；运行将等待提示符。",
+      "consent": {
+        "allow": "允许",
+        "body": "这将使用你的个人账户，将你的请求和你选择的内容发送至 {{provider}}{{account}}。受其隐私条款约束。密钥和密码会先被隐藏。",
+        "folderEntries": "文件夹条目",
+        "notNow": "暂不",
+        "output": "命令输出",
+        "recentCommands": "最近命令"
+      },
+      "error": {
+        "askInstead": "改问 {{next}} 吗？",
+        "boundaryPrompt": "{{provider}} 未响应。改问 {{next}} 吗？",
+        "failed": "无法连接到 AI 助手。",
+        "helper": "AI 助手",
+        "malformed": "助手的回复无法使用。",
+        "noOtherProviders": "没有其他符合条件的 AI 助手可用。",
+        "noProvider": "尚未配置 AI 助手",
+        "setupAiHelper": "设置 AI 助手",
+        "tryAnother": "换一个试试",
+        "tryProvider": "试试 {{next}}"
+      },
+      "handoff": {
+        "copiedFallbackToast": "已在此打开 {{agent}}。请求已复制到剪贴板 — 粘贴即可开始。",
+        "openAgentHere": "在此打开 {{agent}}",
+        "withThisRequest": "附带此请求"
+      },
+      "helperLevelBanner": {
+        "description": "输入终端命令，或用日常语言直接提问。选择你需要的引导程度。",
+        "experienced": "我有经验",
+        "newUser": "我是终端新手",
+        "title": "新功能：直接输入你想要的操作。"
+      },
+      "keysHintAsk": "Enter 提问 · ↑/↓ 历史记录 · Esc 返回终端",
+      "keysHintCommand": "Enter 运行 · ↑/↓ 历史记录 · Esc 返回终端",
+      "loading": "正在询问 {{provider}}…",
+      "modeChip": {
+        "ask": "提问",
+        "askProvider": "向 {{provider}} 提问",
+        "command": "命令",
+        "switchToAsk": "当前为命令模式。点击切换到提问模式。",
+        "switchToCommand": "当前为提问模式。点击切换到命令模式。"
+      },
+      "placeholder": "输入命令，或说出你想做的事…",
+      "preview": {
+        "approximate": "约计",
+        "loading": "正在生成预览…",
+        "secretsHidden": "已隐藏 {{count}} 个密钥",
+        "system": "系统",
+        "user": "用户"
+      },
+      "refusal": {
+        "lineNotEmpty": "请先清空终端输入行（Ctrl+U）",
+        "multiline": "无法从智能输入运行多行命令。",
+        "notIntegrated": "智能输入需要 SleepBanana Shell 集成",
+        "shellBusy": "Shell 正忙",
+        "unacknowledged": "Shell 未确认该命令，因此未自动重试。"
+      },
+      "risk": {
+        "changesDefault": "会修改文件或状态",
+        "changesThings": "🟠 会修改内容：{{detail}}",
+        "checking": "正在检查命令安全性…",
+        "copyOnly": "⛔ 仅限复制：{{reason}}",
+        "copyOnlyDefault": "无法静态验证目标",
+        "dangerDefault": "可能造成破坏的操作",
+        "dangerous": "🔴 危险：{{reason}}",
+        "onlyReads": "🟢 仅读取",
+        "userTrusted": "🟢 用户已信任"
+      },
+      "switchToAskAction": "切换",
+      "tips": {
+        "switchMode": "点击 命令/提问 切换",
+        "hide": "隐藏提示",
+        "pastCommands": "↑ 历史命令",
+        "rightClickExplain": "右键点击输出 → 解释",
+        "typeWhatYouWantExample": "查找大文件",
+        "typeWhatYouWantPrefix": "输入你想做的事，例如"
+      },
+      "viewWhatsSent": "查看发送内容",
+      "inlineNotSent": "未发送",
+      "inlineAsk": "✨ 询问 {{provider}}",
+      "inlineAskEnter": "✨ 询问 {{provider}} (Enter)",
+      "inlineRun": "作为命令运行"
+    },
+    "agentPicker": {
+      "launch": "启动智能体",
+      "handoff": "使用智能体打开…",
+      "manage": "添加或管理智能体…",
+      "launchFailed": "无法启动 {{agent}}。",
+      "none": "暂无活动智能体"
     }
   },
   "dashboardPopout": {
@@ -22012,6 +22476,17 @@
       "description": "活动工作区隐藏在侧边栏中。显示它只会调整隐藏它的过滤器。",
       "confirm": "调整滤镜并显示",
       "cancel": "保留过滤器"
+    },
+    "backgroundAgents": {
+      "single": "1 个子智能体",
+      "multiple": "{{count}} 个子智能体",
+      "working": "处理中",
+      "ended": "已结束",
+      "unknown": "未知",
+      "dismiss": "关闭",
+      "done": "完成",
+      "failed": "失败",
+      "reveal": "显示文件夹"
     }
   },
   "editor": {
@@ -22739,11 +23214,37 @@
       "checksPassing": "通过",
       "checksUnknown": "未知",
       "checksNeutral": "中性",
-      "allReviewChecks": "评审：{{count}} · 检查：{{status}}"
+      "allReviewChecks": "评审：{{count}} · 检查：{{status}}",
+      "addLink": "添加链接"
     },
     "attachments": {
       "updateRuntime": "更新远程运行时以更改工作区链接",
       "updateRuntimeSafely": "更新远程运行时以安全地更改工作区链接"
+    },
+    "info": {
+      "openTerminal": "打开终端",
+      "stop": "停止智能体",
+      "read": "标记为已读",
+      "unread": "标记为未读",
+      "reveal": "在 {{manager}} 中显示",
+      "editor": "在编辑器中打开",
+      "title": "工作区信息",
+      "task": "任务",
+      "latest": "最近动态",
+      "less": "显示较少",
+      "more": "显示更多",
+      "model": "模型",
+      "effort": "推理强度",
+      "tool": "当前工具",
+      "started": "开始时间",
+      "running": "已运行时长",
+      "children": "子智能体",
+      "host": "主机",
+      "path": "路径",
+      "git": "Git",
+      "changes": "已更改的文件：{{count}}",
+      "upstream": "领先 {{ahead}} 个提交 · 落后 {{behind}} 个提交",
+      "thread": "智能体会话"
     }
   },
   "tabHoverCard": {
@@ -22927,7 +23428,7 @@
         "subtitle": "选择一个本地文件夹来存放你的笔记、表格和文档，或创建一个新文件夹立即开始。"
       },
       "agent": {
-        "subtitle": "选择一个或多个 CLI 代理、指定默认代理，或不选择直接继续。你随时可以在 设置 → 代理 中添加代理。"
+        "subtitle": "选择一个或多个 CLI 代理、指定默认代理，或不选择直接继续。你随时可以在 设置 → 智能体与提供方 中添加代理。"
       }
     },
     "workspaceMode": {
@@ -23024,11 +23525,11 @@
       "connectConfigures": "连接将配置：{{capabilities}}。",
       "capabilityFailedWithReason": "{{capability}} 失败：{{reason}}",
       "capabilityFailed": "{{capability}} 失败。",
-      "continueWithNoneNotice": "你随时可以在 设置 → 代理 中添加代理。",
+      "continueWithNoneNotice": "你随时可以在 设置 → 智能体与提供方 中添加代理。",
       "selectionSummary": "已选择：{{count}}",
       "defaultSummary": "默认：{{agent}}",
       "noDefaultSummary": "默认：未选择",
-      "openSettings": "设置 → 代理",
+      "openSettings": "设置 → 智能体与提供方",
       "skip": "跳过",
       "continueWithNone": "不选择并继续",
       "recommendedHeading": "推荐",
@@ -23040,7 +23541,48 @@
       "leaveDescription": "你的选择将被保存，入门向导将关闭。",
       "leaveAction": "保存并打开设置",
       "lastSeenBadge": "上次检测时已安装",
-      "geminiSignIn": "官方登录要求"
+      "geminiSignIn": "官方登录要求",
+      "title": "你的智能体",
+      "description": "选择要使用的智能体、设置默认智能体，或安装其他智能体。",
+      "rescan": "重新扫描",
+      "installFirst": "先安装一个智能体即可开始",
+      "saveFailed": "无法保存你的活动智能体。",
+      "installMore": "安装更多…",
+      "installedHeading": "已安装的智能体",
+      "hookConsent": "允许 SleepBanana 查看此智能体的活动",
+      "installedSignInNote": "已安装在本地。首次运行时可能仍需登录。"
+    },
+    "welcome": {
+      "title": "你想从哪里开始？",
+      "subtitle": "选择起点。之后仍可一键打开文档、终端和你的私有 AI 大脑。",
+      "close": "关闭入门引导",
+      "themePreviewAria": "外观预览",
+      "startStudio": "打开 Studio",
+      "startWithAgent": "选择项目并启动 {{agent}}",
+      "startBlankTerminal": "选择项目并打开终端",
+      "pickerConfirmAgent": "打开并启动 {{agent}}",
+      "pickerConfirmBlank": "打开文件夹",
+      "continueWithoutProject": "不使用项目，继续",
+      "enteringWorkspace": "正在打开工作区…",
+      "agentSectionAria": "编程智能体",
+      "agentHeading": "启动智能体",
+      "blankTerminalTitle": "空白终端",
+      "blankTerminalHint": "普通 shell，不使用智能体",
+      "noInstalledAgents": "未找到本地编程智能体。可从空白终端开始，也可展开目录安装智能体。",
+      "unconfirmedAgents": "尚未确认本地智能体。可从空白终端开始、刷新列表或展开目录。",
+      "hideCatalog": "隐藏所有智能体和连接",
+      "showCatalog": "全部 {{count}} 个智能体、安装与连接",
+      "loadingCatalog": "正在加载智能体目录…",
+      "catalogHint": "选择多个智能体、预览提供方的安装步骤，或连接钩子和 MCP 服务器。",
+      "studioFolderAria": "Studio 文件夹",
+      "studioFolderTitle": "从文件夹开始（可选）",
+      "studioFolderHint": "现在可打开或创建普通本地文件夹，也可不选文件夹直接进入 Studio。",
+      "moreInSettings": "更多设置：",
+      "settingsAppearance": "外观与配色",
+      "settingsTerminal": "终端与 Ghostty",
+      "settingsTerminalWindows": "终端与 Windows shell",
+      "settingsGithub": "GitHub 与任务",
+      "settingsNotifications": "通知"
     }
   },
   "resourceManager": {
@@ -23304,7 +23846,9 @@
       "font": "字体",
       "focus": "专注",
       "fullscreen": "全屏",
-      "themeDescription": "选择颜色主题，或自动跟随操作系统。"
+      "themeDescription": "选择颜色主题，或自动跟随操作系统。",
+      "terminalReadingReason": "终端始终使用全宽和等宽字体。",
+      "readingOnly": "宽度和字体设置仅适用于阅读视图。"
     },
     "sidebar": {
       "agentsViewModeAria": "Agents 视图模式",
@@ -23346,7 +23890,16 @@
       "workspaceToolsGroup": "工作区工具",
       "supportGroup": "帮助与支持",
       "gitCardTooltip": "打开源代码管理（{{branch}}）",
-      "gitCardTooltipWithRepo": "打开源代码管理（{{repo}} · {{branch}}）"
+      "gitCardTooltipWithRepo": "打开源代码管理（{{repo}} · {{branch}}）",
+      "agentsTitle": "智能体",
+      "renameProject": "重命名项目",
+      "renameProjectFailed": "无法重命名项目",
+      "renameProjectNamed": "重命名 {{name}}",
+      "renameWorkspace": "重命名工作区",
+      "workspaceActions": "工作区操作",
+      "manageProjects": "管理",
+      "pluginPanelTitle": "插件",
+      "switchWorkspace": "切换工作区"
     },
     "outline": {
       "openLauncherTitle": "打开 {{label}}",
@@ -23571,6 +24124,12 @@
       "managedAppSize": "{{size}} MiB",
       "uninstall": "卸载",
       "uninstallFailed": "无法卸载 {{appId}}",
+      "hardlinkLaunch": "要在此文件夹中启动 {{appId}} 吗？",
+      "hardlinkCount": "发现具有多个硬链接的文件数：{{total}}",
+      "hardlinkRisk": "具有硬链接的文件也可能以另一个名称存在于此文件夹之外。应用的文件夹访问限制无法区分这些名称，因此应用可能读取该文件的内容。",
+      "hardlinkIncomplete": "未能检查整个文件夹。可能还有未在此处列出的硬链接文件。",
+      "hardlinkCancel": "取消",
+      "hardlinkContinue": "继续",
       "confirmUninstall": "卸载 {{appId}} 及其保留版本",
       "pendingApprovals": "待审批操作：{{count}}",
       "pendingApprovalEntry": "{{appId}}：{{summary}}",
@@ -23637,7 +24196,12 @@
       "wordmark": "SleepBanana"
     },
     "help": {
-      "quickQuestions": "快速提问"
+      "quickQuestions": "快速提问",
+      "searchGuides": "搜索指南…"
+    },
+    "statusBar": {
+      "usageTriggerWithAttention": "{{base}}，另有 +{{folded}} 项，{{attention}} 项需关注",
+      "usageTriggerWithFolded": "{{base}}，另有 +{{folded}} 项"
     }
   },
   "action": {
@@ -23966,5 +24530,264 @@
     "gridcraft": "打开并编辑 Excel 或 CSV 电子表格。此应用不提供助手工具。",
     "unknown": "未指定",
     "auditHelp": "安全审查完成前，无法通过 App Store 安装。"
+  },
+  "floatingWorkspacePopout": {
+    "connecting": "正在连接到浮动工作区…",
+    "dockBack": "重新停靠",
+    "dockBackFailed": "无法重新停靠到主窗口。请重试或从主窗口重新打开。",
+    "dockBackTooltip": "重新停靠到主窗口",
+    "emptyState": "浮动工作区中没有打开的标签页。",
+    "moveToMainNamed": "将标签页移动到主窗口（{{workspace}}）",
+    "nonTerminalHint": "此标签页在 SleepBanana 主窗口中渲染。请重新停靠或将其移动到主窗口以进行交互。",
+    "recoverableError": {
+      "description": "分离的浮动工作区未能完成渲染。请重试以重新挂载，或重新停靠回主窗口。",
+      "title": "浮动工作区遇到错误。"
+    },
+    "startingTerminal": "正在启动终端…",
+    "undockTooltip": "分离到独立窗口"
+  },
+  "smartBlocks": {
+    "actions": "命令操作",
+    "askThis": "询问此项",
+    "changed": "监听进程已变更，请重新检查。",
+    "copyCommand": "复制命令",
+    "copyOutput": "复制输出",
+    "copyShown": "复制命令（按屏幕显示内容）",
+    "createFolder": "创建文件夹 {{folder}}",
+    "createPr": "创建拉取请求",
+    "explain": "解释",
+    "explainFix": "解释并修复",
+    "explainSelection": "这会做什么？",
+    "inspect": "检查端口 {{port}}",
+    "inspectFailed": "无法检查此端口。",
+    "listener": "{{name}} · PID {{pid}}",
+    "ms": "{{ms}} ms",
+    "noListener": "未找到监听进程。",
+    "notOwner": "该监听进程属于其他用户。",
+    "owner": "所有者：{{user}}",
+    "permission": "权限被拒绝",
+    "permissionDetail": "重试前请检查文件、文件夹或资源的权限和所有权。",
+    "rerun": "重新运行",
+    "rerunReview": "再次运行前请先检查此命令。",
+    "reviewCommand": "检查 {{command}}",
+    "seconds": "{{seconds}} 秒",
+    "started": "启动时间：{{startTime}}",
+    "stop": "停止进程",
+    "stopFailed": "无法停止该监听进程。",
+    "stopped": "已停止监听进程。",
+    "unavailable": "输出已不可用"
+  },
+  "smartTerminal": {
+    "advanced": "高级",
+    "auto": "自动",
+    "cli": {
+      "cancelled": "文本生成已取消。",
+      "failed": "文本生成失败。",
+      "ineligible": "此 CLI 不符合文本生成条件。",
+      "notFound": "未找到 CLI 可执行文件。",
+      "timeout": "CLI 响应超时。",
+      "tooLarge": "CLI 响应超出大小限制。"
+    },
+    "cloud": "云端",
+    "codex": "启用 Codex",
+    "codexWarning": "Codex 在回答时可能会读取此计算机上的文件",
+    "defaultContext": "默认上下文",
+    "desktopOnly": "智能终端需要此主机上的桌面应用。",
+    "discoveredDefault": "已检测到的默认值",
+    "errors": {
+      "auth": "提供方拒绝了凭据。",
+      "boundary-consent": "助手未响应。是否允许其他提供方尝试？",
+      "cancelled": "请求已取消。",
+      "consent-required": "在允许此提供方前，请查看将要发送的内容。",
+      "failed": "助手请求失败。",
+      "ineligible": "此提供方不适用于该请求。",
+      "malformed": "助手未返回有效回复。",
+      "network": "无法连接到提供方。",
+      "no-provider": "没有可用的匹配 AI 助手。",
+      "rate": "已达到提供方的速率限制。",
+      "timeout": "助手响应超时。",
+      "providerAuth": "{{provider}} 未登录或拒绝了凭据。",
+      "providerTimeout": "{{provider}} 在回答前超时。",
+      "providerLocalTimeout": "{{provider}} 超时。本地模型在 CPU 上可能很慢，请换一个助手或更小的模型。",
+      "providerRate": "{{provider}} 已达到用量或速率上限。",
+      "providerNetwork": "无法连接到 {{provider}}。",
+      "providerIneligible": "{{provider}} 不可用于 Smart Terminal。",
+      "providerFailed": "{{provider}} 无法回答此请求。"
+    },
+    "folderEntries": "文件夹条目名称",
+    "helper": "AI 助手",
+    "helperDescription": "选择提供方、模型、仅本地模式、上下文、同意提示，以及适用于 Codex 和未验证版本的高级 CLI 选项。",
+    "keyError": "无法更新此密钥。",
+    "lmstudioUrl": "LM Studio 服务器 URL",
+    "local": "在此计算机上",
+    "localOnly": "仅本地模式",
+    "model": "模型",
+    "ollamaUrl": "Ollama 服务器 URL",
+    "output": "失败命令的输出",
+    "provider": "提供方",
+    "providerError": "无法加载 AI 提供方。",
+    "providers": "AI 提供方",
+    "providersDescription": "管理提供方 API 密钥以及 Ollama 和 LM Studio 的本地服务器 URL。",
+    "recentCommands": "此窗格中的最近命令",
+    "remove": "移除",
+    "reset": "重置同意提示",
+    "resetDone": "提供方将再次请求同意。",
+    "router": "通过路由器",
+    "ruleExample": "示例：{ \"git add\": \"trust\" }。使用前缀或 /regex/ 作为键。",
+    "rulesError": "请输入一个 JSON 对象，将有效的前缀或正则表达式映射为“trust”。",
+    "safety": "安全（高级）",
+    "safetyDescription": "信任规则可以将“会修改内容”的命令标记为可信，但不能将危险命令标记为可信。",
+    "save": "保存",
+    "secure": "已保存到安全存储。",
+    "session": "仅在本次会话中保存：此计算机没有安全密钥存储。",
+    "suggestArg": "参数",
+    "suggestBranch": "Git 分支",
+    "suggestCommand": "命令",
+    "suggestFile": "文件",
+    "suggestFolder": "文件夹",
+    "suggestHistory": "最近命令",
+    "suggestIgnore": "不再建议所选项（Shift+Delete）",
+    "suggestList": "命令建议",
+    "suggestOption": "选项",
+    "suggestScript": "包脚本",
+    "suggestSubcommand": "子命令",
+    "trustRules": "信任规则",
+    "unverified": "启用未验证的 CLI 版本",
+    "unverifiedWarning": "允许使用已验证纯文本范围之外的版本。",
+    "urlError": "请输入不含凭据、查询参数或片段的 HTTP 或 HTTPS URL。"
+  },
+  "systemPermissions": {
+    "title": "系统权限",
+    "description": "查看此计算机上运行的工具的访问权限和设置。",
+    "fix": "修复…",
+    "fixLabel": "修复{{permission}}",
+    "labels": {
+      "win-microphone": "桌面应用的麦克风访问权限",
+      "win-notifications": "SleepBanana 通知",
+      "win-focus": "专注 / 请勿打扰",
+      "win-screen": "屏幕捕获",
+      "win-control": "控制其他应用",
+      "win-folders": "受控文件夹访问",
+      "win-smartscreen": "SmartScreen 和下载的命令行工具",
+      "linux-screen": "屏幕捕获门户",
+      "linux-audio": "麦克风输入",
+      "linux-notifications": "通知服务",
+      "linux-accessibility": "无障碍总线",
+      "linux-flatpak": "Flatpak 沙箱",
+      "linux-snap": "Snap 沙箱",
+      "linux-cli": "下载的命令行工具和 AppImage 文件"
+    },
+    "steps": {
+      "win-microphone": "打开“隐私和安全性 → 麦克风”，允许桌面应用使用麦克风。",
+      "win-notifications": "在“系统 → 通知”中启用 SleepBanana 的通知。",
+      "win-focus": "在“系统 → 通知”中检查“请勿打扰”及其优先通知例外。",
+      "win-screen": "如果受管理的设备禁止屏幕捕获，请向管理员咨询相关策略。",
+      "win-control": "尽可能在不提升权限的情况下运行目标应用。",
+      "win-folders": "在“Windows 安全中心 → 勒索软件防护”中查看被阻止的活动。如果受信任的应用需要写入受保护的文件夹，请允许其访问。",
+      "win-smartscreen": "核实发布者，并从其官方来源下载已签名的版本。",
+      "linux-screen": "在 Wayland 下，请使用桌面环境的屏幕选择器。如果选择器未出现，请检查是否已安装该桌面环境的门户后端。",
+      "linux-audio": "打开声音设置，选择输入设备并检查输入电平。",
+      "linux-notifications": "打开通知设置并启用通知。如果使用精简桌面环境，请为当前会话启动通知服务。",
+      "linux-accessibility": "打开无障碍设置并启用辅助技术。Wayland 仍可能限制对其他应用的控制。",
+      "linux-flatpak": "在 Flatpak 权限设置中检查此应用的麦克风和文件夹访问权限。",
+      "linux-snap": "打开此应用的 Snap 权限设置，检查麦克风和文件夹的连接。",
+      "linux-cli": "对于从可信来源下载的文件，请在文件属性中检查执行权限。如果 AppImage 报告 FUSE 错误，请按照所用发行版的说明配置 FUSE。"
+    },
+    "notes": {
+      "win-screen": "Windows 通常允许屏幕捕获，不会弹出权限提示。",
+      "win-control": "Windows UI 自动化通常不会请求权限。以提升的权限运行的应用可能会限制控制。",
+      "win-smartscreen": "SmartScreen 或 Defender 可能会阻止未签名的工具。",
+      "linux-screen": "Wayland 使用门户来选择共享内容，X11 不需要该门户。",
+      "linux-flatpak": "Flatpak 可能会限制对音频设备和文件夹的访问。",
+      "linux-snap": "Snap 连接可能会限制对音频设备和文件夹的访问。",
+      "linux-cli": "命令行工具需要执行权限。部分 AppImage 还需要 FUSE。"
+    },
+    "status": {
+      "unknown": "未知",
+      "enabled": "开启",
+      "disabled": "关闭",
+      "available": "可用",
+      "unavailable": "不可用",
+      "note": "信息",
+      "not-required": "无需授权",
+      "priority-only": "仅优先通知",
+      "alarms-only": "仅闹钟",
+      "audit": "仅审核",
+      "disk-only": "仅磁盘更改"
+    }
+  },
+  "projectPicker": {
+    "sources": "项目来源",
+    "source": {
+      "local": "本机",
+      "drive": "Google Drive",
+      "clone": "从 URL 或 GitHub 克隆",
+      "ssh": "SSH 主机",
+      "server": "远程 SleepBanana 服务器"
+    },
+    "pairDrive": "配对 SleepBanana 扩展程序以打开 Google Drive 文件夹",
+    "drivePermissionRequired": "在扩展程序中允许访问 Google Drive",
+    "driveSignedOut": "在扩展程序中登录 Google Drive",
+    "driveAdded": "已添加文件夹。将在浏览器中打开。",
+    "driveConnected": "已连接",
+    "driveConnect": "连接",
+    "driveConnecting": "正在连接…",
+    "driveConnectCancelled": "已取消连接。",
+    "driveNextPage": "前往下一页",
+    "driveMyDrive": "我的云端硬盘",
+    "driveEmpty": "未找到文件夹。",
+    "driveRetry": "重试",
+    "driveProfile": "浏览器配置文件",
+    "driveLoadError": "无法加载 Google Drive 文件夹。",
+    "driveConnectError": "无法连接 Google Drive 文件夹。",
+    "nameColumn": "名称",
+    "sizeColumn": "大小",
+    "modifiedColumn": "修改时间",
+    "chooseFolder": "选择文件夹",
+    "historyAction": "查找与智能体一起使用过的项目",
+    "historyLoading": "正在查找本地项目…",
+    "historyError": "无法搜索项目历史记录。请手动选择文件夹。",
+    "historyEmpty": "未找到之前使用过的本地项目。",
+    "historyPartial": "部分项目可能尚未显示。请重新打开列表查看，或手动选择文件夹。",
+    "historyHint": "选择一个要添加的文件夹。不会导入任何对话。",
+    "historyAdded": "已添加",
+    "historyLastUsed": "上次使用：{{date}}",
+    "staleSelection": "所选文件夹已不可用。请选择其他文件夹。",
+    "goHome": "前往主目录",
+    "loading": "正在加载文件夹…",
+    "move": "移动选区",
+    "open": "打开",
+    "up": "上一级",
+    "close": "关闭",
+    "add": "添加项目",
+    "path": "文件夹路径",
+    "go": "前往",
+    "places": "位置",
+    "home": "主目录",
+    "projects": "项目与工作区",
+    "filter": "筛选文件夹",
+    "noMatch": "没有匹配的文件夹",
+    "empty": "没有文件夹",
+    "hidden": "显示隐藏文件夹",
+    "finder": "在访达中选择…",
+    "native": "选择文件夹…",
+    "cancel": "取消",
+    "folders": "文件夹",
+    "moreFolders": "另有 {{count}} 个文件夹，输入文字可筛选",
+    "partialListing": "文件夹扫描超时。仅显示已找到的文件夹。"
+  },
+  "desktopPage": {
+    "automationsDescription": "管理自动化任务并查看运行记录。",
+    "taskDescription": "按来源浏览和管理任务。",
+    "mobileDescription": "将手机与这台计算机配对。",
+    "spaceDescription": "查看工作区存储用量并释放磁盘空间。"
+  },
+  "agentsDashboard": {
+    "viewMode": "仪表板视图",
+    "view": {
+      "list": "列表",
+      "board": "看板"
+    },
+    "popout": "在独立窗口中打开"
   }
 }
