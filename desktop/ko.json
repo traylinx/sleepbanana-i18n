@@ -21996,7 +21996,9 @@
         "launching": "채팅 여는 중…"
       },
       "moveToFloatingWorkspace": "플로팅 워크스페이스로 이동",
-      "moveToMainWindow": "메인 창으로 이동"
+      "moveToMainWindow": "메인 창으로 이동",
+      "commandRunning": "명령 실행 중",
+      "lastCommandExited": "마지막 명령이 코드 {{code}}(으)로 종료됨"
     },
     "browser": {
       "askOperatorSelection": "Operator에 질문",
@@ -23052,6 +23054,17 @@
     "agentHookV2RestartBanner": {
       "title": "상태 업데이트를 계속 받으려면 이 에이전트를 다시 시작하세요",
       "body": "이 에이전트가 실행되는 동안 SleepBanana가 로컬 에이전트 훅을 전용 소켓으로 전환했습니다."
+    },
+    "composer": {
+      "footer": {
+        "erroredExecutionAttach": "⌘⇧L 마지막 오류 첨부",
+        "erroredExecutionAttachWin": "Ctrl+Shift+L 마지막 오류 첨부",
+        "slashCommand": "↵ 슬래시 명령 실행 · Esc 취소",
+        "conversationContinuation": "↵ 대화 이어가기 · Esc 셸로 돌아가기",
+        "autodetectedAiOverride": "질문 모드 감지됨 · ⌘I 또는 !로 셸",
+        "autodetectedAiOverrideWin": "질문 모드 감지됨 · Alt+I 또는 !로 셸",
+        "default": "↵ 실행 · ⇧↵ 줄바꿈 · Tab 완성 · Ctrl+R 검색"
+      }
     }
   },
   "fileSearch": {
@@ -24789,5 +24802,73 @@
       "board": "보드"
     },
     "popout": "별도 창에서 열기"
+  },
+  "terminalBlocks": {
+    "executionHistoryRegion": "터미널 실행 기록",
+    "bookmarkedExecutions": "북마크된 실행",
+    "jumpBookmark": "북마크 {{n}}(으)로 이동",
+    "filterOutput": "블록 출력 필터",
+    "filterPlaceholder": "출력 줄 필터링…",
+    "filterRegex": "정규 표현식",
+    "filterCase": "대소문자 구분",
+    "filterInvert": "일치 반전",
+    "contextLines": "문맥",
+    "contextLinesLabel": "컨텍스트 줄 수",
+    "invalidRegex": "잘못된 정규식",
+    "copyFiltered": "필터링된 출력 복사",
+    "closeFilter": "필터 닫기",
+    "exitFailed": "종료 코드 {{code}}",
+    "exitSuccess": "종료 코드 0",
+    "untitledCommand": "(명령)",
+    "copyCommand": "명령 복사",
+    "copyOutput": "출력 복사",
+    "copiedCommand": "명령 복사됨",
+    "copiedOutput": "출력 복사됨",
+    "outputShort": "출력",
+    "reinput": "다시 입력",
+    "reinputWithSudo": "sudo로 다시 입력",
+    "toggleBookmark": "북마크 전환",
+    "attachToAi": "질문에 첨부",
+    "outputTruncated": "출력이 1,000줄 / 256KB로 잘렸습니다"
+  },
+  "terminalComposer": {
+    "inputLabel": "터미널 명령 입력기",
+    "shellPlaceholder": "명령을 입력하세요…",
+    "aiPlaceholder": "명령이나 설명을 질문하세요…",
+    "runCommand": "명령 실행",
+    "voiceDictation": "음성 받아쓰기",
+    "classicPs1": "클래식 PS1",
+    "switchedClassic": "클래식 터미널 프롬프트로 전환됨",
+    "pendingShellReady": "셸 준비 대기 중 — Esc로 취소",
+    "cancelPendingDraft": "대기 중인 명령 취소",
+    "collapsedAltScreen": "입력기가 클래식 터미널로 접혔습니다",
+    "collapsedTransition": "입력기가 클래식 터미널로 접혔습니다",
+    "stateUnknownWarning": "입력기가 접혔습니다. 명령 상태가 불확실하므로 터미널을 확인하세요",
+    "zeroStateTitle": "다음 명령을 입력할 준비가 되었습니다",
+    "unrecognizedCommandHint": "인식할 수 없는 명령",
+    "inspectorFallback": "셸 토큰",
+    "completionsLabel": "명령 자동 완성",
+    "slashMenuLabel": "슬래시 명령",
+    "mentionMenuLabel": "컨텍스트 참조 첨부",
+    "workflowHints": "Shift+Tab 다음 인수 · ↵ 삽입 · Esc 종료",
+    "workflowInsert": "삽입",
+    "cancel": "취소",
+    "modeAsk": "질문",
+    "modeShell": "셸"
+  },
+  "terminalSearch": {
+    "categories": "검색 범주",
+    "exitCode": "종료 코드 {{code}}",
+    "exitUnknown": "종료 코드 알 수 없음",
+    "selectItem": "세부 정보를 보려면 항목을 선택하세요."
+  },
+  "terminalAi": {
+    "exchangeLabel": "터미널 질문 보기",
+    "escForTerminal": "← ESC로 터미널 복귀",
+    "pressEscAgain": "ESC를 다시 눌러 중단하고 돌아가기",
+    "runCommand": "실행 ↵",
+    "confirmDangerousRun": "위험한 명령 실행 확인 ↵",
+    "copyCommand": "복사",
+    "editCommand": "편집"
   }
 }

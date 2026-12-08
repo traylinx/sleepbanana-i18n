@@ -22319,7 +22319,9 @@
         "launching": "Otwieranie czatu..."
       },
       "moveToMainWindow": "Przenieś do okna głównego",
-      "moveToFloatingWorkspace": "Przenieś do pływającej przestrzeni roboczej"
+      "moveToFloatingWorkspace": "Przenieś do pływającej przestrzeni roboczej",
+      "commandRunning": "Polecenie działa",
+      "lastCommandExited": "Ostatnie polecenie zakończone kodem {{code}}"
     },
     "browser": {
       "askOperatorSelection": "Zapytaj Operatora",
@@ -22999,7 +23001,18 @@
       "cancel": "Anuluj",
       "confirm": "Uruchom ponownie i zakończ procesy"
     },
-    "restartedInputNotSent": "Terminal uruchomił się ponownie podczas pisania, więc część wprowadzonego tekstu mogła do niego nie dotrzeć. Sprawdź nową powłokę, zanim wpiszesz go ponownie."
+    "restartedInputNotSent": "Terminal uruchomił się ponownie podczas pisania, więc część wprowadzonego tekstu mogła do niego nie dotrzeć. Sprawdź nową powłokę, zanim wpiszesz go ponownie.",
+    "composer": {
+      "footer": {
+        "erroredExecutionAttach": "⌘⇧L Dołącz ostatni błąd",
+        "erroredExecutionAttachWin": "Ctrl+Shift+L Dołącz ostatni błąd",
+        "slashCommand": "↵ Uruchom polecenie · Esc Anuluj",
+        "conversationContinuation": "↵ Kontynuuj rozmowę · Esc Wróć do powłoki",
+        "autodetectedAiOverride": "Wykryto pytanie · ⌘I lub ! dla Shell",
+        "autodetectedAiOverrideWin": "Wykryto pytanie · Alt+I lub ! dla Shell",
+        "default": "↵ Uruchom · ⇧↵ Nowa linia · Tab Uzupełnij · Ctrl+R Szukaj"
+      }
+    }
   },
   "fileExplorer": {
     "root": {
@@ -24860,5 +24873,73 @@
       "board": "Tablica"
     },
     "popout": "Otwórz w osobnym oknie"
+  },
+  "terminalBlocks": {
+    "executionHistoryRegion": "Historia wykonań terminala",
+    "bookmarkedExecutions": "Zapisane zakładki",
+    "jumpBookmark": "Przejdź do zakładki {{n}}",
+    "filterOutput": "Filtruj wynik bloku",
+    "filterPlaceholder": "Filtruj linie wyniku…",
+    "filterRegex": "Wyrażenie regularne",
+    "filterCase": "Rozróżniaj wielkość liter",
+    "filterInvert": "Odwróć dopasowania",
+    "contextLines": "Ktx",
+    "contextLinesLabel": "Linie kontekstu",
+    "invalidRegex": "Nieprawidłowy regex",
+    "copyFiltered": "Kopiuj przefiltrowany wynik",
+    "closeFilter": "Zamknij filtr",
+    "exitFailed": "Zakończono kodem {{code}}",
+    "exitSuccess": "Zakończono kodem 0",
+    "untitledCommand": "(polecenie)",
+    "copyCommand": "Kopiuj polecenie",
+    "copyOutput": "Kopiuj wynik",
+    "copiedCommand": "Skopiowano polecenie",
+    "copiedOutput": "Skopiowano wynik",
+    "outputShort": "Wyn",
+    "reinput": "Wpisz ponownie",
+    "reinputWithSudo": "Wpisz ponownie z sudo",
+    "toggleBookmark": "Przełącz zakładkę",
+    "attachToAi": "Dołącz do pytania",
+    "outputTruncated": "Wynik skrócony do 1000 linii / 256 KB"
+  },
+  "terminalComposer": {
+    "inputLabel": "Edytor poleceń terminala",
+    "shellPlaceholder": "Wpisz polecenie…",
+    "aiPlaceholder": "Zapytaj o polecenie lub wyjaśnienie…",
+    "runCommand": "Uruchom polecenie",
+    "voiceDictation": "Dyktowanie głosowe",
+    "classicPs1": "Klasyczny PS1",
+    "switchedClassic": "Przełączono na klasyczny terminal",
+    "pendingShellReady": "Oczekiwanie na powłokę — Esc aby anulować",
+    "cancelPendingDraft": "Anuluj oczekujące polecenie",
+    "collapsedAltScreen": "Edytor zwinięty do klasycznego terminala",
+    "collapsedTransition": "Edytor zwinięty do klasycznego terminala",
+    "stateUnknownWarning": "Edytor zwinięty; sprawdź terminal, stan polecenia jest niepewny",
+    "zeroStateTitle": "Gotowy na kolejne polecenie",
+    "unrecognizedCommandHint": "Nierozpoznane polecenie",
+    "inspectorFallback": "Token powłoki",
+    "completionsLabel": "Uzupełnienia poleceń",
+    "slashMenuLabel": "Polecenia ukośnikowe",
+    "mentionMenuLabel": "Dołącz odniesienie",
+    "workflowHints": "Shift+Tab Następny arg · ↵ Wstaw · Esc Wyjdź",
+    "workflowInsert": "Wstaw",
+    "cancel": "Anuluj",
+    "modeAsk": "Zapytaj",
+    "modeShell": "Shell"
+  },
+  "terminalSearch": {
+    "categories": "Kategorie wyszukiwania",
+    "exitCode": "Kod wyjścia {{code}}",
+    "exitUnknown": "Nieznany kod wyjścia",
+    "selectItem": "Wybierz wpis, aby zobaczyć szczegóły."
+  },
+  "terminalAi": {
+    "exchangeLabel": "Widok pytań w terminalu",
+    "escForTerminal": "← ESC do terminala",
+    "pressEscAgain": "Naciśnij ESC ponownie, aby przerwać i wrócić",
+    "runCommand": "Uruchom ↵",
+    "confirmDangerousRun": "Potwierdź ryzykowne uruchomienie ↵",
+    "copyCommand": "Kopiuj",
+    "editCommand": "Edytuj"
   }
 }

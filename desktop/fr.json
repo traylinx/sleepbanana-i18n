@@ -22159,7 +22159,9 @@
         "launching": "Ouverture de la discussion…"
       },
       "moveToFloatingWorkspace": "Déplacer vers l’Espace de travail flottant",
-      "moveToMainWindow": "Déplacer vers la Fenêtre principale"
+      "moveToMainWindow": "Déplacer vers la Fenêtre principale",
+      "commandRunning": "Commande en cours",
+      "lastCommandExited": "Dernière commande terminée avec le code {{code}}"
     },
     "browser": {
       "askOperatorSelection": "Interroger Operator",
@@ -23053,6 +23055,17 @@
     "agentHookV2RestartBanner": {
       "title": "Redémarrez cet agent pour continuer à recevoir les mises à jour d’état",
       "body": "SleepBanana a transféré les hooks des agents locaux vers un socket privé alors que cet agent était déjà en cours d’exécution."
+    },
+    "composer": {
+      "footer": {
+        "erroredExecutionAttach": "⌘⇧L Joindre la dernière erreur",
+        "erroredExecutionAttachWin": "Ctrl+Maj+L Joindre la dernière erreur",
+        "slashCommand": "↵ Exécuter la commande slash · Échap Annuler",
+        "conversationContinuation": "↵ Poursuivre la conversation · Échap Retour au shell",
+        "autodetectedAiOverride": "Demande détectée · ⌘I ou ! pour Shell",
+        "autodetectedAiOverrideWin": "Demande détectée · Alt+I ou ! pour Shell",
+        "default": "↵ Exécuter · ⇧↵ Nouvelle ligne · Tab Compléter · Ctrl+R Rechercher"
+      }
     }
   },
   "fileSearch": {
@@ -24790,5 +24803,73 @@
       "board": "Tableau"
     },
     "popout": "Ouvrir dans une fenêtre séparée"
+  },
+  "terminalBlocks": {
+    "executionHistoryRegion": "Historique d’exécution du terminal",
+    "bookmarkedExecutions": "Exécutions enregistrées",
+    "jumpBookmark": "Aller au signet {{n}}",
+    "filterOutput": "Filtrer la sortie du bloc",
+    "filterPlaceholder": "Filtrer les lignes de sortie…",
+    "filterRegex": "Expression régulière",
+    "filterCase": "Respecter la casse",
+    "filterInvert": "Inverser la sélection",
+    "contextLines": "Ctx",
+    "contextLinesLabel": "Lignes de contexte",
+    "invalidRegex": "Regex invalide",
+    "copyFiltered": "Copier la sortie filtrée",
+    "closeFilter": "Fermer le filtre",
+    "exitFailed": "Terminé avec le code {{code}}",
+    "exitSuccess": "Terminé avec le code 0",
+    "untitledCommand": "(commande)",
+    "copyCommand": "Copier la commande",
+    "copyOutput": "Copier la sortie",
+    "copiedCommand": "Commande copiée",
+    "copiedOutput": "Sortie copiée",
+    "outputShort": "Sort",
+    "reinput": "Ressaisir",
+    "reinputWithSudo": "Ressaisir avec sudo",
+    "toggleBookmark": "Basculer le signet",
+    "attachToAi": "Joindre à la demande",
+    "outputTruncated": "Sortie tronquée à 1 000 lignes / 256 Ko"
+  },
+  "terminalComposer": {
+    "inputLabel": "Éditeur de commande terminal",
+    "shellPlaceholder": "Saisir une commande…",
+    "aiPlaceholder": "Demander une commande ou une explication…",
+    "runCommand": "Exécuter la commande",
+    "voiceDictation": "Dictée vocale",
+    "classicPs1": "PS1 classique",
+    "switchedClassic": "Basculé vers le terminal classique",
+    "pendingShellReady": "En attente du shell — Échap pour annuler",
+    "cancelPendingDraft": "Annuler la commande en attente",
+    "collapsedAltScreen": "Éditeur replié vers le terminal classique",
+    "collapsedTransition": "Éditeur replié vers le terminal classique",
+    "stateUnknownWarning": "Éditeur replié ; vérifiez le terminal car l’état de la commande est incertain",
+    "zeroStateTitle": "Prêt pour votre prochaine commande",
+    "unrecognizedCommandHint": "Commande non reconnue",
+    "inspectorFallback": "Jeton shell",
+    "completionsLabel": "Complétions de commande",
+    "slashMenuLabel": "Commandes slash",
+    "mentionMenuLabel": "Joindre une référence",
+    "workflowHints": "Maj+Tab Arg suivant · ↵ Insérer · Échap Quitter",
+    "workflowInsert": "Insérer",
+    "cancel": "Annuler",
+    "modeAsk": "Demander",
+    "modeShell": "Shell"
+  },
+  "terminalSearch": {
+    "categories": "Catégories de recherche",
+    "exitCode": "Code de sortie {{code}}",
+    "exitUnknown": "Sortie inconnue",
+    "selectItem": "Sélectionnez une entrée pour voir les détails."
+  },
+  "terminalAi": {
+    "exchangeLabel": "Échange d’aide du terminal",
+    "escForTerminal": "← ÉCHAP pour le terminal",
+    "pressEscAgain": "Appuyez encore sur ÉCHAP pour annuler et revenir",
+    "runCommand": "Exécuter ↵",
+    "confirmDangerousRun": "Confirmer l’exécution dangereuse ↵",
+    "copyCommand": "Copier",
+    "editCommand": "Modifier"
   }
 }

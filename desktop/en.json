@@ -22563,7 +22563,9 @@
         "launching": "Opening chat…"
       },
       "moveToMainWindow": "Move to Main Window",
-      "moveToFloatingWorkspace": "Move to Floating Workspace"
+      "moveToFloatingWorkspace": "Move to Floating Workspace",
+      "commandRunning": "Command running",
+      "lastCommandExited": "Last command exited with code {{code}}"
     },
     "browser": {
       "askOperatorSelection": "Ask Operator",
@@ -23085,7 +23087,18 @@
       "cancel": "Cancel",
       "confirm": "Restart and end processes"
     },
-    "restartedInputNotSent": "The terminal restarted while you were typing, so some input may not have reached it. Check the new shell before typing it again."
+    "restartedInputNotSent": "The terminal restarted while you were typing, so some input may not have reached it. Check the new shell before typing it again.",
+    "composer": {
+      "footer": {
+        "erroredExecutionAttach": "⌘⇧L Attach last error to ask",
+        "erroredExecutionAttachWin": "Ctrl+Shift+L Attach last error to ask",
+        "slashCommand": "↵ Run slash command · Esc Cancel",
+        "conversationContinuation": "↵ Continue conversation · Esc Return to shell",
+        "autodetectedAiOverride": "Auto-detected Ask · ⌘I or ! for Shell",
+        "autodetectedAiOverrideWin": "Auto-detected Ask · Alt+I or ! for Shell",
+        "default": "↵ Run · ⇧↵ Newline · Tab Complete · Ctrl+R Search"
+      }
+    }
   },
   "fileExplorer": {
     "root": {
@@ -24708,5 +24721,73 @@
       "board": "Board"
     },
     "popout": "Pop out"
+  },
+  "terminalBlocks": {
+    "executionHistoryRegion": "Terminal execution history",
+    "bookmarkedExecutions": "Bookmarked executions",
+    "jumpBookmark": "Jump to bookmarked execution {{n}}",
+    "filterOutput": "Filter block output",
+    "filterPlaceholder": "Filter output lines…",
+    "filterRegex": "Regular expression",
+    "filterCase": "Match case",
+    "filterInvert": "Invert matches",
+    "contextLines": "Ctx",
+    "contextLinesLabel": "Context lines",
+    "invalidRegex": "Invalid regex",
+    "copyFiltered": "Copy filtered output",
+    "closeFilter": "Close filter",
+    "exitFailed": "Exited with code {{code}}",
+    "exitSuccess": "Exited with code 0",
+    "untitledCommand": "(command)",
+    "copyCommand": "Copy command",
+    "copyOutput": "Copy output",
+    "copiedCommand": "Copied command",
+    "copiedOutput": "Copied output",
+    "outputShort": "Out",
+    "reinput": "Reinput",
+    "reinputWithSudo": "Reinput with sudo",
+    "toggleBookmark": "Toggle bookmark",
+    "attachToAi": "Attach to ask",
+    "outputTruncated": "Output truncated to 1,000 lines / 256 KB"
+  },
+  "terminalComposer": {
+    "inputLabel": "Terminal command composer",
+    "shellPlaceholder": "Type a command…",
+    "aiPlaceholder": "Ask for a command or explanation…",
+    "runCommand": "Run command",
+    "voiceDictation": "Voice dictation",
+    "classicPs1": "Classic PS1",
+    "switchedClassic": "Switched to classic terminal prompt",
+    "pendingShellReady": "Pending shell ready — Esc to cancel",
+    "cancelPendingDraft": "Cancel pending command",
+    "collapsedAltScreen": "Composer collapsed to classic terminal",
+    "collapsedTransition": "Composer collapsed to classic terminal",
+    "stateUnknownWarning": "Composer collapsed; check terminal because command state is uncertain",
+    "zeroStateTitle": "Ready for your next command",
+    "unrecognizedCommandHint": "Unrecognized command",
+    "inspectorFallback": "Shell token",
+    "completionsLabel": "Command completions",
+    "slashMenuLabel": "Slash commands",
+    "mentionMenuLabel": "Attach context reference",
+    "workflowHints": "Shift+Tab Next arg · ↵ Insert · Esc Exit",
+    "workflowInsert": "Insert",
+    "cancel": "Cancel",
+    "modeAsk": "Ask",
+    "modeShell": "Shell"
+  },
+  "terminalSearch": {
+    "categories": "Search categories",
+    "exitCode": "Exit code {{code}}",
+    "exitUnknown": "Exit unknown",
+    "selectItem": "Select an entry to inspect details."
+  },
+  "terminalAi": {
+    "exchangeLabel": "Terminal ask exchange",
+    "escForTerminal": "← ESC for terminal",
+    "pressEscAgain": "Press ESC again to cancel stream & return",
+    "runCommand": "Run ↵",
+    "confirmDangerousRun": "Confirm dangerous run ↵",
+    "copyCommand": "Copy",
+    "editCommand": "Edit"
   }
 }
