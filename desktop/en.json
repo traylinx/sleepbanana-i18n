@@ -1,4 +1,240 @@
 {
+  "systemPermissions": {
+    "title": "System Permissions",
+    "description": "Review access and settings for tools running on this computer.",
+    "fix": "Fix…",
+    "fixLabel": "Fix {{permission}}",
+    "labels": {
+      "win-microphone": "Desktop microphone access",
+      "win-notifications": "SleepBanana notifications",
+      "win-focus": "Focus / Do Not Disturb",
+      "win-screen": "Screen capture",
+      "win-control": "Control other apps",
+      "win-folders": "Controlled folder access",
+      "win-smartscreen": "SmartScreen and downloaded CLIs",
+      "linux-screen": "Screen capture portal",
+      "linux-audio": "Microphone input",
+      "linux-notifications": "Notification service",
+      "linux-accessibility": "Accessibility bus",
+      "linux-flatpak": "Flatpak sandbox",
+      "linux-snap": "Snap sandbox",
+      "linux-cli": "Downloaded CLIs and AppImages"
+    },
+    "steps": {
+      "win-microphone": "Open Privacy & security → Microphone and allow desktop apps to use the microphone.",
+      "win-notifications": "In System → Notifications, enable notifications for SleepBanana.",
+      "win-focus": "In System → Notifications, review Do Not Disturb and its priority exceptions.",
+      "win-screen": "If screen capture is blocked on a managed device, ask your administrator about its capture policy.",
+      "win-control": "Run the target app without elevation when possible.",
+      "win-folders": "In Windows Security → Ransomware protection, review blocked activity. Allow a trusted app if it needs to write to a protected folder.",
+      "win-smartscreen": "Verify the publisher and download a signed release from its official source.",
+      "linux-screen": "On Wayland, use your desktop’s screen picker. If it does not appear, check that the desktop’s portal backend is installed.",
+      "linux-audio": "Open Sound settings, select an input device and check its input level.",
+      "linux-notifications": "Open notification settings and enable notifications. On a minimal desktop, start a notification service for your session.",
+      "linux-accessibility": "Open Accessibility settings and enable assistive technology. Wayland may still limit control of other apps.",
+      "linux-flatpak": "Review this app’s microphone and folder permissions in your Flatpak permission settings.",
+      "linux-snap": "Open the app’s Snap permissions and review the microphone and folder connections.",
+      "linux-cli": "For a trusted download, check the file’s execute permission in its properties. If an AppImage reports a FUSE error, follow your distribution’s FUSE setup instructions."
+    },
+    "notes": {
+      "win-screen": "Windows normally allows screen capture without a permission prompt.",
+      "win-control": "Windows UI Automation normally needs no prompt. Elevated apps can limit control.",
+      "win-smartscreen": "SmartScreen or Defender may block unsigned tools.",
+      "linux-screen": "Wayland uses a portal to choose what to share; X11 does not require this portal.",
+      "linux-flatpak": "Flatpak can restrict audio devices and access to folders.",
+      "linux-snap": "Snap connections can restrict audio devices and access to folders.",
+      "linux-cli": "Command-line tools need execute permission. Some AppImages also require FUSE."
+    },
+    "status": {
+      "unknown": "Unknown",
+      "enabled": "On",
+      "disabled": "Off",
+      "available": "Available",
+      "unavailable": "Unavailable",
+      "note": "Information",
+      "not-required": "Not required",
+      "priority-only": "Priority only",
+      "alarms-only": "Alarms only",
+      "audit": "Audit only",
+      "disk-only": "Disk changes only"
+    }
+  },
+  "projectPicker": {
+    "sources": "Project sources",
+    "source": {
+      "local": "Local",
+      "drive": "Google Drive",
+      "clone": "Clone from URL / GitHub",
+      "ssh": "SSH host",
+      "server": "Remote SleepBanana server"
+    },
+    "pairDrive": "Pair the SleepBanana extension to open Google Drive folders",
+    "drivePermissionRequired": "Allow Drive access in the extension",
+    "driveSignedOut": "Sign in to Google Drive in the extension",
+    "driveAdded": "Added. It opens in your browser.",
+    "driveConnected": "Connected",
+    "driveConnect": "Connect",
+    "driveConnecting": "Connecting…",
+    "driveConnectCancelled": "Connection cancelled.",
+    "driveNextPage": "Next page",
+    "driveMyDrive": "My Drive",
+    "driveEmpty": "No folders found.",
+    "driveRetry": "Retry",
+    "driveProfile": "Browser profile",
+    "driveLoadError": "Could not load Google Drive folders.",
+    "driveConnectError": "Could not connect Google Drive folder.",
+    "nameColumn": "Name",
+    "sizeColumn": "Size",
+    "modifiedColumn": "Modified",
+    "chooseFolder": "Choose folder",
+    "historyAction": "Find projects you used with your agents",
+    "historyLoading": "Finding local projects…",
+    "historyError": "Could not search project history. Choose a folder manually.",
+    "historyEmpty": "No previous local projects found.",
+    "historyPartial": "Some projects may still be missing. Reopen this list to check again, or choose a folder manually.",
+    "historyHint": "Choose one folder to add. No conversations are imported.",
+    "historyAdded": "Already added",
+    "historyLastUsed": "Last used {{date}}",
+    "staleSelection": "The selected folder is no longer available. Choose another folder.",
+    "goHome": "Go home",
+    "loading": "Loading folders…",
+    "move": "Move",
+    "open": "Open",
+    "up": "Up",
+    "close": "Close",
+    "add": "Add project",
+    "path": "Folder path",
+    "go": "Go",
+    "places": "Places",
+    "home": "Home",
+    "projects": "Projects & workspaces",
+    "filter": "Filter folders",
+    "noMatch": "No matching folders",
+    "empty": "No folders",
+    "hidden": "Show hidden folders",
+    "finder": "Choose in Finder…",
+    "native": "Choose folder…",
+    "cancel": "Cancel",
+    "folders": "Folders",
+    "moreFolders": "{{count}} more folders, type to filter",
+    "partialListing": "Folder scan timed out. Showing available folders."
+  },
+  "desktopPage": {
+    "automationsDescription": "Manage automations and review their runs.",
+    "taskDescription": "Browse and manage tasks by source.",
+    "mobileDescription": "Pair your phone with this desktop.",
+    "spaceDescription": "Review workspace storage and reclaim disk space."
+  },
+  "smartTerminal": {
+    "suggestHistory": "Recent command",
+    "suggestFolder": "Folder",
+    "suggestFile": "File",
+    "suggestBranch": "Git branch",
+    "suggestScript": "Package script",
+    "suggestOption": "Option",
+    "suggestArg": "Argument",
+    "suggestSubcommand": "Subcommand",
+    "suggestCommand": "Command",
+    "suggestList": "Command suggestions",
+    "suggestIgnore": "Don't suggest the selected item (Shift+Delete)",
+    "local": "On this computer",
+    "router": "Through a router",
+    "cloud": "Cloud",
+    "providerError": "Could not load AI providers.",
+    "provider": "Provider",
+    "auto": "Auto",
+    "model": "Model",
+    "discoveredDefault": "Discovered default",
+    "localOnly": "Local-only mode",
+    "defaultContext": "Default context",
+    "folderEntries": "Folder entry names",
+    "recentCommands": "Recent commands in this pane",
+    "output": "Failed command output",
+    "reset": "Reset consent notices",
+    "resetDone": "Providers will ask for consent again.",
+    "advanced": "Advanced",
+    "codex": "Enable Codex",
+    "codexWarning": "Codex may read files on this computer while answering",
+    "unverified": "Enable unverified CLI version",
+    "unverifiedWarning": "Allow versions outside the verified text-only range.",
+    "desktopOnly": "Smart Terminal requires the desktop app on this host.",
+    "trustRules": "Trust rules",
+    "ruleExample": "Example: { \"git add\": \"trust\" }. Use a prefix or /regex/ as the key.",
+    "rulesError": "Enter a JSON object with valid prefixes or regular expressions mapped to “trust”.",
+    "save": "Save",
+    "remove": "Remove",
+    "secure": "Saved in secure storage.",
+    "session": "Saved for this session only: this computer has no secure key storage.",
+    "keyError": "Could not update this key.",
+    "ollamaUrl": "Ollama server URL",
+    "lmstudioUrl": "LM Studio server URL",
+    "urlError": "Enter an HTTP or HTTPS URL without credentials, a query, or a fragment.",
+    "helper": "AI helper",
+    "helperDescription": "Choose a provider, model, local-only mode, context, consent notices, and advanced CLI options for Codex and unverified versions.",
+    "safety": "Safety (advanced)",
+    "safetyDescription": "Trust rules can mark “Changes things” commands as trusted. They cannot mark dangerous commands as trusted.",
+    "providers": "AI providers",
+    "providersDescription": "Manage provider API keys and local server URLs for Ollama and LM Studio.",
+    "errors": {
+      "no-provider": "No matching AI helper is available.",
+      "consent-required": "Review what will be sent before allowing this provider.",
+      "boundary-consent": "The helper did not answer. Allow another provider to try?",
+      "ineligible": "This provider is not eligible for this request.",
+      "cancelled": "Request cancelled.",
+      "timeout": "The helper timed out.",
+      "malformed": "The helper did not return a valid answer.",
+      "auth": "The provider rejected the credentials.",
+      "rate": "The provider rate limit was reached.",
+      "network": "The provider could not be reached.",
+      "failed": "The helper request failed.",
+      "providerAuth": "{{provider}} is not logged in or rejected the credentials.",
+      "providerTimeout": "{{provider}} timed out before answering.",
+      "providerLocalTimeout": "{{provider}} timed out. Local models can be slow on CPU — try another helper or a smaller model.",
+      "providerRate": "{{provider}} reached its usage or rate limit.",
+      "providerNetwork": "Could not reach {{provider}}.",
+      "providerIneligible": "{{provider}} is not available for Smart Terminal.",
+      "providerFailed": "{{provider}} could not answer this request."
+    },
+    "cli": {
+      "ineligible": "This CLI is not eligible for text generation.",
+      "notFound": "The CLI executable was not found.",
+      "timeout": "The CLI timed out.",
+      "cancelled": "Text generation was cancelled.",
+      "tooLarge": "The CLI response exceeded the size limit.",
+      "failed": "Text generation failed."
+    }
+  },
+  "smartBlocks": {
+    "actions": "Command actions",
+    "askThis": "Ask this",
+    "changed": "The listener changed. Inspect it again.",
+    "copyCommand": "Copy command",
+    "copyOutput": "Copy output",
+    "copyShown": "Copy command (as shown on screen)",
+    "createFolder": "Create folder {{folder}}",
+    "createPr": "Create pull request",
+    "explain": "Explain",
+    "explainFix": "Explain & fix",
+    "explainSelection": "What would this do?",
+    "inspect": "Inspect port {{port}}",
+    "inspectFailed": "Could not inspect this port.",
+    "listener": "{{name}} · PID {{pid}}",
+    "ms": "{{ms}} ms",
+    "noListener": "No listener found.",
+    "notOwner": "The listener belongs to another user.",
+    "owner": "Owner: {{user}}",
+    "permission": "Permission denied",
+    "permissionDetail": "Check the permissions and ownership of the file, folder, or resource before retrying.",
+    "rerun": "Rerun",
+    "rerunReview": "Review this command before running it again.",
+    "reviewCommand": "Review {{command}}",
+    "seconds": "{{seconds}} s",
+    "started": "Started: {{startTime}}",
+    "stop": "Stop it",
+    "stopFailed": "Could not stop the listener.",
+    "stopped": "Listener stopped.",
+    "unavailable": "Output no longer available"
+  },
   "workspaceSurface": {
     "retryWithDraft": "Send or clear your draft before retrying.",
     "retryBusy": "Wait until the conversation is ready to retry.",
@@ -85,6 +321,17 @@
     "failed": "Failed to open the file."
   },
   "sidebar": {
+    "backgroundAgents": {
+      "single": "1 sub-agent",
+      "multiple": "{{count}} sub-agents",
+      "working": "Working",
+      "ended": "Ended",
+      "unknown": "Unknown",
+      "dismiss": "Dismiss",
+      "done": "Done",
+      "failed": "Failed",
+      "reveal": "Reveal folder"
+    },
     "revealFiltered": {
       "title": "Reveal hidden workspace?",
       "description": "The active workspace is hidden in the sidebar. Revealing it will adjust only the filters hiding it.",
@@ -297,6 +544,24 @@
     "refreshingDetails": "Refreshing check details…"
   },
   "settings": {
+    "providers": {
+      "localOnly": "Manage local model servers on this device.",
+      "featured": "Featured providers",
+      "more": "More",
+      "search": "Search more providers",
+      "noMatches": "No matching providers.",
+      "turnOn": "Turn on",
+      "unchecked": "Not checked",
+      "running": "Running",
+      "stopped": "Not running",
+      "active": "Active",
+      "details": "Details",
+      "rescan": "Rescan",
+      "hooks": "Let SleepBanana see what this agent is doing",
+      "allowCapability": "Allow {{capability}}",
+      "title": "Agents & Providers",
+      "alreadyAllowed": "Already allowed before this update."
+    },
     "chat": {
       "permissionsTitle": "Permissions for new chats",
       "permissionsDescription": "New chats only. Agent-specific defaults are in Settings → Agents.",
@@ -380,7 +645,9 @@
         "korean": "한국어",
         "japanese": "日本語",
         "spanish": "Español",
+        "german": "Deutsch",
         "french": "Français",
+        "polish": "Polski",
         "portuguese": "Português (Brasil)"
       },
       "statusBar": {
@@ -532,6 +799,34 @@
       }
     },
     "agents": {
+      "dynamic": {
+        "title": "Add any CLI",
+        "description": "Find catalog entries or add an installed CLI to use in a local terminal.",
+        "hide": "Hide",
+        "manage": "Add or manage CLIs",
+        "scanError": "Could not read the local CLI list. Try scanning again.",
+        "actionError": "The CLI could not be used. Check its current path and try again.",
+        "addError": "Use a unique name and an installed CLI command or absolute executable path. System tools are not allowed.",
+        "name": "Name",
+        "command": "Command or full path",
+        "add": "Add CLI",
+        "scan": "Scan again",
+        "notFound": "Not installed",
+        "docs": "Documentation",
+        "copyError": "Could not copy the command. Select and copy the text instead.",
+        "copy": "Copy install command",
+        "off": "Turn off",
+        "on": "Turn on",
+        "version": "Check version",
+        "launchError": "Could not launch this CLI. Select a local workspace and check the approved file.",
+        "launch": "Open in terminal",
+        "review": "Approve this executable?",
+        "enableWarning": "Turning on this CLI lets you run this file in a local terminal. Approve only a file you trust.",
+        "versionWarning": "Checking the version runs this file with --version under your account. Approve only a file you trust.",
+        "cancel": "Cancel",
+        "enable": "Approve and turn on",
+        "check": "Approve and check version"
+      },
       "codexTerminalServerIsolation": {
         "title": "Run each Codex terminal on its own server",
         "description": "Keeps SleepBanana's status and closing tabs working correctly. Turn off to use Codex's shared server and its agents overview. Applies to new terminals."
@@ -554,7 +849,7 @@
       "defaultOpensAs": "Open {{value0}} as",
       "defaultOpensAsChat": "Chat",
       "defaultOpensAsCli": "CLI",
-      "defaultOpensAsScope": "Applies to new {{value0}} sessions launched from this computer, including on paired hosts. Matches its Providers switch.",
+      "defaultOpensAsScope": "Applies to new {{value0}} sessions launched from this computer, including on paired hosts.",
       "save": "Save",
       "clearDefault": "Clear default agent",
       "autoPermissions": "Auto",
@@ -666,6 +961,8 @@
       "description": "Connect an installed CLI to its supported hooks and Headroom MCP server. Council enrollment is separate.",
       "refresh": "Refresh",
       "scanning": "Scanning for local agents…",
+      "lastChecked": "Last checked {{time}}",
+      "connectionUnavailable": "This host cannot change agent connections.",
       "scanComplete": "Scan complete.",
       "scanUnknown": "Scan could not confirm local agents.",
       "noScan": "No scan results yet.",
@@ -760,6 +1057,7 @@
         "supersededByNewerDecision": "Superseded by a newer change.",
         "invalidHost": "Unrecognized agent host.",
         "symlinkOutsideApprovedRoots": "Refused to write outside approved configuration folders.",
+        "scanTimedOut": "The previous check took too long. Refresh to check again.",
         "shellHydrationFailed": "Could not load the shell environment for this check.",
         "localAgentDetectionFailed": "Local agent scan failed.",
         "hookInspectionFailed": "Could not inspect existing hooks.",
@@ -817,10 +1115,195 @@
       "cancelling": "Cancelling…",
       "stopInstall": "Cancel install",
       "close": "Close"
+    },
+    "providerAsk": {
+      "resetFailed": "Could not reset consent notices.",
+      "title": "Terminal Ask provider",
+      "helperDescription": "Choose local-only mode, context, consent notices, and advanced CLI options for Codex and unverified versions."
+    },
+    "providerAccounts": {
+      "add": "Add account",
+      "newSessions": "New sessions on this host use the account you select.",
+      "cachedUsage": "Usage · Session: {{session}} · Weekly: {{weekly}}",
+      "cookieHelp": "). The auth cookie still covers workspace discovery; auth alone is not enough for usage.",
+      "existingClaudeLogin": "Use your existing Claude login on {{value0}}."
+    },
+    "providerChat": {
+      "unavailable": "The chat add-on is unavailable on this host.",
+      "search": "Antigravity chat",
+      "searchProviders": "Chat providers",
+      "title": "Chat",
+      "add": "Add Antigravity chat",
+      "settingsHint": "Also in Settings › Agents & Providers › {{agent}}",
+      "addWithSize": "Add Antigravity chat ({{size}} MB, one time)",
+      "signInSentence": "Antigravity isn't signed in. Sign in under <settings>Settings → Agents & Providers → Antigravity</settings>. Then send your message again."
     }
   },
   "menu": {
-    "checkForUpdates": "Check for Updates...",
+    "actions": {
+      "terminal": {
+        "closePane": "Close Pane",
+        "splitRight": "Split Right",
+        "splitLeft": "Split Left",
+        "splitDown": "Split Down",
+        "splitUp": "Split Up",
+        "focusPaneLeft": "Focus pane left",
+        "focusPaneRight": "Focus pane right",
+        "focusPaneUp": "Focus pane up",
+        "focusPaneDown": "Focus pane down",
+        "swapPaneLeft": "Swap pane left",
+        "swapPaneRight": "Swap pane right",
+        "swapPaneUp": "Swap pane up",
+        "swapPaneDown": "Swap pane down",
+        "resizePaneLeft": "Resize pane left",
+        "resizePaneRight": "Resize pane right",
+        "resizePaneUp": "Resize pane up",
+        "resizePaneDown": "Resize pane down",
+        "openScrollbackInEditor": "Open Scrollback in Editor",
+        "search": "Search active pane",
+        "clear": "Clear active pane",
+        "focusNextPane": "Focus next pane",
+        "focusPreviousPane": "Focus previous pane",
+        "equalizePaneSizes": "Equalize pane sizes",
+        "expandPane": "Expand / collapse pane"
+      },
+      "agent": {
+        "focusNextAttention": "Jump to next agent needing attention",
+        "focusPreviousAttention": "Jump to previous agent needing attention",
+        "focusLastNotified": "Jump to last notification target",
+        "reviewChanges": "Review Changes"
+      },
+      "app": {
+        "showShortcuts": "Keyboard Shortcuts",
+        "settings": "Settings…",
+        "forceReload": "Force Reload"
+      },
+      "worktree": {
+        "quickOpen": "Quick Open…",
+        "palette": "Open Worktree Palette",
+        "navigateUp": "Previous Workspace",
+        "navigateDown": "Next Workspace",
+        "history": {
+          "back": "Worktree History Back",
+          "forward": "Worktree History Forward"
+        }
+      },
+      "workspace": {
+        "create": "New Workspace",
+        "selectByIndex": "Select Workspace 1–9"
+      },
+      "dashboard": {
+        "toggle": "Agents dashboard"
+      },
+      "voice": {
+        "dictation": "Start Dictation"
+      },
+      "view": {
+        "tasks": "Open Tasks"
+      },
+      "sidebar": {
+        "left": {
+          "toggle": "Toggle Left Sidebar"
+        },
+        "right": {
+          "toggle": "Toggle Right Sidebar"
+        },
+        "explorer": {
+          "toggle": "Show Explorer"
+        },
+        "search": {
+          "toggle": "Show Search"
+        },
+        "sourceControl": {
+          "toggle": "Show Source Control"
+        },
+        "checks": {
+          "toggle": "Show Checks"
+        },
+        "ports": {
+          "toggle": "Show Ports"
+        },
+        "sleepingWorkspaces": {
+          "toggle": "Toggle Sleeping Workspaces"
+        }
+      },
+      "floatingTerminal": {
+        "toggle": "Floating Workspace"
+      },
+      "floatingWorkspace": {
+        "minimize": "Minimize Floating Workspace Panel",
+        "maximize": "Maximize Floating Workspace Panel"
+      },
+      "zoom": {
+        "in": "Zoom In",
+        "out": "Zoom Out",
+        "reset": "Reset Size"
+      },
+      "tab": {
+        "openMarkdown": "Open Markdown…",
+        "newTerminal": "New terminal tab",
+        "newAgent": "New Agent",
+        "newBrowser": "New browser tab",
+        "newMarkdown": "New markdown tab",
+        "close": "Close Tab",
+        "closeAll": "Close All Editor Tabs",
+        "rename": "Rename Tab",
+        "reopenClosed": "Reopen Closed Tab",
+        "nextSameType": "Next tab (same type)",
+        "previousSameType": "Previous tab (same type)",
+        "nextAllTypes": "Next tab (all types)",
+        "previousAllTypes": "Previous tab (all types)",
+        "previousRecent": "Previous recent tab",
+        "nextTerminal": "Next terminal tab",
+        "previousTerminal": "Previous terminal tab",
+        "openQuickCommandsMenu": "Toggle Quick Commands menu"
+      },
+      "editor": {
+        "find": "Find…",
+        "replace": "Replace…",
+        "save": "Save File",
+        "markdownPreview": "Show Markdown Preview",
+        "toggleWordWrap": "Toggle Word Wrap"
+      },
+      "sourceControl": {
+        "sendReviewNotes": "Send Review Notes to Agent"
+      },
+      "fileExplorer": {
+        "copyPath": "Copy file path",
+        "copyRelativePath": "Copy relative file path"
+      },
+      "page": {
+        "apps": "App Store",
+        "automations": "Automations",
+        "skills": "Skills",
+        "artifacts": "Artifacts",
+        "mobile": "Mobile"
+      },
+      "project": {
+        "add": "Add Project…"
+      },
+      "agents": {
+        "manage": "Add or manage agents…"
+      },
+      "knowledge": {
+        "home": "Project Home",
+        "search": "Vault Search",
+        "reviews": "AI Research & Reviews",
+        "today": "Today's Daily Note",
+        "graph": "Knowledge Graph",
+        "kanban": "Kanban Board",
+        "tasks": "Notes Tasks"
+      }
+    },
+    "go": "Go",
+    "agents": "Agents",
+    "knowledge": "Knowledge",
+    "terminal": "Terminal",
+    "developer": "Developer",
+    "defaultAgent": "Default agent",
+    "indexWorkspace": "Workspace {{number}}",
+    "emoji": "Emoji & Symbols",
+    "checkForUpdates": "Check for Updates…",
     "settings": "Settings",
     "exploreSleepBanana": "Explore SleepBanana",
     "gettingStarted": "Getting Started with SleepBanana",
@@ -1433,9 +1916,9 @@
             "5e0d489fe1": "Hand off an active task",
             "handoffSummary": "Move ownership to another agent with enough context to continue.",
             "worktreeHandoffSummary": "Move work to an agent that is already running in a different branch.",
-            "childSequenceSummary": "Use child agents one after another when each phase depends on the last.",
-            "childParallelSummary": "Split non-overlapping investigation or implementation tasks across child agents.",
-            "prSplitSummary": "Give each child agent its own worktree so parallel implementation stays reviewable."
+            "childSequenceSummary": "Use sub-agents one after another when each phase depends on the last.",
+            "childParallelSummary": "Split non-overlapping investigation or implementation tasks across sub-agents.",
+            "prSplitSummary": "Give each sub-agent its own worktree so parallel implementation stays reviewable."
           }
         }
       },
@@ -1842,7 +2325,7 @@
         "8400cfe1c1": "Anonymous usage data and telemetry controls.",
         "3618579df6": "Privacy & Telemetry",
         "65ec7d1968": "macOS privacy access for terminal-launched developer tools.",
-        "d91ae31fbd": "macOS Permissions",
+        "d91ae31fbd": "System Permissions",
         "95a1886d94": "Control terminals and agents from your phone.",
         "1cd25673df": "Mobile",
         "31e57d1c70": "Use existing machines over SSH for files, terminals, Git, and workspaces.",
@@ -2772,8 +3255,8 @@
         "activityApproval": "Waiting for your approval: {{value0}}",
         "activityQuestion": "Waiting for your answer: {{value0}}",
         "activityMidReply": "Was mid-reply",
-        "activitySubagentOne": "Subagent running: {{value0}}",
-        "activitySubagentMany": "{{value0}} subagents running",
+        "activitySubagentOne": "Sub-agent running: {{value0}}",
+        "activitySubagentMany": "{{value0}} sub-agents running",
         "activityMonitorOne": "Monitoring: {{value0}}",
         "activityMonitorMany": "Monitoring {{value0}} background tasks",
         "selectWorkspace": "Select all chats in {{value0}}",
@@ -4025,6 +4508,8 @@
             "clearPaneTitle": "Clear Pane Title",
             "06c2b0f043": "Equalize Pane Sizes",
             "98bccf4fa2": "Split Terminal Down",
+            "splitLeft": "Split Terminal Left",
+            "splitUp": "Split Terminal Up",
             "20e565d865": "Split Terminal Right",
             "8a7ddb8b8a": "Fork Agent Session…",
             "0a82b0608c": "Add Quick Command…",
@@ -4422,6 +4907,8 @@
             "20baa43c05": "None",
             "60f958ec75": "Pin Tab",
             "417722e9c2": "Unpin Tab",
+            "splitTerminalLeft": "Split terminal left",
+            "splitTerminalUp": "Split terminal up",
             "splitTerminalRight": "Split terminal right",
             "splitTerminalDown": "Split terminal down"
           },
@@ -5484,6 +5971,7 @@
       },
       "skills": {
         "SkillsPage": {
+          "subtitle": "Manage skills and shared links.",
           "cb142070b4": "Refresh",
           "984405683f": "Plugin",
           "4d177feabd": "Bundled",
@@ -6429,7 +6917,7 @@
           "ee240a39eb": "Edit filters",
           "automationCreated": "Hide automation-created",
           "cliCreated": "Hide CLI-created",
-          "detachedHead": "Hide detached HEAD",
+          "detachedHead": "Hide workspaces with no branch",
           "keepDefaultBranch": "Except default branch",
           "keepDefaultBranchAria": "Keep the default branch visible while hiding sleeping workspaces"
         },
@@ -6499,12 +6987,13 @@
           "abc62b6328": "Add Project"
         },
         "SidebarWorkspaceFilterSection": {
+          "activeAgents": "Only workspaces with agents working or needing attention",
           "c3fa13dc2e": "Hide default branch",
           "ed1611b65b": "Hide sleeping",
           "82594419ba": "Filters",
           "automationCreated": "Hide automation-created",
           "cliCreated": "Hide CLI-created",
-          "detachedHead": "Hide detached HEAD",
+          "detachedHead": "Hide workspaces with no branch",
           "keepDefaultBranch": "Except default branch",
           "keepDefaultBranchAria": "Keep the default branch visible while hiding sleeping workspaces",
           "otherClients": "Hide other-client workspaces",
@@ -6537,8 +7026,8 @@
           "7bada3b1ab": "Sort by",
           "dc0bb670bc": "Group by",
           "631b97eea9": "Host scope",
-          "9919ae1082": "Workspace options",
-          "bc96dbd041": "Workspace options ({{value0}})",
+          "9919ae1082": "Projects & Workspaces",
+          "bc96dbd041": "Projects & Workspaces ({{value0}})",
           "af9249c505": "Most recent workspace activity",
           "b451c8b162": "Recent",
           "6664282a7b": "Drag projects to arrange them",
@@ -6575,7 +7064,11 @@
           "219ebf1961": "Branch name",
           "folderPathIdentity": "Branch / folder path",
           "cli": "SleepBanana CLI",
-          "workspaceOptions": "Workspace options"
+          "branchOrPath": "Branch name / folder path",
+          "expandProjects": "Expand all projects",
+          "collapseProjects": "Collapse all projects",
+          "resetDefaults": "Reset to defaults",
+          "workspaceOptions": "Projects & Workspaces"
         },
         "SshTargetRow": {
           "4677394048": "Connecting…",
@@ -7062,7 +7555,7 @@
           "card": {
             "compact": {
               "agents": {
-                "a128d7006b": "{{value0}} {{value1}} child {{value2}}",
+                "a128d7006b": "{{value0}} {{value1}} sub-{{value2}}",
                 "289a1d2ca7": "Expand {{value0}}. {{value1}}",
                 "0c1debfe84": "Collapse {{value0}}"
               }
@@ -7305,7 +7798,7 @@
           "identityFileFromConfigHint": "Left empty on purpose: SleepBanana uses every key ~/.ssh/config resolves for {{value0}}. Type a path to use just that key.",
           "sshConfigPickerRetry": "Try again",
           "sshConfigPickerResolving": "Reading…",
-          "pairingHelpShareComputer": "Create this under Settings → Remote SleepBanana Servers → Share this computer on the other computer."
+          "pairingHelpShareComputer": "Create this under Settings → Remote Servers → Share this computer on the other computer."
         },
         "ForgetSshWorkspaceDialog": {
           "reconnectFailed": "Reconnection failed",
@@ -8268,9 +8761,9 @@
           "a05bcdaf57": "Agents View",
           "f63ea281e3": "Threaded left-sidebar feed for agent completions and blocking states.",
           "agentHibernation": {
-            "copy": "Stops idle background agent terminals after the configured idle window and resumes supported sessions when you open them again. Agent sleep preserves launch options for agents started by SleepBanana. Manually started agents may resume with your current SleepBanana defaults. Experimental while we tune the safety model.",
-            "description": "Stops idle background agent terminals after the configured idle window and resumes supported sessions when you open them again.",
-            "idleMinutesDescription": "How many idle minutes a completed background agent must wait before SleepBanana can sleep it.",
+            "copy": "Stops idle agent terminals after the configured idle window and resumes supported sessions when you open them again. Agent sleep preserves launch options for agents started by SleepBanana. Manually started agents may resume with your current SleepBanana defaults. Experimental while we tune the safety model.",
+            "description": "Stops idle agent terminals after the configured idle window and resumes supported sessions when you open them again.",
+            "idleMinutesDescription": "How many idle minutes a completed agent must wait before SleepBanana can sleep it.",
             "idleMinutesLabel": "Sleep after",
             "idleMinutesSuffix": "minutes",
             "title": "Agent sleep",
@@ -8895,11 +9388,11 @@
           "f79084947b": "New app"
         },
         "OrchestrationPane": {
-          "52e0634e2c": "Ask a coordinator agent to use orchestration for handoffs, worktree handovers, and sequential or parallel child agents.",
+          "52e0634e2c": "Ask a coordinator agent to use orchestration for handoffs, worktree handovers, and sequential or parallel sub-agents.",
           "ae79504732": "How to use it",
           "9bedd2a6e5": "Enables agents to hand off context and coordinate work through SleepBanana.",
           "07641b9768": "Orchestration skill",
-          "2aacdb0517": "Coordinate coding agents across handoffs, worktree handovers, and child-agent work.",
+          "2aacdb0517": "Coordinate coding agents across handoffs, worktree handovers, and sub-agent work.",
           "191ac34567": "Agent Orchestration",
           "nestedWorkerDepthTitle": "Nested worker depth",
           "nestedWorkerDepthDescription": "How many generations of dispatched workers may spawn their own workers. 1 keeps the agent tree flat: a coordinator dispatches workers, and those workers do not dispatch.",
@@ -9444,7 +9937,7 @@
           "c1b43dc4e2": "Anonymous usage data and telemetry controls.",
           "d7e3f62d70": "Privacy & Telemetry",
           "9b83cc62c2": "macOS privacy access for terminal-launched developer tools.",
-          "65660d4548": "macOS Permissions",
+          "65660d4548": "System Permissions",
           "c6c01ac209": "Control terminals and agents from your phone.",
           "c40dadaac8": "Mobile",
           "c2ee313198": "Use existing machines over SSH for files, terminals, Git, and workspaces.",
@@ -10763,7 +11256,7 @@
               "2270ccff3f": "privacy",
               "a98aa11a9c": "permissions",
               "bc8ac95310": "macOS permissions for terminal-launched developer tools.",
-              "e92cb0896d": "Developer Permissions"
+              "e92cb0896d": "System Permissions"
             }
           }
         },
@@ -10795,7 +11288,7 @@
             "agentHibernation": {
               "agent": "agent",
               "agents": "agents",
-              "description": "Stops idle background agent terminals after the configured idle window and resumes supported sessions when opened again. Agent sleep preserves launch options for agents started by SleepBanana; manually started agents may resume with current SleepBanana defaults.",
+              "description": "Stops idle agent terminals after the configured idle window and resumes supported sessions when opened again. Agent sleep preserves launch options for agents started by SleepBanana; manually started agents may resume with current SleepBanana defaults.",
               "minutes": "minutes",
               "sleep": "sleep",
               "terminal": "terminal",
@@ -11395,7 +11888,7 @@
         },
         "orchestration": {
           "search": {
-            "f5d39af41e": "child agents",
+            "f5d39af41e": "sub-agents",
             "c766a01978": "handoff",
             "08c65b12a2": "examples",
             "f278fd04db": "codex",
@@ -15315,7 +15808,7 @@
             "recoverableEmptyOpenLogHint": "Open the log to recover them.",
             "emptyConversationDetail": "This session has no saved conversation and cannot be resumed.",
             "queuedMessages": "{{value0}} queued message(s)",
-            "subagentTranscripts": "{{value0}} subagent transcript(s)",
+            "subagentTranscripts": "{{value0}} sub-agent transcript(s)",
             "messageCount": "{{value0}} msgs",
             "updated": "Updated",
             "created": "Created",
@@ -15404,8 +15897,8 @@
             "sessionRole": "Session",
             "jumpToOriginalPane": "Jump to Original Pane",
             "jumpToWorktree": "Jump to Worktree",
-            "subagentCountSingular": "1 subagent",
-            "subagentCountPlural": "{{value0}} subagents",
+            "subagentCountSingular": "1 sub-agent",
+            "subagentCountPlural": "{{value0}} sub-agents",
             "delete": "Delete",
             "deleteReasonNonLocalHost": "Only sessions on this device can be deleted.",
             "deleteReasonSyntheticPath": "This session can't be deleted from SleepBanana.",
@@ -15480,7 +15973,7 @@
             "activeFolder": "Folder"
           },
           "AiVaultSessionSubagents": {
-            "subagentsCount": "Subagents ({{value0}})",
+            "subagentsCount": "Sub-agents ({{value0}})",
             "messageCount": "{{value0}} msgs",
             "viewLog": "View Log"
           },
@@ -17713,7 +18206,7 @@
       },
       "dashboard": {
         "DashboardAgentChildDisclosure": {
-          "1b57ce9fa4": "{{value0}} {{value1}} child {{value2}}"
+          "1b57ce9fa4": "{{value0}} {{value1}} sub-{{value2}}"
         },
         "DashboardAgentRow": {
           "912e136cd9": "Send",
@@ -17860,6 +18353,12 @@
                 "newChatBelow": "new chat below",
                 "chatPaneBelow": "chat pane below"
               },
+              "terminalSplitDescription": "Open a new pane beside the active terminal.",
+              "noActiveTerminal": "Can't {{action}} — no shell terminal is active.",
+              "splitChatLeftDescription": "Open a new chat in a split pane to the left.",
+              "splitChatLeft": "Split Chat Left",
+              "splitChatUpDescription": "Open a new chat in a split pane above.",
+              "splitChatUp": "Split Chat Up",
               "splitChatRight": "Split Chat Right",
               "splitChatRightDescription": "Open a new chat in a split pane to the right.",
               "splitChatDown": "Split Chat Down",
@@ -18699,7 +19198,7 @@
           "023ff75afe": "Mark all read",
           "f70e4bec47": "Compact mode",
           "a472a14700": "More options",
-          "db8a1878b5": "Thread list options",
+          "db8a1878b5": "Agents options",
           "d1a88df9a8": "Show unread threads only",
           "f6396e1f85": "Agent",
           "b29191b3e0": "Worktree",
@@ -18718,8 +19217,8 @@
           "none": "None",
           "search": "Search",
           "showUnreadOnly": "Show unread only",
-          "showChildAgents": "Show child agents",
-          "activityOptions": "Activity options",
+          "showChildAgents": "Show sub-agents",
+          "activityOptions": "Agents options",
           "showSearch": "Show search",
           "interrupted": "Interrupted",
           "state": {
@@ -18736,8 +19235,8 @@
           },
           "filtersSection": "Filters",
           "viewSection": "View",
-          "threadListOptionsActive": "Thread list options ({{value0}} active)",
-          "activityOptionsActive": "Activity options ({{value0}})"
+          "threadListOptionsActive": "Agents options ({{value0}} active)",
+          "activityOptionsActive": "Agents options ({{value0}})"
         },
         "clearCompleted": {
           "clearedOne": "Cleared 1 completed agent",
@@ -19237,6 +19736,7 @@
       },
       "artifacts": {
         "ArtifactsPage": {
+          "subtitle": "Manage your published files and their public links.",
           "signInAgain": "Sign in to SleepBanana again to load artifacts.",
           "loadFailed": "Could not load artifacts.",
           "deleteTitle": "Delete artifact?",
@@ -20442,6 +20942,7 @@
       },
       "webRuntimeSession": {
         "remoteHostDisconnected": "The workspace is not connected to a remote SleepBanana host.",
+        "splitOrderUnsupported": "This host can split terminals only to the right or down.",
         "splitSourceUnpublished": "The pane didn’t split: its terminal hasn’t started on the host yet.",
         "terminalCreateUnconfirmed": "SleepBanana couldn’t confirm that the new terminal opened on the host."
       },
@@ -20505,6 +21006,13 @@
     }
   },
   "components": {
+    "agentPicker": {
+      "launch": "Launch agent",
+      "handoff": "Open in agent…",
+      "manage": "Add or manage agents…",
+      "launchFailed": "Could not launch {{agent}}.",
+      "none": "No active agents"
+    },
     "onboarding": {
       "flow": {
         "stepTooltip": {
@@ -20575,7 +21083,7 @@
         "claudeManagedNotSignedIn": "This Claude account isn't signed in. Sign in again in Claude Accounts settings.",
         "codexSystemNotSignedIn": "Codex isn't signed in. Run `{{loginCommand}}`.",
         "codexManagedNotSignedIn": "This Codex account isn't signed in. Sign in again in Codex Accounts settings.",
-        "antigravityNotSignedIn": "Antigravity isn't signed in. Sign in under Settings → Accounts → Antigravity. Then send your message again.",
+        "antigravityNotSignedIn": "Antigravity isn't signed in. Sign in under Settings → Agents & Providers → Antigravity. Then send your message again.",
         "cliMissing": "{{agent}} wasn't found on the computer running this chat. Install it, or check its Command in Settings → Agents.",
         "signInFirst": "Sign in first.",
         "signInThenRunCommand": "Sign in, then run /{{command}} again.",
@@ -20964,7 +21472,7 @@
           "added": "Added",
           "deleted": "Deleted",
           "renamed": "Renamed",
-          "subagent": "Subagent",
+          "subagent": "Sub-agent",
           "triedRead": "Tried to read",
           "triedEdit": "Tried to edit",
           "triedSearch": "Tried to search",
@@ -21036,7 +21544,7 @@
         "stop": "Stop",
         "stopTask": "Stop {{value0}}",
         "stopAll": "Stop background tasks",
-        "agent": "Background agent",
+        "agent": "Sub-agent",
         "workflow": "Background workflow",
         "command": "Background command",
         "monitor": "Background monitor",
@@ -21180,12 +21688,12 @@
           "stoppedCount": "{{value0}} stopped",
           "unverifiableCount": "{{value0}} with status unavailable"
         },
-        "startedOne": "Kicked off 1 subagent",
-        "startedN": "Kicked off {{value0}} subagents",
-        "ranOne": "Ran 1 subagent",
-        "ranN": "Ran {{value0}} subagents",
+        "startedOne": "Kicked off 1 sub-agent",
+        "startedN": "Kicked off {{value0}} sub-agents",
+        "ranOne": "Ran 1 sub-agent",
+        "ranN": "Ran {{value0}} sub-agents",
         "tokens": "{{value0}} tokens",
-        "unnamed": "Subagent"
+        "unnamed": "Sub-agent"
       },
       "conversationCommand": {
         "pendingWork": "Wait for pending work and messages to finish before using this command."
@@ -21336,7 +21844,7 @@
         "usageLimitExplanation": "Asks the agent to continue where it left off. Use it once the limit resets."
       },
       "antigravitySignIn": {
-        "sentence": "Antigravity isn't signed in. Sign in under <settings>Settings → Accounts → Antigravity</settings>. Then send your message again."
+        "sentence": "Antigravity isn't signed in. Sign in under <settings>Settings → Agents & Providers → Antigravity</settings>. Then send your message again."
       },
       "claudeSignIn": {
         "signingIn": "Signing in…"
@@ -21763,6 +22271,37 @@
       "addReviewNote": "+ Add review note"
     },
     "settings": {
+      "smartInput": {
+        "title": "Smart Input",
+        "description": "Type commands or plain-language requests in shell panes.",
+        "enabled": {
+          "label": "Ask AI from the terminal prompt",
+          "description": "Show an AI hint beside plain-language requests. Commands stay in the shell."
+        },
+        "helperLevel": {
+          "label": "Helper level",
+          "description": "Choose how much guidance command cards provide.",
+          "unset": "Ask me",
+          "new": "New",
+          "experienced": "Experienced"
+        },
+        "autoDetect": {
+          "label": "Enter sends English requests to AI",
+          "description": "When the hint is visible, press Enter to ask. Turn this off to ask only from the hint menu."
+        },
+        "denylist": {
+          "label": "Always-command first words",
+          "description": "Comma-separated first words that always stay in Command mode.",
+          "placeholder": "mytool, deploy"
+        },
+        "kw": {
+          "smartInput": "smart input",
+          "ai": "ai",
+          "helperLevel": "helper level",
+          "denylist": "denylist",
+          "terminal": "terminal"
+        }
+      },
       "TerminalInteraction": {
         "copyTrimsGutter": "Trim Gutter on Copy",
         "copyTrimsGutterDescription": "Drop the left gutter agent output is painted behind, so copied text is not indented. Only the indent every selected line shares is removed.",
@@ -21934,13 +22473,97 @@
         "tooLarge": "The text is too large to send."
       }
     },
+    "smartInput": {
+      "loading": "Asking {{provider}}…",
+      "cancelEsc": "Esc to cancel",
+      "close": "Close",
+      "viewWhatsSent": "View what's sent",
+      "refusal": {
+        "notIntegrated": "This terminal cannot take commands from SleepBanana. Open a new terminal, or use Copy.",
+        "lineNotEmpty": "Clear the terminal line first (Ctrl+U)",
+        "multiline": "Multi-line commands cannot be run from Smart Input.",
+        "unacknowledged": "Command was not confirmed by the shell and was not retried.",
+        "shellBusy": "Shell is busy"
+      },
+      "risk": {
+        "checking": "Checking command safety…",
+        "onlyReads": "🟢 Only reads",
+        "userTrusted": "🟢 user-trusted",
+        "changesDefault": "modifies files or state",
+        "changesThings": "🟠 Changes things: {{detail}}",
+        "dangerDefault": "potentially destructive action",
+        "dangerous": "🔴 Dangerous: {{reason}}",
+        "copyOnlyDefault": "target cannot be verified statically",
+        "copyOnly": "⛔ Copy only: {{reason}}"
+      },
+      "card": {
+        "run": "Run ⏎",
+        "confirmDanger": "Confirm dangerous run",
+        "putOnPrompt": "Put on prompt ⇧⏎",
+        "done": "Ran",
+        "edit": "Edit",
+        "copy": "Copy",
+        "whatDoesThisDo": "What does this do?",
+        "folderChanged": "Folder changed: ask again?",
+        "askAgain": "Ask again",
+        "waitingForPrompt": "Waiting for the shell prompt before Run is enabled.",
+        "recheckFailed": "Could not verify command safety. Please try again.",
+        "fingerprintChanged": "Command risk changed since it was shown. Review the banner and confirm again.",
+        "needsAgent": "This needs several steps.",
+        "openAgentHere": "Open agent here"
+      },
+      "preview": {
+        "approximate": "approximate",
+        "secretsHidden": "{{count}} secrets hidden",
+        "system": "System",
+        "user": "User",
+        "loading": "Building preview…"
+      },
+      "consent": {
+        "body": "This sends your request and the parts you choose to {{provider}}{{account}}, using your own account. Their privacy terms apply. Keys and passwords are hidden first.",
+        "folderEntries": "Folder entries",
+        "recentCommands": "Recent commands",
+        "output": "Command output",
+        "allow": "Allow",
+        "notNow": "Not now"
+      },
+      "error": {
+        "noProvider": "No AI helper yet",
+        "setupAiHelper": "Set up AI helper",
+        "malformed": "The helper's answer could not be used.",
+        "helper": "AI helper",
+        "boundaryPrompt": "{{provider}} didn't answer. Ask {{next}} instead?",
+        "askInstead": "Ask {{next}} instead?",
+        "tryProvider": "Try {{next}}",
+        "tryAnother": "Try another",
+        "noOtherProviders": "No other eligible AI helpers available.",
+        "failed": "Could not reach the AI helper."
+      },
+      "helperLevelBanner": {
+        "title": "New: just type what you want.",
+        "description": "Type a terminal command or ask in plain words. Choose how much guidance you want.",
+        "newUser": "I'm new to the terminal",
+        "experienced": "I'm experienced"
+      },
+      "handoff": {
+        "openAgentHere": "Open {{agent}} here",
+        "withThisRequest": "with this request",
+        "copiedFallbackToast": "Opened {{agent}} here. Request copied to clipboard — paste it to start."
+      },
+      "inlineNotSent": "Not sent",
+      "inlineAsk": "✨ Ask {{provider}}",
+      "inlineAskEnter": "✨ Ask {{provider}} (Enter)",
+      "inlineRun": "Run as command"
+    },
     "tabBar": {
       "quickChat": {
         "label": "New Chat",
         "loading": "Loading providers…",
         "unavailable": "No active chat provider configured",
         "launching": "Opening chat…"
-      }
+      },
+      "moveToMainWindow": "Move to Main Window",
+      "moveToFloatingWorkspace": "Move to Floating Workspace"
     },
     "browser": {
       "askOperatorSelection": "Ask Operator",
@@ -21970,8 +22593,15 @@
         "deliveryFailed": "Feedback wasn't sent. Your message is preserved below — copy it or retry.",
         "copyFeedback": "Copy feedback",
         "copied": "Copied",
-        "retry": "Retry"
+        "retry": "Retry",
+        "emailSupport": "Email support",
+        "desktopPage": "SleepBanana Desktop",
+        "privacyNotice": "Privacy Notice"
       }
+    },
+    "dictation": {
+      "transcribing": "Transcribing…",
+      "stop": "Stop dictation"
     }
   },
   "dashboardPopout": {
@@ -22012,8 +22642,8 @@
         "merged": "Merged review",
         "closed": "Closed review"
       },
-      "subagents_one": "{{count}} subagent",
-      "subagents_other": "{{count}} subagents"
+      "subagents_one": "{{count}} sub-agent",
+      "subagents_other": "{{count}} sub-agents"
     },
     "terminal": {
       "closed": "No live terminal — this agent's pane has closed.",
@@ -22333,9 +22963,9 @@
     "continueInCli": "Continue in CLI",
     "continueInCliNewTab": "Continue in CLI in New Tab",
     "subagents": {
-      "loading": "Loading subagents…",
-      "loadError": "Could not load all subagents.",
-      "empty": "No subagents found."
+      "loading": "Loading sub-agents…",
+      "loadError": "Could not load all sub-agents.",
+      "empty": "No sub-agents found."
     }
   },
   "common": {
@@ -22580,7 +23210,7 @@
       "signInRequired": "Sign in again to use this account",
       "signInAgain": "Sign in again",
       "usageSignInLabel": "Sign in again",
-      "usageSignInMessage": "The selected Claude account needs you to sign in again. Open Settings > AI Provider Accounts, or choose System default.",
+      "usageSignInMessage": "The selected Claude account needs you to sign in again. Open Settings > Agents & Providers > Claude Code, or choose System default.",
       "signIn": "Sign in",
       "moreSignInOptions": "More sign-in options",
       "copySignInLink": "Copy sign-in link instead",
@@ -22591,7 +23221,7 @@
         "bodyOne": "1 Claude session is still running on {{previous}}. Restarting continues the conversation on {{next}}. Busy sessions wait for idle before restarting.",
         "bodyOther": "{{count}} Claude sessions are still running on {{previous}}. Restarting continues each conversation on {{next}}. Busy sessions wait for idle before restarting.",
         "dontAskAgain": "Don't ask again (restart automatically)",
-        "dontAskAgainHint": "You can turn this off in Settings → AI Provider Accounts.",
+        "dontAskAgainHint": "You can turn this off in Settings → Agents & Providers.",
         "keep": "Keep as is",
         "restartOne": "Restart session",
         "restartOther": "Restart {{count}} sessions",
@@ -22709,6 +23339,31 @@
     "openDefault": "Open in Default App"
   },
   "workspace": {
+    "info": {
+      "openTerminal": "Open terminal",
+      "stop": "Stop agent",
+      "read": "Mark read",
+      "unread": "Mark unread",
+      "reveal": "Reveal in {{manager}}",
+      "editor": "Open in editor",
+      "title": "Workspace info",
+      "task": "Task",
+      "latest": "Latest",
+      "less": "Show less",
+      "more": "Show more",
+      "model": "Model",
+      "effort": "Effort",
+      "tool": "Current tool",
+      "started": "Started at",
+      "running": "Running for",
+      "children": "Sub-agents",
+      "host": "Host",
+      "path": "Path",
+      "git": "Git",
+      "changes": "Changed files: {{count}}",
+      "upstream": "{{ahead}} ahead · {{behind}} behind",
+      "thread": "Agent thread"
+    },
     "links": {
       "foreignReview": "This review belongs to another repository. Add reviews from this workspace’s repository.",
       "repositoryLoading": "Repository identity is still loading. Try again once it is available.",
@@ -22744,6 +23399,7 @@
       "foreignIssue": "This issue belongs to another repository. Add issues from this workspace’s repository.",
       "linkedResult": "Linked",
       "addReference": "Add reference",
+      "addLink": "Add link",
       "searchLabel": "Search references",
       "searchReferences": "Search reviews and tasks, or paste a link",
       "noReferences": "No matching references. Try a title, number, or URL.",
@@ -23024,7 +23680,7 @@
         "subtitle": "Choose a local folder for your notes, spreadsheets, and docs, or create a new one to open in Studio."
       },
       "agent": {
-        "subtitle": "Select one or more CLI agents, pick your default, or continue without one. You can add agents any time in Settings → Agents."
+        "subtitle": "Select one or more CLI agents, pick your default, or continue without one. You can add agents any time in Settings → Agents & Providers."
       }
     },
     "productFolder": {
@@ -23095,6 +23751,14 @@
       "compressionConnectedBadge": "Auto-wired · {{count}} AI tools"
     },
     "agents": {
+      "title": "Your agents",
+      "description": "Choose which agents to use, set a default, or install another agent.",
+      "rescan": "Rescan",
+      "installFirst": "Install one to get started",
+      "saveFailed": "Could not save your active agents.",
+      "installMore": "Install more…",
+      "installedHeading": "Installed agents",
+      "hookConsent": "Let SleepBanana see what this agent is doing",
       "recommended": {
         "codex": {
           "label": "Codex",
@@ -23121,11 +23785,11 @@
       "connectConfigures": "Connect configures: {{capabilities}}.",
       "capabilityFailedWithReason": "{{capability}} failed: {{reason}}",
       "capabilityFailed": "{{capability}} failed.",
-      "continueWithNoneNotice": "You can add agents any time in Settings → Agents.",
+      "continueWithNoneNotice": "You can add agents any time in Settings → Agents & Providers.",
       "selectionSummary": "Selected: {{count}}",
       "defaultSummary": "Default: {{agent}}",
       "noDefaultSummary": "Default: None selected",
-      "openSettings": "Settings → Agents",
+      "openSettings": "Settings → Agents & Providers",
       "skip": "Skip",
       "continueWithNone": "Continue with none",
       "recommendedHeading": "Recommended",
@@ -23137,7 +23801,40 @@
       "leaveDescription": "Your choices will be saved and the onboarding wizard will close.",
       "leaveAction": "Save and open Settings",
       "lastSeenBadge": "Last seen installed",
-      "geminiSignIn": "Official sign-in requirements"
+      "geminiSignIn": "Official sign-in requirements",
+      "installedSignInNote": "Installed locally — you may still need to sign in on first run."
+    },
+    "welcome": {
+      "title": "Where would you like to start?",
+      "subtitle": "Pick your starting focus. Docs, terminals, and your Private AI Brain stay one click away.",
+      "close": "Close onboarding",
+      "themePreviewAria": "Appearance preview",
+      "startStudio": "Open Studio",
+      "startWithAgent": "Choose project & start {{agent}}",
+      "startBlankTerminal": "Choose project & open terminal",
+      "pickerConfirmAgent": "Open & start {{agent}}",
+      "pickerConfirmBlank": "Open folder",
+      "continueWithoutProject": "Continue without a project",
+      "enteringWorkspace": "Opening workspace...",
+      "agentSectionAria": "Coding agent",
+      "agentHeading": "Launch agent",
+      "blankTerminalTitle": "Blank terminal",
+      "blankTerminalHint": "Plain shell, no agent",
+      "noInstalledAgents": "No local coding agents found. Start with a blank terminal or expand the catalog to install one.",
+      "unconfirmedAgents": "Local agents could not be confirmed yet. Start with a blank terminal, refresh, or expand the catalog.",
+      "hideCatalog": "Hide all agents & connections",
+      "showCatalog": "All {{count}} agents, install & connections",
+      "loadingCatalog": "Loading agent catalog…",
+      "catalogHint": "Select multiple agents, preview vendor installs, or connect hooks and MCP servers.",
+      "studioFolderAria": "Studio folder",
+      "studioFolderTitle": "Start with a folder (optional)",
+      "studioFolderHint": "Open or create a plain local folder now, or enter Studio empty.",
+      "moreInSettings": "More in Settings:",
+      "settingsAppearance": "Appearance & palettes",
+      "settingsTerminal": "Terminal & Ghostty",
+      "settingsTerminalWindows": "Terminal & Windows shell",
+      "settingsGithub": "GitHub & tasks",
+      "settingsNotifications": "Notifications"
     }
   },
   "resourceManager": {
@@ -23328,6 +24025,8 @@
     },
     "appearance": {
       "reset": "Reset",
+      "terminalReadingReason": "Terminals always use the full width and a monospace font.",
+      "readingOnly": "Width and font apply to reading views only.",
       "widthA4": "DIN A4",
       "widthWide": "Wide",
       "fontSans": "Sans",
@@ -23362,6 +24061,9 @@
       "refreshFiles": "Refresh files",
       "filterFiles": "Filter files",
       "loadingFiles": "Loading files...",
+      "manageProjects": "Manage",
+      "pluginPanelTitle": "Plugin",
+      "switchWorkspace": "Switch workspace",
       "projectsWorkspaces": "Projects & Workspaces",
       "outlineKnowledge": "Outline & Knowledge",
       "agents": "Agents",
@@ -23389,7 +24091,13 @@
       "workspaceToolsGroup": "Workspace tools",
       "supportGroup": "Help & support",
       "gitCardTooltip": "Open Source Control ({{branch}})",
-      "gitCardTooltipWithRepo": "Open Source Control ({{repo}} · {{branch}})"
+      "gitCardTooltipWithRepo": "Open Source Control ({{repo}} · {{branch}})",
+      "agentsTitle": "Agents",
+      "renameWorkspace": "Rename workspace",
+      "workspaceActions": "Workspace actions",
+      "renameProjectFailed": "Could not rename project",
+      "renameProject": "Rename project",
+      "renameProjectNamed": "Rename {{name}}"
     },
     "outline": {
       "openLauncherTitle": "Open {{label}}",
@@ -23490,7 +24198,8 @@
       "wordmark": "SleepBanana"
     },
     "help": {
-      "quickQuestions": "Quick questions"
+      "quickQuestions": "Quick questions",
+      "searchGuides": "Search guides…"
     },
     "apps": {
       "aiReady": "AI-Ready",
@@ -23620,6 +24329,12 @@
       "managedAppSize": "{{size}} MiB",
       "uninstall": "Uninstall",
       "uninstallFailed": "Could not uninstall {{appId}}",
+      "hardlinkLaunch": "Start {{appId}} in this folder?",
+      "hardlinkCount": "Files found with multiple hard links: {{total}}",
+      "hardlinkRisk": "A linked file may also have a name outside this folder. The app’s folder limit cannot tell the names apart, so the app could read that file’s contents.",
+      "hardlinkIncomplete": "The check did not cover the whole folder. There may be linked files that are not listed here.",
+      "hardlinkCancel": "Cancel",
+      "hardlinkContinue": "Continue",
       "confirmUninstall": "Uninstall {{appId}} and its retained versions",
       "pendingApprovals": "Pending approvals: {{count}}",
       "pendingApprovalEntry": "{{appId}}: {{summary}}",
@@ -23675,6 +24390,10 @@
       "authorityUnrestrictedLabel": "Tools: Unrestricted",
       "authorityUnrestrictedNotice": "Unrestricted mode allows shell, auto, or full-access actions outside SleepBanana tool approvals.",
       "authorityProtectedLabel": "Tools: Protected"
+    },
+    "statusBar": {
+      "usageTriggerWithAttention": "{{base}}, +{{folded}} more, {{attention}} need attention",
+      "usageTriggerWithFolded": "{{base}}, +{{folded}} more"
     }
   },
   "council": {
@@ -23966,5 +24685,28 @@
         "send": "Send an orchestration mailbox message"
       }
     }
+  },
+  "floatingWorkspacePopout": {
+    "undockTooltip": "Undock into separate window",
+    "moveToMainNamed": "Move tab to Main Window ({{workspace}})",
+    "dockBack": "Dock back",
+    "dockBackTooltip": "Dock back into main window",
+    "connecting": "Connecting to Floating Workspace…",
+    "startingTerminal": "Starting terminal…",
+    "nonTerminalHint": "This tab renders inside the main SleepBanana window. Dock back or move it to the main window to interact with it.",
+    "emptyState": "No open tabs in Floating Workspace.",
+    "recoverableError": {
+      "title": "Floating Workspace hit an error.",
+      "description": "The undocked Floating Workspace could not finish rendering. Retry to remount it, or dock back into the main window."
+    },
+    "dockBackFailed": "Could not dock back into main window. Try again or reopen from the main window."
+  },
+  "agentsDashboard": {
+    "viewMode": "Dashboard view",
+    "view": {
+      "list": "List",
+      "board": "Board"
+    },
+    "popout": "Pop out"
   }
 }

@@ -134,6 +134,17 @@
       "description": "O espaço de trabalho ativo está oculto na barra lateral. Exibi-lo ajustará apenas os filtros que o ocultam.",
       "confirm": "Ajustar filtros e exibir",
       "cancel": "Manter filtros"
+    },
+    "backgroundAgents": {
+      "single": "1 subagente",
+      "multiple": "{{count}} subagentes",
+      "working": "Processando",
+      "ended": "Encerrado",
+      "unknown": "Desconhecido",
+      "dismiss": "Descartar",
+      "done": "Concluído",
+      "failed": "Falha",
+      "reveal": "Mostrar pasta"
     }
   },
   "tray": {
@@ -320,7 +331,7 @@
     }
   },
   "menu": {
-    "checkForUpdates": "Verificar Atualizações...",
+    "checkForUpdates": "Verificar Atualizações…",
     "settings": "Configurações",
     "exploreSleepBanana": "Explorar o SleepBanana",
     "gettingStarted": "Primeiros Passos com o SleepBanana",
@@ -352,7 +363,170 @@
     "helpCenter": "Central de Ajuda do SleepBanana",
     "projectsWorkspacesGuide": "Guia de Projetos e Workspaces",
     "askOperatorHelp": "Perguntar ao Operator",
-    "safeReset": "Redefinição segura (atalhos padrão, desativar plugins do usuário)..."
+    "safeReset": "Redefinição segura (atalhos padrão, desativar plugins do usuário)...",
+    "actions": {
+      "terminal": {
+        "closePane": "Fechar Painel",
+        "splitRight": "Dividir à direita",
+        "splitLeft": "Dividir à Esquerda",
+        "splitDown": "Dividir para Baixo",
+        "splitUp": "Dividir para Cima",
+        "focusPaneLeft": "Focar o painel à esquerda",
+        "focusPaneRight": "Focar o painel à direita",
+        "focusPaneUp": "Focar o painel acima",
+        "focusPaneDown": "Focar o painel abaixo",
+        "swapPaneLeft": "Trocar com o painel à esquerda",
+        "swapPaneRight": "Trocar com o painel à direita",
+        "swapPaneUp": "Trocar com o painel acima",
+        "swapPaneDown": "Trocar com o painel abaixo",
+        "resizePaneLeft": "Mover a borda do painel para a esquerda",
+        "resizePaneRight": "Mover a borda do painel para a direita",
+        "resizePaneUp": "Mover a borda do painel para cima",
+        "resizePaneDown": "Mover a borda do painel para baixo",
+        "openScrollbackInEditor": "Abrir histórico do terminal no editor",
+        "search": "Pesquisar no painel ativo",
+        "clear": "Limpar o painel ativo",
+        "focusNextPane": "Focar o próximo painel",
+        "focusPreviousPane": "Focar o painel anterior",
+        "equalizePaneSizes": "Equalizar Tamanhos de Painel",
+        "expandPane": "Expandir ou recolher o painel"
+      },
+      "agent": {
+        "focusNextAttention": "Ir para o próximo agente que precisa de atenção",
+        "focusPreviousAttention": "Ir para o agente anterior que precisa de atenção",
+        "focusLastNotified": "Ir para o destino da última notificação",
+        "reviewChanges": "Revisar alterações"
+      },
+      "app": {
+        "showShortcuts": "Atalhos de Teclado",
+        "settings": "Configurações…",
+        "forceReload": "Forçar Recarregamento"
+      },
+      "worktree": {
+        "quickOpen": "Abertura rápida…",
+        "palette": "Abrir Paleta de Worktree",
+        "navigateUp": "Espaço de trabalho anterior",
+        "navigateDown": "Próximo espaço de trabalho",
+        "history": {
+          "back": "Voltar no histórico de worktrees",
+          "forward": "Avançar no histórico de worktrees"
+        }
+      },
+      "workspace": {
+        "create": "Novo espaço de trabalho",
+        "selectByIndex": "Selecionar espaço de trabalho de 1 a 9"
+      },
+      "dashboard": {
+        "toggle": "Painel de agentes"
+      },
+      "voice": {
+        "dictation": "Iniciar ditado"
+      },
+      "view": {
+        "tasks": "Abrir tarefas"
+      },
+      "sidebar": {
+        "left": {
+          "toggle": "Alternar Barra Lateral Esquerda"
+        },
+        "right": {
+          "toggle": "Alternar Barra Lateral Direita"
+        },
+        "explorer": {
+          "toggle": "Mostrar explorador"
+        },
+        "search": {
+          "toggle": "Mostrar busca"
+        },
+        "sourceControl": {
+          "toggle": "Mostrar controle de versão"
+        },
+        "checks": {
+          "toggle": "Mostrar verificações"
+        },
+        "ports": {
+          "toggle": "Mostrar portas"
+        },
+        "sleepingWorkspaces": {
+          "toggle": "Mostrar ou ocultar espaços de trabalho em repouso"
+        }
+      },
+      "floatingTerminal": {
+        "toggle": "Espaço de trabalho flutuante"
+      },
+      "floatingWorkspace": {
+        "minimize": "Minimizar o painel do espaço de trabalho flutuante",
+        "maximize": "Maximizar o painel do espaço de trabalho flutuante"
+      },
+      "zoom": {
+        "in": "Aumentar Zoom",
+        "out": "Diminuir Zoom",
+        "reset": "Redefinir Tamanho"
+      },
+      "tab": {
+        "openMarkdown": "Abrir Markdown...",
+        "newTerminal": "Nova aba de terminal",
+        "newAgent": "Novo agente",
+        "newBrowser": "Nova Aba do Navegador",
+        "newMarkdown": "Nova aba de Markdown",
+        "close": "Fechar aba",
+        "closeAll": "Fechar Todas as Abas do Editor",
+        "rename": "Renomear aba",
+        "reopenClosed": "Reabrir aba fechada",
+        "nextSameType": "Próxima aba (mesmo tipo)",
+        "previousSameType": "Aba anterior (mesmo tipo)",
+        "nextAllTypes": "Próxima aba (todos os tipos)",
+        "previousAllTypes": "Aba anterior (todos os tipos)",
+        "previousRecent": "Voltar à aba usada anteriormente",
+        "nextTerminal": "Próxima aba de terminal",
+        "previousTerminal": "Aba de terminal anterior",
+        "openQuickCommandsMenu": "Mostrar ou ocultar o menu de comandos rápidos"
+      },
+      "editor": {
+        "find": "Localizar…",
+        "replace": "Substituir…",
+        "save": "Salvar arquivo",
+        "markdownPreview": "Mostrar prévia de Markdown",
+        "toggleWordWrap": "Alternar quebra automática de linha"
+      },
+      "sourceControl": {
+        "sendReviewNotes": "Enviar notas de revisão ao agente"
+      },
+      "fileExplorer": {
+        "copyPath": "Copiar caminho do arquivo",
+        "copyRelativePath": "Copiar caminho relativo do arquivo"
+      },
+      "page": {
+        "apps": "App Store",
+        "automations": "Automações",
+        "skills": "Habilidades",
+        "artifacts": "Artefatos",
+        "mobile": "Dispositivos móveis"
+      },
+      "project": {
+        "add": "Adicionar projeto…"
+      },
+      "agents": {
+        "manage": "Adicionar ou gerenciar agentes…"
+      },
+      "knowledge": {
+        "home": "Início do projeto",
+        "search": "Pesquisar no cofre",
+        "reviews": "Pesquisa e revisões de IA",
+        "today": "Nota diária de hoje",
+        "graph": "Grafo de conhecimento",
+        "kanban": "Quadro Kanban",
+        "tasks": "Tarefas das notas"
+      }
+    },
+    "go": "Ir",
+    "agents": "Agentes",
+    "knowledge": "Conhecimento",
+    "terminal": "Ações do terminal",
+    "developer": "Desenvolvedor",
+    "defaultAgent": "Agente padrão",
+    "indexWorkspace": "Espaço de trabalho {{number}}",
+    "emoji": "Emojis e símbolos"
   },
   "sessionHistory": {
     "status": {
@@ -714,7 +888,9 @@
         "korean": "한국어",
         "japanese": "日本語",
         "spanish": "Español",
+        "german": "Deutsch",
         "french": "Français",
+        "polish": "Polski",
         "portuguese": "Português (Brasil)"
       },
       "statusBar": {
@@ -981,7 +1157,7 @@
       "defaultOpensAs": "Abrir {{value0}} como",
       "defaultOpensAsChat": "Chat",
       "defaultOpensAsCli": "CLI",
-      "defaultOpensAsScope": "Aplica-se a novas sessões de {{value0}} iniciadas neste computador, inclusive em hosts pareados. Corresponde à opção em Provedores.",
+      "defaultOpensAsScope": "Aplica-se a novas sessões de {{value0}} iniciadas neste computador, inclusive em hosts pareados.",
       "permissionArgsTerminalOnly": "Esses argumentos podem controlar as permissões de terminal do {{agent}}, então o SleepBanana não adiciona nenhuma flag. Os chats usam a opção de Permissões acima.",
       "localSaveFailed": "Não foi possível salvar as configurações dos agentes. Tente novamente.",
       "localSaveFailedAgent": "Não foi possível salvar as configurações de {{agent}}. Tente novamente.",
@@ -997,7 +1173,35 @@
       "permissionSameAsAll": "Igual a todos os agentes",
       "permissionChipRemove": "Remover {{flag}} e usar as configurações próprias de {{agent}}",
       "permissionChipTooltip": "Adicionado por Permissões. Remova para usar as configurações próprias de {{agent}}.",
-      "permissionResetsOwnChoices": "Escolher um modo aqui redefine os agentes configurados separadamente."
+      "permissionResetsOwnChoices": "Escolher um modo aqui redefine os agentes configurados separadamente.",
+      "dynamic": {
+        "title": "Adicionar qualquer ferramenta de linha de comando",
+        "description": "Busque no catálogo ou adicione uma ferramenta de linha de comando já instalada para usar em um terminal local.",
+        "hide": "Ocultar",
+        "manage": "Adicionar ou gerenciar ferramentas de linha de comando",
+        "scanError": "Não foi possível ler a lista de ferramentas locais. Tente buscar novamente.",
+        "actionError": "Não foi possível usar a ferramenta de linha de comando. Verifique o caminho atual e tente novamente.",
+        "addError": "Use um nome exclusivo e o comando de uma ferramenta instalada ou o caminho absoluto do executável. Ferramentas do sistema não são permitidas.",
+        "name": "Nome",
+        "command": "Comando ou caminho completo",
+        "add": "Adicionar ferramenta de linha de comando",
+        "scan": "Buscar novamente",
+        "notFound": "Não instalado",
+        "docs": "Documentação",
+        "copyError": "Não foi possível copiar o comando. Selecione e copie o texto manualmente.",
+        "copy": "Copiar comando de instalação",
+        "off": "Desativar",
+        "on": "Ativar",
+        "version": "Verificar versão",
+        "launchError": "Não foi possível iniciar a ferramenta. Selecione um espaço de trabalho local e verifique o arquivo aprovado.",
+        "launch": "Abrir no terminal",
+        "review": "Aprovar este executável?",
+        "enableWarning": "Ao ativar esta ferramenta, você poderá executar este arquivo em um terminal local. Aprove apenas arquivos confiáveis.",
+        "versionWarning": "Ao verificar a versão, este arquivo será executado com --version na sua conta. Aprove apenas arquivos confiáveis.",
+        "cancel": "Cancelar",
+        "enable": "Aprovar e ativar",
+        "check": "Aprovar e verificar a versão"
+      }
     },
     "followSymlinkedDirectoriesKeywords": {
       "symlink": "link simbólico",
@@ -1157,8 +1361,11 @@
         "memoryPreviewIncomplete": "A prévia da memória compartilhada está incompleta.",
         "verifyTimeout": "O tempo de verificação se esgotou.",
         "verifyAborted": "A verificação foi cancelada.",
-        "unexpectedVerifyExitCode": "A verificação falhou inesperadamente."
-      }
+        "unexpectedVerifyExitCode": "A verificação falhou inesperadamente.",
+        "scanTimedOut": "A última verificação demorou demais. Atualize para verificar novamente."
+      },
+      "lastChecked": "Última verificação: {{time}}",
+      "connectionUnavailable": "Não é possível alterar as conexões dos agentes neste host."
     },
     "install": {
       "availableToInstall": "Disponível para instalação",
@@ -1224,6 +1431,46 @@
       "migrationIssuesTitle": "Alguns hooks de agentes gerenciados precisam de reparo",
       "repair": "Reparar",
       "repairing": "Reparando…"
+    },
+    "providers": {
+      "localOnly": "Gerencie os servidores de modelos locais neste dispositivo.",
+      "featured": "Provedores em destaque",
+      "more": "Mais",
+      "search": "Buscar mais provedores",
+      "noMatches": "Nenhum provedor correspondente.",
+      "turnOn": "Ligar",
+      "unchecked": "Não verificado",
+      "running": "Em execução",
+      "stopped": "Parado",
+      "active": "Ativo",
+      "details": "Detalhes",
+      "rescan": "Buscar novamente",
+      "hooks": "Permitir que o SleepBanana veja a atividade deste agente",
+      "allowCapability": "Permitir: {{capability}}",
+      "title": "Agentes e provedores",
+      "alreadyAllowed": "Já permitido antes desta atualização."
+    },
+    "providerAsk": {
+      "resetFailed": "Não foi possível redefinir os avisos de consentimento.",
+      "title": "Provedor de consultas no terminal",
+      "helperDescription": "Configure o modo somente local, o contexto, os avisos de consentimento e as opções avançadas de linha de comando para o Codex e versões não verificadas."
+    },
+    "providerAccounts": {
+      "add": "Adicionar conta",
+      "newSessions": "As novas sessões neste host usam a conta selecionada.",
+      "cachedUsage": "Uso · Sessão: {{session}} · Semanal: {{weekly}}",
+      "cookieHelp": "). O cookie auth ainda permite localizar espaços de trabalho, mas não basta para consultar os dados de uso.",
+      "existingClaudeLogin": "Use seu login do Claude em {{value0}}."
+    },
+    "providerChat": {
+      "unavailable": "O complemento de conversa não está disponível neste host.",
+      "search": "Conversa com Antigravity",
+      "searchProviders": "Provedores de conversa",
+      "title": "Conversa",
+      "add": "Adicionar conversa com Antigravity",
+      "settingsHint": "Também em Configurações › Agentes e provedores › {{agent}}",
+      "addWithSize": "Adicionar conversa com Antigravity ({{size}} MB, uma única vez)",
+      "signInSentence": "Você não está conectado ao Antigravity. Faça login em <settings>Configurações → Agentes e provedores → Antigravity</settings> e envie a mensagem novamente."
     }
   },
   "auto": {
@@ -1378,7 +1625,8 @@
       "webRuntimeSession": {
         "remoteHostDisconnected": "O espaço de trabalho não está conectado a um host SleepBanana remoto.",
         "splitSourceUnpublished": "O painel não foi dividido: o terminal ainda não foi iniciado no host.",
-        "terminalCreateUnconfirmed": "O SleepBanana não conseguiu confirmar que o novo terminal foi aberto no host."
+        "terminalCreateUnconfirmed": "O SleepBanana não conseguiu confirmar que o novo terminal foi aberto no host.",
+        "splitOrderUnsupported": "Neste host, só é possível dividir terminais para a direita ou para baixo."
       },
       "gitlabJobTraceClient": {
         "loadFailed": "Falha ao carregar o log do job do GitLab.",
@@ -11169,7 +11417,7 @@
           "serverRunsAsYou": "Este dispositivo poderá executar comandos como você neste servidor.",
           "serverSshTitle": "Adicionar host SSH a {{server}}",
           "serverSshDescription": "{{server}} salva este host e se conecta a ele. Senhas e frases-senha são solicitadas ao conectar.",
-          "pairingHelpShareComputer": "Crie isto em Configurações → Servidores SleepBanana remotos → Compartilhar este computador no outro computador."
+          "pairingHelpShareComputer": "Crie isto em Configurações → Servidores remotos → Compartilhar este computador no outro computador."
         },
         "SidebarWorkspaceOptionsMenu": {
           "hosts": "Hosts",
@@ -11228,7 +11476,11 @@
           "folderPathIdentity": "Branch / caminho da pasta",
           "cli": "CLI do SleepBanana",
           "workspaceOptions": "Opções do espaço de trabalho",
-          "host": "Host"
+          "host": "Host",
+          "branchOrPath": "Nome da branch / caminho da pasta",
+          "expandProjects": "Expandir todos os projetos",
+          "collapseProjects": "Recolher todos os projetos",
+          "resetDefaults": "Restaurar padrões"
         },
         "WorktreeList": {
           "7a8b9c0d1e": "Atualização necessária",
@@ -11982,7 +12234,8 @@
           "keepDefaultBranch": "Exceto a branch padrão",
           "keepDefaultBranchAria": "Manter a branch padrão visível ao ocultar espaços de trabalho em suspensão",
           "otherClients": "Ocultar espaços de trabalho de outros clientes",
-          "otherClientsAria": "Ocultar espaços de trabalho criados por outros clientes SleepBanana em servidores remotos compartilhados"
+          "otherClientsAria": "Ocultar espaços de trabalho criados por outros clientes SleepBanana em servidores remotos compartilhados",
+          "activeAgents": "Somente espaços de trabalho com agentes trabalhando ou que precisam de atenção"
         },
         "PreservedBranchBatchReviewDialog": {
           "c4bf8e7eaf": "Revisar branches mantidas",
@@ -13517,7 +13770,8 @@
           "remoteShareNotice": "Estas skills estão em {{host}}. Abra Skills nessa máquina para compartilhá-las.",
           "viewSwitch": "Mostrar",
           "searchLinks": "Buscar links",
-          "deleteSkills": "Excluir skills…"
+          "deleteSkills": "Excluir skills…",
+          "subtitle": "Gerencie habilidades e links compartilhados."
         },
         "SkillFreshnessUpdateDialog": {
           "title": "Atualizar skills",
@@ -16196,7 +16450,9 @@
             "df766809e0": "Recolher Painel",
             "cff67afad1": "Copiar Contexto",
             "15dd899676": "Adicionar a {{value0}}…",
-            "resetTerminal": "Redefinir terminal"
+            "resetTerminal": "Redefinir terminal",
+            "splitLeft": "Dividir terminal à esquerda",
+            "splitUp": "Dividir terminal para cima"
           },
           "terminal": {
             "agent": {
@@ -17043,7 +17299,9 @@
             "60f958ec75": "Fixar Aba",
             "417722e9c2": "Desafixar Aba",
             "splitTerminalRight": "Dividir terminal à direita",
-            "splitTerminalDown": "Dividir terminal para baixo"
+            "splitTerminalDown": "Dividir terminal para baixo",
+            "splitTerminalLeft": "Dividir terminal à esquerda",
+            "splitTerminalUp": "Dividir terminal para cima"
           },
           "TabBarQuickCommandsButton": {
             "a2c7a33831": "Comando",
@@ -17699,7 +17957,8 @@
           "reconnectCopy": "Entre novamente para ver e gerenciar os artefatos compartilhados através da sua conta.",
           "signInAgainAction": "Entrar novamente",
           "unconfiguredCopy": "O login da conta do SleepBanana ainda não está configurado nesta máquina.",
-          "openAccountSettings": "Abrir configurações da conta"
+          "openAccountSettings": "Abrir configurações da conta",
+          "subtitle": "Gerencie seus arquivos publicados e os links públicos de cada um."
         },
         "copySuccess": "Link do artefato copiado",
         "copyFailed": "Não foi possível copiar o link do artefato",
@@ -18436,7 +18695,13 @@
               "splitChatRight": "Dividir Chat à Direita",
               "splitChatRightDescription": "Abra um novo chat em um painel dividido à direita.",
               "splitChatDown": "Dividir Chat para Baixo",
-              "splitChatDownDescription": "Abra um novo chat em um painel dividido abaixo."
+              "splitChatDownDescription": "Abra um novo chat em um painel dividido abaixo.",
+              "terminalSplitDescription": "Abra um novo painel ao lado do terminal ativo.",
+              "noActiveTerminal": "Não é possível executar a ação “{{action}}”: não há um terminal de shell ativo.",
+              "splitChatLeftDescription": "Abra uma nova conversa em um painel dividido à esquerda.",
+              "splitChatLeft": "Dividir conversa à esquerda",
+              "splitChatUpDescription": "Abra uma nova conversa em um painel dividido acima.",
+              "splitChatUp": "Dividir conversa para cima"
             }
           },
           "palette": {
@@ -22089,6 +22354,57 @@
         "shellEnvSearchVariables": "variáveis de ambiente",
         "shellEnvSearchPath": "PATH",
         "shellEnvSearchProxy": "proxy"
+      },
+      "smartInput": {
+        "autoDetect": {
+          "description": "Detecta localmente se a entrada é um comando de shell ou uma solicitação de IA. Desative para alternar manualmente.",
+          "label": "Detectar solicitações automaticamente"
+        },
+        "comingSoon": "Em breve em uma próxima atualização.",
+        "denylist": {
+          "description": "Primeiras palavras separadas por vírgula que sempre permanecem no modo Comando.",
+          "label": "Primeiras palavras sempre como comando",
+          "placeholder": "mytool, deploy"
+        },
+        "description": "Digite comandos ou solicitações em linguagem natural nos painéis de shell.",
+        "enabled": {
+          "description": "Mostrar a caixa de Entrada Inteligente na parte inferior dos painéis de shell integrados.",
+          "label": "Ativar Entrada Inteligente"
+        },
+        "focusDefault": {
+          "box": "Entrada Inteligente",
+          "description": "Onde o foco do teclado fica ao abrir um novo painel de shell.",
+          "label": "Foco padrão",
+          "terminal": "Terminal"
+        },
+        "helperLevel": {
+          "description": "Escolha quanta orientação os cartões de comando e o foco padrão oferecem.",
+          "experienced": "Experiente",
+          "label": "Nível de ajuda",
+          "new": "Iniciante",
+          "unset": "Perguntar"
+        },
+        "kw": {
+          "ai": "ai",
+          "autoDetect": "detecção automática",
+          "denylist": "lista de bloqueio",
+          "focus": "foco",
+          "helperLevel": "nível de ajuda",
+          "smartInput": "entrada inteligente",
+          "terminal": "terminal"
+        },
+        "listWhileTyping": {
+          "label": "Sugestões ao digitar"
+        },
+        "tips": {
+          "label": "Linha de dicas"
+        },
+        "title": "Entrada Inteligente",
+        "triState": {
+          "auto": "Automático",
+          "off": "Desativado",
+          "on": "Ativado"
+        }
       }
     },
     "jiraIssueAssigneeField": {
@@ -22236,7 +22552,10 @@
         "deliveryFailed": "O feedback não foi enviado. Sua mensagem foi preservada abaixo — copie-a ou tente novamente.",
         "copyFeedback": "Copiar feedback",
         "copied": "Copiado",
-        "retry": "Tentar novamente"
+        "retry": "Tentar novamente",
+        "emailSupport": "Enviar e-mail ao suporte",
+        "desktopPage": "SleepBanana Desktop",
+        "privacyNotice": "Aviso de privacidade"
       }
     },
     "tabBar": {
@@ -22245,7 +22564,9 @@
         "loading": "Carregando provedores…",
         "unavailable": "Nenhum provedor de chat ativo configurado",
         "launching": "Abrindo chat…"
-      }
+      },
+      "moveToFloatingWorkspace": "Mover para o Espaço de trabalho flutuante",
+      "moveToMainWindow": "Mover para a Janela principal"
     },
     "browser": {
       "askOperatorSelection": "Perguntar ao Operator",
@@ -22268,6 +22589,160 @@
         "askOperator": "⌘ Perguntar ao Operator",
         "note": "+ Nota"
       }
+    },
+    "dictation": {
+      "stop": "Parar ditado",
+      "transcribing": "Transcrevendo…"
+    },
+    "smartInput": {
+      "switchModeHint": "Parece uma pergunta? Alterne para Perguntar",
+      "cancelEsc": "Esc para cancelar",
+      "card": {
+        "askAgain": "Perguntar novamente",
+        "confirmDanger": "Confirmar execução perigosa",
+        "copy": "Copiar",
+        "done": "Executado",
+        "edit": "Editar",
+        "fingerprintChanged": "O risco do comando mudou desde que foi exibido. Revise o aviso e confirme novamente.",
+        "folderChanged": "A pasta mudou: perguntar novamente?",
+        "needsAgent": "Isso requer várias etapas.",
+        "openAgentHere": "Abrir agente aqui",
+        "recheckFailed": "Não foi possível verificar a segurança do comando. Tente novamente.",
+        "run": "Executar ⏎",
+        "waitingForPrompt": "Aguardando o prompt do shell antes de ativar Executar.",
+        "whatDoesThisDo": "O que isso faz?",
+        "putOnPrompt": "Inserir na linha de comando ⇧⏎"
+      },
+      "chips": {
+        "branch": {
+          "ariaLabel": "Trocar branch Git (atual: {{branch}})",
+          "empty": "Nenhuma branch local correspondente.",
+          "explanation": "Trocar para a branch {{branch}}",
+          "filterAriaLabel": "Filtrar branches",
+          "filterPlaceholder": "Filtrar branches…",
+          "listAriaLabel": "Branches locais",
+          "loading": "Carregando branches…"
+        },
+        "folder": {
+          "ariaLabel": "Alterar pasta (atual: {{path}})",
+          "explanation": "Alterar pasta para {{path}}"
+        },
+        "helper": {
+          "ariaLabel": "Assistente de IA: {{label}}. Clique para trocar de provedor.",
+          "auto": "Automático",
+          "autoDescription": "Escolher o melhor assistente disponível",
+          "localOnly": "Somente local",
+          "localityCloud": "Nuvem",
+          "localityLocal": "Neste computador",
+          "localityRouter": "Por meio de um roteador",
+          "manage": "Gerenciar…",
+          "reasonDisabledByDefault": "Desativado nas configurações",
+          "reasonIneligible": "Não elegível",
+          "reasonLocalOnly": "Bloqueado pelo modo somente local",
+          "reasonNoKey": "Sem chave de API",
+          "reasonNotInstalled": "Não instalado",
+          "reasonUnverified": "CLI não verificada",
+          "reasonVersionOutOfRange": "Versão não verificada",
+          "stateNeedsPermission": "Requer permissão",
+          "stateNotChecked": "Não verificado",
+          "stateReady": "Pronto",
+          "stateUnavailable": "Indisponível",
+          "reasonNoToolFreeMode": "Sem modo verificado sem ferramentas",
+          "reasonUnknownVersion": "Não foi possível verificar a versão da CLI",
+          "reasonDisabledInApp": "Desativado nas configurações de agentes"
+        },
+        "toolbarLabel": "Atalhos rápidos da Entrada Inteligente"
+      },
+      "close": "Fechar",
+      "commandRunningNote": "O shell está ocupado — Perguntar continua funcionando; Executar aguarda o prompt.",
+      "consent": {
+        "allow": "Permitir",
+        "body": "Isso envia sua solicitação e as partes escolhidas para {{provider}}{{account}}, usando sua própria conta. Os termos de privacidade deles se aplicam. Chaves e senhas são ocultadas primeiro.",
+        "folderEntries": "Itens da pasta",
+        "notNow": "Agora não",
+        "output": "Saída do comando",
+        "recentCommands": "Comandos recentes"
+      },
+      "error": {
+        "askInstead": "Perguntar para {{next}} em vez disso?",
+        "boundaryPrompt": "{{provider}} não respondeu. Perguntar para {{next}} em vez disso?",
+        "failed": "Não foi possível contatar o assistente de IA.",
+        "helper": "Assistente de IA",
+        "malformed": "A resposta do assistente não pôde ser usada.",
+        "noOtherProviders": "Nenhum outro assistente de IA elegível disponível.",
+        "noProvider": "Ainda não há assistente de IA",
+        "setupAiHelper": "Configurar assistente de IA",
+        "tryAnother": "Tentar outro",
+        "tryProvider": "Tentar {{next}}"
+      },
+      "handoff": {
+        "copiedFallbackToast": "{{agent}} aberto aqui. Solicitação copiada para a área de transferência — cole para começar.",
+        "openAgentHere": "Abrir {{agent}} aqui",
+        "withThisRequest": "com esta solicitação"
+      },
+      "helperLevelBanner": {
+        "description": "Digite um comando de terminal ou pergunte com suas palavras. Escolha quanta orientação deseja.",
+        "experienced": "Tenho experiência",
+        "newUser": "Sou novo no terminal",
+        "title": "Novidade: basta digitar o que você quer."
+      },
+      "keysHintAsk": "Enter para perguntar · ↑/↓ histórico · Esc para o terminal",
+      "keysHintCommand": "Enter para executar · ↑/↓ histórico · Esc para o terminal",
+      "loading": "Perguntando a {{provider}}…",
+      "modeChip": {
+        "ask": "Perguntar",
+        "askProvider": "Perguntar a {{provider}}",
+        "command": "Comando",
+        "switchToAsk": "Modo Comando ativo. Clique para alternar para o modo Perguntar.",
+        "switchToCommand": "Modo Perguntar ativo. Clique para alternar para o modo Comando."
+      },
+      "placeholder": "Digite um comando ou diga o que você quer…",
+      "preview": {
+        "approximate": "aproximado",
+        "loading": "Montando prévia…",
+        "secretsHidden": "{{count}} segredos ocultos",
+        "system": "Sistema",
+        "user": "Usuário"
+      },
+      "refusal": {
+        "lineNotEmpty": "Limpe a linha do terminal primeiro (Ctrl+U)",
+        "multiline": "Comandos de várias linhas não podem ser executados pela Entrada Inteligente.",
+        "notIntegrated": "A Entrada Inteligente precisa da integração de shell do SleepBanana",
+        "shellBusy": "O shell está ocupado",
+        "unacknowledged": "O comando não foi confirmado pelo shell e não foi tentado novamente."
+      },
+      "risk": {
+        "changesDefault": "modifica arquivos ou estado",
+        "changesThings": "🟠 Faz alterações: {{detail}}",
+        "checking": "Verificando a segurança do comando…",
+        "copyOnly": "⛔ Apenas copiar: {{reason}}",
+        "copyOnlyDefault": "não é possível verificar o destino estaticamente",
+        "dangerDefault": "ação potencialmente destrutiva",
+        "dangerous": "🔴 Perigoso: {{reason}}",
+        "onlyReads": "🟢 Somente leitura",
+        "userTrusted": "🟢 confiável pelo usuário"
+      },
+      "switchToAskAction": "Alternar",
+      "tips": {
+        "switchMode": "Clique em Comando/Perguntar para alternar",
+        "hide": "Ocultar dicas",
+        "pastCommands": "↑ comandos anteriores",
+        "rightClickExplain": "Clique com o botão direito na saída → Explicar",
+        "typeWhatYouWantExample": "encontrar arquivos grandes",
+        "typeWhatYouWantPrefix": "Digite o que você quer, ex.:"
+      },
+      "viewWhatsSent": "Ver o que é enviado",
+      "inlineNotSent": "Não enviado",
+      "inlineAsk": "✨ Perguntar a {{provider}}",
+      "inlineAskEnter": "✨ Perguntar a {{provider}} (Enter)",
+      "inlineRun": "Executar como comando"
+    },
+    "agentPicker": {
+      "launch": "Iniciar agente",
+      "handoff": "Abrir com um agente…",
+      "manage": "Adicionar ou gerenciar agentes…",
+      "launchFailed": "Não foi possível iniciar {{agent}}.",
+      "none": "Nenhum agente ativo"
     }
   },
   "csv": {
@@ -22739,11 +23214,37 @@
       "checksPassing": "Passando",
       "checksUnknown": "Desconhecido",
       "checksNeutral": "Neutro",
-      "allReviewChecks": "Revisões: {{count}} · Verificações: {{status}}"
+      "allReviewChecks": "Revisões: {{count}} · Verificações: {{status}}",
+      "addLink": "Adicionar link"
     },
     "attachments": {
       "updateRuntime": "Atualize o runtime remoto para alterar os links do espaço de trabalho",
       "updateRuntimeSafely": "Atualize o runtime remoto para alterar com segurança os links do espaço de trabalho"
+    },
+    "info": {
+      "openTerminal": "Abrir terminal",
+      "stop": "Parar agente",
+      "read": "Marcar como Lido",
+      "unread": "Marcar como Não Lido",
+      "reveal": "Mostrar em {{manager}}",
+      "editor": "Abrir no editor",
+      "title": "Informações do espaço de trabalho",
+      "task": "Tarefa",
+      "latest": "Mais recente",
+      "less": "Mostrar menos",
+      "more": "Mostrar mais",
+      "model": "Modelo",
+      "effort": "Esforço de raciocínio",
+      "tool": "Ferramenta atual",
+      "started": "Hora de início",
+      "running": "Tempo em execução",
+      "children": "Subagentes",
+      "host": "Máquina hospedeira",
+      "path": "Caminho",
+      "git": "Git",
+      "changes": "Arquivos alterados: {{count}}",
+      "upstream": "{{ahead}} à frente · {{behind}} atrás",
+      "thread": "Conversa do agente"
     }
   },
   "tabHoverCard": {
@@ -22987,7 +23488,7 @@
         "subtitle": "Escolha uma pasta local para suas notas, planilhas e documentos, ou crie uma nova para começar."
       },
       "agent": {
-        "subtitle": "Selecione um ou mais agentes CLI, escolha o padrão ou continue sem nenhum. Você pode adicionar agentes a qualquer momento em Configurações → Agentes."
+        "subtitle": "Selecione um ou mais agentes CLI, escolha o padrão ou continue sem nenhum. Você pode adicionar agentes a qualquer momento em Configurações → Agentes e provedores."
       }
     },
     "workspaceMode": {
@@ -23084,11 +23585,11 @@
       "connectConfigures": "Conectar configura: {{capabilities}}.",
       "capabilityFailedWithReason": "Falha em {{capability}}: {{reason}}",
       "capabilityFailed": "Falha em {{capability}}.",
-      "continueWithNoneNotice": "Você pode adicionar agentes a qualquer momento em Configurações → Agentes.",
+      "continueWithNoneNotice": "Você pode adicionar agentes a qualquer momento em Configurações → Agentes e provedores.",
       "selectionSummary": "Selecionados: {{count}}",
       "defaultSummary": "Padrão: {{agent}}",
       "noDefaultSummary": "Padrão: Nenhum selecionado",
-      "openSettings": "Configurações → Agentes",
+      "openSettings": "Configurações → Agentes e provedores",
       "skip": "Pular",
       "continueWithNone": "Continuar sem nenhum",
       "recommendedHeading": "Recomendados",
@@ -23100,7 +23601,48 @@
       "leaveDescription": "Suas escolhas serão salvas e o assistente de configuração inicial será fechado.",
       "leaveAction": "Salvar e abrir os ajustes",
       "lastSeenBadge": "Instalado na última detecção",
-      "geminiSignIn": "Requisitos oficiais de login"
+      "geminiSignIn": "Requisitos oficiais de login",
+      "title": "Seus agentes",
+      "description": "Escolha quais agentes usar, defina um como padrão ou instale outro agente.",
+      "rescan": "Buscar novamente",
+      "installFirst": "Instale um agente para começar",
+      "saveFailed": "Não foi possível salvar seus agentes ativos.",
+      "installMore": "Instalar mais…",
+      "installedHeading": "Agentes instalados",
+      "hookConsent": "Permitir que o SleepBanana veja a atividade deste agente",
+      "installedSignInNote": "Instalado localmente. Talvez seja necessário fazer login na primeira execução."
+    },
+    "welcome": {
+      "title": "Por onde você gostaria de começar?",
+      "subtitle": "Escolha por onde começar. Seus documentos, terminais e Cérebro IA Privado continuam a um clique de distância.",
+      "close": "Fechar introdução",
+      "themePreviewAria": "Prévia da aparência",
+      "startStudio": "Abrir o Studio",
+      "startWithAgent": "Escolher projeto e iniciar {{agent}}",
+      "startBlankTerminal": "Escolher projeto e abrir terminal",
+      "pickerConfirmAgent": "Abrir e iniciar {{agent}}",
+      "pickerConfirmBlank": "Abrir pasta",
+      "continueWithoutProject": "Continuar sem projeto",
+      "enteringWorkspace": "Abrindo o espaço de trabalho…",
+      "agentSectionAria": "Agente de programação",
+      "agentHeading": "Iniciar agente",
+      "blankTerminalTitle": "Terminal em branco",
+      "blankTerminalHint": "Shell simples, sem agente",
+      "noInstalledAgents": "Nenhum agente de programação local encontrado. Comece com um terminal em branco ou expanda o catálogo para instalar um agente.",
+      "unconfirmedAgents": "Ainda não foi possível confirmar os agentes locais. Comece com um terminal em branco, atualize a lista ou expanda o catálogo.",
+      "hideCatalog": "Ocultar todos os agentes e conexões",
+      "showCatalog": "Todos os {{count}} agentes, instalação e conexões",
+      "loadingCatalog": "Carregando catálogo de agentes…",
+      "catalogHint": "Selecione vários agentes, consulte os passos de instalação dos fornecedores ou conecte hooks e servidores MCP.",
+      "studioFolderAria": "Pasta do Studio",
+      "studioFolderTitle": "Começar com uma pasta (opcional)",
+      "studioFolderHint": "Abra ou crie uma pasta local comum, ou entre no Studio sem uma pasta.",
+      "moreInSettings": "Mais nas configurações:",
+      "settingsAppearance": "Aparência e paletas",
+      "settingsTerminal": "Terminal e Ghostty",
+      "settingsTerminalWindows": "Terminal e shell do Windows",
+      "settingsGithub": "GitHub e tarefas",
+      "settingsNotifications": "Notificações"
     }
   },
   "resourceManager": {
@@ -23304,7 +23846,9 @@
       "font": "Fonte",
       "focus": "Foco",
       "fullscreen": "Tela cheia",
-      "themeDescription": "Escolha um tema de cores ou siga automaticamente o seu sistema operacional."
+      "themeDescription": "Escolha um tema de cores ou siga automaticamente o seu sistema operacional.",
+      "terminalReadingReason": "Os terminais sempre usam a largura total e uma fonte monoespaçada.",
+      "readingOnly": "A largura e a fonte se aplicam apenas às visualizações de leitura."
     },
     "sidebar": {
       "agentsViewModeAria": "Modo de exibição de agentes",
@@ -23346,7 +23890,16 @@
       "workspaceToolsGroup": "Ferramentas do espaço de trabalho",
       "supportGroup": "Ajuda e suporte",
       "gitCardTooltip": "Abrir controle de versão ({{branch}})",
-      "gitCardTooltipWithRepo": "Abrir controle de versão ({{repo}} · {{branch}})"
+      "gitCardTooltipWithRepo": "Abrir controle de versão ({{repo}} · {{branch}})",
+      "agentsTitle": "Agentes",
+      "renameProject": "Renomear projeto",
+      "renameProjectFailed": "Não foi possível renomear o projeto",
+      "renameProjectNamed": "Renomear {{name}}",
+      "renameWorkspace": "Renomear espaço de trabalho",
+      "workspaceActions": "Ações do espaço de trabalho",
+      "manageProjects": "Gerenciar",
+      "pluginPanelTitle": "Extensão",
+      "switchWorkspace": "Mudar de espaço de trabalho"
     },
     "outline": {
       "openLauncherTitle": "Abrir {{label}}",
@@ -23571,6 +24124,12 @@
       "managedAppSize": "{{size}} MiB",
       "uninstall": "Desinstalar",
       "uninstallFailed": "Não foi possível desinstalar {{appId}}",
+      "hardlinkLaunch": "Iniciar {{appId}} nesta pasta?",
+      "hardlinkCount": "Arquivos encontrados com vários links físicos: {{total}}",
+      "hardlinkRisk": "Um arquivo com links físicos também pode ter um nome fora desta pasta. A restrição de acesso à pasta não diferencia esses nomes, por isso o aplicativo pode conseguir ler o conteúdo do arquivo.",
+      "hardlinkIncomplete": "Não foi possível verificar a pasta inteira. Pode haver arquivos com links físicos que não aparecem aqui.",
+      "hardlinkCancel": "Cancelar",
+      "hardlinkContinue": "Continuar",
       "confirmUninstall": "Desinstalar {{appId}} e remover as versões salvas",
       "pendingApprovals": "Aprovações pendentes: {{count}}",
       "pendingApprovalEntry": "{{appId}}: {{summary}}",
@@ -23637,7 +24196,12 @@
       "wordmark": "SleepBanana"
     },
     "help": {
-      "quickQuestions": "Perguntas rápidas"
+      "quickQuestions": "Perguntas rápidas",
+      "searchGuides": "Pesquisar guias…"
+    },
+    "statusBar": {
+      "usageTriggerWithAttention": "{{base}}, +{{folded}} mais, {{attention}} precisam de atenção",
+      "usageTriggerWithFolded": "{{base}}, +{{folded}} mais"
     }
   },
   "action": {
@@ -23966,5 +24530,264 @@
     "gridcraft": "Abra e edite planilhas do Excel ou CSV. As ferramentas do assistente não estão disponíveis para este app.",
     "unknown": "Não especificado",
     "auditHelp": "A instalação pela App Store fica indisponível até que a revisão de segurança seja concluída."
+  },
+  "floatingWorkspacePopout": {
+    "connecting": "Conectando ao Espaço de trabalho flutuante…",
+    "dockBack": "Reacoplar",
+    "dockBackFailed": "Não foi possível reacoplar à janela principal. Tente novamente ou reabra pela janela principal.",
+    "dockBackTooltip": "Reacoplar à janela principal",
+    "emptyState": "Nenhuma aba aberta no Espaço de trabalho flutuante.",
+    "moveToMainNamed": "Mover aba para a Janela principal ({{workspace}})",
+    "nonTerminalHint": "Esta aba é renderizada dentro da janela principal do SleepBanana. Reacople ou mova-a para a janela principal para interagir com ela.",
+    "recoverableError": {
+      "description": "O Espaço de trabalho flutuante desacoplado não conseguiu terminar de renderizar. Tente novamente para remontá-lo ou reacople-o à janela principal.",
+      "title": "O Espaço de trabalho flutuante encontrou um erro."
+    },
+    "startingTerminal": "Iniciando terminal…",
+    "undockTooltip": "Desacoplar em janela separada"
+  },
+  "smartBlocks": {
+    "actions": "Ações do comando",
+    "askThis": "Perguntar isso",
+    "changed": "O processo em escuta mudou. Inspecione novamente.",
+    "copyCommand": "Copiar comando",
+    "copyOutput": "Copiar saída",
+    "copyShown": "Copiar comando (como exibido na tela)",
+    "createFolder": "Criar pasta {{folder}}",
+    "createPr": "Criar pull request",
+    "explain": "Explicar",
+    "explainFix": "Explicar e corrigir",
+    "explainSelection": "O que isso faria?",
+    "inspect": "Inspecionar porta {{port}}",
+    "inspectFailed": "Não foi possível inspecionar esta porta.",
+    "listener": "{{name}} · PID {{pid}}",
+    "ms": "{{ms}} ms",
+    "noListener": "Nenhum processo em escuta encontrado.",
+    "notOwner": "O processo em escuta pertence a outro usuário.",
+    "owner": "Proprietário: {{user}}",
+    "permission": "Permissão negada",
+    "permissionDetail": "Verifique as permissões e o proprietário do arquivo, pasta ou recurso antes de tentar novamente.",
+    "rerun": "Executar novamente",
+    "rerunReview": "Revise este comando antes de executá-lo novamente.",
+    "reviewCommand": "Revisar {{command}}",
+    "seconds": "{{seconds}} s",
+    "started": "Iniciado: {{startTime}}",
+    "stop": "Parar processo",
+    "stopFailed": "Não foi possível parar o processo em escuta.",
+    "stopped": "Processo em escuta parado.",
+    "unavailable": "Saída não está mais disponível"
+  },
+  "smartTerminal": {
+    "advanced": "Avançado",
+    "auto": "Automático",
+    "cli": {
+      "cancelled": "A geração de texto foi cancelada.",
+      "failed": "Falha na geração de texto.",
+      "ineligible": "Esta CLI não é elegível para geração de texto.",
+      "notFound": "O executável da CLI não foi encontrado.",
+      "timeout": "Tempo limite da CLI excedido.",
+      "tooLarge": "A resposta da CLI excedeu o limite de tamanho."
+    },
+    "cloud": "Nuvem",
+    "codex": "Ativar Codex",
+    "codexWarning": "O Codex pode ler arquivos neste computador enquanto responde",
+    "defaultContext": "Contexto padrão",
+    "desktopOnly": "O Terminal Inteligente requer o aplicativo desktop neste host.",
+    "discoveredDefault": "Padrão detectado",
+    "errors": {
+      "auth": "O provedor rejeitou as credenciais.",
+      "boundary-consent": "O assistente não respondeu. Permitir que outro provedor tente?",
+      "cancelled": "Solicitação cancelada.",
+      "consent-required": "Revise o que será enviado antes de permitir este provedor.",
+      "failed": "Falha na solicitação ao assistente.",
+      "ineligible": "Este provedor não é elegível para esta solicitação.",
+      "malformed": "O assistente não retornou uma resposta válida.",
+      "network": "Não foi possível contatar o provedor.",
+      "no-provider": "Nenhum assistente de IA compatível disponível.",
+      "rate": "O limite de taxa do provedor foi atingido.",
+      "timeout": "Tempo limite do assistente excedido.",
+      "providerAuth": "{{provider}} não está conectado ou rejeitou as credenciais.",
+      "providerTimeout": "{{provider}} excedeu o tempo limite antes de responder.",
+      "providerLocalTimeout": "{{provider}} excedeu o tempo limite. Modelos locais podem ser lentos na CPU. Tente outro assistente ou um modelo menor.",
+      "providerRate": "{{provider}} atingiu o limite de uso ou de solicitações.",
+      "providerNetwork": "Não foi possível contatar {{provider}}.",
+      "providerIneligible": "{{provider}} não está disponível para o Smart Terminal.",
+      "providerFailed": "{{provider}} não conseguiu responder a esta solicitação."
+    },
+    "folderEntries": "Nomes de itens da pasta",
+    "helper": "Assistente de IA",
+    "helperDescription": "Escolha um provedor, modelo, modo somente local, contexto, avisos de consentimento e opções avançadas de CLI para Codex e versões não verificadas.",
+    "keyError": "Não foi possível atualizar esta chave.",
+    "lmstudioUrl": "URL do servidor LM Studio",
+    "local": "Neste computador",
+    "localOnly": "Modo somente local",
+    "model": "Modelo",
+    "ollamaUrl": "URL do servidor Ollama",
+    "output": "Saída do comando com falha",
+    "provider": "Provedor",
+    "providerError": "Não foi possível carregar os provedores de IA.",
+    "providers": "Provedores de IA",
+    "providersDescription": "Gerencie chaves de API de provedores e URLs de servidores locais para Ollama e LM Studio.",
+    "recentCommands": "Comandos recentes neste painel",
+    "remove": "Remover",
+    "reset": "Redefinir avisos de consentimento",
+    "resetDone": "Os provedores pedirão consentimento novamente.",
+    "router": "Por meio de um roteador",
+    "ruleExample": "Exemplo: { \"git add\": \"trust\" }. Use um prefixo ou /regex/ como chave.",
+    "rulesError": "Insira um objeto JSON com prefixos ou expressões regulares válidos mapeados para “trust”.",
+    "safety": "Segurança (avançado)",
+    "safetyDescription": "Regras de confiança podem marcar comandos “Faz alterações” como confiáveis. Elas não podem marcar comandos perigosos como confiáveis.",
+    "save": "Salvar",
+    "secure": "Salvo no armazenamento seguro.",
+    "session": "Salvo apenas para esta sessão: este computador não possui armazenamento seguro de chaves.",
+    "suggestArg": "Argumento",
+    "suggestBranch": "Branch Git",
+    "suggestCommand": "Comando",
+    "suggestFile": "Arquivo",
+    "suggestFolder": "Pasta",
+    "suggestHistory": "Comando recente",
+    "suggestIgnore": "Não sugerir o item selecionado (Shift+Delete)",
+    "suggestList": "Sugestões de comando",
+    "suggestOption": "Opção",
+    "suggestScript": "Script de pacote",
+    "suggestSubcommand": "Subcomando",
+    "trustRules": "Regras de confiança",
+    "unverified": "Ativar versão de CLI não verificada",
+    "unverifiedWarning": "Permitir versões fora do intervalo verificado somente texto.",
+    "urlError": "Insira uma URL HTTP ou HTTPS sem credenciais, consulta ou fragmento."
+  },
+  "systemPermissions": {
+    "title": "Permissões do sistema",
+    "description": "Confira as permissões e configurações das ferramentas executadas neste computador.",
+    "fix": "Corrigir…",
+    "fixLabel": "Corrigir: {{permission}}",
+    "labels": {
+      "win-microphone": "Acesso ao microfone para aplicativos de desktop",
+      "win-notifications": "Notificações do SleepBanana",
+      "win-focus": "Foco / Não incomodar",
+      "win-screen": "Captura de tela",
+      "win-control": "Controlar outros aplicativos",
+      "win-folders": "Acesso controlado a pastas",
+      "win-smartscreen": "SmartScreen e ferramentas de linha de comando baixadas",
+      "linux-screen": "Portal de captura de tela",
+      "linux-audio": "Entrada de microfone",
+      "linux-notifications": "Serviço de notificações",
+      "linux-accessibility": "Barramento de acessibilidade",
+      "linux-flatpak": "Ambiente isolado do Flatpak",
+      "linux-snap": "Ambiente isolado do Snap",
+      "linux-cli": "Ferramentas de linha de comando e AppImages baixados"
+    },
+    "steps": {
+      "win-microphone": "Abra Privacidade e segurança → Microfone e permita que os aplicativos de desktop usem o microfone.",
+      "win-notifications": "Em Sistema → Notificações, ative as notificações do SleepBanana.",
+      "win-focus": "Em Sistema → Notificações, confira o modo Não incomodar e as exceções de prioridade.",
+      "win-screen": "Se a captura de tela estiver bloqueada em um dispositivo gerenciado, consulte o administrador sobre a política de captura.",
+      "win-control": "Se possível, execute o aplicativo de destino sem privilégios elevados.",
+      "win-folders": "Em Segurança do Windows → Proteção contra ransomware, verifique a atividade bloqueada. Permita o acesso de um aplicativo confiável se ele precisar gravar em uma pasta protegida.",
+      "win-smartscreen": "Verifique o fornecedor e baixe uma versão assinada da fonte oficial.",
+      "linux-screen": "No Wayland, use o seletor de tela do ambiente gráfico. Se ele não aparecer, verifique se o backend do portal desse ambiente está instalado.",
+      "linux-audio": "Abra as configurações de som, selecione um dispositivo de entrada e confira o nível do sinal.",
+      "linux-notifications": "Abra as configurações de notificações e ative as notificações. Em um ambiente gráfico mínimo, inicie um serviço de notificações para a sua sessão.",
+      "linux-accessibility": "Abra as configurações de acessibilidade e ative as tecnologias assistivas. O Wayland ainda pode limitar o controle de outros aplicativos.",
+      "linux-flatpak": "Nas configurações de permissões do Flatpak, verifique o acesso deste aplicativo ao microfone e às pastas.",
+      "linux-snap": "Abra as permissões do Snap do aplicativo e confira as conexões de microfone e pastas.",
+      "linux-cli": "Se o download for confiável, confira a permissão de execução nas propriedades do arquivo. Se um AppImage indicar um erro de FUSE, siga as instruções de configuração do FUSE da sua distribuição."
+    },
+    "notes": {
+      "win-screen": "O Windows normalmente permite capturas de tela sem solicitar permissão.",
+      "win-control": "A automação da interface do Windows normalmente não solicita permissão. Aplicativos com privilégios elevados podem limitar o controle.",
+      "win-smartscreen": "O SmartScreen ou o Defender pode bloquear ferramentas não assinadas.",
+      "linux-screen": "O Wayland usa um portal para selecionar o que compartilhar. O X11 não precisa desse portal.",
+      "linux-flatpak": "O Flatpak pode restringir o acesso a dispositivos de áudio e pastas.",
+      "linux-snap": "As conexões do Snap podem restringir o acesso a dispositivos de áudio e pastas.",
+      "linux-cli": "Ferramentas de linha de comando precisam de permissão de execução. Alguns AppImages também exigem FUSE."
+    },
+    "status": {
+      "unknown": "Desconhecido",
+      "enabled": "Ativado",
+      "disabled": "Desativado",
+      "available": "Disponível",
+      "unavailable": "Indisponível",
+      "note": "Informações",
+      "not-required": "Não necessário",
+      "priority-only": "Somente prioritárias",
+      "alarms-only": "Somente alarmes",
+      "audit": "Somente auditoria",
+      "disk-only": "Somente alterações no disco"
+    }
+  },
+  "projectPicker": {
+    "sources": "Origens dos projetos",
+    "source": {
+      "local": "Neste computador",
+      "drive": "Google Drive",
+      "clone": "Clonar de uma URL ou do GitHub",
+      "ssh": "Host SSH",
+      "server": "Servidor remoto do SleepBanana"
+    },
+    "pairDrive": "Pareie a extensão do SleepBanana para abrir pastas do Google Drive",
+    "drivePermissionRequired": "Permita o acesso ao Google Drive na extensão",
+    "driveSignedOut": "Faça login no Google Drive pela extensão",
+    "driveAdded": "Pasta adicionada. Ela abre no navegador.",
+    "driveConnected": "Conectado",
+    "driveConnect": "Conectar",
+    "driveConnecting": "Conectando…",
+    "driveConnectCancelled": "Conexão cancelada.",
+    "driveNextPage": "Próxima página",
+    "driveMyDrive": "Meu Drive",
+    "driveEmpty": "Nenhuma pasta encontrada.",
+    "driveRetry": "Tentar novamente",
+    "driveProfile": "Perfil do navegador",
+    "driveLoadError": "Não foi possível carregar as pastas do Google Drive.",
+    "driveConnectError": "Não foi possível conectar a pasta do Google Drive.",
+    "nameColumn": "Nome",
+    "sizeColumn": "Tamanho",
+    "modifiedColumn": "Modificado em",
+    "chooseFolder": "Escolher pasta",
+    "historyAction": "Encontrar projetos usados com seus agentes",
+    "historyLoading": "Buscando projetos locais…",
+    "historyError": "Não foi possível pesquisar o histórico de projetos. Escolha uma pasta manualmente.",
+    "historyEmpty": "Nenhum projeto local anterior encontrado.",
+    "historyPartial": "Alguns projetos podem não aparecer ainda. Reabra a lista para verificar ou escolha uma pasta manualmente.",
+    "historyHint": "Escolha uma pasta para adicionar. Nenhuma conversa será importada.",
+    "historyAdded": "Já adicionado",
+    "historyLastUsed": "Último uso: {{date}}",
+    "staleSelection": "A pasta selecionada não está mais disponível. Escolha outra pasta.",
+    "goHome": "Ir para a pasta pessoal",
+    "loading": "Carregando pastas…",
+    "move": "Mover seleção",
+    "open": "Abrir",
+    "up": "Subir um nível",
+    "close": "Fechar",
+    "add": "Adicionar projeto",
+    "path": "Caminho da pasta",
+    "go": "Ir",
+    "places": "Locais",
+    "home": "Pasta pessoal",
+    "projects": "Projetos e espaços de trabalho",
+    "filter": "Filtrar pastas",
+    "noMatch": "Nenhuma pasta correspondente",
+    "empty": "Nenhuma pasta",
+    "hidden": "Mostrar pastas ocultas",
+    "finder": "Escolher no Finder…",
+    "native": "Escolher pasta…",
+    "cancel": "Cancelar",
+    "folders": "Pastas",
+    "moreFolders": "Mais {{count}} pastas. Digite para filtrar.",
+    "partialListing": "A busca de pastas excedeu o tempo limite. Exibindo as pastas disponíveis."
+  },
+  "desktopPage": {
+    "automationsDescription": "Gerencie as automações e confira o histórico de execuções.",
+    "taskDescription": "Explore e gerencie as tarefas por origem.",
+    "mobileDescription": "Pareie seu celular com este computador.",
+    "spaceDescription": "Confira o armazenamento dos espaços de trabalho e libere espaço em disco."
+  },
+  "agentsDashboard": {
+    "viewMode": "Visualização do painel",
+    "view": {
+      "list": "Lista",
+      "board": "Quadro"
+    },
+    "popout": "Abrir em uma janela separada"
   }
 }

@@ -117,7 +117,9 @@
         "korean": "한국어",
         "japanese": "日本語",
         "spanish": "Español",
+        "german": "Deutsch",
         "french": "Français",
+        "polish": "Polski",
         "portuguese": "Português (Brasil)"
       },
       "statusBar": {
@@ -291,7 +293,7 @@
       "defaultOpensAs": "{{value0}}の開き方",
       "defaultOpensAsChat": "チャット",
       "defaultOpensAsCli": "CLI",
-      "defaultOpensAsScope": "このコンピューターから起動する新しい{{value0}}セッション（ペアリングしたホスト上も含む）に適用されます。プロバイダーのスイッチと連動します。",
+      "defaultOpensAsScope": "このコンピューターから起動する新しい{{value0}}セッション（ペアリングしたホスト上も含む）に適用されます。",
       "save": "保存",
       "clearDefault": "デフォルトの Agent をクリア",
       "autoPermissions": "自動",
@@ -327,7 +329,35 @@
       "permissionSameAsAll": "すべてのAgentと同じ",
       "permissionChipRemove": "{{flag}} を削除して {{agent}} 独自の設定を使用",
       "permissionChipTooltip": "権限設定により追加されました。{{agent}} 独自の設定を使うには削除してください。",
-      "permissionResetsOwnChoices": "ここでモードを選択すると、個別に設定されたAgentがリセットされます。"
+      "permissionResetsOwnChoices": "ここでモードを選択すると、個別に設定されたAgentがリセットされます。",
+      "dynamic": {
+        "title": "任意の CLI を追加",
+        "description": "カタログを検索するか、インストール済みの CLI を追加してローカルターミナルで使えます。",
+        "hide": "非表示",
+        "manage": "CLI の追加と管理",
+        "scanError": "ローカル CLI の一覧を読み込めませんでした。もう一度スキャンしてください。",
+        "actionError": "CLI を使用できませんでした。現在のパスを確認して、もう一度お試しください。",
+        "addError": "一意の名前と、インストール済み CLI のコマンドまたは実行ファイルの絶対パスを指定してください。システムツールは使用できません。",
+        "name": "名前",
+        "command": "コマンドまたはフルパス",
+        "add": "CLI を追加",
+        "scan": "再スキャン",
+        "notFound": "未インストール",
+        "docs": "ドキュメント",
+        "copyError": "コマンドをコピーできませんでした。テキストを選択してコピーしてください。",
+        "copy": "インストールコマンドのコピー",
+        "off": "無効にする",
+        "on": "有効にする",
+        "version": "バージョンを確認",
+        "launchError": "CLI を起動できませんでした。ローカルのワークスペースを選択し、許可したファイルを確認してください。",
+        "launch": "ターミナルで開く",
+        "review": "この実行ファイルを許可しますか？",
+        "enableWarning": "この CLI を有効にすると、ローカルターミナルでこのファイルを実行できます。信頼できるファイルのみ許可してください。",
+        "versionWarning": "バージョンを確認すると、このファイルがあなたのアカウントで --version を付けて実行されます。信頼できるファイルのみ許可してください。",
+        "cancel": "キャンセル",
+        "enable": "許可して有効にする",
+        "check": "許可してバージョンを確認"
+      }
     },
     "followSymlinkedDirectoriesKeywords": {
       "symlink": "シンボリックリンク",
@@ -487,8 +517,11 @@
         "memoryPreviewIncomplete": "共有メモリのプレビューは不完全です。",
         "verifyTimeout": "検証がタイムアウトしました。",
         "verifyAborted": "検証はキャンセルされました。",
-        "unexpectedVerifyExitCode": "予期しない理由で検証に失敗しました。"
-      }
+        "unexpectedVerifyExitCode": "予期しない理由で検証に失敗しました。",
+        "scanTimedOut": "前回の確認はタイムアウトしました。更新してもう一度確認してください。"
+      },
+      "lastChecked": "最終確認：{{time}}",
+      "connectionUnavailable": "このホストでは Agent の接続を変更できません。"
     },
     "install": {
       "availableToInstall": "インストール可能",
@@ -554,6 +587,46 @@
       "migrationIssuesTitle": "一部の管理対象 Agent のフックに修復が必要です",
       "repair": "修復",
       "repairing": "修復中…"
+    },
+    "providers": {
+      "localOnly": "このデバイスのローカルモデルサーバーを管理します。",
+      "featured": "おすすめのプロバイダー",
+      "more": "その他",
+      "search": "ほかのプロバイダーを検索",
+      "noMatches": "一致するプロバイダーがありません。",
+      "turnOn": "オンにする",
+      "unchecked": "未確認",
+      "running": "実行中",
+      "stopped": "実行していません",
+      "active": "適用中",
+      "details": "詳細",
+      "rescan": "再スキャン",
+      "hooks": "この Agent の活動を SleepBanana が確認できるようにする",
+      "allowCapability": "{{capability}}を許可",
+      "title": "Agent とプロバイダー",
+      "alreadyAllowed": "このアップデートの前に許可されています。"
+    },
+    "providerAsk": {
+      "resetFailed": "同意に関する通知をリセットできませんでした。",
+      "title": "ターミナルでの質問に使うプロバイダー",
+      "helperDescription": "Codex と未検証バージョンのローカル限定モード、コンテキスト、同意に関する通知、CLI の詳細オプションを設定します。"
+    },
+    "providerAccounts": {
+      "add": "アカウントを追加",
+      "newSessions": "このホストの新しいセッションには、選択したアカウントが使用されます。",
+      "cachedUsage": "使用量 · セッション：{{session}} · 週間：{{weekly}}",
+      "cookieHelp": "）。auth Cookie は引き続きワークスペースの検出に使用されますが、使用量の取得には auth だけでは不十分です。",
+      "existingClaudeLogin": "{{value0}} で既存の Claude ログインを使用します。"
+    },
+    "providerChat": {
+      "unavailable": "このホストではチャットのアドオンを利用できません。",
+      "search": "Antigravity チャット",
+      "searchProviders": "チャットプロバイダー",
+      "title": "チャット",
+      "add": "Antigravity チャットを追加",
+      "settingsHint": "「設定 › Agent とプロバイダー › {{agent}}」にもあります",
+      "addWithSize": "Antigravity チャットを追加（{{size}} MB、初回のみ）",
+      "signInSentence": "Antigravity にログインしていません。<settings>設定 → Agent とプロバイダー → Antigravity</settings>でログインしてから、メッセージを再送してください。"
     }
   },
   "menu": {
@@ -589,7 +662,170 @@
     "helpCenter": "SleepBanana ヘルプセンター",
     "projectsWorkspacesGuide": "プロジェクトとワークスペースガイド",
     "askOperatorHelp": "Operator に質問する",
-    "safeReset": "セーフリセット（デフォルトキーに戻し、ユーザー拡張機能を無効化）..."
+    "safeReset": "セーフリセット（デフォルトキーに戻し、ユーザー拡張機能を無効化）...",
+    "actions": {
+      "terminal": {
+        "closePane": "ペインを閉じる",
+        "splitRight": "右に分割",
+        "splitLeft": "左に分割",
+        "splitDown": "下に分割",
+        "splitUp": "上に分割",
+        "focusPaneLeft": "左のペインにフォーカス",
+        "focusPaneRight": "右のペインにフォーカス",
+        "focusPaneUp": "上のペインにフォーカス",
+        "focusPaneDown": "下のペインにフォーカス",
+        "swapPaneLeft": "左のペインと入れ替え",
+        "swapPaneRight": "右のペインと入れ替え",
+        "swapPaneUp": "上のペインと入れ替え",
+        "swapPaneDown": "下のペインと入れ替え",
+        "resizePaneLeft": "ペインの境界を左に移動",
+        "resizePaneRight": "ペインの境界を右に移動",
+        "resizePaneUp": "ペインの境界を上に移動",
+        "resizePaneDown": "ペインの境界を下に移動",
+        "openScrollbackInEditor": "ターミナルの履歴をエディターで開く",
+        "search": "アクティブなペイン内を検索",
+        "clear": "アクティブなペインをクリア",
+        "focusNextPane": "次のペインにフォーカス",
+        "focusPreviousPane": "前のペインにフォーカス",
+        "equalizePaneSizes": "ペインのサイズを均等化する",
+        "expandPane": "ペインを展開 / 折りたたむ"
+      },
+      "agent": {
+        "focusNextAttention": "対応が必要な次の Agent に移動",
+        "focusPreviousAttention": "対応が必要な前の Agent に移動",
+        "focusLastNotified": "最後の通知の対象に移動",
+        "reviewChanges": "変更を確認"
+      },
+      "app": {
+        "showShortcuts": "キーボードショートカット",
+        "settings": "設定…",
+        "forceReload": "強制リロード"
+      },
+      "worktree": {
+        "quickOpen": "クイックオープン…",
+        "palette": "ワークツリーパレットを開く",
+        "navigateUp": "前のワークスペース",
+        "navigateDown": "次のワークスペース",
+        "history": {
+          "back": "ワークツリーの履歴を戻る",
+          "forward": "ワークツリーの履歴を進む"
+        }
+      },
+      "workspace": {
+        "create": "新しいワークスペース",
+        "selectByIndex": "ワークスペース 1～9 を選択"
+      },
+      "dashboard": {
+        "toggle": "Agent ダッシュボード"
+      },
+      "voice": {
+        "dictation": "ディクテーションを開始する"
+      },
+      "view": {
+        "tasks": "タスクを開く"
+      },
+      "sidebar": {
+        "left": {
+          "toggle": "左サイドバーの表示/非表示"
+        },
+        "right": {
+          "toggle": "右サイドバーの表示/非表示"
+        },
+        "explorer": {
+          "toggle": "エクスプローラーを表示"
+        },
+        "search": {
+          "toggle": "検索を表示"
+        },
+        "sourceControl": {
+          "toggle": "ソース管理を表示"
+        },
+        "checks": {
+          "toggle": "チェックを表示"
+        },
+        "ports": {
+          "toggle": "ポートを表示"
+        },
+        "sleepingWorkspaces": {
+          "toggle": "スリープ中のワークスペースを表示 / 非表示"
+        }
+      },
+      "floatingTerminal": {
+        "toggle": "フローティングワークスペース"
+      },
+      "floatingWorkspace": {
+        "minimize": "フローティングワークスペースのパネルを最小化",
+        "maximize": "フローティングワークスペースのパネルを最大化"
+      },
+      "zoom": {
+        "in": "ズームイン",
+        "out": "ズームアウト",
+        "reset": "サイズをリセット"
+      },
+      "tab": {
+        "openMarkdown": "Markdown を開く…",
+        "newTerminal": "新しいターミナルタブ",
+        "newAgent": "新しい Agent",
+        "newBrowser": "新規ブラウザタブ",
+        "newMarkdown": "新しい Markdown タブ",
+        "close": "タブを閉じる",
+        "closeAll": "すべてのエディターのタブを閉じる",
+        "rename": "タブ名を変更",
+        "reopenClosed": "閉じたタブを開き直す",
+        "nextSameType": "次のタブ（同じ種類）",
+        "previousSameType": "前のタブ（同じ種類）",
+        "nextAllTypes": "次のタブ（すべての種類）",
+        "previousAllTypes": "前のタブ（すべての種類）",
+        "previousRecent": "直前に使用したタブ",
+        "nextTerminal": "次のターミナルタブ",
+        "previousTerminal": "前のターミナルタブ",
+        "openQuickCommandsMenu": "クイックコマンドメニューを表示 / 非表示"
+      },
+      "editor": {
+        "find": "検索…",
+        "replace": "置き換え…",
+        "save": "ファイルを保存",
+        "markdownPreview": "Markdown プレビューを表示",
+        "toggleWordWrap": "行の折り返しを切り替え"
+      },
+      "sourceControl": {
+        "sendReviewNotes": "レビューのメモを Agent に送信"
+      },
+      "fileExplorer": {
+        "copyPath": "ファイルパスをコピーする",
+        "copyRelativePath": "ファイルの相対パスをコピー"
+      },
+      "page": {
+        "apps": "アプリストア",
+        "automations": "自動化",
+        "skills": "スキル",
+        "artifacts": "アーティファクト",
+        "mobile": "モバイル"
+      },
+      "project": {
+        "add": "プロジェクトを追加…"
+      },
+      "agents": {
+        "manage": "Agent の追加と管理…"
+      },
+      "knowledge": {
+        "home": "プロジェクトホーム",
+        "search": "Vault 検索",
+        "reviews": "AI リサーチとレビュー",
+        "today": "今日のデイリーノート",
+        "graph": "ナレッジグラフ",
+        "kanban": "かんばんボード",
+        "tasks": "ノートタスク"
+      }
+    },
+    "go": "移動",
+    "agents": "Agent 一覧",
+    "knowledge": "ナレッジ",
+    "terminal": "ターミナル",
+    "developer": "開発者",
+    "defaultAgent": "既定の Agent",
+    "indexWorkspace": "ワークスペース {{number}}",
+    "emoji": "絵文字と記号"
   },
   "tray": {
     "openSleepBanana": "SleepBanana を開く",
@@ -3727,7 +3963,9 @@
             "925f49f210": "ペインを展開する",
             "df766809e0": "ペインを折りたたむ",
             "cff67afad1": "コンテキストをコピー",
-            "15dd899676": "{{value0}} に追加…"
+            "15dd899676": "{{value0}} に追加…",
+            "splitLeft": "ターミナルを左に分割",
+            "splitUp": "ターミナルを上に分割"
           },
           "TerminalErrorToast": {
             "e4aa243f8c": "デーモンを再起動します",
@@ -4112,7 +4350,9 @@
             "60f958ec75": "ピンタブ",
             "417722e9c2": "タブの固定を解除する",
             "splitTerminalRight": "ターミナルを右に分割",
-            "splitTerminalDown": "ターミナルを下に分割"
+            "splitTerminalDown": "ターミナルを下に分割",
+            "splitTerminalLeft": "ターミナルを左に分割",
+            "splitTerminalUp": "ターミナルを上に分割"
           },
           "TabBar": {
             "b1a132357f": "新規タブ",
@@ -5214,7 +5454,8 @@
           "b088e0785d": "ベータ",
           "7e828fb2c6": "戻る",
           "ab5b777350": "ホーム、リポジトリ、バンドル、プラグインスキルフォルダーを確認しました。",
-          "0c74e7ff34": "インストール済み"
+          "0c74e7ff34": "インストール済み",
+          "subtitle": "スキルと共有リンクを管理します。"
         },
         "SkillShareSelectionControls": {
           "01c5a15e02": "スキルを共有",
@@ -6159,7 +6400,8 @@
           "keepDefaultBranch": "デフォルトのブランチを除く",
           "keepDefaultBranchAria": "スリープ中のワークスペースを非表示にしてもデフォルトのブランチは表示したままにする",
           "otherClients": "他のクライアントのワークスペースを非表示にする",
-          "otherClientsAria": "共有リモートサーバー上の他の SleepBanana クライアントから作成されたワークスペースを非表示にする"
+          "otherClientsAria": "共有リモートサーバー上の他の SleepBanana クライアントから作成されたワークスペースを非表示にする",
+          "activeAgents": "作業中または対応が必要な Agent がいるワークスペースのみ"
         },
         "SidebarWorkspaceOptionsMenu": {
           "95c9754653": "Agent アクティビティのレイアウト",
@@ -6218,7 +6460,11 @@
           "automation": "オートメーション",
           "folderPathIdentity": "ブランチ / フォルダーパス",
           "cli": "SleepBanana CLI",
-          "workspaceOptions": "ワークスペースのオプション"
+          "workspaceOptions": "ワークスペースのオプション",
+          "branchOrPath": "ブランチ名 / フォルダーのパス",
+          "expandProjects": "すべてのプロジェクトを展開",
+          "collapseProjects": "すべてのプロジェクトを折りたたむ",
+          "resetDefaults": "既定値に戻す"
         },
         "SshTargetRow": {
           "4677394048": "接続中…",
@@ -7020,7 +7266,7 @@
           "identityFileFromConfigHint": "意図的に空のままにします: SleepBanana は ~/.ssh/config が {{value0}} に対して解決するすべてのキーを使用します。そのキーのみを使用するパスを入力します。",
           "sshConfigPickerRetry": "再試行",
           "sshConfigPickerResolving": "読む…",
-          "pairingHelpShareComputer": "もう一方のコンピューターで「設定 → リモート SleepBanana サーバー → このコンピューターを共有」から作成します。"
+          "pairingHelpShareComputer": "もう一方のコンピューターで「設定 → リモートサーバー → このコンピューターを共有」から作成します。"
         },
         "ForgetSshWorkspaceDialog": {
           "reconnectFailed": "再接続に失敗しました",
@@ -17552,7 +17798,13 @@
               "splitChatRight": "右の分割チャット",
               "splitChatRightDescription": "右側の分割ペインで新しいチャットを開きます。",
               "splitChatDown": "チャットを下に分割",
-              "splitChatDownDescription": "下の分割ペインで新しいチャットを開きます。"
+              "splitChatDownDescription": "下の分割ペインで新しいチャットを開きます。",
+              "terminalSplitDescription": "アクティブなターミナルの横に新しいペインを開きます。",
+              "noActiveTerminal": "「{{action}}」を実行できません。アクティブなシェルターミナルがありません。",
+              "splitChatLeftDescription": "左側に分割したペインで新しいチャットを開きます。",
+              "splitChatLeft": "チャットを左に分割",
+              "splitChatUpDescription": "上側に分割したペインで新しいチャットを開きます。",
+              "splitChatUp": "チャットを上に分割"
             }
           },
           "palette": {
@@ -18923,7 +19175,8 @@
           "reconnectCopy": "アカウントを通じて共有されたアーティファクトを表示および管理するには、再度サインインします。",
           "signInAgainAction": "再度サインインしてください",
           "unconfiguredCopy": "このマシンでは SleepBanana アカウントのサインインがまだ設定されていません。",
-          "openAccountSettings": "アカウント設定を開く"
+          "openAccountSettings": "アカウント設定を開く",
+          "subtitle": "公開したファイルとその公開リンクを管理します。"
         },
         "ArtifactPublishButton": {
           "a4a49da6af": "成果物として共有",
@@ -20180,7 +20433,8 @@
       "webRuntimeSession": {
         "remoteHostDisconnected": "このワークスペースは、リモートの SleepBanana ホストに接続されていません。",
         "splitSourceUnpublished": "ペインを分割できませんでした: ホスト上でターミナルがまだ起動していません。",
-        "terminalCreateUnconfirmed": "SleepBanana は、ホスト上で新規ターミナルが開いたことを確認できませんでした。"
+        "terminalCreateUnconfirmed": "SleepBanana は、ホスト上で新規ターミナルが開いたことを確認できませんでした。",
+        "splitOrderUnsupported": "このホストではターミナルを右または下にのみ分割できます。"
       },
       "gitlabJobTraceClient": {
         "loadFailed": "GitLab ジョブのログを読み込めませんでした。",
@@ -21530,6 +21784,57 @@
         "shellEnvSearchVariables": "環境変数",
         "shellEnvSearchPath": "PATH",
         "shellEnvSearchProxy": "プロキシ"
+      },
+      "smartInput": {
+        "autoDetect": {
+          "description": "入力がシェルコマンドか AI への依頼かをローカルで判定します。手動で切り替えるにはオフにしてください。",
+          "label": "リクエストを自動判定"
+        },
+        "comingSoon": "今後のアップデートで提供予定です。",
+        "denylist": {
+          "description": "常にコマンドモードのままにする先頭単語をカンマ区切りで指定します。",
+          "label": "常にコマンド扱いする先頭単語",
+          "placeholder": "mytool, deploy"
+        },
+        "description": "シェルペインでコマンドや自然言語での依頼を入力します。",
+        "enabled": {
+          "description": "統合シェルペインの下部にスマート入力ボックスを表示します。",
+          "label": "スマート入力を有効にする"
+        },
+        "focusDefault": {
+          "box": "スマート入力",
+          "description": "新規シェルペインを開いたときにキーボードフォーカスを置く場所を選びます。",
+          "label": "デフォルトのフォーカス",
+          "terminal": "ターミナル"
+        },
+        "helperLevel": {
+          "description": "コマンドカードやフォーカス初期設定で表示するガイドの量を選択します。",
+          "experienced": "経験あり",
+          "label": "ガイドレベル",
+          "new": "新規",
+          "unset": "毎回確認する"
+        },
+        "kw": {
+          "ai": "ai",
+          "autoDetect": "自動判定",
+          "denylist": "拒否リスト",
+          "focus": "フォーカス",
+          "helperLevel": "ガイドレベル",
+          "smartInput": "スマート入力",
+          "terminal": "ターミナル"
+        },
+        "listWhileTyping": {
+          "label": "入力中に候補を表示"
+        },
+        "tips": {
+          "label": "ヒント行"
+        },
+        "title": "スマート入力",
+        "triState": {
+          "auto": "自動",
+          "off": "オフ",
+          "on": "オン"
+        }
       }
     },
     "agentChildRow": {
@@ -21677,7 +21982,10 @@
         "deliveryFailed": "フィードバックを送信できませんでした。メッセージは下に保持されています。コピーするか再試行してください。",
         "copyFeedback": "フィードバックをコピー",
         "copied": "コピーしました",
-        "retry": "再試行"
+        "retry": "再試行",
+        "emailSupport": "サポートにメールを送る",
+        "desktopPage": "SleepBanana Desktop",
+        "privacyNotice": "プライバシーに関するお知らせ"
       }
     },
     "tabBar": {
@@ -21686,7 +21994,9 @@
         "loading": "プロバイダーを読み込み中…",
         "unavailable": "有効なチャットプロバイダーが設定されていません",
         "launching": "チャットを開いています…"
-      }
+      },
+      "moveToFloatingWorkspace": "フローティングワークスペースに移動",
+      "moveToMainWindow": "メインウィンドウに移動"
     },
     "browser": {
       "askOperatorSelection": "Operator に聞く",
@@ -21709,6 +22019,160 @@
         "askOperator": "⌘ Operator に質問",
         "note": "+ ノート"
       }
+    },
+    "dictation": {
+      "stop": "音声入力を停止",
+      "transcribing": "文字起こし中…"
+    },
+    "smartInput": {
+      "switchModeHint": "質問のようです。質問に切り替えませんか？",
+      "cancelEsc": "Esc でキャンセル",
+      "card": {
+        "askAgain": "もう一度質問",
+        "confirmDanger": "危険な実行を確認",
+        "copy": "コピー",
+        "done": "実行済み",
+        "edit": "編集",
+        "fingerprintChanged": "表示後からコマンドのリスクが変化しました。バナーを確認してもう一度承認してください。",
+        "folderChanged": "フォルダーが変更されました。もう一度質問しますか？",
+        "needsAgent": "これには複数の手順が必要です。",
+        "openAgentHere": "ここで Agent を開く",
+        "recheckFailed": "コマンドの安全性を確認できませんでした。もう一度お試しください。",
+        "run": "実行 ⏎",
+        "waitingForPrompt": "実行を有効にする前にシェルプロンプトを待機しています。",
+        "whatDoesThisDo": "これは何をしますか？",
+        "putOnPrompt": "プロンプトに挿入 ⇧⏎"
+      },
+      "chips": {
+        "branch": {
+          "ariaLabel": "Git ブランチを切り替え（現在: {{branch}}）",
+          "empty": "一致するローカルブランチがありません。",
+          "explanation": "ブランチを {{branch}} に切り替え",
+          "filterAriaLabel": "ブランチを絞り込む",
+          "filterPlaceholder": "ブランチを絞り込む…",
+          "listAriaLabel": "ローカルブランチ",
+          "loading": "ブランチを読み込み中…"
+        },
+        "folder": {
+          "ariaLabel": "フォルダーを変更（現在: {{path}}）",
+          "explanation": "フォルダーを {{path}} に変更"
+        },
+        "helper": {
+          "ariaLabel": "AI ヘルパー: {{label}}。クリックしてプロバイダーを変更します。",
+          "auto": "自動",
+          "autoDescription": "利用可能な最適なヘルパーを選択",
+          "localOnly": "ローカルのみ",
+          "localityCloud": "クラウド",
+          "localityLocal": "このコンピュータ上",
+          "localityRouter": "ルーター経由",
+          "manage": "管理…",
+          "reasonDisabledByDefault": "設定で無効",
+          "reasonIneligible": "対象外",
+          "reasonLocalOnly": "ローカル専用モードによりブロック",
+          "reasonNoKey": "API キーがありません",
+          "reasonNotInstalled": "未インストール",
+          "reasonUnverified": "未検証の CLI",
+          "reasonVersionOutOfRange": "未検証のバージョン",
+          "stateNeedsPermission": "許可が必要",
+          "stateNotChecked": "未確認",
+          "stateReady": "準備完了",
+          "stateUnavailable": "利用不可",
+          "reasonNoToolFreeMode": "検証済みのツールなしモードがありません",
+          "reasonUnknownVersion": "CLI のバージョンを確認できませんでした",
+          "reasonDisabledInApp": "Agent 設定で無効"
+        },
+        "toolbarLabel": "スマート入力クイックチップ"
+      },
+      "close": "閉じる",
+      "commandRunningNote": "シェルがビジー状態です — 質問は利用できます。実行はプロンプトを待機します。",
+      "consent": {
+        "allow": "許可する",
+        "body": "ご自身のアカウントを使用して、リクエストと選択した内容を {{provider}}{{account}} に送信します。各社のプライバシー規約が適用されます。キーとパスワードは事前に非表示になります。",
+        "folderEntries": "フォルダーの項目",
+        "notNow": "後で",
+        "output": "コマンド出力",
+        "recentCommands": "最近のコマンド"
+      },
+      "error": {
+        "askInstead": "代わりに {{next}} に質問しますか？",
+        "boundaryPrompt": "{{provider}} から応答がありませんでした。代わりに {{next}} に質問しますか？",
+        "failed": "AI ヘルパーに接続できませんでした。",
+        "helper": "AI ヘルパー",
+        "malformed": "ヘルパーの応答を使用できませんでした。",
+        "noOtherProviders": "利用可能な他の AI ヘルパーがありません。",
+        "noProvider": "AI ヘルパーが未設定です",
+        "setupAiHelper": "AI ヘルパーを設定",
+        "tryAnother": "別の候補を試す",
+        "tryProvider": "{{next}} を試す"
+      },
+      "handoff": {
+        "copiedFallbackToast": "ここで {{agent}} を開きました。リクエストをクリップボードにコピーしました — 貼り付けて開始してください。",
+        "openAgentHere": "ここで {{agent}} を開く",
+        "withThisRequest": "このリクエストで"
+      },
+      "helperLevelBanner": {
+        "description": "ターミナルコマンドを入力するか、普段の言葉で質問できます。必要なガイドの量を選んでください。",
+        "experienced": "使い慣れています",
+        "newUser": "ターミナルは初めてです",
+        "title": "新機能: やりたいことをそのまま入力できます。"
+      },
+      "keysHintAsk": "Enter で質問 · ↑/↓ 履歴 · Esc でターミナルへ",
+      "keysHintCommand": "Enter で実行 · ↑/↓ 履歴 · Esc でターミナルへ",
+      "loading": "{{provider}} に質問中…",
+      "modeChip": {
+        "ask": "質問",
+        "askProvider": "{{provider}} に質問",
+        "command": "コマンド",
+        "switchToAsk": "コマンドモードが有効です。クリックして質問モードに切り替えます。",
+        "switchToCommand": "質問モードが有効です。クリックしてコマンドモードに切り替えます。"
+      },
+      "placeholder": "コマンドを入力するか、やりたいことを伝えてください…",
+      "preview": {
+        "approximate": "概算",
+        "loading": "プレビューを作成中…",
+        "secretsHidden": "{{count}} 件のシークレットを非表示",
+        "system": "システム",
+        "user": "ユーザー"
+      },
+      "refusal": {
+        "lineNotEmpty": "先にターミナルの入力行をクリアしてください（Ctrl+U）",
+        "multiline": "複数行コマンドはスマート入力から実行できません。",
+        "notIntegrated": "スマート入力には SleepBanana シェル連携が必要です",
+        "shellBusy": "シェルがビジー状態です",
+        "unacknowledged": "コマンドがシェルで確認されなかったため、再試行されませんでした。"
+      },
+      "risk": {
+        "changesDefault": "ファイルまたは状態を変更します",
+        "changesThings": "🟠 変更あり: {{detail}}",
+        "checking": "コマンドの安全性を確認中…",
+        "copyOnly": "⛔ コピーのみ: {{reason}}",
+        "copyOnlyDefault": "対象を静的に検証できません",
+        "dangerDefault": "破壊的になり得る操作",
+        "dangerous": "🔴 危険: {{reason}}",
+        "onlyReads": "🟢 読み取り専用",
+        "userTrusted": "🟢 ユーザー信頼済み"
+      },
+      "switchToAskAction": "切り替え",
+      "tips": {
+        "switchMode": "コマンド/質問 をクリックして切り替え",
+        "hide": "ヒントを非表示",
+        "pastCommands": "↑ 過去のコマンド",
+        "rightClickExplain": "出力を右クリック → 説明",
+        "typeWhatYouWantExample": "大きいファイルを探す",
+        "typeWhatYouWantPrefix": "やりたいことを入力、例:"
+      },
+      "viewWhatsSent": "送信内容を表示",
+      "inlineNotSent": "未送信",
+      "inlineAsk": "✨ {{provider}} に質問",
+      "inlineAskEnter": "✨ {{provider}} に質問 (Enter)",
+      "inlineRun": "コマンドとして実行"
+    },
+    "agentPicker": {
+      "launch": "Agent を起動",
+      "handoff": "Agent で開く…",
+      "manage": "Agent の追加と管理…",
+      "launchFailed": "{{agent}} を起動できませんでした。",
+      "none": "実行中の Agent なし"
     }
   },
   "dashboardPopout": {
@@ -22012,6 +22476,17 @@
       "description": "アクティブなワークスペースはサイドバーに表示されません。これを表示すると、それを非表示にしているフィルターのみが調整されます。",
       "confirm": "フィルターを調整して明らかにする",
       "cancel": "フィルタを保持する"
+    },
+    "backgroundAgents": {
+      "single": "サブ Agent 1 件",
+      "multiple": "サブ Agent {{count}} 件",
+      "working": "処理中",
+      "ended": "終了",
+      "unknown": "不明",
+      "dismiss": "閉じる",
+      "done": "完了",
+      "failed": "失敗",
+      "reveal": "フォルダーを表示"
     }
   },
   "editor": {
@@ -22739,11 +23214,37 @@
       "checksPassing": "成功",
       "checksUnknown": "不明",
       "checksNeutral": "中立",
-      "allReviewChecks": "レビュー: {{count}} · チェック: {{status}}"
+      "allReviewChecks": "レビュー: {{count}} · チェック: {{status}}",
+      "addLink": "リンクを追加"
     },
     "attachments": {
       "updateRuntime": "ワークスペースのリンクを変更するには、リモートランタイムを更新してください",
       "updateRuntimeSafely": "ワークスペースのリンクを安全に変更するには、リモートランタイムを更新してください"
+    },
+    "info": {
+      "openTerminal": "ターミナルを開く",
+      "stop": "Agent を停止",
+      "read": "既読マークを付ける",
+      "unread": "未読としてマークする",
+      "reveal": "{{manager}} で表示",
+      "editor": "エディターで開く",
+      "title": "ワークスペース情報",
+      "task": "タスク",
+      "latest": "最新",
+      "less": "表示を少なくする",
+      "more": "もっと見る",
+      "model": "モデル",
+      "effort": "推論レベル",
+      "tool": "現在のツール",
+      "started": "開始時刻",
+      "running": "実行時間",
+      "children": "サブ Agent",
+      "host": "ホスト",
+      "path": "パス",
+      "git": "Git",
+      "changes": "変更されたファイル：{{count}} 件",
+      "upstream": "{{ahead}} コミット先行 · {{behind}} コミット遅れ",
+      "thread": "Agent のスレッド"
     }
   },
   "tabHoverCard": {
@@ -22927,7 +23428,7 @@
         "subtitle": "メモ、スプレッドシート、ドキュメント用のローカルフォルダを選ぶか、新しく作成して始めましょう。"
       },
       "agent": {
-        "subtitle": "1 つ以上の CLI Agent を選択し、デフォルトを指定するか、選択せずに続行します。Agent はいつでも 設定 → Agent から追加できます。"
+        "subtitle": "1 つ以上の CLI Agent を選択し、デフォルトを指定するか、選択せずに続行します。Agent はいつでも 設定 → Agent とプロバイダー から追加できます。"
       }
     },
     "workspaceMode": {
@@ -23024,11 +23525,11 @@
       "connectConfigures": "接続時の構成対象: {{capabilities}}。",
       "capabilityFailedWithReason": "{{capability}} に失敗しました: {{reason}}",
       "capabilityFailed": "{{capability}} に失敗しました。",
-      "continueWithNoneNotice": "Agent はいつでも 設定 → Agent から追加できます。",
+      "continueWithNoneNotice": "Agent はいつでも 設定 → Agent とプロバイダー から追加できます。",
       "selectionSummary": "選択済み: {{count}}",
       "defaultSummary": "デフォルト: {{agent}}",
       "noDefaultSummary": "デフォルト: 未選択",
-      "openSettings": "設定 → Agent",
+      "openSettings": "設定 → Agent とプロバイダー",
       "skip": "スキップ",
       "continueWithNone": "選択せずに続行",
       "recommendedHeading": "おすすめ",
@@ -23040,7 +23541,48 @@
       "leaveDescription": "選択内容を保存し、初期設定ウィザードを閉じます。",
       "leaveAction": "保存して設定を開く",
       "lastSeenBadge": "前回の検出時はインストール済み",
-      "geminiSignIn": "ログインに必要な条件（公式）"
+      "geminiSignIn": "ログインに必要な条件（公式）",
+      "title": "自分の Agent",
+      "description": "使用する Agent を選び、既定の Agent を設定したり、別の Agent をインストールしたりできます。",
+      "rescan": "再スキャン",
+      "installFirst": "まず Agent を 1 つインストールしてください",
+      "saveFailed": "アクティブな Agent を保存できませんでした。",
+      "installMore": "ほかの Agent をインストール…",
+      "installedHeading": "インストール済みの Agent",
+      "hookConsent": "この Agent の活動を SleepBanana が確認できるようにする",
+      "installedSignInNote": "ローカルにインストール済みです。初回起動時にログインが必要な場合があります。"
+    },
+    "welcome": {
+      "title": "何から始めますか？",
+      "subtitle": "最初に取り組むことを選んでください。ドキュメント、ターミナル、プライベート AI ブレインにはいつでもワンクリックでアクセスできます。",
+      "close": "初期設定を閉じる",
+      "themePreviewAria": "外観のプレビュー",
+      "startStudio": "Studio を開く",
+      "startWithAgent": "プロジェクトを選択して {{agent}} を起動",
+      "startBlankTerminal": "プロジェクトを選択してターミナルを開く",
+      "pickerConfirmAgent": "開いて {{agent}} を起動",
+      "pickerConfirmBlank": "フォルダーを開く",
+      "continueWithoutProject": "プロジェクトなしで続ける",
+      "enteringWorkspace": "ワークスペースを開いています…",
+      "agentSectionAria": "コーディング Agent",
+      "agentHeading": "Agent を起動",
+      "blankTerminalTitle": "空のターミナル",
+      "blankTerminalHint": "Agent なしのシェル",
+      "noInstalledAgents": "ローカルのコーディング Agent が見つかりません。空のターミナルで始めるか、カタログを展開してインストールしてください。",
+      "unconfirmedAgents": "ローカルの Agent はまだ確認できていません。空のターミナルで始めるか、一覧を更新するか、カタログを展開してください。",
+      "hideCatalog": "すべての Agent と接続を非表示",
+      "showCatalog": "すべての Agent（{{count}} 件）、インストールと接続",
+      "loadingCatalog": "Agent カタログを読み込み中…",
+      "catalogHint": "複数の Agent を選んだり、提供元のインストール手順を確認したり、フックや MCP サーバーを接続したりできます。",
+      "studioFolderAria": "Studio のフォルダー",
+      "studioFolderTitle": "フォルダーを指定して開始（任意）",
+      "studioFolderHint": "通常のローカルフォルダーを開くか新規作成できます。フォルダーなしで Studio を始めることもできます。",
+      "moreInSettings": "その他の設定：",
+      "settingsAppearance": "外観とカラーパレット",
+      "settingsTerminal": "ターミナルと Ghostty",
+      "settingsTerminalWindows": "ターミナルと Windows シェル",
+      "settingsGithub": "GitHub とタスク",
+      "settingsNotifications": "通知"
     }
   },
   "resourceManager": {
@@ -23304,7 +23846,9 @@
       "font": "フォント",
       "focus": "フォーカス",
       "fullscreen": "フルスクリーン",
-      "themeDescription": "カラーテーマを選ぶか、OS の設定に自動で合わせます。"
+      "themeDescription": "カラーテーマを選ぶか、OS の設定に自動で合わせます。",
+      "terminalReadingReason": "ターミナルは常に全幅で等幅フォントを使用します。",
+      "readingOnly": "幅とフォントの設定は閲覧ビューにのみ適用されます。"
     },
     "sidebar": {
       "agentsViewModeAria": "Agents 表示モード",
@@ -23346,7 +23890,16 @@
       "workspaceToolsGroup": "ワークスペースツール",
       "supportGroup": "ヘルプとサポート",
       "gitCardTooltip": "ソース管理を開く（{{branch}}）",
-      "gitCardTooltipWithRepo": "ソース管理を開く（{{repo}} · {{branch}}）"
+      "gitCardTooltipWithRepo": "ソース管理を開く（{{repo}} · {{branch}}）",
+      "agentsTitle": "Agent",
+      "renameProject": "プロジェクト名を変更",
+      "renameProjectFailed": "プロジェクト名を変更できませんでした",
+      "renameProjectNamed": "{{name}} の名前を変更",
+      "renameWorkspace": "ワークスペース名を変更",
+      "workspaceActions": "ワークスペースの操作",
+      "manageProjects": "管理",
+      "pluginPanelTitle": "プラグイン",
+      "switchWorkspace": "ワークスペースを切り替える"
     },
     "outline": {
       "openLauncherTitle": "{{label}} を開く",
@@ -23571,6 +24124,12 @@
       "managedAppSize": "{{size}} MiB",
       "uninstall": "アンインストール",
       "uninstallFailed": "{{appId}} をアンインストールできませんでした",
+      "hardlinkLaunch": "このフォルダーで {{appId}} を起動しますか？",
+      "hardlinkCount": "複数のハードリンクが見つかったファイル数：{{total}}",
+      "hardlinkRisk": "ハードリンクのあるファイルは、このフォルダーの外にも別の名前で存在することがあります。アプリのフォルダーアクセス制限ではこれらの名前を区別できないため、アプリがそのファイルの内容を読み取れる可能性があります。",
+      "hardlinkIncomplete": "フォルダー全体を確認できませんでした。ここに表示されていないファイルにもハードリンクがある可能性があります。",
+      "hardlinkCancel": "キャンセル",
+      "hardlinkContinue": "続行",
       "confirmUninstall": "{{appId}} とその保存済みバージョンをアンインストール",
       "pendingApprovals": "承認待ち：{{count}} 件",
       "pendingApprovalEntry": "{{appId}}：{{summary}}",
@@ -23637,7 +24196,12 @@
       "wordmark": "SleepBanana"
     },
     "help": {
-      "quickQuestions": "クイック質問"
+      "quickQuestions": "クイック質問",
+      "searchGuides": "ガイドを検索…"
+    },
+    "statusBar": {
+      "usageTriggerWithAttention": "{{base}}、他 +{{folded}} 件、{{attention}} 件要確認",
+      "usageTriggerWithFolded": "{{base}}、他 +{{folded}} 件"
     }
   },
   "action": {
@@ -23966,5 +24530,264 @@
     "gridcraft": "Excel や CSV のスプレッドシートを開いて編集します。このアプリではアシスタントのツールは使用できません。",
     "unknown": "指定なし",
     "auditHelp": "セキュリティレビューが完了するまで、App Store からはインストールできません。"
+  },
+  "floatingWorkspacePopout": {
+    "connecting": "フローティングワークスペースに接続中…",
+    "dockBack": "元に戻す",
+    "dockBackFailed": "メインウィンドウに戻せませんでした。再試行するか、メインウィンドウから開き直してください。",
+    "dockBackTooltip": "メインウィンドウに戻す",
+    "emptyState": "フローティングワークスペースに開いているタブはありません。",
+    "moveToMainNamed": "タブをメインウィンドウに移動（{{workspace}}）",
+    "nonTerminalHint": "このタブは SleepBanana のメインウィンドウ内で表示されます。操作するには元に戻すかメインウィンドウへ移動してください。",
+    "recoverableError": {
+      "description": "切り離されたフローティングワークスペースの描画を完了できませんでした。再試行して再マウントするか、メインウィンドウに戻してください。",
+      "title": "フローティングワークスペースでエラーが発生しました。"
+    },
+    "startingTerminal": "ターミナルを起動中…",
+    "undockTooltip": "別ウィンドウに切り離す"
+  },
+  "smartBlocks": {
+    "actions": "コマンドの操作",
+    "askThis": "これを質問",
+    "changed": "リスナーが変更されました。もう一度確認してください。",
+    "copyCommand": "コマンドをコピー",
+    "copyOutput": "出力をコピー",
+    "copyShown": "コマンドをコピー（画面表示のまま）",
+    "createFolder": "フォルダー {{folder}} を作成",
+    "createPr": "PR を作成",
+    "explain": "説明",
+    "explainFix": "説明して修正",
+    "explainSelection": "これは何をしますか？",
+    "inspect": "ポート {{port}} を調査",
+    "inspectFailed": "このポートを調査できませんでした。",
+    "listener": "{{name}} · PID {{pid}}",
+    "ms": "{{ms}} ms",
+    "noListener": "リスナーが見つかりませんでした。",
+    "notOwner": "リスナーは別のユーザーが所有しています。",
+    "owner": "所有者: {{user}}",
+    "permission": "権限がありません",
+    "permissionDetail": "再試行する前に、ファイル、フォルダー、またはリソースの権限と所有者を確認してください。",
+    "rerun": "再実行",
+    "rerunReview": "再実行する前にこのコマンドを確認してください。",
+    "reviewCommand": "{{command}} を確認",
+    "seconds": "{{seconds}} 秒",
+    "started": "開始時刻: {{startTime}}",
+    "stop": "停止する",
+    "stopFailed": "リスナーを停止できませんでした。",
+    "stopped": "リスナーを停止しました。",
+    "unavailable": "出力は利用できなくなりました"
+  },
+  "smartTerminal": {
+    "advanced": "詳細設定",
+    "auto": "自動",
+    "cli": {
+      "cancelled": "テキスト生成がキャンセルされました。",
+      "failed": "テキスト生成に失敗しました。",
+      "ineligible": "この CLI はテキスト生成の対象外です。",
+      "notFound": "CLI 実行ファイルが見つかりませんでした。",
+      "timeout": "CLI がタイムアウトしました。",
+      "tooLarge": "CLI の応答がサイズ上限を超えました。"
+    },
+    "cloud": "クラウド",
+    "codex": "Codex を有効にする",
+    "codexWarning": "Codex は応答中にこのコンピュータ上のファイルを読み取る場合があります",
+    "defaultContext": "デフォルトコンテキスト",
+    "desktopOnly": "スマートターミナルにはこのホスト上のデスクトップアプリが必要です。",
+    "discoveredDefault": "検出されたデフォルト",
+    "errors": {
+      "auth": "プロバイダーが認証情報を拒否しました。",
+      "boundary-consent": "ヘルパーから応答がありませんでした。別のプロバイダーで試すことを許可しますか？",
+      "cancelled": "リクエストがキャンセルされました。",
+      "consent-required": "このプロバイダーを許可する前に、送信内容を確認してください。",
+      "failed": "ヘルパーへのリクエストに失敗しました。",
+      "ineligible": "このプロバイダーはこのリクエストの対象外です。",
+      "malformed": "ヘルパーが有効な応答を返しませんでした。",
+      "network": "プロバイダーに接続できませんでした。",
+      "no-provider": "利用可能な AI ヘルパーがありません。",
+      "rate": "プロバイダーのレート制限に達しました。",
+      "timeout": "ヘルパーがタイムアウトしました。",
+      "providerAuth": "{{provider}} にログインしていないか、認証情報が拒否されました。",
+      "providerTimeout": "{{provider}} は応答する前にタイムアウトしました。",
+      "providerLocalTimeout": "{{provider}} がタイムアウトしました。ローカルモデルは CPU では遅いことがあります。別のヘルパーか、より小さいモデルを試してください。",
+      "providerRate": "{{provider}} の使用量またはレートの上限に達しました。",
+      "providerNetwork": "{{provider}} に接続できませんでした。",
+      "providerIneligible": "{{provider}} は Smart ターミナルで利用できません。",
+      "providerFailed": "{{provider}} はこのリクエストに回答できませんでした。"
+    },
+    "folderEntries": "フォルダー内の項目名",
+    "helper": "AI ヘルパー",
+    "helperDescription": "プロバイダー、モデル、ローカル専用モード、コンテキスト、同意通知、および Codex や未検証バージョン向けの CLI 詳細オプションを選択します。",
+    "keyError": "このキーを更新できませんでした。",
+    "lmstudioUrl": "LM Studio サーバー URL",
+    "local": "このコンピュータ上",
+    "localOnly": "ローカル専用モード",
+    "model": "モデル",
+    "ollamaUrl": "Ollama サーバー URL",
+    "output": "失敗したコマンドの出力",
+    "provider": "プロバイダー",
+    "providerError": "AI プロバイダーを読み込めませんでした。",
+    "providers": "AI プロバイダー",
+    "providersDescription": "プロバイダーの API キーや、Ollama および LM Studio のローカルサーバー URL を管理します。",
+    "recentCommands": "このペインの最近のコマンド",
+    "remove": "削除",
+    "reset": "同意通知をリセット",
+    "resetDone": "プロバイダーは再度同意を求めます。",
+    "router": "ルーター経由",
+    "ruleExample": "例: { \"git add\": \"trust\" }。キーにはプレフィックスまたは /regex/ を使用します。",
+    "rulesError": "有効なプレフィックスまたは正規表現を “trust” に割り当てた JSON オブジェクトを入力してください。",
+    "safety": "安全性（詳細設定）",
+    "safetyDescription": "信頼ルールでは「変更あり」コマンドを信頼済みとしてマークできます。危険なコマンドを信頼済みにはできません。",
+    "save": "保存",
+    "secure": "安全なストレージに保存されました。",
+    "session": "このセッションのみ保存されました: このコンピュータには安全なキーストレージがありません。",
+    "suggestArg": "引数",
+    "suggestBranch": "Git ブランチ",
+    "suggestCommand": "コマンド",
+    "suggestFile": "ファイル",
+    "suggestFolder": "フォルダー",
+    "suggestHistory": "最近のコマンド",
+    "suggestIgnore": "選択中の項目を候補から除外（Shift+Delete）",
+    "suggestList": "コマンド候補",
+    "suggestOption": "オプション",
+    "suggestScript": "パッケージスクリプト",
+    "suggestSubcommand": "サブコマンド",
+    "trustRules": "信頼ルール",
+    "unverified": "未検証の CLI バージョンを有効にする",
+    "unverifiedWarning": "検証済みのテキスト専用範囲外のバージョンを許可します。",
+    "urlError": "認証情報、クエリ、フラグメントを含まない HTTP または HTTPS の URL を入力してください。"
+  },
+  "systemPermissions": {
+    "title": "システム権限",
+    "description": "このコンピューターで動作するツールのアクセス権と設定を確認します。",
+    "fix": "修正…",
+    "fixLabel": "{{permission}}を修正",
+    "labels": {
+      "win-microphone": "デスクトップアプリのマイクへのアクセス",
+      "win-notifications": "SleepBanana の通知",
+      "win-focus": "集中モード / 応答不可",
+      "win-screen": "画面キャプチャ",
+      "win-control": "ほかのアプリの操作",
+      "win-folders": "コントロールされたフォルダーアクセス",
+      "win-smartscreen": "SmartScreen とダウンロードした CLI",
+      "linux-screen": "画面キャプチャ用ポータル",
+      "linux-audio": "マイク入力",
+      "linux-notifications": "通知サービス",
+      "linux-accessibility": "アクセシビリティバス",
+      "linux-flatpak": "Flatpak のサンドボックス",
+      "linux-snap": "Snap のサンドボックス",
+      "linux-cli": "ダウンロードした CLI と AppImage"
+    },
+    "steps": {
+      "win-microphone": "「プライバシーとセキュリティ → マイク」を開き、デスクトップアプリのマイクへのアクセスを許可してください。",
+      "win-notifications": "「システム → 通知」で SleepBanana の通知をオンにしてください。",
+      "win-focus": "「システム → 通知」で「応答不可」と優先通知の例外を確認してください。",
+      "win-screen": "管理対象のデバイスで画面キャプチャがブロックされる場合は、キャプチャに関するポリシーを管理者に確認してください。",
+      "win-control": "可能であれば、対象アプリを管理者権限なしで実行してください。",
+      "win-folders": "「Windows セキュリティ → ランサムウェアの防止」でブロックされた操作を確認してください。信頼できるアプリが保護されたフォルダーに書き込む必要があれば、そのアプリを許可してください。",
+      "win-smartscreen": "発行元を確認し、公式の配布元から署名済みのリリースをダウンロードしてください。",
+      "linux-screen": "Wayland ではデスクトップ環境の画面選択機能を使います。表示されない場合は、その環境用のポータルバックエンドがインストールされているか確認してください。",
+      "linux-audio": "サウンド設定を開き、入力デバイスを選択して入力レベルを確認してください。",
+      "linux-notifications": "通知設定を開いて通知を有効にしてください。最小構成のデスクトップ環境では、セッション用の通知サービスを起動してください。",
+      "linux-accessibility": "アクセシビリティ設定を開いて支援技術を有効にしてください。有効にしても、Wayland ではほかのアプリの操作が制限されることがあります。",
+      "linux-flatpak": "Flatpak の権限設定で、このアプリのマイクとフォルダーへのアクセス権を確認してください。",
+      "linux-snap": "アプリの Snap 権限を開き、マイクとフォルダーの接続を確認してください。",
+      "linux-cli": "信頼できる配布元からダウンロードしたファイルは、プロパティで実行権限を確認してください。AppImage で FUSE エラーが出る場合は、ディストリビューションの FUSE 設定手順に従ってください。"
+    },
+    "notes": {
+      "win-screen": "通常、Windows では権限の確認なしに画面をキャプチャできます。",
+      "win-control": "Windows UI Automation では通常、権限の確認は表示されません。管理者権限で実行中のアプリは操作が制限されることがあります。",
+      "win-smartscreen": "SmartScreen や Defender が署名のないツールをブロックすることがあります。",
+      "linux-screen": "Wayland ではポータルで共有する画面を選びます。X11 ではこのポータルは不要です。",
+      "linux-flatpak": "Flatpak ではオーディオデバイスやフォルダーへのアクセスが制限されることがあります。",
+      "linux-snap": "Snap の接続設定により、オーディオデバイスやフォルダーへのアクセスが制限されることがあります。",
+      "linux-cli": "コマンドラインツールには実行権限が必要です。一部の AppImage では FUSE も必要です。"
+    },
+    "status": {
+      "unknown": "不明",
+      "enabled": "オン",
+      "disabled": "オフ",
+      "available": "利用可能",
+      "unavailable": "利用不可",
+      "note": "情報",
+      "not-required": "不要",
+      "priority-only": "優先通知のみ",
+      "alarms-only": "アラームのみ",
+      "audit": "監査のみ",
+      "disk-only": "ディスク上の変更のみ"
+    }
+  },
+  "projectPicker": {
+    "sources": "プロジェクトの取得元",
+    "source": {
+      "local": "ローカル",
+      "drive": "Google Drive",
+      "clone": "URL または GitHub からクローン",
+      "ssh": "SSH ホスト",
+      "server": "リモートの SleepBanana サーバー"
+    },
+    "pairDrive": "SleepBanana 拡張機能をペアリングして Google Drive のフォルダーを開く",
+    "drivePermissionRequired": "拡張機能で Google Drive へのアクセスを許可してください",
+    "driveSignedOut": "拡張機能で Google Drive にログインしてください",
+    "driveAdded": "追加しました。フォルダーはブラウザーで開きます。",
+    "driveConnected": "接続済み",
+    "driveConnect": "接続",
+    "driveConnecting": "接続中…",
+    "driveConnectCancelled": "接続をキャンセルしました。",
+    "driveNextPage": "次のページ",
+    "driveMyDrive": "マイドライブ",
+    "driveEmpty": "フォルダーが見つかりません。",
+    "driveRetry": "再試行",
+    "driveProfile": "ブラウザプロファイル",
+    "driveLoadError": "Google Drive のフォルダーを読み込めませんでした。",
+    "driveConnectError": "Google Drive のフォルダーに接続できませんでした。",
+    "nameColumn": "名前",
+    "sizeColumn": "サイズ",
+    "modifiedColumn": "更新日時",
+    "chooseFolder": "フォルダーを選択",
+    "historyAction": "Agent で使用したプロジェクトを探す",
+    "historyLoading": "ローカルプロジェクトを検索中…",
+    "historyError": "プロジェクトの履歴を検索できませんでした。フォルダーを手動で選択してください。",
+    "historyEmpty": "以前に使用したローカルプロジェクトは見つかりませんでした。",
+    "historyPartial": "まだ表示されていないプロジェクトがあるかもしれません。一覧を開き直すか、フォルダーを手動で選択してください。",
+    "historyHint": "追加するフォルダーを 1 つ選択してください。会話はインポートされません。",
+    "historyAdded": "追加済み",
+    "historyLastUsed": "最終使用日：{{date}}",
+    "staleSelection": "選択したフォルダーは利用できなくなりました。別のフォルダーを選択してください。",
+    "goHome": "ホームフォルダーに移動",
+    "loading": "フォルダーを読み込み中…",
+    "move": "選択を移動",
+    "open": "開く",
+    "up": "1 つ上の階層へ",
+    "close": "閉じる",
+    "add": "プロジェクトを追加",
+    "path": "フォルダーのパス",
+    "go": "移動",
+    "places": "場所",
+    "home": "ホーム",
+    "projects": "プロジェクトとワークスペース",
+    "filter": "フォルダーを絞り込む",
+    "noMatch": "一致するフォルダーはありません",
+    "empty": "フォルダーなし",
+    "hidden": "隠しフォルダーを表示",
+    "finder": "Finder で選択…",
+    "native": "フォルダーを選択…",
+    "cancel": "キャンセル",
+    "folders": "フォルダー",
+    "moreFolders": "ほか {{count}} 件のフォルダー。入力して絞り込めます",
+    "partialListing": "フォルダーの検索がタイムアウトしました。取得できたフォルダーを表示しています。"
+  },
+  "desktopPage": {
+    "automationsDescription": "自動化を管理し、実行履歴を確認します。",
+    "taskDescription": "ソース別にタスクを閲覧、管理します。",
+    "mobileDescription": "スマートフォンをこのコンピューターとペアリングします。",
+    "spaceDescription": "ワークスペースのストレージ使用量を確認し、ディスクの空き容量を増やします。"
+  },
+  "agentsDashboard": {
+    "viewMode": "ダッシュボードの表示形式",
+    "view": {
+      "list": "リスト",
+      "board": "ボード"
+    },
+    "popout": "別ウィンドウで開く"
   }
 }
