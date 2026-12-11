@@ -12335,7 +12335,9 @@
             "eventsSubscribe": "Benachrichtigt werden, wenn Worktrees erstellt oder entfernt werden und wenn sich der Agent-Status ändert",
             "settingsOwn": "Die eigenen Einstellungen des Plugins lesen und ändern"
           },
-          "decisionFailed": "Die Berechtigungsentscheidung konnte nicht gespeichert werden. Versuche es erneut."
+          "decisionFailed": "Die Berechtigungsentscheidung konnte nicht gespeichert werden. Versuche es erneut.",
+          "isolatedAppTrust": "Isolierte App — Host-vermitteltes Netzwerk und Kanäle, kein Gast-Node-Worker",
+          "trustShortIsolatedApp": "Isolierte App"
         },
         "PluginConsentProvenance": {
           "official": "Offiziell",
@@ -24533,7 +24535,29 @@
       "viewportHint": "Experimentell · Verbinde Blender nur über Loopback.",
       "webApps": "Web-Apps",
       "webLaunchFailed": "Diese Web-App konnte nicht geöffnet werden.",
-      "website": "Website"
+      "website": "Website",
+      "tabMyApps": "Meine Apps",
+      "myApps": {
+        "statusActive": "Aktiv",
+        "statusPending": "Zustimmung ausstehend",
+        "statusReconsent": "Erneute Zustimmung nötig",
+        "statusDegraded": "Letzter gültiger Snapshot aktiv",
+        "statusDisabled": "Deaktiviert",
+        "statusInvalid": "Ungültig",
+        "approvedToast": "{{name}} genehmigt & aktiviert",
+        "revokedToast": "{{name}} deaktiviert & widerrufen",
+        "removedToast": "{{name}} entfernt",
+        "heading": "Meine Apps & Dynamische Konnektoren",
+        "subtitle": "KI-erstellte isolierte Apps und Konnektoren in {{dir}}. Keine Gast-Node-Worker; explizite Zustimmung erforderlich.",
+        "rescan": "Ordner scannen",
+        "emptyTitle": "Noch keine lokalen Mini-Apps",
+        "emptyHint": "Bitte einen SleepBanana-Agenten, einen Telegram-Konnektor, eine Webhook-Brücke oder eine eigene Mini-App zu bauen. Sie wird in ~/.sleepbanana/my-apps/ angelegt und erscheint hier zur Freigabe.",
+        "tierIsolated": "Isolierte App",
+        "noAgentsBound": "0 Agenten verbunden",
+        "approve": "Genehmigen & aktivieren",
+        "revoke": "Widerrufen",
+        "remove": "Entfernen"
+      }
     },
     "operatorActions": {
       "approvalTitle": "Freigabe der Aktion erforderlich",

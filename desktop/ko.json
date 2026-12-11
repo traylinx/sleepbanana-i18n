@@ -12278,7 +12278,9 @@
             "eventsSubscribe": "워크트리가 생성되거나 제거되고 에이전트 상태가 변경될 때 알림 받기",
             "settingsOwn": "플러그인 자체 설정 읽기 및 변경"
           },
-          "decisionFailed": "권한 결정을 저장할 수 없습니다. 다시 시도하세요."
+          "decisionFailed": "권한 결정을 저장할 수 없습니다. 다시 시도하세요.",
+          "isolatedAppTrust": "격리 앱 — 호스트 중개 네트워크 및 채널, 게스트 Node 워커 없음",
+          "trustShortIsolatedApp": "격리 앱"
         },
         "PluginConsentProvenance": {
           "official": "공식",
@@ -24520,7 +24522,29 @@
       "viewportHint": "실험적 기능 · Blender는 루프백으로만 연결합니다.",
       "webApps": "웹 앱",
       "webLaunchFailed": "이 웹 앱을 열지 못했습니다.",
-      "website": "웹사이트"
+      "website": "웹사이트",
+      "tabMyApps": "내 앱",
+      "myApps": {
+        "statusActive": "활성",
+        "statusPending": "승인 대기",
+        "statusReconsent": "재승인 필요",
+        "statusDegraded": "마지막 정상 스냅샷 실행 중",
+        "statusDisabled": "비활성화됨",
+        "statusInvalid": "유효하지 않음",
+        "approvedToast": "{{name}} 승인 및 활성화됨",
+        "revokedToast": "{{name}} 비활성화 및 철회됨",
+        "removedToast": "{{name}} 제거됨",
+        "heading": "내 앱 및 동적 커넥터",
+        "subtitle": "{{dir}}의 AI 생성 격리 앱 및 커넥터입니다. 게스트 Node 워커 없이 명시적 승인이 필요합니다.",
+        "rescan": "폴더 스캔",
+        "emptyTitle": "로컬 미니 앱이 아직 없습니다",
+        "emptyHint": "SleepBanana 에이전트에게 Telegram 커넥터, 웹훅 브리지 또는 맞춤형 미니 앱 생성을 요청하면 ~/.sleepbanana/my-apps/에 생성되어 승인 대기 목록에 표시됩니다.",
+        "tierIsolated": "격리 앱",
+        "noAgentsBound": "연결된 에이전트 0개",
+        "approve": "승인 및 활성화",
+        "revoke": "철회",
+        "remove": "제거"
+      }
     },
     "operatorActions": {
       "approvalTitle": "작업 승인이 필요합니다",

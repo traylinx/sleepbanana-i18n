@@ -5729,7 +5729,9 @@
             "eventsSubscribe": "Ser notificado quando worktrees são criadas ou removidas e quando o status do agente muda",
             "settingsOwn": "Ler e alterar as próprias configurações do plugin"
           },
-          "decisionFailed": "Não foi possível salvar a decisão de permissão. Tente novamente."
+          "decisionFailed": "Não foi possível salvar a decisão de permissão. Tente novamente.",
+          "isolatedAppTrust": "App isolado — rede e canais intermediados pelo host, sem worker Node convidado",
+          "trustShortIsolatedApp": "App isolado"
         },
         "SparsePresetSettingsSection": {
           "6fa754d20f": "Excluir",
@@ -24520,7 +24522,29 @@
       "viewportHint": "Experimental · Conexão com o Blender apenas via loopback.",
       "webApps": "Apps web",
       "webLaunchFailed": "Não foi possível abrir este app web.",
-      "website": "Site"
+      "website": "Site",
+      "tabMyApps": "Meus Apps",
+      "myApps": {
+        "statusActive": "Ativo",
+        "statusPending": "Aguardando consentimento",
+        "statusReconsent": "Requer novo consentimento",
+        "statusDegraded": "Executando último snapshot válido",
+        "statusDisabled": "Desativado",
+        "statusInvalid": "Inválido",
+        "approvedToast": "{{name}} aprovado e ativado",
+        "revokedToast": "{{name}} desativado e revogado",
+        "removedToast": "{{name}} removido",
+        "heading": "Meus Apps e Conectores Dinâmicos",
+        "subtitle": "Apps isolados e conectores criados por IA em {{dir}}. Sem workers Node convidados; consentimento explícito obrigatório.",
+        "rescan": "Verificar pasta",
+        "emptyTitle": "Nenhum mini-app local ainda",
+        "emptyHint": "Peça a qualquer Agente SleepBanana para criar um conector Telegram, ponte webhook ou mini-app personalizado. Ele será criado em ~/.sleepbanana/my-apps/ e aparecerá aqui para aprovação.",
+        "tierIsolated": "App isolado",
+        "noAgentsBound": "0 agentes vinculados",
+        "approve": "Aprovar e ativar",
+        "revoke": "Revogar",
+        "remove": "Remover"
+      }
     },
     "operatorActions": {
       "approvalTitle": "Aprovacao de acao necessaria",

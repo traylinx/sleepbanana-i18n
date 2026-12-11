@@ -3,7 +3,7 @@
   "repo": "traylinx/sleepbanana-i18n",
   "branch": "main",
   "surface": "desktop",
-  "canonicalKeys": 20343,
+  "canonicalKeys": 20365,
   "updatedAt": "2026-12-11",
   "locales": [
     {
@@ -13,10 +13,10 @@
       "dir": "ltr",
       "bundled": true,
       "file": "desktop/en.json",
-      "version": "1.2.253",
+      "version": "1.2.310",
       "author": "SleepBanana Core",
       "coveragePct": 100,
-      "translatedKeys": 20343
+      "translatedKeys": 20365
     },
     {
       "code": "es",
@@ -25,10 +25,10 @@
       "dir": "ltr",
       "bundled": true,
       "file": "desktop/es.json",
-      "version": "1.2.253",
+      "version": "1.2.310",
       "author": "SleepBanana Core",
       "coveragePct": 100,
-      "translatedKeys": 20343
+      "translatedKeys": 20365
     },
     {
       "code": "fr",
@@ -37,10 +37,10 @@
       "dir": "ltr",
       "bundled": true,
       "file": "desktop/fr.json",
-      "version": "1.2.253",
+      "version": "1.2.310",
       "author": "SleepBanana Core",
       "coveragePct": 100,
-      "translatedKeys": 20343
+      "translatedKeys": 20365
     },
     {
       "code": "ja",
@@ -49,10 +49,10 @@
       "dir": "ltr",
       "bundled": true,
       "file": "desktop/ja.json",
-      "version": "1.2.253",
+      "version": "1.2.310",
       "author": "SleepBanana Core",
       "coveragePct": 100,
-      "translatedKeys": 20343
+      "translatedKeys": 20365
     },
     {
       "code": "ko",
@@ -61,10 +61,10 @@
       "dir": "ltr",
       "bundled": true,
       "file": "desktop/ko.json",
-      "version": "1.2.253",
+      "version": "1.2.310",
       "author": "SleepBanana Core",
       "coveragePct": 100,
-      "translatedKeys": 20343
+      "translatedKeys": 20365
     },
     {
       "code": "pt",
@@ -73,10 +73,10 @@
       "dir": "ltr",
       "bundled": true,
       "file": "desktop/pt.json",
-      "version": "1.2.253",
+      "version": "1.2.310",
       "author": "SleepBanana Core",
       "coveragePct": 100,
-      "translatedKeys": 20343
+      "translatedKeys": 20365
     },
     {
       "code": "zh",
@@ -85,10 +85,10 @@
       "dir": "ltr",
       "bundled": true,
       "file": "desktop/zh.json",
-      "version": "1.2.253",
+      "version": "1.2.310",
       "author": "SleepBanana Core",
       "coveragePct": 100,
-      "translatedKeys": 20343
+      "translatedKeys": 20365
     },
     {
       "code": "de",
@@ -98,8 +98,8 @@
       "bundled": true,
       "file": "desktop/de.json",
       "coveragePct": 100,
-      "translatedKeys": 20343,
-      "version": "1.2.253",
+      "translatedKeys": 20365,
+      "version": "1.2.310",
       "author": "SleepBanana Community"
     },
     {
@@ -110,8 +110,8 @@
       "bundled": true,
       "file": "desktop/pl.json",
       "coveragePct": 100,
-      "translatedKeys": 20343,
-      "version": "1.2.253",
+      "translatedKeys": 20365,
+      "version": "1.2.310",
       "author": "SleepBanana Community"
     }
   ]

@@ -12335,7 +12335,9 @@
             "eventsSubscribe": "Get notified when worktrees are created or removed and when agent status changes",
             "settingsOwn": "Read and change the plugin's own settings"
           },
-          "decisionFailed": "Could not save the permission decision. Try again."
+          "decisionFailed": "Could not save the permission decision. Try again.",
+          "isolatedAppTrust": "Isolated app — host-brokered network and channels, zero guest Node worker",
+          "trustShortIsolatedApp": "Isolated App"
         },
         "PluginConsentProvenance": {
           "official": "Official",
@@ -24452,7 +24454,29 @@
       "viewportHint": "Experimental · Connect Blender over loopback only.",
       "webApps": "Web Apps",
       "webLaunchFailed": "This web app could not be opened.",
-      "website": "Website"
+      "website": "Website",
+      "tabMyApps": "My Apps",
+      "myApps": {
+        "statusActive": "Active",
+        "statusPending": "Pending consent",
+        "statusReconsent": "Needs re-consent",
+        "statusDegraded": "Running last-good snapshot",
+        "statusDisabled": "Disabled",
+        "statusInvalid": "Invalid",
+        "approvedToast": "{{name}} approved & enabled",
+        "revokedToast": "{{name}} disabled & revoked",
+        "removedToast": "{{name}} removed",
+        "heading": "My Apps & Dynamic Connectors",
+        "subtitle": "AI-built isolated apps and connectors in {{dir}}. Zero guest Node workers; explicit consent required.",
+        "rescan": "Scan folder",
+        "emptyTitle": "No local mini-apps yet",
+        "emptyHint": "Ask any SleepBanana Agent to build a Telegram connector, webhook bridge, or custom mini-app. It will scaffold into ~/.sleepbanana/my-apps/ and appear here for your approval.",
+        "tierIsolated": "Isolated App",
+        "noAgentsBound": "0 agents bound",
+        "approve": "Approve & Enable",
+        "revoke": "Revoke",
+        "remove": "Remove"
+      }
     },
     "operatorActions": {
       "approvalTitle": "Action approval required",
