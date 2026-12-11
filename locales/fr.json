@@ -1873,6 +1873,15 @@
     "popupAttention.status.unconfirmed": "Non confirmé",
     "popupAttention.status.unverifiable": "Invérifiable",
     "popupAttention.status.idle": "Inactif",
-    "popupAttention.status.unknown": "Inconnu"
+    "popupAttention.status.unknown": "Inconnu",
+    "popupAttention.respond.sending": "Envoi de la décision à Desktop...",
+    "popupAttention.respond.resolved": "Décision envoyée à Desktop.",
+    "popupAttention.respond.alreadyResolved": "Déjà répondu sur un autre appareil.",
+    "popupAttention.respond.forbidden": "Cette action est uniquement disponible dans SleepBanana Desktop.",
+    "popupAttention.respond.failed": "Impossible d'envoyer la décision à Desktop.",
+    "popupAttention.respond.allowOnce": "Autoriser une fois",
+    "popupAttention.respond.deny": "Refuser",
+    "popupAttention.respond.reply": "Répondre",
+    "popupAttention.respond.placeholder": "Saisir une réponse..."
   }
 }

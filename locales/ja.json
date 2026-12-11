@@ -1873,6 +1873,15 @@
     "popupAttention.status.unconfirmed": "未確認",
     "popupAttention.status.unverifiable": "確認不可",
     "popupAttention.status.idle": "アイドル",
-    "popupAttention.status.unknown": "不明"
+    "popupAttention.status.unknown": "不明",
+    "popupAttention.respond.sending": "Desktop に決定を送信中...",
+    "popupAttention.respond.resolved": "Desktop に決定を送信しました。",
+    "popupAttention.respond.alreadyResolved": "別のデバイスで既に回答済みです。",
+    "popupAttention.respond.forbidden": "この操作は SleepBanana Desktop でのみ利用できます。",
+    "popupAttention.respond.failed": "Desktop に決定を送信できませんでした。",
+    "popupAttention.respond.allowOnce": "今回のみ許可",
+    "popupAttention.respond.deny": "拒否",
+    "popupAttention.respond.reply": "返信",
+    "popupAttention.respond.placeholder": "返信を入力..."
   }
 }
