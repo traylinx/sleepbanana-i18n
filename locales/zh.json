@@ -1873,6 +1873,15 @@
     "popupAttention.status.unconfirmed": "未确认",
     "popupAttention.status.unverifiable": "无法验证",
     "popupAttention.status.idle": "空闲",
-    "popupAttention.status.unknown": "未知"
+    "popupAttention.status.unknown": "未知",
+    "popupAttention.respond.sending": "正在向 Desktop 发送决定...",
+    "popupAttention.respond.resolved": "决定已发送至 Desktop。",
+    "popupAttention.respond.alreadyResolved": "已在其他设备上处理。",
+    "popupAttention.respond.forbidden": "此操作仅可在 SleepBanana Desktop 中执行。",
+    "popupAttention.respond.failed": "无法将决定发送至 Desktop。",
+    "popupAttention.respond.allowOnce": "仅允许一次",
+    "popupAttention.respond.deny": "拒绝",
+    "popupAttention.respond.reply": "回复",
+    "popupAttention.respond.placeholder": "输入回复..."
   }
 }
