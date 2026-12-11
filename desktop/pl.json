@@ -12371,7 +12371,9 @@
             "eventsSubscribe": "Powiadomienia o tworzeniu lub usuwaniu worktree i o zmianach statusu agenta",
             "settingsOwn": "Odczyt i zmiana własnych ustawień wtyczki"
           },
-          "decisionFailed": "Nie udało się zapisać decyzji o uprawnieniach. Spróbuj ponownie."
+          "decisionFailed": "Nie udało się zapisać decyzji o uprawnieniach. Spróbuj ponownie.",
+          "isolatedAppTrust": "Izolowana aplikacja — sieć i kanały pośredniczone przez hosta, zero workerów Node",
+          "trustShortIsolatedApp": "Izolowana aplikacja"
         },
         "PluginConsentProvenance": {
           "official": "Oficjalna",
@@ -24598,7 +24600,29 @@
       "viewportHint": "Eksperymentalne · Łącz Blender tylko przez loopback.",
       "webApps": "Aplikacje webowe",
       "webLaunchFailed": "Nie udało się otworzyć tej aplikacji webowej.",
-      "website": "Strona www"
+      "website": "Strona www",
+      "tabMyApps": "Moje Aplikacje",
+      "myApps": {
+        "statusActive": "Aktywna",
+        "statusPending": "Oczekuje na zgodę",
+        "statusReconsent": "Wymaga ponownej zgody",
+        "statusDegraded": "Działa ostatnia poprawna migawka",
+        "statusDisabled": "Wyłączona",
+        "statusInvalid": "Nieprawidłowa",
+        "approvedToast": "Zatwierdzono i włączono {{name}}",
+        "revokedToast": "Wyłączono i cofnięto zgodę dla {{name}}",
+        "removedToast": "Usunięto {{name}}",
+        "heading": "Moje Aplikacje i Dynamiczne Konektory",
+        "subtitle": "Izolowane aplikacje i konektory tworzone przez AI w {{dir}}. Zero workerów Node; wymagana wyraźna zgoda.",
+        "rescan": "Skanuj folder",
+        "emptyTitle": "Brak lokalnych mini-aplikacji",
+        "emptyHint": "Poproś dowolnego Agenta SleepBanana o zbudowanie konektora Telegram, mostka webhook lub własnej mini-aplikacji. Powstanie w ~/.sleepbanana/my-apps/ i pojawi się tutaj do zatwierdzenia.",
+        "tierIsolated": "Izolowana aplikacja",
+        "noAgentsBound": "0 powiązanych agentów",
+        "approve": "Zatwierdź i włącz",
+        "revoke": "Cofnij",
+        "remove": "Usuń"
+      }
     },
     "operatorActions": {
       "approvalTitle": "Wymagane zatwierdzenie akcji",

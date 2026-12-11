@@ -12294,7 +12294,9 @@
             "eventsSubscribe": "Recibir avisos cuando se creen o eliminen worktrees y cuando cambie el estado de un agente",
             "settingsOwn": "Leer y cambiar la configuración propia del plugin"
           },
-          "decisionFailed": "No se pudo guardar la decisión sobre los permisos. Inténtalo de nuevo."
+          "decisionFailed": "No se pudo guardar la decisión sobre los permisos. Inténtalo de nuevo.",
+          "isolatedAppTrust": "App aislada — red y canales gestionados por el host, sin worker Node invitado",
+          "trustShortIsolatedApp": "App aislada"
         },
         "PluginConsentProvenance": {
           "official": "Official",
@@ -24521,7 +24523,29 @@
       "viewportHint": "Experimental · Conexión con Blender solo por bucle local.",
       "webApps": "Apps web",
       "webLaunchFailed": "No se pudo abrir esta app web.",
-      "website": "Sitio web"
+      "website": "Sitio web",
+      "tabMyApps": "Mis Apps",
+      "myApps": {
+        "statusActive": "Activa",
+        "statusPending": "Pendiente de consentimiento",
+        "statusReconsent": "Requiere nuevo consentimiento",
+        "statusDegraded": "Ejecutando último snapshot válido",
+        "statusDisabled": "Desactivada",
+        "statusInvalid": "Inválida",
+        "approvedToast": "{{name}} aprobada y activada",
+        "revokedToast": "{{name}} desactivada y revocada",
+        "removedToast": "{{name}} eliminada",
+        "heading": "Mis Apps y Conectores Dinámicos",
+        "subtitle": "Apps aisladas y conectores creados por IA en {{dir}}. Sin workers Node invitados; requiere consentimiento explícito.",
+        "rescan": "Escanear carpeta",
+        "emptyTitle": "Aún no hay mini-apps locales",
+        "emptyHint": "Pide a cualquier Agente de SleepBanana que cree un conector de Telegram, un puente webhook o una mini-app personalizada. Se generará en ~/.sleepbanana/my-apps/ y aparecerá aquí para tu aprobación.",
+        "tierIsolated": "App aislada",
+        "noAgentsBound": "0 agentes vinculados",
+        "approve": "Aprobar y activar",
+        "revoke": "Revocar",
+        "remove": "Eliminar"
+      }
     },
     "operatorActions": {
       "approvalTitle": "Se requiere aprobacion de accion",

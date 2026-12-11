@@ -12278,7 +12278,9 @@
             "eventsSubscribe": "在工作树创建或移除以及智能体状态更改时获得通知",
             "settingsOwn": "读取和更改插件自己的设置"
           },
-          "decisionFailed": "无法保存权限决定。请重试。"
+          "decisionFailed": "无法保存权限决定。请重试。",
+          "isolatedAppTrust": "隔离应用 — 由宿主代理网络与通道，无访客 Node 工作进程",
+          "trustShortIsolatedApp": "隔离应用"
         },
         "PluginConsentProvenance": {
           "official": "Official",
@@ -24520,7 +24522,29 @@
       "viewportHint": "实验功能 · 仅通过回环接口连接 Blender。",
       "webApps": "网页应用",
       "webLaunchFailed": "无法打开此网页应用。",
-      "website": "官网"
+      "website": "官网",
+      "tabMyApps": "我的应用",
+      "myApps": {
+        "statusActive": "已启用",
+        "statusPending": "待批准",
+        "statusReconsent": "需重新批准",
+        "statusDegraded": "正在运行上次有效快照",
+        "statusDisabled": "已禁用",
+        "statusInvalid": "无效",
+        "approvedToast": "已批准并启用 {{name}}",
+        "revokedToast": "已禁用并撤销 {{name}}",
+        "removedToast": "已移除 {{name}}",
+        "heading": "我的应用与动态连接器",
+        "subtitle": "{{dir}} 中由 AI 构建的隔离应用与连接器。无访客 Node 进程，需显式授权。",
+        "rescan": "扫描目录",
+        "emptyTitle": "暂无本地小应用",
+        "emptyHint": "让任意 SleepBanana 智能体构建 Telegram 连接器、Webhook 桥接或自定义小应用。它将生成在 ~/.sleepbanana/my-apps/ 中并在此等待您的批准。",
+        "tierIsolated": "隔离应用",
+        "noAgentsBound": "已绑定 0 个智能体",
+        "approve": "批准并启用",
+        "revoke": "撤销",
+        "remove": "移除"
+      }
     },
     "operatorActions": {
       "approvalTitle": "需要操作批准",

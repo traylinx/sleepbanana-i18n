@@ -12278,7 +12278,9 @@
             "eventsSubscribe": "ワークツリーが作成または削除され、Agent ステータスが変更されたときに通知を受ける",
             "settingsOwn": "プラグインの独自設定を読み取りおよび変更"
           },
-          "decisionFailed": "権限の選択を保存できませんでした。再試行してください。"
+          "decisionFailed": "権限の選択を保存できませんでした。再試行してください。",
+          "isolatedAppTrust": "隔離アプリ — ホスト仲介ネットワークとチャネル、ゲスト Node ワーカーなし",
+          "trustShortIsolatedApp": "隔離アプリ"
         },
         "PluginConsentProvenance": {
           "official": "公式",
@@ -24520,7 +24522,29 @@
       "viewportHint": "試験機能 · Blender への接続はループバックのみです。",
       "webApps": "Web アプリ",
       "webLaunchFailed": "この Web アプリを開けませんでした。",
-      "website": "ウェブサイト"
+      "website": "ウェブサイト",
+      "tabMyApps": "マイアプリ",
+      "myApps": {
+        "statusActive": "有効",
+        "statusPending": "承認待ち",
+        "statusReconsent": "再承認が必要",
+        "statusDegraded": "前回の正常スナップショットで実行中",
+        "statusDisabled": "無効",
+        "statusInvalid": "無効な構成",
+        "approvedToast": "{{name}} を承認して有効化しました",
+        "revokedToast": "{{name}} を無効化して取り消しました",
+        "removedToast": "{{name}} を削除しました",
+        "heading": "マイアプリ & 動的コネクタ",
+        "subtitle": "{{dir}} 内の AI 作成の隔離アプリとコネクタ。ゲスト Node ワーカーなしで明示的な承認が必要です。",
+        "rescan": "フォルダをスキャン",
+        "emptyTitle": "ローカルミニアプリはまだありません",
+        "emptyHint": "SleepBanana エージェントに Telegram コネクタや Webhook ブリッジ、カスタムミニアプリの作成を依頼すると、~/.sleepbanana/my-apps/ に生成され、承認用にここに表示されます。",
+        "tierIsolated": "隔離アプリ",
+        "noAgentsBound": "連携エージェント 0 件",
+        "approve": "承認して有効化",
+        "revoke": "取り消す",
+        "remove": "削除"
+      }
     },
     "operatorActions": {
       "approvalTitle": "操作の承認が必要です",
