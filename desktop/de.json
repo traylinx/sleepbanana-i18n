@@ -24557,7 +24557,32 @@
         "approve": "Genehmigen & aktivieren",
         "revoke": "Widerrufen",
         "remove": "Entfernen"
-      }
+      },
+      "tabAgentBlueprints": "Agent-Blueprints",
+      "searchBlueprints": "Agent-Blueprints durchsuchen",
+      "blueprintsSafetyBanner": "Signierte Starter-Blueprints werden immer pausiert und mit deaktivierten Zeitplänen installiert. Anweisungen vor Aktivierung prüfen.",
+      "noBlueprintsInCatalog": "Noch keine signierten Agent-Blueprints in diesem Katalog.",
+      "noBlueprintsMatch": "Keine Agent-Blueprints passen zu deiner Suche.",
+      "noBlueprintsHint": "Aktualisiere den verifizierten Katalog, um nach neuen OpenBao-signierten Agent-Blueprints zu suchen.",
+      "blueprintInstallsPaused": "Wird pausiert installiert",
+      "blueprintPreviewInstall": "Vorschau & Installieren",
+      "blueprintInstalledPaused": "Agent-Blueprint pausiert installiert. Vor Aktivierung unter Meine Agents prüfen.",
+      "blueprintInstallFailed": "Blueprint-Installation fehlgeschlagen.",
+      "blueprintDialogSubtitle": "Vorschau des signierten Store-Agent-Blueprints. Wird immer pausiert installiert.",
+      "blueprintLoadingPreview": "Blueprint-Vorschau wird geprüft…",
+      "blueprintPreviewError": "Blueprint-Vorschau konnte nicht geladen werden.",
+      "blueprintSigningKey": "Signaturschlüssel",
+      "blueprintCatalogSeq": "Katalog-Seq",
+      "blueprintDigestLabel": "SHA-256",
+      "blueprintInstructions": "Anweisungen (SOUL.md)",
+      "blueprintTriggersHeading": "Geplante Trigger (deaktiviert installiert)",
+      "blueprintNoTriggers": "Keine (nur auf Abruf)",
+      "blueprintSecurityNote": "Die Signatur bestätigt nur die Katalog-Authentizität – sie aktiviert niemals automatisch Zeitpläne, Konnektoren oder unbeaufsichtigte Rechte.",
+      "blueprintSlugCollision": "Ein Agent mit dem Slug „{{slug}}“ existiert bereits.",
+      "blueprintInstalledBadge": "Installiert (Pausiert)",
+      "blueprintInstalling": "Installiere…",
+      "blueprintInstallPausedBtn": "Pausiert installieren",
+      "blueprintUnverified": "nicht verifiziert"
     },
     "operatorActions": {
       "approvalTitle": "Freigabe der Aktion erforderlich",
@@ -24719,7 +24744,8 @@
       "upkeepNoOp": "MEMORY.md ist bereits kompakt.",
       "upkeepRunFailed": "Pflege fehlgeschlagen.",
       "upkeepTitle": "Hintergrundpflege (Opt-in)",
-      "upkeepUpdateFailed": "Aktualisierung fehlgeschlagen."
+      "upkeepUpdateFailed": "Aktualisierung fehlgeschlagen.",
+      "nextNightlyUpkeep": "Nächster Nachtlauf: {{time}}"
     }
   },
   "sleepbanana.agents.decisionAllowAlways": "Immer erlauben",

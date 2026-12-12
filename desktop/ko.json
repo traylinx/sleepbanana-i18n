@@ -24544,7 +24544,32 @@
         "approve": "승인 및 활성화",
         "revoke": "철회",
         "remove": "제거"
-      }
+      },
+      "tabAgentBlueprints": "에이전트 블루프린트",
+      "searchBlueprints": "에이전트 블루프린트 검색",
+      "blueprintsSafetyBanner": "서명된 스타터 블루프린트는 항상 일시 중지 및 일정 비활성 상태로 설치됩니다. 활성화 전에 지침을 검토하세요.",
+      "noBlueprintsInCatalog": "이 카탈로그에는 아직 서명된 에이전트 블루프린트가 없습니다.",
+      "noBlueprintsMatch": "검색과 일치하는 에이전트 블루프린트가 없습니다.",
+      "noBlueprintsHint": "검증된 카탈로그를 새로 고쳐 새로 게시된 OpenBao 서명 블루프린트를 확인하세요.",
+      "blueprintInstallsPaused": "일시 중지 상태로 설치",
+      "blueprintPreviewInstall": "미리보기 및 설치",
+      "blueprintInstalledPaused": "에이전트 블루프린트가 일시 중지 상태로 설치되었습니다. 활성화 전에 내 에이전트에서 검토하세요.",
+      "blueprintInstallFailed": "블루프린트 설치에 실패했습니다.",
+      "blueprintDialogSubtitle": "서명된 스토어 에이전트 블루프린트 미리보기. 항상 일시 중지 상태로 설치됩니다.",
+      "blueprintLoadingPreview": "블루프린트 미리보기 검증 중…",
+      "blueprintPreviewError": "블루프린트를 미리 볼 수 없습니다.",
+      "blueprintSigningKey": "서명 키",
+      "blueprintCatalogSeq": "카탈로그 순번",
+      "blueprintDigestLabel": "SHA-256",
+      "blueprintInstructions": "지침 (SOUL.md)",
+      "blueprintTriggersHeading": "예약 트리거 (비활성 상태로 설치됨)",
+      "blueprintNoTriggers": "없음 (요청 시에만 실행)",
+      "blueprintSecurityNote": "서명은 카탈로그 진위만 검증하며 일정, 커넥터 또는 무인 권한을 자동으로 활성화하지 않습니다.",
+      "blueprintSlugCollision": "슬러그 \"{{slug}}\" 에이전트가 이미 존재합니다.",
+      "blueprintInstalledBadge": "설치됨 (일시 중지)",
+      "blueprintInstalling": "설치 중…",
+      "blueprintInstallPausedBtn": "일시 중지 상태로 설치",
+      "blueprintUnverified": "미검증"
     },
     "operatorActions": {
       "approvalTitle": "작업 승인이 필요합니다",
@@ -24719,7 +24744,8 @@
       "upkeepNoOp": "MEMORY.md가 이미 간결합니다.",
       "upkeepRunFailed": "유지 관리에 실패했습니다.",
       "upkeepTitle": "백그라운드 유지 관리 (선택)",
-      "upkeepUpdateFailed": "업데이트에 실패했습니다."
+      "upkeepUpdateFailed": "업데이트에 실패했습니다.",
+      "nextNightlyUpkeep": "다음 야간 실행: {{time}}"
     }
   },
   "sleepbanana.agents.decisionAllowAlways": "항상 허용",

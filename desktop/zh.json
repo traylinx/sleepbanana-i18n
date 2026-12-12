@@ -24544,7 +24544,32 @@
         "approve": "批准并启用",
         "revoke": "撤销",
         "remove": "移除"
-      }
+      },
+      "tabAgentBlueprints": "智能体蓝图",
+      "searchBlueprints": "搜索智能体蓝图",
+      "blueprintsSafetyBanner": "已签名的起始蓝图始终以暂停状态安装且禁用计划任务。启用前请先审查指令。",
+      "noBlueprintsInCatalog": "此目录中尚无已签名的智能体蓝图。",
+      "noBlueprintsMatch": "没有匹配搜索条件的智能体蓝图。",
+      "noBlueprintsHint": "刷新已验证目录以查看新发布的 OpenBao 签名智能体蓝图。",
+      "blueprintInstallsPaused": "暂停安装",
+      "blueprintPreviewInstall": "预览并安装",
+      "blueprintInstalledPaused": "智能体蓝图已暂停安装。激活前请在“我的智能体”中审查。",
+      "blueprintInstallFailed": "蓝图安装失败。",
+      "blueprintDialogSubtitle": "商店已签名智能体蓝图预览。始终以暂停状态安装。",
+      "blueprintLoadingPreview": "正在验证蓝图预览…",
+      "blueprintPreviewError": "无法预览蓝图。",
+      "blueprintSigningKey": "签名密钥",
+      "blueprintCatalogSeq": "目录序号",
+      "blueprintDigestLabel": "SHA-256",
+      "blueprintInstructions": "指令 (SOUL.md)",
+      "blueprintTriggersHeading": "定时触发器（默认禁用安装）",
+      "blueprintNoTriggers": "无（仅按需运行）",
+      "blueprintSecurityNote": "签名仅验证目录真实性，绝不会自动启用计划任务、连接器或无人值守权限。",
+      "blueprintSlugCollision": "已存在标识为“{{slug}}”的智能体。",
+      "blueprintInstalledBadge": "已安装（已暂停）",
+      "blueprintInstalling": "正在安装…",
+      "blueprintInstallPausedBtn": "暂停安装",
+      "blueprintUnverified": "未验证"
     },
     "operatorActions": {
       "approvalTitle": "需要操作批准",
@@ -24719,7 +24744,8 @@
       "upkeepNoOp": "MEMORY.md 已经很精简。",
       "upkeepRunFailed": "整理失败。",
       "upkeepTitle": "后台维护（可选开启）",
-      "upkeepUpdateFailed": "更新失败。"
+      "upkeepUpdateFailed": "更新失败。",
+      "nextNightlyUpkeep": "下次夜间运行：{{time}}"
     }
   },
   "sleepbanana.agents.decisionAllowAlways": "始终允许",

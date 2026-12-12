@@ -24544,7 +24544,32 @@
         "approve": "承認して有効化",
         "revoke": "取り消す",
         "remove": "削除"
-      }
+      },
+      "tabAgentBlueprints": "エージェントブループリント",
+      "searchBlueprints": "エージェントブループリントを検索",
+      "blueprintsSafetyBanner": "署名済みスターターブループリントは常に一時停止・スケジュール無効の状態でインストールされます。有効化前に手順を確認してください。",
+      "noBlueprintsInCatalog": "このカタログにはまだ署名済みエージェントブループリントがありません。",
+      "noBlueprintsMatch": "検索に一致するエージェントブループリントがありません。",
+      "noBlueprintsHint": "検証済みカタログを更新して、新しく公開されたOpenBao署名済みブループリントを確認してください。",
+      "blueprintInstallsPaused": "一時停止でインストール",
+      "blueprintPreviewInstall": "プレビューしてインストール",
+      "blueprintInstalledPaused": "エージェントブループリントを一時停止状態でインストールしました。有効化前にマイエージェントで確認してください。",
+      "blueprintInstallFailed": "ブループリントのインストールに失敗しました。",
+      "blueprintDialogSubtitle": "署名済みストアエージェントブループリントのプレビュー（常に一時停止でインストール）。",
+      "blueprintLoadingPreview": "ブループリントのプレビューを検証中…",
+      "blueprintPreviewError": "ブループリントをプレビューできません。",
+      "blueprintSigningKey": "署名キー",
+      "blueprintCatalogSeq": "カタログ番号",
+      "blueprintDigestLabel": "SHA-256",
+      "blueprintInstructions": "手順 (SOUL.md)",
+      "blueprintTriggersHeading": "スケジュールトリガー（無効状態でインストール）",
+      "blueprintNoTriggers": "なし（オンデマンドのみ）",
+      "blueprintSecurityNote": "署名はカタログの真正性のみを検証します。スケジュール、コネクタ、無人権限を自動的に有効化することはありません。",
+      "blueprintSlugCollision": "スラッグ「{{slug}}」のエージェントは既に存在します。",
+      "blueprintInstalledBadge": "インストール済み（一時停止）",
+      "blueprintInstalling": "インストール中…",
+      "blueprintInstallPausedBtn": "一時停止でインストール",
+      "blueprintUnverified": "未検証"
     },
     "operatorActions": {
       "approvalTitle": "操作の承認が必要です",
@@ -24719,7 +24744,8 @@
       "upkeepNoOp": "MEMORY.md はすでに最適化されています。",
       "upkeepRunFailed": "メンテナンスに失敗しました。",
       "upkeepTitle": "バックグラウンド保守（オプトイン）",
-      "upkeepUpdateFailed": "更新に失敗しました。"
+      "upkeepUpdateFailed": "更新に失敗しました。",
+      "nextNightlyUpkeep": "次回の夜間実行: {{time}}"
     }
   },
   "sleepbanana.agents.decisionAllowAlways": "常に許可",
