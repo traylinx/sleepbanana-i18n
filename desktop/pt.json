@@ -24544,7 +24544,32 @@
         "approve": "Aprovar e ativar",
         "revoke": "Revogar",
         "remove": "Remover"
-      }
+      },
+      "tabAgentBlueprints": "Modelos de Agentes",
+      "searchBlueprints": "Pesquisar modelos de agentes",
+      "blueprintsSafetyBanner": "Modelos assinados são sempre instalados pausados e com agendamentos desativados. Revise as instruções antes de ativar.",
+      "noBlueprintsInCatalog": "Ainda não há modelos de agentes assinados neste catálogo.",
+      "noBlueprintsMatch": "Nenhum modelo de agente corresponde à sua pesquisa.",
+      "noBlueprintsHint": "Atualize o catálogo verificado para conferir novos modelos de agentes assinados com OpenBao.",
+      "blueprintInstallsPaused": "Instala pausado",
+      "blueprintPreviewInstall": "Pré-visualizar e instalar",
+      "blueprintInstalledPaused": "Modelo de agente instalado pausado. Revise em Meus Agentes antes de ativar.",
+      "blueprintInstallFailed": "Falha ao instalar o modelo.",
+      "blueprintDialogSubtitle": "Pré-visualização do modelo assinado da Loja. Sempre instala pausado.",
+      "blueprintLoadingPreview": "Verificando pré-visualização do modelo…",
+      "blueprintPreviewError": "Não foi possível pré-visualizar o modelo.",
+      "blueprintSigningKey": "Chave de assinatura",
+      "blueprintCatalogSeq": "Seq. catálogo",
+      "blueprintDigestLabel": "SHA-256",
+      "blueprintInstructions": "Instruções (SOUL.md)",
+      "blueprintTriggersHeading": "Gatilhos agendados (instalados desativados)",
+      "blueprintNoTriggers": "Nenhum (somente sob demanda)",
+      "blueprintSecurityNote": "A assinatura verifica apenas a autenticidade do catálogo — nunca ativa automaticamente agendamentos, conectores ou permissões autônomas.",
+      "blueprintSlugCollision": "Já existe um agente com o slug \"{{slug}}\".",
+      "blueprintInstalledBadge": "Instalado (Pausado)",
+      "blueprintInstalling": "Instalando…",
+      "blueprintInstallPausedBtn": "Instalar pausado",
+      "blueprintUnverified": "não verificado"
     },
     "operatorActions": {
       "approvalTitle": "Aprovacao de acao necessaria",
@@ -24719,7 +24744,8 @@
       "upkeepNoOp": "MEMORY.md já está compacto.",
       "upkeepRunFailed": "Falha na manutenção.",
       "upkeepTitle": "Manutenção em segundo plano (opcional)",
-      "upkeepUpdateFailed": "Falha na atualização."
+      "upkeepUpdateFailed": "Falha na atualização.",
+      "nextNightlyUpkeep": "Próxima execução noturna: {{time}}"
     }
   },
   "sleepbanana.agents.decisionAllowAlways": "Permitir sempre",

@@ -24545,7 +24545,32 @@
         "approve": "Approuver et activer",
         "revoke": "Révoquer",
         "remove": "Supprimer"
-      }
+      },
+      "tabAgentBlueprints": "Modèles d’agents",
+      "searchBlueprints": "Rechercher des modèles d’agents",
+      "blueprintsSafetyBanner": "Les modèles signés s’installent toujours en pause avec les planifications désactivées. Relisez les instructions avant d’activer.",
+      "noBlueprintsInCatalog": "Aucun modèle d’agent signé dans ce catalogue pour le moment.",
+      "noBlueprintsMatch": "Aucun modèle d’agent ne correspond à votre recherche.",
+      "noBlueprintsHint": "Actualisez le catalogue vérifié pour découvrir les nouveaux modèles d’agents signés OpenBao.",
+      "blueprintInstallsPaused": "Installé en pause",
+      "blueprintPreviewInstall": "Aperçu et installer",
+      "blueprintInstalledPaused": "Modèle d’agent installé en pause. Vérifiez-le dans Mes agents avant de l’activer.",
+      "blueprintInstallFailed": "Échec de l’installation du modèle.",
+      "blueprintDialogSubtitle": "Aperçu du modèle d’agent signé du Store. Toujours installé en pause.",
+      "blueprintLoadingPreview": "Vérification de l’aperçu du modèle…",
+      "blueprintPreviewError": "Impossible d’afficher l’aperçu du modèle.",
+      "blueprintSigningKey": "Clé de signature",
+      "blueprintCatalogSeq": "Seq catalogue",
+      "blueprintDigestLabel": "SHA-256",
+      "blueprintInstructions": "Instructions (SOUL.md)",
+      "blueprintTriggersHeading": "Déclencheurs planifiés (installés désactivés)",
+      "blueprintNoTriggers": "Aucun (à la demande uniquement)",
+      "blueprintSecurityNote": "La signature vérifie uniquement l’authenticité du catalogue — elle n’active jamais automatiquement les planifications, connecteurs ou droits autonomes.",
+      "blueprintSlugCollision": "Un agent portant le slug « {{slug}} » existe déjà.",
+      "blueprintInstalledBadge": "Installé (En pause)",
+      "blueprintInstalling": "Installation…",
+      "blueprintInstallPausedBtn": "Installer en pause",
+      "blueprintUnverified": "non vérifié"
     },
     "operatorActions": {
       "approvalTitle": "Approbation d action requise",
@@ -24720,7 +24745,8 @@
       "upkeepNoOp": "MEMORY.md est déjà compact.",
       "upkeepRunFailed": "Échec de l’entretien.",
       "upkeepTitle": "Entretien en arrière-plan (optionnel)",
-      "upkeepUpdateFailed": "Échec de la mise à jour."
+      "upkeepUpdateFailed": "Échec de la mise à jour.",
+      "nextNightlyUpkeep": "Prochaine exécution nocturne : {{time}}"
     }
   },
   "sleepbanana.agents.decisionAllowAlways": "Toujours autoriser",

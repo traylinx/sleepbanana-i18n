@@ -24622,7 +24622,32 @@
         "approve": "Zatwierdź i włącz",
         "revoke": "Cofnij",
         "remove": "Usuń"
-      }
+      },
+      "tabAgentBlueprints": "Szablony agentów",
+      "searchBlueprints": "Szukaj szablonów agentów",
+      "blueprintsSafetyBanner": "Podpisane szablony startowe są zawsze instalowane jako wstrzymane z wyłączonymi harmonogramami. Przejrzyj instrukcje przed aktywacją.",
+      "noBlueprintsInCatalog": "Brak podpisanych szablonów agentów w tym katalogu.",
+      "noBlueprintsMatch": "Żaden szablon agenta nie pasuje do wyszukiwania.",
+      "noBlueprintsHint": "Odśwież zweryfikowany katalog, aby sprawdzić nowo opublikowane szablony podpisane OpenBao.",
+      "blueprintInstallsPaused": "Instalowany wstrzymany",
+      "blueprintPreviewInstall": "Podgląd i instalacja",
+      "blueprintInstalledPaused": "Szablon agenta zainstalowano jako wstrzymany. Przejrzyj go w Moich agentach przed aktywacją.",
+      "blueprintInstallFailed": "Instalacja szablonu nie powiodła się.",
+      "blueprintDialogSubtitle": "Podgląd podpisanego szablonu agenta ze Sklepu. Zawsze instalowany wstrzymany.",
+      "blueprintLoadingPreview": "Weryfikowanie podglądu szablonu…",
+      "blueprintPreviewError": "Nie można wczytać podglądu szablonu.",
+      "blueprintSigningKey": "Klucz podpisu",
+      "blueprintCatalogSeq": "Sekw. katalogu",
+      "blueprintDigestLabel": "SHA-256",
+      "blueprintInstructions": "Instrukcje (SOUL.md)",
+      "blueprintTriggersHeading": "Wyzwalacze harmonogramu (wyłączone po instalacji)",
+      "blueprintNoTriggers": "Brak (tylko na żądanie)",
+      "blueprintSecurityNote": "Podpis potwierdza wyłącznie autentyczność katalogu — nigdy nie włącza automatycznie harmonogramów, konektorów ani uprawnień bez nadzoru.",
+      "blueprintSlugCollision": "Agent o slugu „{{slug}}” już istnieje.",
+      "blueprintInstalledBadge": "Zainstalowano (Wstrzymany)",
+      "blueprintInstalling": "Instalowanie…",
+      "blueprintInstallPausedBtn": "Zainstaluj wstrzymany",
+      "blueprintUnverified": "niezweryfikowany"
     },
     "operatorActions": {
       "approvalTitle": "Wymagane zatwierdzenie akcji",
@@ -24784,7 +24809,8 @@
       "upkeepNoOp": "MEMORY.md jest już kompaktowy.",
       "upkeepRunFailed": "Porządkowanie nie powiodło się.",
       "upkeepTitle": "Konserwacja w tle (opcjonalna)",
-      "upkeepUpdateFailed": "Aktualizacja nie powiodła się."
+      "upkeepUpdateFailed": "Aktualizacja nie powiodła się.",
+      "nextNightlyUpkeep": "Następne nocne uruchomienie: {{time}}"
     }
   },
   "sleepbanana.agents.decisionAllowAlways": "Zezwalaj zawsze",

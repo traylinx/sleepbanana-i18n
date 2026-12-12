@@ -3,7 +3,7 @@
   "repo": "traylinx/sleepbanana-i18n",
   "branch": "main",
   "surface": "desktop",
-  "canonicalKeys": 20400,
+  "canonicalKeys": 20426,
   "updatedAt": "2026-12-12",
   "locales": [
     {
@@ -16,7 +16,7 @@
       "version": "1.2.314",
       "author": "SleepBanana Core",
       "coveragePct": 100,
-      "translatedKeys": 20400
+      "translatedKeys": 20426
     },
     {
       "code": "es",
@@ -28,7 +28,7 @@
       "version": "1.2.314",
       "author": "SleepBanana Core",
       "coveragePct": 100,
-      "translatedKeys": 20400
+      "translatedKeys": 20426
     },
     {
       "code": "fr",
@@ -40,7 +40,7 @@
       "version": "1.2.314",
       "author": "SleepBanana Core",
       "coveragePct": 100,
-      "translatedKeys": 20400
+      "translatedKeys": 20426
     },
     {
       "code": "ja",
@@ -52,7 +52,7 @@
       "version": "1.2.314",
       "author": "SleepBanana Core",
       "coveragePct": 100,
-      "translatedKeys": 20400
+      "translatedKeys": 20426
     },
     {
       "code": "ko",
@@ -64,7 +64,7 @@
       "version": "1.2.314",
       "author": "SleepBanana Core",
       "coveragePct": 100,
-      "translatedKeys": 20400
+      "translatedKeys": 20426
     },
     {
       "code": "pt",
@@ -76,7 +76,7 @@
       "version": "1.2.314",
       "author": "SleepBanana Core",
       "coveragePct": 100,
-      "translatedKeys": 20400
+      "translatedKeys": 20426
     },
     {
       "code": "zh",
@@ -88,7 +88,7 @@
       "version": "1.2.314",
       "author": "SleepBanana Core",
       "coveragePct": 100,
-      "translatedKeys": 20400
+      "translatedKeys": 20426
     },
     {
       "code": "de",
@@ -98,7 +98,7 @@
       "bundled": true,
       "file": "desktop/de.json",
       "coveragePct": 100,
-      "translatedKeys": 20400,
+      "translatedKeys": 20426,
       "version": "1.2.314",
       "author": "SleepBanana Community"
     },
@@ -110,9 +110,10 @@
       "bundled": true,
       "file": "desktop/pl.json",
       "coveragePct": 100,
-      "translatedKeys": 20400,
+      "translatedKeys": 20426,
       "version": "1.2.314",
       "author": "SleepBanana Community"
     }
-  ]
+  ],
+  "version": "1.2.325"
 }

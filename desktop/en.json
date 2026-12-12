@@ -24476,7 +24476,32 @@
         "approve": "Approve & Enable",
         "revoke": "Revoke",
         "remove": "Remove"
-      }
+      },
+      "tabAgentBlueprints": "Agent Blueprints",
+      "searchBlueprints": "Search agent blueprints",
+      "blueprintsSafetyBanner": "Signed starter blueprints always install paused with schedules disabled. Review instructions before activating.",
+      "noBlueprintsInCatalog": "No signed agent blueprints in this catalog yet.",
+      "noBlueprintsMatch": "No agent blueprints match your search.",
+      "noBlueprintsHint": "Refresh the verified catalog to check for newly published OpenBao-signed agent blueprints.",
+      "blueprintInstallsPaused": "Installs paused",
+      "blueprintPreviewInstall": "Preview & Install",
+      "blueprintInstalledPaused": "Agent blueprint installed paused. Review in My Agents before activating.",
+      "blueprintInstallFailed": "Blueprint install failed.",
+      "blueprintDialogSubtitle": "Signed Store agent blueprint preview. Always installs paused.",
+      "blueprintLoadingPreview": "Verifying blueprint preview…",
+      "blueprintPreviewError": "Unable to preview blueprint.",
+      "blueprintSigningKey": "Signing key",
+      "blueprintCatalogSeq": "Catalog seq",
+      "blueprintDigestLabel": "SHA-256",
+      "blueprintInstructions": "Instructions (SOUL.md)",
+      "blueprintTriggersHeading": "Scheduled Triggers (installed disabled)",
+      "blueprintNoTriggers": "None (on-demand only)",
+      "blueprintSecurityNote": "Signature verifies catalog authenticity only — it never auto-activates schedules, connectors, or unattended permissions.",
+      "blueprintSlugCollision": "An agent with slug \"{{slug}}\" already exists.",
+      "blueprintInstalledBadge": "Installed (Paused)",
+      "blueprintInstalling": "Installing…",
+      "blueprintInstallPausedBtn": "Install Paused",
+      "blueprintUnverified": "unverified"
     },
     "operatorActions": {
       "approvalTitle": "Action approval required",
@@ -24638,7 +24663,8 @@
       "upkeepNoOp": "MEMORY.md is already compact.",
       "upkeepRunFailed": "Upkeep failed.",
       "upkeepTitle": "Background Upkeep (Opt-in)",
-      "upkeepUpdateFailed": "Update failed."
+      "upkeepUpdateFailed": "Update failed.",
+      "nextNightlyUpkeep": "Next nightly run: {{time}}"
     }
   },
   "sleepbanana.agents.decisionAllowAlways": "Allow always",
