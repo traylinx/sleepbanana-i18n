@@ -25571,5 +25571,17 @@
     "goToWebsite": "Accéder à {{value0}}",
     "websiteBadge": "Site web",
     "openWebsiteInNewTab": "Ouvrir dans un nouvel onglet de navigateur"
+  },
+  "mobile": {
+    "pairing": {
+      "auto": "Automatique (tous les réseaux privés locaux)",
+      "consent": "Le mode Automatique suit cet ordinateur sur les réseaux locaux privés (y compris le Wi-Fi partagé ou d'hôtel) et les tunnels privés VPN/Tailscale pendant l'appairage ou tant qu'au moins un téléphone est appairé.",
+      "networkError": "Impossible d'appliquer le réglage réseau. Vérifiez la connexion et réessayez.",
+      "advanced": "Réseau avancé",
+      "single": "Choisir une seule interface au lieu d'Automatique.",
+      "no_private_interface": "Aucun réseau privé disponible. Connectez-vous au Wi-Fi ou à un tunnel privé.",
+      "secondary_bind_failed": "L'accès direct est indisponible sur un ou plusieurs réseaux.",
+      "port_fallback_ephemeral": "Un réseau utilise un port temporaire. Vous devrez peut-être réappairer après un redémarrage."
+    }
   }
 }

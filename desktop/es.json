@@ -25571,5 +25571,17 @@
     "goToWebsite": "Ir a {{value0}}",
     "websiteBadge": "Sitio web",
     "openWebsiteInNewTab": "Abrir en una nueva pestaña del navegador"
+  },
+  "mobile": {
+    "pairing": {
+      "auto": "Automático (todas las redes privadas locales)",
+      "consent": "Automático sigue a este equipo en redes locales privadas (incluido Wi-Fi compartido o de hotel) y túneles privados VPN/Tailscale mientras vinculas o haya al menos un teléfono vinculado.",
+      "networkError": "No se pudo aplicar el ajuste de red. Comprueba la conexión e inténtalo de nuevo.",
+      "advanced": "Red avanzada",
+      "single": "Elegir una sola interfaz en lugar de Automático.",
+      "no_private_interface": "No hay ninguna red privada disponible. Conéctate a Wi-Fi o a un túnel privado.",
+      "secondary_bind_failed": "El acceso directo no está disponible en una o más redes.",
+      "port_fallback_ephemeral": "Una red está usando un puerto temporal. Es posible que debas volver a vincular tras reiniciar."
+    }
   }
 }

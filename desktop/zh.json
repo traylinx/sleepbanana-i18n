@@ -25570,5 +25570,17 @@
     "goToWebsite": "转到 {{value0}}",
     "websiteBadge": "网站",
     "openWebsiteInNewTab": "在新的浏览器选项卡中打开"
+  },
+  "mobile": {
+    "pairing": {
+      "auto": "自动（所有本地私有网络）",
+      "consent": "在配对期间或至少有一部手机已配对时，自动模式会随此电脑接入本地私有网络（包括共享或酒店 Wi-Fi）以及私有 VPN/Tailscale 隧道。",
+      "networkError": "无法应用网络设置。请检查连接后重试。",
+      "advanced": "高级网络",
+      "single": "选择单个网络接口而非自动模式。",
+      "no_private_interface": "没有可用的私有网络。请连接到 Wi-Fi 或私有隧道。",
+      "secondary_bind_failed": "一个或多个网络无法使用直连访问。",
+      "port_fallback_ephemeral": "某个网络正在使用临时端口。重启后可能需要重新配对。"
+    }
   }
 }

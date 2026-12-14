@@ -25489,5 +25489,17 @@
     "taskSearchLoading": "Searching tasks…",
     "taskSearchFailed": "Some task sources could not be searched",
     "taskSearchRetry": "Retry"
+  },
+  "mobile": {
+    "pairing": {
+      "auto": "Auto (all local private networks)",
+      "consent": "Auto follows this computer onto private local networks (including shared or hotel Wi-Fi) and private VPN/Tailscale tunnels while you're pairing or at least one phone is paired.",
+      "networkError": "Could not apply the network setting. Check the connection and try again.",
+      "advanced": "Advanced network",
+      "single": "Choose a single interface instead of Auto.",
+      "no_private_interface": "No private network is available. Connect to Wi-Fi or a private tunnel.",
+      "secondary_bind_failed": "Direct access is unavailable on one or more networks.",
+      "port_fallback_ephemeral": "A network is using a temporary port. You may need to pair again after a restart."
+    }
   }
 }
