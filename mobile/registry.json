@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "repo": "traylinx/sleepbanana-i18n",
+  "branch": "main",
+  "surface": "mobile",
+  "canonicalKeys": 144,
+  "updatedAt": "2026-12-14",
+  "version": "2.0.0",
+  "locales": [
+    {
+      "code": "en",
+      "name": "English",
+      "nativeName": "English",
+      "dir": "ltr",
+      "bundled": true,
+      "file": "mobile/en.json",
+      "version": "2.0.0",
+      "author": "SleepBanana Core",
+      "coveragePct": 100,
+      "translatedKeys": 144
+    },
+    {
+      "code": "de",
+      "name": "German",
+      "nativeName": "Deutsch",
+      "dir": "ltr",
+      "bundled": true,
+      "file": "mobile/de.json",
+      "version": "2.0.0",
+      "author": "SleepBanana Core",
+      "coveragePct": 100,
+      "translatedKeys": 144
+    },
+    {
+      "code": "es",
+      "name": "Spanish",
+      "nativeName": "Español",
+      "dir": "ltr",
+      "bundled": true,
+      "file": "mobile/es.json",
+      "version": "2.0.0",
+      "author": "SleepBanana Core",
+      "coveragePct": 100,
+      "translatedKeys": 144
+    },
+    {
+      "code": "fr",
+      "name": "French",
+      "nativeName": "Français",
+      "dir": "ltr",
+      "bundled": true,
+      "file": "mobile/fr.json",
+      "version": "2.0.0",
+      "author": "SleepBanana Core",
+      "coveragePct": 100,
+      "translatedKeys": 144
+    },
+    {
+      "code": "ja",
+      "name": "Japanese",
+      "nativeName": "日本語",
+      "dir": "ltr",
+      "bundled": true,
+      "file": "mobile/ja.json",
+      "version": "2.0.0",
+      "author": "SleepBanana Core",
+      "coveragePct": 100,
+      "translatedKeys": 144
+    },
+    {
+      "code": "ko",
+      "name": "Korean",
+      "nativeName": "한국어",
+      "dir": "ltr",
+      "bundled": true,
+      "file": "mobile/ko.json",
+      "version": "2.0.0",
+      "author": "SleepBanana Core",
+      "coveragePct": 100,
+      "translatedKeys": 144
+    },
+    {
+      "code": "pl",
+      "name": "Polish",
+      "nativeName": "Polski",
+      "dir": "ltr",
+      "bundled": true,
+      "file": "mobile/pl.json",
+      "version": "2.0.0",
+      "author": "SleepBanana Core",
+      "coveragePct": 100,
+      "translatedKeys": 144
+    },
+    {
+      "code": "pt",
+      "name": "Portuguese (Brazil)",
+      "nativeName": "Português (Brasil)",
+      "dir": "ltr",
+      "bundled": true,
+      "file": "mobile/pt.json",
+      "version": "2.0.0",
+      "author": "SleepBanana Core",
+      "coveragePct": 100,
+      "translatedKeys": 144
+    },
+    {
+      "code": "zh",
+      "name": "Chinese (Simplified)",
+      "nativeName": "中文 (简体)",
+      "dir": "ltr",
+      "bundled": true,
+      "file": "mobile/zh.json",
+      "version": "2.0.0",
+      "author": "SleepBanana Core",
+      "coveragePct": 100,
+      "translatedKeys": 144
+    }
+  ]
+}

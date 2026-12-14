@@ -1,9 +1,10 @@
 #!/usr/bin/env node
 /**
  * SleepBanana Global Community i18n Validator & Registry Sync
- * Validates BOTH:
+ * Validates ALL THREE surfaces:
  *   - locales/  (Browser Extension flat packs, {var} placeholders)
  *   - desktop/  (Desktop nested i18next packs, {{var}} placeholders)
+ *   - mobile/   (Mobile nested packs, {{var}} placeholders)
  *
  * Usage:
  *   node scripts/validate.mjs                   # Validate all Extension + Desktop packs
@@ -167,10 +168,10 @@ function validateExtensionPacks() {
   return { hasErrors, count: summaryRows.length, canonical: enKeys.length }
 }
 
-function validateDesktopPacks() {
-  const desktopDir = resolve(repoRoot, 'desktop')
-  const enPath = resolve(desktopDir, 'en.json')
-  const registryPath = resolve(desktopDir, 'registry.json')
+function validateNestedPacks(dirName, label) {
+  const packDir = resolve(repoRoot, dirName)
+  const enPath = resolve(packDir, 'en.json')
+  const registryPath = resolve(packDir, 'registry.json')
   if (!existsSync(enPath) || !existsSync(registryPath)) {
     return { hasErrors: false, count: 0, canonical: 0 }
   }
@@ -181,7 +182,7 @@ function validateDesktopPacks() {
   const registryEntries = Array.isArray(registry.locales) ? registry.locales : []
   const registryMap = new Map(registryEntries.map((l) => [l.code, l]))
 
-  const files = readdirSync(desktopDir)
+  const files = readdirSync(packDir)
     .filter((f) => f.endsWith('.json') && f !== 'registry.json')
     .sort()
 
@@ -190,16 +191,17 @@ function validateDesktopPacks() {
 
   for (const file of files) {
     const code = file.replace(/\.json$/, '')
-    const flat = flattenNested(JSON.parse(readFileSync(resolve(desktopDir, file), 'utf8')))
+    const flat = flattenNested(JSON.parse(readFileSync(resolve(packDir, file), 'utf8')))
     const regEntry = registryMap.get(code)
     if (!regEntry) {
-      console.error(`[FAIL] desktop/${file}: locale "${code}" is missing from desktop/registry.json`)
+      console.error(`[FAIL] ${dirName}/${file}: locale "${code}" is missing from ${dirName}/registry.json`)
       hasErrors = true
     }
 
     const isBundled = Boolean(regEntry?.bundled)
     let translatedKeys = 0
     const missing = []
+    const extra = []
     const placeholderMismatch = []
 
     for (const key of enKeys) {
@@ -218,6 +220,10 @@ function validateDesktopPacks() {
       }
     }
 
+    for (const key of Object.keys(flat)) {
+      if (!(key in enFlat)) extra.push(key)
+    }
+
     const coveragePct = Math.round((translatedKeys / enKeys.length) * 100)
     summaryRows.push({
       code,
@@ -228,20 +234,26 @@ function validateDesktopPacks() {
     })
 
     if (regEntry && updateRegistry) {
-      regEntry.file = `desktop/${file}`
+      regEntry.file = `${dirName}/${file}`
       regEntry.coveragePct = coveragePct
       regEntry.translatedKeys = translatedKeys
     }
 
+    if (dirName === 'mobile' && extra.length > 0) {
+      console.error(
+        `[FAIL] ${dirName}/${file}: ${extra.length} unknown keys not in en.json: ${extra.slice(0, 8).join(', ')}`
+      )
+      hasErrors = true
+    }
     if (placeholderMismatch.length > 0) {
       console.error(
-        `[FAIL] desktop/${file}: placeholder mismatch:\n  - ${placeholderMismatch.slice(0, 10).join('\n  - ')}`
+        `[FAIL] ${dirName}/${file}: placeholder mismatch:\n  - ${placeholderMismatch.slice(0, 10).join('\n  - ')}`
       )
       hasErrors = true
     }
     if (isBundled && missing.length > 0) {
       console.error(
-        `[FAIL] desktop/${file} (bundled): ${missing.length} missing keys: ${missing.slice(0, 10).join(', ')}`
+        `[FAIL] ${dirName}/${file} (bundled): ${missing.length} missing keys: ${missing.slice(0, 10).join(', ')}`
       )
       hasErrors = true
     }
@@ -253,7 +265,7 @@ function validateDesktopPacks() {
     writeFileSync(registryPath, `${JSON.stringify(registry, null, 2)}\n`, 'utf8')
   }
 
-  console.log('\nSleepBanana Desktop i18n Validation (desktop/):')
+  console.log(`\nSleepBanana ${label} i18n Validation (${dirName}/):`)
   for (const row of summaryRows) {
     const tag = row.bundled ? 'bundled  ' : 'community'
     console.log(
@@ -264,12 +276,13 @@ function validateDesktopPacks() {
 }
 
 const ext = validateExtensionPacks()
-const desk = validateDesktopPacks()
+const desk = validateNestedPacks('desktop', 'Desktop')
+const mob = validateNestedPacks('mobile', 'Mobile')
 
-if (ext.hasErrors || desk.hasErrors) {
+if (ext.hasErrors || desk.hasErrors || mob.hasErrors) {
   console.error('\nValidation FAILED.')
   process.exit(1)
 }
 console.log(
-  `\nPASS: ${ext.count} Extension pack(s) (${ext.canonical} keys) + ${desk.count} Desktop pack(s) (${desk.canonical} keys) validated.`
+  `\nPASS: ${ext.count} Extension pack(s) (${ext.canonical} keys) + ${desk.count} Desktop pack(s) (${desk.canonical} keys) + ${mob.count} Mobile pack(s) (${mob.canonical} keys) validated.`
 )
