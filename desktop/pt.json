@@ -452,6 +452,18 @@
         "board": {
           "open": "Quadro de todos os agentes"
         }
+      },
+      "mobile": {
+        "status": "Verificar o pareamento e a conexão de dispositivos móveis",
+        "pairing": {
+          "start": "Iniciar o pareamento de um dispositivo móvel"
+        },
+        "device": {
+          "revoke": "Revogar o acesso do dispositivo móvel"
+        },
+        "directExposure": {
+          "disable": "Desativar o acesso direto de dispositivos móveis"
+        }
       }
     }
   },
@@ -25558,5 +25570,17 @@
     "taskSearchLoading": "Buscando tarefas…",
     "taskSearchFailed": "Não foi possível buscar em algumas fontes de tarefas",
     "taskSearchRetry": "Tentar novamente"
+  },
+  "mobile": {
+    "pairing": {
+      "auto": "Automático (todas as redes privadas locais)",
+      "consent": "O modo Automático acompanha este computador em redes locais privadas (incluindo Wi-Fi compartilhado ou de hotel) e túneis privados VPN/Tailscale enquanto você pareia ou há pelo menos um celular pareado.",
+      "networkError": "Não foi possível aplicar a configuração de rede. Verifique a conexão e tente novamente.",
+      "advanced": "Rede avançada",
+      "single": "Escolher uma única interface em vez de Automático.",
+      "no_private_interface": "Nenhuma rede privada disponível. Conecte-se ao Wi-Fi ou a um túnel privado.",
+      "secondary_bind_failed": "O acesso direto não está disponível em uma ou mais redes.",
+      "port_fallback_ephemeral": "Uma rede está usando uma porta temporária. Talvez seja necessário parear novamente após reiniciar."
+    }
   }
 }

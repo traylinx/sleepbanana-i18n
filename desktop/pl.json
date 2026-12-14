@@ -452,6 +452,18 @@
         "board": {
           "open": "Tablica wszystkich agentów"
         }
+      },
+      "mobile": {
+        "status": "Sprawdź parowanie i łączność urządzeń mobilnych",
+        "pairing": {
+          "start": "Rozpocznij parowanie urządzenia mobilnego"
+        },
+        "device": {
+          "revoke": "Cofnij dostęp urządzeniu mobilnemu"
+        },
+        "directExposure": {
+          "disable": "Wyłącz bezpośredni dostęp z urządzeń mobilnych"
+        }
       }
     }
   },
@@ -25629,5 +25641,17 @@
     "taskSearchLoading": "Wyszukiwanie zadań...",
     "taskSearchFailed": "Nie udało się przeszukać niektórych źródeł zadań",
     "taskSearchRetry": "Ponów"
+  },
+  "mobile": {
+    "pairing": {
+      "auto": "Automatycznie (wszystkie lokalne sieci prywatne)",
+      "consent": "Tryb automatyczny podąża za tym komputerem w prywatnych sieciach lokalnych (w tym współdzielonym lub hotelowym Wi-Fi) oraz prywatnych tunelach VPN/Tailscale podczas parowania lub gdy sparowany jest co najmniej jeden telefon.",
+      "networkError": "Nie udało się zastosować ustawień sieci. Sprawdź połączenie i spróbuj ponownie.",
+      "advanced": "Zaawansowana sieć",
+      "single": "Wybierz pojedynczy interfejs zamiast trybu automatycznego.",
+      "no_private_interface": "Brak dostępnej sieci prywatnej. Połącz się z Wi-Fi lub prywatnym tunelem.",
+      "secondary_bind_failed": "Bezpośredni dostęp jest niedostępny w co najmniej jednej sieci.",
+      "port_fallback_ephemeral": "Sieć używa tymczasowego portu. Po ponownym uruchomieniu może być konieczne ponowne parowanie."
+    }
   }
 }

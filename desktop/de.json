@@ -452,6 +452,18 @@
         "board": {
           "open": "Board für alle Agenten"
         }
+      },
+      "mobile": {
+        "status": "Kopplung und Verbindung von Mobilgeräten prüfen",
+        "pairing": {
+          "start": "Kopplung mit einem Mobilgerät starten"
+        },
+        "device": {
+          "revoke": "Zugriff für das Mobilgerät widerrufen"
+        },
+        "directExposure": {
+          "disable": "Direktzugriff für Mobilgeräte deaktivieren"
+        }
       }
     }
   },
@@ -25558,5 +25570,17 @@
     "taskSearchLoading": "Aufgaben werden durchsucht...",
     "taskSearchFailed": "Einige Aufgabenquellen konnten nicht durchsucht werden",
     "taskSearchRetry": "Erneut versuchen"
+  },
+  "mobile": {
+    "pairing": {
+      "auto": "Automatisch (alle lokalen privaten Netzwerke)",
+      "consent": "„Automatisch“ folgt diesem Computer in private lokale Netzwerke (einschließlich geteiltem oder Hotel-WLAN) und private VPN-/Tailscale-Tunnel, solange du koppelst oder mindestens ein Telefon gekoppelt ist.",
+      "networkError": "Die Netzwerkeinstellung konnte nicht angewendet werden. Prüfe die Verbindung und versuche es erneut.",
+      "advanced": "Erweiterte Netzwerkeinstellungen",
+      "single": "Eine einzelne Schnittstelle statt „Automatisch“ wählen.",
+      "no_private_interface": "Kein privates Netzwerk verfügbar. Verbinde dich mit einem WLAN oder einem privaten Tunnel.",
+      "secondary_bind_failed": "Direktzugriff ist in einem oder mehreren Netzwerken nicht verfügbar.",
+      "port_fallback_ephemeral": "Ein Netzwerk nutzt einen temporären Port. Nach einem Neustart ist möglicherweise eine erneute Kopplung nötig."
+    }
   }
 }
