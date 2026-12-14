@@ -452,6 +452,18 @@
         "board": {
           "open": "Tableau de tous les agents"
         }
+      },
+      "mobile": {
+        "status": "Vérifier l’appairage et la connexion des appareils mobiles",
+        "pairing": {
+          "start": "Lancer l’appairage avec un appareil mobile"
+        },
+        "device": {
+          "revoke": "Révoquer l’accès de l’appareil mobile"
+        },
+        "directExposure": {
+          "disable": "Désactiver l’accès direct depuis les appareils mobiles"
+        }
       }
     }
   },

@@ -452,6 +452,18 @@
         "board": {
           "open": "Tablero de todos los agentes"
         }
+      },
+      "mobile": {
+        "status": "Comprobar el emparejamiento y la conexión de dispositivos móviles",
+        "pairing": {
+          "start": "Iniciar el emparejamiento con un dispositivo móvil"
+        },
+        "device": {
+          "revoke": "Revocar el acceso del dispositivo móvil"
+        },
+        "directExposure": {
+          "disable": "Desactivar el acceso directo desde dispositivos móviles"
+        }
       }
     }
   },

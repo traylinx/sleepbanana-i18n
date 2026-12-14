@@ -452,6 +452,18 @@
         "board": {
           "open": "Tablica wszystkich agentów"
         }
+      },
+      "mobile": {
+        "status": "Sprawdź parowanie i łączność urządzeń mobilnych",
+        "pairing": {
+          "start": "Rozpocznij parowanie urządzenia mobilnego"
+        },
+        "device": {
+          "revoke": "Cofnij dostęp urządzeniu mobilnemu"
+        },
+        "directExposure": {
+          "disable": "Wyłącz bezpośredni dostęp z urządzeń mobilnych"
+        }
       }
     }
   },

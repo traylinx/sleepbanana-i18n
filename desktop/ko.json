@@ -452,6 +452,18 @@
         "board": {
           "open": "모든 에이전트 보드"
         }
+      },
+      "mobile": {
+        "status": "모바일 기기 페어링 및 연결 상태 확인",
+        "pairing": {
+          "start": "모바일 기기 페어링 시작"
+        },
+        "device": {
+          "revoke": "모바일 기기 접근 권한 취소"
+        },
+        "directExposure": {
+          "disable": "모바일 기기의 직접 접근 비활성화"
+        }
       }
     }
   },

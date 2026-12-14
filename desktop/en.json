@@ -452,6 +452,18 @@
         "board": {
           "open": "All agents board"
         }
+      },
+      "mobile": {
+        "status": "Check mobile pairing and connectivity",
+        "pairing": {
+          "start": "Start mobile pairing"
+        },
+        "device": {
+          "revoke": "Revoke mobile device access"
+        },
+        "directExposure": {
+          "disable": "Disable direct mobile access"
+        }
       }
     }
   },

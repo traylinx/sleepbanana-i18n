@@ -452,6 +452,18 @@
         "board": {
           "open": "Quadro de todos os agentes"
         }
+      },
+      "mobile": {
+        "status": "Verificar o pareamento e a conexão de dispositivos móveis",
+        "pairing": {
+          "start": "Iniciar o pareamento de um dispositivo móvel"
+        },
+        "device": {
+          "revoke": "Revogar o acesso do dispositivo móvel"
+        },
+        "directExposure": {
+          "disable": "Desativar o acesso direto de dispositivos móveis"
+        }
       }
     }
   },

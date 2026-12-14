@@ -452,6 +452,18 @@
         "board": {
           "open": "Board für alle Agenten"
         }
+      },
+      "mobile": {
+        "status": "Kopplung und Verbindung von Mobilgeräten prüfen",
+        "pairing": {
+          "start": "Kopplung mit einem Mobilgerät starten"
+        },
+        "device": {
+          "revoke": "Zugriff für das Mobilgerät widerrufen"
+        },
+        "directExposure": {
+          "disable": "Direktzugriff für Mobilgeräte deaktivieren"
+        }
       }
     }
   },

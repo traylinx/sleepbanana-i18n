@@ -452,6 +452,18 @@
         "board": {
           "open": "所有智能体看板"
         }
+      },
+      "mobile": {
+        "status": "检查移动设备的配对和连接状态",
+        "pairing": {
+          "start": "开始配对移动设备"
+        },
+        "device": {
+          "revoke": "撤销移动设备的访问权限"
+        },
+        "directExposure": {
+          "disable": "停用移动设备直接访问"
+        }
       }
     }
   },
