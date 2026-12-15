@@ -2,7 +2,7 @@
   "tabs": {
     "inbox": "收件箱",
     "projects": "项目",
-    "agents": "智能体",
+    "agents": "机器人",
     "tasks": "任务",
     "hub": "中心"
   },
@@ -78,7 +78,12 @@
     "recentActivity": "最近动态",
     "allClear": "一切就绪 — 暂无待处理审批。",
     "openProjects": "打开项目",
-    "pendingCount": "{{count}} 项等待处理"
+    "pendingCount": "{{count}} 项等待处理",
+    "sourceBot": "机器人 · {{name}}",
+    "sourceSession": "会话 · {{name}}",
+    "openSession": "打开会话",
+    "allowAlwaysDesktopOnly": "永久“始终允许”规则仅限桌面端设置。",
+    "updateDesktopForBots": "请更新 SleepBanana Desktop 以在此审批机器人操作。"
   },
   "projects": {
     "title": "项目",
@@ -116,11 +121,19 @@
     "moreActions": "更多操作"
   },
   "agents": {
-    "title": "智能体",
+    "title": "机器人",
     "needsYou": "待处理",
-    "activeAgents": "活跃智能体",
-    "emptyTitle": "暂无活跃智能体",
-    "emptyBody": "在任意工作区启动智能体后，可在此查看状态并审批操作。"
+    "activeAgents": "我的机器人",
+    "emptyTitle": "暂无机器人",
+    "emptyBody": "在 SleepBanana Desktop 中创建机器人或添加官方蓝图，即可在此对话。",
+    "directBots": "直接机器人",
+    "rooms": "群组房间",
+    "inInbox": "收件箱 {{count}} 条",
+    "details": "详情",
+    "runNow": "立即运行",
+    "pauseBot": "暂停机器人",
+    "askOperator": "Operator",
+    "messagePlaceholder": "向 {{name}} 提问…"
   },
   "tasks": {
     "title": "任务",

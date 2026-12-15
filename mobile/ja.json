@@ -2,7 +2,7 @@
   "tabs": {
     "inbox": "受信箱",
     "projects": "プロジェクト",
-    "agents": "エージェント",
+    "agents": "ボット",
     "tasks": "タスク",
     "hub": "ハブ"
   },
@@ -78,7 +78,12 @@
     "recentActivity": "最近のアクティビティ",
     "allClear": "保留中の承認はありません。",
     "openProjects": "プロジェクトを開く",
-    "pendingCount": "{{count}}件待機中"
+    "pendingCount": "{{count}}件待機中",
+    "sourceBot": "ボット · {{name}}",
+    "sourceSession": "セッション · {{name}}",
+    "openSession": "セッションを開く",
+    "allowAlwaysDesktopOnly": "「常に許可」ルールはデスクトップ専用です。",
+    "updateDesktopForBots": "ここでボットの承認を行うには SleepBanana Desktop を更新してください。"
   },
   "projects": {
     "title": "プロジェクト",
@@ -116,11 +121,19 @@
     "moreActions": "その他の操作"
   },
   "agents": {
-    "title": "エージェント",
+    "title": "ボット",
     "needsYou": "要対応",
-    "activeAgents": "実行中のエージェント",
-    "emptyTitle": "実行中のエージェントはありません",
-    "emptyBody": "ワークスペースでエージェントを開始すると、ここで進行状況の確認や承認ができます。"
+    "activeAgents": "ボット一覧",
+    "emptyTitle": "ボットがありません",
+    "emptyBody": "SleepBanana Desktop でボットを作成するかテンプレートを追加すると、ここから会話できます。",
+    "directBots": "ダイレクトボット",
+    "rooms": "ルーム",
+    "inInbox": "受信トレイ {{count}}件",
+    "details": "詳細",
+    "runNow": "今すぐ実行",
+    "pauseBot": "一時停止",
+    "askOperator": "Operator",
+    "messagePlaceholder": "{{name}} に聞く…"
   },
   "tasks": {
     "title": "タスク",

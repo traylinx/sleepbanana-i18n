@@ -2,7 +2,7 @@
   "tabs": {
     "inbox": "Entrada",
     "projects": "Projetos",
-    "agents": "Agentes",
+    "agents": "Bots",
     "tasks": "Tarefas",
     "hub": "Central"
   },
@@ -78,7 +78,12 @@
     "recentActivity": "Atividade recente",
     "allClear": "Tudo certo — nenhuma decisão pendente.",
     "openProjects": "Abrir Projetos",
-    "pendingCount": "{{count}} aguardando"
+    "pendingCount": "{{count}} aguardando",
+    "sourceBot": "Bot · {{name}}",
+    "sourceSession": "Sessão · {{name}}",
+    "openSession": "Abrir sessão",
+    "allowAlwaysDesktopOnly": "Regras permanentes \"Sempre permitir\" ficam apenas no Desktop.",
+    "updateDesktopForBots": "Atualize o SleepBanana Desktop para revisar aprovações de Bots aqui."
   },
   "projects": {
     "title": "Projetos",
@@ -116,11 +121,19 @@
     "moreActions": "Mais ações"
   },
   "agents": {
-    "title": "Agentes",
+    "title": "Bots",
     "needsYou": "Precisa de você",
-    "activeAgents": "Agentes ativos",
-    "emptyTitle": "Nenhum agente ativo",
-    "emptyBody": "Inicie um agente em qualquer workspace para acompanhar ou aprovar etapas aqui."
+    "activeAgents": "Bots diretos",
+    "emptyTitle": "Nenhum Bot ainda",
+    "emptyBody": "Crie um Bot ou use um modelo no SleepBanana Desktop para conversar aqui.",
+    "directBots": "Bots diretos",
+    "rooms": "Salas",
+    "inInbox": "{{count}} na Caixa",
+    "details": "Detalhes",
+    "runNow": "Executar agora",
+    "pauseBot": "Pausar bot",
+    "askOperator": "Operator",
+    "messagePlaceholder": "Perguntar para {{name}}…"
   },
   "tasks": {
     "title": "Tarefas",

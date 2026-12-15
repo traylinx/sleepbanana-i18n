@@ -2,7 +2,7 @@
   "tabs": {
     "inbox": "Inbox",
     "projects": "Projects",
-    "agents": "Agents",
+    "agents": "Bots",
     "tasks": "Tasks",
     "hub": "Hub"
   },
@@ -78,7 +78,12 @@
     "recentActivity": "Recent activity",
     "allClear": "All clear — no pending decisions.",
     "openProjects": "Open Projects",
-    "pendingCount": "{{count}} waiting"
+    "pendingCount": "{{count}} waiting",
+    "sourceBot": "Bot · {{name}}",
+    "sourceSession": "Session · {{name}}",
+    "openSession": "Open session",
+    "allowAlwaysDesktopOnly": "Permanent \"Allow always\" rules stay Desktop-only.",
+    "updateDesktopForBots": "Update SleepBanana Desktop to review Bot approvals here."
   },
   "projects": {
     "title": "Projects",
@@ -116,11 +121,19 @@
     "moreActions": "More actions"
   },
   "agents": {
-    "title": "Agents",
+    "title": "Bots",
     "needsYou": "Needs you",
-    "activeAgents": "Active agents",
-    "emptyTitle": "No active agents",
-    "emptyBody": "Start an agent in any workspace and monitor or approve its steps here."
+    "activeAgents": "Direct Bots",
+    "emptyTitle": "No Bots yet",
+    "emptyBody": "Create a Bot or hire a starter blueprint in SleepBanana Desktop to chat with it here.",
+    "directBots": "Direct Bots",
+    "rooms": "Rooms",
+    "inInbox": "{{count}} in Inbox",
+    "details": "Details",
+    "runNow": "Run now",
+    "pauseBot": "Pause bot",
+    "askOperator": "Operator",
+    "messagePlaceholder": "Ask {{name}}…"
   },
   "tasks": {
     "title": "Tasks",
