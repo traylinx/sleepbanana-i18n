@@ -2,7 +2,7 @@
   "tabs": {
     "inbox": "수신함",
     "projects": "프로젝트",
-    "agents": "에이전트",
+    "agents": "봇",
     "tasks": "작업",
     "hub": "허브"
   },
@@ -78,7 +78,12 @@
     "recentActivity": "최근 활동",
     "allClear": "대기 중인 결정이 없습니다.",
     "openProjects": "프로젝트 열기",
-    "pendingCount": "{{count}}개 대기 중"
+    "pendingCount": "{{count}}개 대기 중",
+    "sourceBot": "봇 · {{name}}",
+    "sourceSession": "세션 · {{name}}",
+    "openSession": "세션 열기",
+    "allowAlwaysDesktopOnly": "영구 \"항상 허용\" 규칙은 데스크톱 전용입니다.",
+    "updateDesktopForBots": "여기에서 봇 승인을 검토하려면 SleepBanana Desktop을 업데이트하세요."
   },
   "projects": {
     "title": "프로젝트",
@@ -116,11 +121,19 @@
     "moreActions": "추가 작업"
   },
   "agents": {
-    "title": "에이전트",
+    "title": "봇",
     "needsYou": "확인 필요",
-    "activeAgents": "활성 에이전트",
-    "emptyTitle": "활성 에이전트 없음",
-    "emptyBody": "워크스페이스에서 에이전트를 실행하면 여기에서 상태를 보고 승인할 수 있습니다."
+    "activeAgents": "직접 봇",
+    "emptyTitle": "아직 봇이 없습니다",
+    "emptyBody": "SleepBanana Desktop에서 봇을 만들거나 템플릿을 추가해 여기에서 대화하세요.",
+    "directBots": "직접 봇",
+    "rooms": "룸",
+    "inInbox": "받은편지함 {{count}}",
+    "details": "상세",
+    "runNow": "지금 실행",
+    "pauseBot": "봇 일시중지",
+    "askOperator": "Operator",
+    "messagePlaceholder": "{{name}}에게 묻기…"
   },
   "tasks": {
     "title": "작업",

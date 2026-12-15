@@ -2,7 +2,7 @@
   "tabs": {
     "inbox": "Skrzynka",
     "projects": "Projekty",
-    "agents": "Agenci",
+    "agents": "Boty",
     "tasks": "Zadania",
     "hub": "Centrum"
   },
@@ -78,7 +78,12 @@
     "recentActivity": "Ostatnia aktywność",
     "allClear": "Wszystko gotowe — brak oczekujących decyzji.",
     "openProjects": "Otwórz Projekty",
-    "pendingCount": "{{count}} oczekujących"
+    "pendingCount": "{{count}} oczekujących",
+    "sourceBot": "Bot · {{name}}",
+    "sourceSession": "Sesja · {{name}}",
+    "openSession": "Otwórz sesję",
+    "allowAlwaysDesktopOnly": "Stałe reguły \"Zezwalaj zawsze\" działają tylko na Desktopie.",
+    "updateDesktopForBots": "Zaktualizuj SleepBanana Desktop, aby zatwierdzać akcje botów tutaj."
   },
   "projects": {
     "title": "Projekty",
@@ -116,11 +121,19 @@
     "moreActions": "Więcej akcji"
   },
   "agents": {
-    "title": "Agenci",
+    "title": "Boty",
     "needsYou": "Wymaga uwagi",
-    "activeAgents": "Aktywni agenci",
-    "emptyTitle": "Brak aktywnych agentów",
-    "emptyBody": "Uruchom agenta w dowolnej przestrzeni roboczej, aby monitorować lub zatwierdzać jego kroki tutaj."
+    "activeAgents": "Boty bezpośrednie",
+    "emptyTitle": "Brak botów",
+    "emptyBody": "Utwórz bota lub wybierz szablon w SleepBanana Desktop, aby rozmawiać z nim tutaj.",
+    "directBots": "Boty bezpośrednie",
+    "rooms": "Pokoje",
+    "inInbox": "{{count}} w Skrzynce",
+    "details": "Szczegóły",
+    "runNow": "Uruchom teraz",
+    "pauseBot": "Wstrzymaj bota",
+    "askOperator": "Operator",
+    "messagePlaceholder": "Zapytaj {{name}}…"
   },
   "tasks": {
     "title": "Zadania",

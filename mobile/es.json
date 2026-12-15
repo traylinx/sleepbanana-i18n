@@ -2,7 +2,7 @@
   "tabs": {
     "inbox": "Bandeja",
     "projects": "Proyectos",
-    "agents": "Agentes",
+    "agents": "Bots",
     "tasks": "Tareas",
     "hub": "Centro"
   },
@@ -78,7 +78,12 @@
     "recentActivity": "Actividad reciente",
     "allClear": "Todo al día — sin decisiones pendientes.",
     "openProjects": "Abrir Proyectos",
-    "pendingCount": "{{count}} pendientes"
+    "pendingCount": "{{count}} pendientes",
+    "sourceBot": "Bot · {{name}}",
+    "sourceSession": "Sesión · {{name}}",
+    "openSession": "Abrir sesión",
+    "allowAlwaysDesktopOnly": "Las reglas permanentes \"Permitir siempre\" solo se permiten en Desktop.",
+    "updateDesktopForBots": "Actualiza SleepBanana Desktop para revisar aprobaciones de Bots aquí."
   },
   "projects": {
     "title": "Proyectos",
@@ -116,11 +121,19 @@
     "moreActions": "Más acciones"
   },
   "agents": {
-    "title": "Agentes",
+    "title": "Bots",
     "needsYou": "Te necesita",
-    "activeAgents": "Agentes activos",
-    "emptyTitle": "Sin agentes activos",
-    "emptyBody": "Inicia un agente en cualquier espacio de trabajo para supervisarlo o aprobar sus pasos aquí."
+    "activeAgents": "Bots directos",
+    "emptyTitle": "Aún no hay Bots",
+    "emptyBody": "Crea un Bot o usa una plantilla en SleepBanana Desktop para chatear aquí.",
+    "directBots": "Bots directos",
+    "rooms": "Salas",
+    "inInbox": "{{count}} en Buzón",
+    "details": "Detalles",
+    "runNow": "Ejecutar ahora",
+    "pauseBot": "Pausar bot",
+    "askOperator": "Operator",
+    "messagePlaceholder": "Pregunta a {{name}}…"
   },
   "tasks": {
     "title": "Tareas",
