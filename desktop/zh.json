@@ -22009,7 +22009,8 @@
     },
     "dictation": {
       "stop": "停止听写",
-      "transcribing": "正在转录…"
+      "transcribing": "正在转录…",
+      "buffering": "音频已缓冲 · 正在准备语音识别"
     },
     "smartInput": {
       "switchModeHint": "看起来像是在提问？切换到 提问",
@@ -25619,5 +25620,21 @@
   "action.say.bot.run_now": "立即运行机器人",
   "action.say.bot.delegate": "在看板为机器人创建待办卡片",
   "action.say.bot.create_draft": "生成新机器人草案待审核",
-  "action.say.bot.schedule": "更新机器人计划任务"
+  "action.say.bot.schedule": "更新机器人计划任务",
+  "sleepbanana.bots.cancel": "取消",
+  "sleepbanana.bots.chatHistory": "会话记录",
+  "sleepbanana.bots.chatInterrupted": "回复已中断。",
+  "sleepbanana.bots.chatReconnect": "重新连接",
+  "sleepbanana.bots.chatUnavailable": "会话尚未就绪。草稿已保留。",
+  "sleepbanana.bots.closeHistory": "关闭",
+  "sleepbanana.bots.confirmDeleteChat": "删除聊天？",
+  "sleepbanana.bots.contextLimited": "本次回复仅参考了最近的消息。",
+  "sleepbanana.bots.deleteChat": "删除会话",
+  "sleepbanana.bots.historyLoading": "正在加载历史记录…",
+  "sleepbanana.bots.legacyChat": "此主机仅支持临时聊天。回复完成后才会显示。",
+  "sleepbanana.bots.loadEarlier": "加载更早的消息",
+  "sleepbanana.bots.moreChats": "更多会话",
+  "sleepbanana.bots.newConversation": "新会话",
+  "sleepbanana.bots.quietReply": "机器人没有回复。",
+  "sleepbanana.bots.retryDraft": "恢复到输入框"
 }

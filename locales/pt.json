@@ -1552,7 +1552,7 @@
     "operator.attachFromComputer": "Anexar arquivo ou imagem do computador...",
     "operator.mentionTitle": "Mencionar arquivo do espaço de trabalho (@)",
     "operator.commandsTitle": "Inserir comando de barra (/)",
-    "operator.voiceTitle": "Ditado por voz (clique para iniciar/parar)",
+    "operator.voiceTitle": "Ditado por voz",
     "operator.voiceListening": "Ouvindo...",
     "operator.voiceTranscribing": "Transcrevendo...",
     "operator.voiceSaveBeforeTest": "Salve o provedor e qualquer alteração na URL ou na chave de API antes de testar.",
@@ -1882,6 +1882,18 @@
     "popupAttention.respond.allowOnce": "Permitir uma vez",
     "popupAttention.respond.deny": "Negar",
     "popupAttention.respond.reply": "Responder",
-    "popupAttention.respond.placeholder": "Digite uma resposta..."
+    "popupAttention.respond.placeholder": "Digite uma resposta...",
+    "operator.voiceStarting": "Iniciando microfone...",
+    "operator.voiceSpeaking": "Falando",
+    "operator.voiceStop": "Parar ditado",
+    "operator.voiceCancel": "Cancelar ditado",
+    "operator.voiceNoSpeech": "Nenhuma fala detectada. Tente novamente.",
+    "operator.voiceTimeout": "O tempo de transcrição acabou. Tente novamente.",
+    "operator.voiceInterrupted": "Ditado interrompido: {reason}",
+    "operator.voiceBusy": "Termine o ditado atual primeiro.",
+    "operator.voiceSetup": "Configure um provedor de voz nos ajustes.",
+    "operator.voiceStartFailed": "Não foi possível iniciar o ditado. Verifique o microfone.",
+    "operator.voicePermission": "Permita o acesso ao microfone na aba de configuração.",
+    "operator.voiceRecovery": "O rascunho original mudou. Copie a transcrição."
   }
 }

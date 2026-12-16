@@ -1552,7 +1552,7 @@
     "operator.attachFromComputer": "Joindre un fichier ou une image de l'ordinateur...",
     "operator.mentionTitle": "Mentionner un fichier de l'espace de travail (@)",
     "operator.commandsTitle": "Insérer une commande slash (/)",
-    "operator.voiceTitle": "Dictée vocale (cliquez pour démarrer/arrêter)",
+    "operator.voiceTitle": "Dictée vocale",
     "operator.voiceListening": "Écoute...",
     "operator.voiceTranscribing": "Transcription...",
     "operator.voiceSaveBeforeTest": "Enregistrez le fournisseur et toute modification de son URL ou de sa clé API avant de tester.",
@@ -1882,6 +1882,18 @@
     "popupAttention.respond.allowOnce": "Autoriser une fois",
     "popupAttention.respond.deny": "Refuser",
     "popupAttention.respond.reply": "Répondre",
-    "popupAttention.respond.placeholder": "Saisir une réponse..."
+    "popupAttention.respond.placeholder": "Saisir une réponse...",
+    "operator.voiceStarting": "Démarrage du micro...",
+    "operator.voiceSpeaking": "Parole détectée",
+    "operator.voiceStop": "Arrêter la dictée",
+    "operator.voiceCancel": "Annuler la dictée",
+    "operator.voiceNoSpeech": "Aucune voix détectée. Réessayez.",
+    "operator.voiceTimeout": "Le délai de transcription a expiré. Réessayez.",
+    "operator.voiceInterrupted": "Dictée interrompue : {reason}",
+    "operator.voiceBusy": "Terminez la dictée en cours.",
+    "operator.voiceSetup": "Configurez un fournisseur vocal dans les paramètres.",
+    "operator.voiceStartFailed": "Impossible de démarrer la dictée. Vérifiez le microphone.",
+    "operator.voicePermission": "Autorisez le microphone dans l'onglet de configuration.",
+    "operator.voiceRecovery": "Le brouillon initial a changé. Copiez votre transcription."
   }
 }

@@ -22078,7 +22078,8 @@
     },
     "dictation": {
       "transcribing": "Transcribing…",
-      "stop": "Stop dictation"
+      "stop": "Stop dictation",
+      "buffering": "Audio buffered · Preparing speech recognition"
     }
   },
   "council": {
@@ -25538,5 +25539,21 @@
   "action.say.bot.run_now": "Run a Bot now",
   "action.say.bot.delegate": "Create a Ready board task for a Bot",
   "action.say.bot.create_draft": "Draft a new Bot for review",
-  "action.say.bot.schedule": "Update a Bot schedule"
+  "action.say.bot.schedule": "Update a Bot schedule",
+  "sleepbanana.bots.cancel": "Cancel",
+  "sleepbanana.bots.chatHistory": "Conversations",
+  "sleepbanana.bots.chatInterrupted": "This reply was interrupted.",
+  "sleepbanana.bots.chatReconnect": "Reconnect",
+  "sleepbanana.bots.chatUnavailable": "Conversation not ready. Your draft was kept.",
+  "sleepbanana.bots.closeHistory": "Close",
+  "sleepbanana.bots.confirmDeleteChat": "Delete chat?",
+  "sleepbanana.bots.contextLimited": "Only recent messages were included in this reply.",
+  "sleepbanana.bots.deleteChat": "Delete conversation",
+  "sleepbanana.bots.historyLoading": "Loading history…",
+  "sleepbanana.bots.legacyChat": "This host only supports temporary chats. Replies appear when complete.",
+  "sleepbanana.bots.loadEarlier": "Load earlier messages",
+  "sleepbanana.bots.moreChats": "More conversations",
+  "sleepbanana.bots.newConversation": "New conversation",
+  "sleepbanana.bots.quietReply": "The bot stayed quiet.",
+  "sleepbanana.bots.retryDraft": "Retry in composer"
 }

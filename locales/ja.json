@@ -1552,7 +1552,7 @@
     "operator.attachFromComputer": "パソコンからファイルや画像を添付...",
     "operator.mentionTitle": "ワークスペースのファイルをメンション (@)",
     "operator.commandsTitle": "スラッシュコマンドを挿入 (/)",
-    "operator.voiceTitle": "音声入力 (クリックで開始/停止)",
+    "operator.voiceTitle": "音声入力",
     "operator.voiceListening": "聞き取り中...",
     "operator.voiceTranscribing": "文字起こし中...",
     "operator.voiceSaveBeforeTest": "テストする前に、プロバイダーと、その URL や API キーの変更を保存してください。",
@@ -1882,6 +1882,18 @@
     "popupAttention.respond.allowOnce": "今回のみ許可",
     "popupAttention.respond.deny": "拒否",
     "popupAttention.respond.reply": "返信",
-    "popupAttention.respond.placeholder": "返信を入力..."
+    "popupAttention.respond.placeholder": "返信を入力...",
+    "operator.voiceStarting": "マイクを起動中...",
+    "operator.voiceSpeaking": "発話中",
+    "operator.voiceStop": "音声入力を停止",
+    "operator.voiceCancel": "音声入力をキャンセル",
+    "operator.voiceNoSpeech": "音声を検出できませんでした。もう一度お試しください。",
+    "operator.voiceTimeout": "文字起こしがタイムアウトしました。もう一度お試しください。",
+    "operator.voiceInterrupted": "音声入力が中断されました: {reason}",
+    "operator.voiceBusy": "先に現在の音声入力を終了してください。",
+    "operator.voiceSetup": "設定で音声プロバイダーを構成してください。",
+    "operator.voiceStartFailed": "音声入力を開始できませんでした。マイクを確認してください。",
+    "operator.voicePermission": "設定タブでマイクへのアクセスを許可してください。",
+    "operator.voiceRecovery": "元の下書きが変更されました。文字起こし結果をコピーしてください。"
   }
 }

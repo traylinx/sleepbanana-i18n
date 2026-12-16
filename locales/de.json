@@ -1552,7 +1552,7 @@
     "operator.attachFromComputer": "Datei oder Bild vom Computer anhängen...",
     "operator.mentionTitle": "Workspace-Datei erwähnen (@)",
     "operator.commandsTitle": "Slash-Befehl einfügen (/)",
-    "operator.voiceTitle": "Sprachdiktat (Klicken zum Starten/Stoppen)",
+    "operator.voiceTitle": "Sprachdiktat",
     "operator.voiceListening": "Höre zu...",
     "operator.voiceTranscribing": "Transkribiere...",
     "operator.voiceSaveBeforeTest": "Speichere den Anbieter sowie Änderungen an URL oder API-Schlüssel, bevor du den Test startest.",
@@ -1882,6 +1882,18 @@
     "popupAttention.respond.allowOnce": "Einmal erlauben",
     "popupAttention.respond.deny": "Ablehnen",
     "popupAttention.respond.reply": "Antworten",
-    "popupAttention.respond.placeholder": "Antwort eingeben..."
+    "popupAttention.respond.placeholder": "Antwort eingeben...",
+    "operator.voiceStarting": "Mikrofonstart...",
+    "operator.voiceSpeaking": "Sprache erkannt",
+    "operator.voiceStop": "Diktat stoppen",
+    "operator.voiceCancel": "Diktat abbrechen",
+    "operator.voiceNoSpeech": "Keine Sprache erkannt. Erneut versuchen.",
+    "operator.voiceTimeout": "Zeitlimit für die Transkription erreicht. Erneut versuchen.",
+    "operator.voiceInterrupted": "Diktat unterbrochen: {reason}",
+    "operator.voiceBusy": "Beende zuerst das laufende Diktat.",
+    "operator.voiceSetup": "Richte einen Sprachanbieter in den Einstellungen ein.",
+    "operator.voiceStartFailed": "Diktat konnte nicht gestartet werden. Prüfe dein Mikrofon.",
+    "operator.voicePermission": "Erlaube den Mikrofonzugriff im Einrichtungs-Tab.",
+    "operator.voiceRecovery": "Der ursprüngliche Entwurf wurde geändert. Kopiere das Transkript."
   }
 }

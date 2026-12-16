@@ -22009,7 +22009,8 @@
     },
     "dictation": {
       "stop": "받아쓰기 중지",
-      "transcribing": "텍스트 변환 중…"
+      "transcribing": "텍스트 변환 중…",
+      "buffering": "오디오 임시 저장 중 · 음성 인식 준비 중"
     },
     "smartInput": {
       "switchModeHint": "질문인가요? 질문으로 전환하세요",
@@ -25619,5 +25620,21 @@
   "action.say.bot.run_now": "봇 지금 실행",
   "action.say.bot.delegate": "봇을 위한 Ready 보드 작업 생성",
   "action.say.bot.create_draft": "검토용 새 봇 초안 작성",
-  "action.say.bot.schedule": "봇 일정 업데이트"
+  "action.say.bot.schedule": "봇 일정 업데이트",
+  "sleepbanana.bots.cancel": "취소",
+  "sleepbanana.bots.chatHistory": "대화 기록",
+  "sleepbanana.bots.chatInterrupted": "응답이 중단되었습니다.",
+  "sleepbanana.bots.chatReconnect": "다시 연결",
+  "sleepbanana.bots.chatUnavailable": "대화가 준비되지 않았습니다. 초안을 유지했습니다.",
+  "sleepbanana.bots.closeHistory": "닫기",
+  "sleepbanana.bots.confirmDeleteChat": "채팅을 삭제할까요?",
+  "sleepbanana.bots.contextLimited": "이 답변에는 최근 메시지만 포함되었습니다.",
+  "sleepbanana.bots.deleteChat": "대화 삭제",
+  "sleepbanana.bots.historyLoading": "기록 불러오는 중…",
+  "sleepbanana.bots.legacyChat": "이 호스트는 임시 채팅만 지원합니다. 답변이 완성되면 표시됩니다.",
+  "sleepbanana.bots.loadEarlier": "이전 메시지 불러오기",
+  "sleepbanana.bots.moreChats": "대화 더 보기",
+  "sleepbanana.bots.newConversation": "새 대화",
+  "sleepbanana.bots.quietReply": "봇이 응답하지 않았습니다.",
+  "sleepbanana.bots.retryDraft": "입력란으로 복원"
 }

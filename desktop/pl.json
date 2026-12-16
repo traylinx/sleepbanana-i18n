@@ -22071,7 +22071,8 @@
     },
     "dictation": {
       "transcribing": "Transkrypcja...",
-      "stop": "Zatrzymaj dyktowanie"
+      "stop": "Zatrzymaj dyktowanie",
+      "buffering": "Dźwięk w buforze · Uruchamianie rozpoznawania mowy"
     },
     "smartInput": {
       "switchModeHint": "Wygląda na pytanie? Przełącz na Zapytaj",
@@ -25690,5 +25691,21 @@
   "action.say.bot.run_now": "Uruchom bota teraz",
   "action.say.bot.delegate": "Utwórz zadanie Ready na tablicy dla bota",
   "action.say.bot.create_draft": "Przygotuj szkic nowego bota do przeglądu",
-  "action.say.bot.schedule": "Zaktualizuj harmonogram bota"
+  "action.say.bot.schedule": "Zaktualizuj harmonogram bota",
+  "sleepbanana.bots.cancel": "Anuluj",
+  "sleepbanana.bots.chatHistory": "Rozmowy",
+  "sleepbanana.bots.chatInterrupted": "Odpowiedź została przerwana.",
+  "sleepbanana.bots.chatReconnect": "Połącz ponownie",
+  "sleepbanana.bots.chatUnavailable": "Rozmowa nie jest gotowa. Zachowano szkic.",
+  "sleepbanana.bots.closeHistory": "Zamknij",
+  "sleepbanana.bots.confirmDeleteChat": "Usunąć czat?",
+  "sleepbanana.bots.contextLimited": "W tej odpowiedzi uwzględniono tylko ostatnie wiadomości.",
+  "sleepbanana.bots.deleteChat": "Usuń rozmowę",
+  "sleepbanana.bots.historyLoading": "Wczytywanie historii…",
+  "sleepbanana.bots.legacyChat": "Ten host obsługuje tylko tymczasowe czaty. Odpowiedzi pojawiają się w całości.",
+  "sleepbanana.bots.loadEarlier": "Wczytaj wcześniejsze wiadomości",
+  "sleepbanana.bots.moreChats": "Więcej rozmów",
+  "sleepbanana.bots.newConversation": "Nowa rozmowa",
+  "sleepbanana.bots.quietReply": "Bot nie odpowiedział.",
+  "sleepbanana.bots.retryDraft": "Przywróć do edycji"
 }

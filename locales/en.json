@@ -1552,7 +1552,7 @@
     "operator.attachFromComputer": "Attach file or image from computer...",
     "operator.mentionTitle": "Mention workspace file (@)",
     "operator.commandsTitle": "Insert slash command (/)",
-    "operator.voiceTitle": "Voice dictation (click to start/stop)",
+    "operator.voiceTitle": "Voice dictation",
     "operator.voiceListening": "Listening...",
     "operator.voiceTranscribing": "Transcribing...",
     "operator.voiceSaveBeforeTest": "Save the provider and any changes to its URL or API key before testing.",
@@ -1882,6 +1882,18 @@
     "popupAttention.respond.allowOnce": "Allow once",
     "popupAttention.respond.deny": "Deny",
     "popupAttention.respond.reply": "Reply",
-    "popupAttention.respond.placeholder": "Type reply..."
+    "popupAttention.respond.placeholder": "Type reply...",
+    "operator.voiceStarting": "Starting mic...",
+    "operator.voiceSpeaking": "Speaking",
+    "operator.voiceStop": "Stop dictation",
+    "operator.voiceCancel": "Cancel dictation",
+    "operator.voiceNoSpeech": "No speech detected. Try again.",
+    "operator.voiceTimeout": "Transcription timed out. Try again.",
+    "operator.voiceInterrupted": "Dictation interrupted: {reason}",
+    "operator.voiceBusy": "Finish the current dictation first.",
+    "operator.voiceSetup": "Set up a voice provider in Settings.",
+    "operator.voiceStartFailed": "Could not start dictation. Check your microphone.",
+    "operator.voicePermission": "Allow microphone access in the setup tab.",
+    "operator.voiceRecovery": "The original draft changed. Copy your transcript."
   }
 }
