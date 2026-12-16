@@ -22009,7 +22009,8 @@
     },
     "dictation": {
       "stop": "音声入力を停止",
-      "transcribing": "文字起こし中…"
+      "transcribing": "文字起こし中…",
+      "buffering": "音声を一時保存中 · 音声認識を準備中"
     },
     "smartInput": {
       "switchModeHint": "質問のようです。質問に切り替えませんか？",
@@ -25619,5 +25620,21 @@
   "action.say.bot.run_now": "ボットを今すぐ実行",
   "action.say.bot.delegate": "ボット用の Ready ボードカードを作成",
   "action.say.bot.create_draft": "確認用のボット下書きを作成",
-  "action.say.bot.schedule": "ボットのスケジュールを更新"
+  "action.say.bot.schedule": "ボットのスケジュールを更新",
+  "sleepbanana.bots.cancel": "キャンセル",
+  "sleepbanana.bots.chatHistory": "会話履歴",
+  "sleepbanana.bots.chatInterrupted": "応答が中断されました。",
+  "sleepbanana.bots.chatReconnect": "再接続",
+  "sleepbanana.bots.chatUnavailable": "会話の準備ができていません。下書きは保持されています。",
+  "sleepbanana.bots.closeHistory": "閉じる",
+  "sleepbanana.bots.confirmDeleteChat": "チャットを削除しますか？",
+  "sleepbanana.bots.contextLimited": "この回答には最近のメッセージのみが使用されました。",
+  "sleepbanana.bots.deleteChat": "会話を削除",
+  "sleepbanana.bots.historyLoading": "履歴を読み込み中…",
+  "sleepbanana.bots.legacyChat": "このホストでは一時的なチャットのみ利用できます。回答は完了後に表示されます。",
+  "sleepbanana.bots.loadEarlier": "以前のメッセージを読み込む",
+  "sleepbanana.bots.moreChats": "他の会話",
+  "sleepbanana.bots.newConversation": "新しい会話",
+  "sleepbanana.bots.quietReply": "ボットは応答しませんでした。",
+  "sleepbanana.bots.retryDraft": "入力欄に戻す"
 }

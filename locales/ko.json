@@ -1552,7 +1552,7 @@
     "operator.attachFromComputer": "컴퓨터에서 파일 또는 이미지 첨부...",
     "operator.mentionTitle": "워크스페이스 파일 언급(@)",
     "operator.commandsTitle": "슬래시 명령 삽입(/)",
-    "operator.voiceTitle": "음성 받아쓰기(클릭해 시작/중지)",
+    "operator.voiceTitle": "음성 받아쓰기",
     "operator.voiceListening": "듣는 중...",
     "operator.voiceTranscribing": "받아쓰는 중...",
     "operator.voiceSaveBeforeTest": "테스트하기 전에 공급자와 URL 또는 API 키 변경 사항을 저장하세요.",
@@ -1882,6 +1882,18 @@
     "popupAttention.respond.allowOnce": "한 번 허용",
     "popupAttention.respond.deny": "거부",
     "popupAttention.respond.reply": "응답",
-    "popupAttention.respond.placeholder": "응답 입력..."
+    "popupAttention.respond.placeholder": "응답 입력...",
+    "operator.voiceStarting": "마이크 시작 중...",
+    "operator.voiceSpeaking": "말하는 중",
+    "operator.voiceStop": "받아쓰기 중지",
+    "operator.voiceCancel": "받아쓰기 취소",
+    "operator.voiceNoSpeech": "음성이 감지되지 않았습니다. 다시 시도하세요.",
+    "operator.voiceTimeout": "음성 변환 시간이 초과되었습니다. 다시 시도하세요.",
+    "operator.voiceInterrupted": "받아쓰기 중단: {reason}",
+    "operator.voiceBusy": "먼저 현재 받아쓰기를 마치세요.",
+    "operator.voiceSetup": "설정에서 음성 제공업체를 구성하세요.",
+    "operator.voiceStartFailed": "받아쓰기를 시작할 수 없습니다. 마이크를 확인하세요.",
+    "operator.voicePermission": "설정 탭에서 마이크 접근을 허용하세요.",
+    "operator.voiceRecovery": "원래 초안이 변경되었습니다. 변환된 텍스트를 복사하세요."
   }
 }

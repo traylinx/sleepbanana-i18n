@@ -1552,7 +1552,7 @@
     "operator.attachFromComputer": "从电脑附加文件或图片...",
     "operator.mentionTitle": "提及工作区文件 (@)",
     "operator.commandsTitle": "插入斜杠命令 (/)",
-    "operator.voiceTitle": "语音听写（点击开始/停止）",
+    "operator.voiceTitle": "语音听写",
     "operator.voiceListening": "正在聆听...",
     "operator.voiceTranscribing": "正在转录...",
     "operator.voiceSaveBeforeTest": "测试前，请先保存该提供商及其 URL 或 API 密钥的更改。",
@@ -1882,6 +1882,18 @@
     "popupAttention.respond.allowOnce": "仅允许一次",
     "popupAttention.respond.deny": "拒绝",
     "popupAttention.respond.reply": "回复",
-    "popupAttention.respond.placeholder": "输入回复..."
+    "popupAttention.respond.placeholder": "输入回复...",
+    "operator.voiceStarting": "正在启动麦克风...",
+    "operator.voiceSpeaking": "正在说话",
+    "operator.voiceStop": "停止听写",
+    "operator.voiceCancel": "取消听写",
+    "operator.voiceNoSpeech": "未检测到语音，请重试。",
+    "operator.voiceTimeout": "转录超时，请重试。",
+    "operator.voiceInterrupted": "听写中断: {reason}",
+    "operator.voiceBusy": "请先完成当前听写。",
+    "operator.voiceSetup": "请在设置中配置语音提供商。",
+    "operator.voiceStartFailed": "无法开始听写，请检查麦克风。",
+    "operator.voicePermission": "请在设置标签页中允许访问麦克风。",
+    "operator.voiceRecovery": "原草稿已更改，请复制转录文本。"
   }
 }

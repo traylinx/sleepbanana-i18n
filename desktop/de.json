@@ -22009,7 +22009,8 @@
     },
     "dictation": {
       "transcribing": "Wird transkribiert...",
-      "stop": "Diktat beenden"
+      "stop": "Diktat beenden",
+      "buffering": "Audio gepuffert · Spracherkennung startet"
     },
     "smartInput": {
       "switchModeHint": "Sieht nach einer Frage aus? Zu Fragen wechseln",
@@ -25619,5 +25620,21 @@
   "action.say.bot.run_now": "Bot jetzt ausführen",
   "action.say.bot.delegate": "Bereite Board-Aufgabe für einen Bot erstellen",
   "action.say.bot.create_draft": "Neuen Bot zur Prüfung entwerfen",
-  "action.say.bot.schedule": "Bot-Zeitplan aktualisieren"
+  "action.say.bot.schedule": "Bot-Zeitplan aktualisieren",
+  "sleepbanana.bots.cancel": "Abbrechen",
+  "sleepbanana.bots.chatHistory": "Unterhaltungen",
+  "sleepbanana.bots.chatInterrupted": "Die Antwort wurde unterbrochen.",
+  "sleepbanana.bots.chatReconnect": "Neu verbinden",
+  "sleepbanana.bots.chatUnavailable": "Unterhaltung nicht bereit. Dein Entwurf bleibt erhalten.",
+  "sleepbanana.bots.closeHistory": "Schließen",
+  "sleepbanana.bots.confirmDeleteChat": "Chat löschen?",
+  "sleepbanana.bots.contextLimited": "Nur die letzten Nachrichten wurden für diese Antwort berücksichtigt.",
+  "sleepbanana.bots.deleteChat": "Unterhaltung löschen",
+  "sleepbanana.bots.historyLoading": "Verlauf wird geladen…",
+  "sleepbanana.bots.legacyChat": "Dieser Host unterstützt nur temporäre Chats. Antworten erscheinen erst, wenn sie fertig sind.",
+  "sleepbanana.bots.loadEarlier": "Ältere Nachrichten laden",
+  "sleepbanana.bots.moreChats": "Weitere Unterhaltungen",
+  "sleepbanana.bots.newConversation": "Neue Unterhaltung",
+  "sleepbanana.bots.quietReply": "Der Bot hat nicht geantwortet.",
+  "sleepbanana.bots.retryDraft": "Als Entwurf übernehmen"
 }

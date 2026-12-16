@@ -1552,7 +1552,7 @@
     "operator.attachFromComputer": "Załącz plik lub obraz z komputera...",
     "operator.mentionTitle": "Wspomnij plik z przestrzeni (@)",
     "operator.commandsTitle": "Wstaw polecenie slash (/)",
-    "operator.voiceTitle": "Dyktowanie głosowe (kliknij, aby rozpocząć/zatrzymać)",
+    "operator.voiceTitle": "Dyktowanie głosowe",
     "operator.voiceListening": "Nasłuchiwanie...",
     "operator.voiceTranscribing": "Transkrypcja...",
     "operator.voiceSaveBeforeTest": "Przed testem zapisz dostawcę oraz zmiany adresu URL lub klucza API.",
@@ -1882,6 +1882,18 @@
     "popupAttention.respond.allowOnce": "Zezwól raz",
     "popupAttention.respond.deny": "Odrzuć",
     "popupAttention.respond.reply": "Odpowiedz",
-    "popupAttention.respond.placeholder": "Wpisz odpowiedź..."
+    "popupAttention.respond.placeholder": "Wpisz odpowiedź...",
+    "operator.voiceStarting": "Uruchamianie mikrofonu...",
+    "operator.voiceSpeaking": "Wykryto mowę",
+    "operator.voiceStop": "Zatrzymaj dyktowanie",
+    "operator.voiceCancel": "Anuluj dyktowanie",
+    "operator.voiceNoSpeech": "Nie wykryto mowy. Spróbuj ponownie.",
+    "operator.voiceTimeout": "Upłynął limit czasu transkrypcji. Spróbuj ponownie.",
+    "operator.voiceInterrupted": "Przerwano dyktowanie: {reason}",
+    "operator.voiceBusy": "Najpierw zakończ bieżące dyktowanie.",
+    "operator.voiceSetup": "Skonfiguruj dostawcę usług głosowych w ustawieniach.",
+    "operator.voiceStartFailed": "Nie udało się rozpocząć dyktowania. Sprawdź mikrofon.",
+    "operator.voicePermission": "Zezwól na dostęp do mikrofonu na karcie konfiguracji.",
+    "operator.voiceRecovery": "Pierwotna wersja robocza zmieniła się. Skopiuj transkrypcję."
   }
 }

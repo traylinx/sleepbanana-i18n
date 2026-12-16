@@ -22010,7 +22010,8 @@
     },
     "dictation": {
       "stop": "Arrêter la dictée",
-      "transcribing": "Transcription…"
+      "transcribing": "Transcription…",
+      "buffering": "Audio en mémoire · Démarrage de la reconnaissance vocale"
     },
     "smartInput": {
       "switchModeHint": "Cela ressemble à une question ? Passez à Demander",
@@ -25620,5 +25621,21 @@
   "action.say.bot.run_now": "Lancer un Bot maintenant",
   "action.say.bot.delegate": "Créer une tâche Prête sur le tableau pour un Bot",
   "action.say.bot.create_draft": "Préparer un nouveau Bot pour validation",
-  "action.say.bot.schedule": "Mettre à jour la planification d'un Bot"
+  "action.say.bot.schedule": "Mettre à jour la planification d'un Bot",
+  "sleepbanana.bots.cancel": "Annuler",
+  "sleepbanana.bots.chatHistory": "Conversations",
+  "sleepbanana.bots.chatInterrupted": "La réponse a été interrompue.",
+  "sleepbanana.bots.chatReconnect": "Se reconnecter",
+  "sleepbanana.bots.chatUnavailable": "La conversation n’est pas prête. Votre brouillon est conservé.",
+  "sleepbanana.bots.closeHistory": "Fermer",
+  "sleepbanana.bots.confirmDeleteChat": "Supprimer le chat ?",
+  "sleepbanana.bots.contextLimited": "Seuls les messages récents ont été pris en compte pour cette réponse.",
+  "sleepbanana.bots.deleteChat": "Supprimer la conversation",
+  "sleepbanana.bots.historyLoading": "Chargement de l’historique…",
+  "sleepbanana.bots.legacyChat": "Cet hôte ne prend en charge que les chats temporaires. Les réponses apparaissent une fois terminées.",
+  "sleepbanana.bots.loadEarlier": "Charger les messages précédents",
+  "sleepbanana.bots.moreChats": "Autres conversations",
+  "sleepbanana.bots.newConversation": "Nouvelle conversation",
+  "sleepbanana.bots.quietReply": "Le bot n’a pas répondu.",
+  "sleepbanana.bots.retryDraft": "Modifier le brouillon"
 }
