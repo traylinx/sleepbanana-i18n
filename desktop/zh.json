@@ -24002,7 +24002,23 @@
       "kwSecurity": "安全",
       "kwAdvisory": "建议",
       "kwEnforced": "强制",
-      "kwSandbox": "沙箱"
+      "kwSandbox": "沙箱",
+      "canaryAlertTitle": "金丝雀泄漏警报",
+      "unmediatedBannerTitle": "先前未受保护的会话需要重启",
+      "unmediatedBannerBody": "在强制模式之前启动的会话在重启前将禁止特权操作：",
+      "remoteHostsTitle": "远程主机认证",
+      "approvalsTitle": "待处理的 Guard 审批",
+      "policyExplainButton": "策略说明",
+      "refreshButton": "刷新",
+      "noPendingApprovals": "暂无待处理审批。",
+      "firstContactBadge": "首次接触",
+      "approveButton": "批准（硬件验证）",
+      "denyButton": "拒绝",
+      "policyExplainTitle": "解释 Cedar 策略",
+      "runExplainButton": "评估",
+      "auditTitle": "M8 Guard 审计日志",
+      "nextPageButton": "下一页",
+      "auditEmpty": "暂无审计记录。"
     }
   },
   "sidebar": {

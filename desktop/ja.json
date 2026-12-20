@@ -24002,7 +24002,23 @@
       "kwSecurity": "セキュリティ",
       "kwAdvisory": "アドバイザリー",
       "kwEnforced": "強制",
-      "kwSandbox": "サンドボックス"
+      "kwSandbox": "サンドボックス",
+      "canaryAlertTitle": "カナリー漏洩アラート",
+      "unmediatedBannerTitle": "既存の非仲介セッションは再起動が必要です",
+      "unmediatedBannerBody": "強制モード以前に開始されたセッションは、再起動するまで特権アクションがブロックされます:",
+      "remoteHostsTitle": "リモートホスト認証",
+      "approvalsTitle": "保留中のGuard承認",
+      "policyExplainButton": "ポリシー説明",
+      "refreshButton": "更新",
+      "noPendingApprovals": "保留中の承認はありません。",
+      "firstContactBadge": "初回接続",
+      "approveButton": "承認（ハードウェア）",
+      "denyButton": "拒否",
+      "policyExplainTitle": "Cedarポリシーの説明",
+      "runExplainButton": "評価",
+      "auditTitle": "M8 Guard 監査ログ",
+      "nextPageButton": "次のページ",
+      "auditEmpty": "監査ログはまだありません。"
     }
   },
   "sidebar": {

@@ -23921,7 +23921,23 @@
       "kwSecurity": "security",
       "kwAdvisory": "advisory",
       "kwEnforced": "enforced",
-      "kwSandbox": "sandbox"
+      "kwSandbox": "sandbox",
+      "canaryAlertTitle": "Canary Leak Alert",
+      "unmediatedBannerTitle": "Pre-existing unmediated sessions require restart",
+      "unmediatedBannerBody": "Sessions started before Enforced mode are blocked from privileged mediation until restarted:",
+      "remoteHostsTitle": "Remote Host Attestation",
+      "approvalsTitle": "Pending Guard Approvals",
+      "policyExplainButton": "Policy Explain",
+      "refreshButton": "Refresh",
+      "noPendingApprovals": "No pending approvals.",
+      "firstContactBadge": "First contact",
+      "approveButton": "Approve (Hardware)",
+      "denyButton": "Deny",
+      "policyExplainTitle": "Explain Cedar Policy",
+      "runExplainButton": "Evaluate",
+      "auditTitle": "M8 Guard Audit Log",
+      "nextPageButton": "Next page",
+      "auditEmpty": "No audit entries yet."
     }
   },
   "sidebar": {

@@ -24067,7 +24067,23 @@
       "kwSecurity": "bezpieczeństwo",
       "kwAdvisory": "doradczy",
       "kwEnforced": "wymuszony",
-      "kwSandbox": "piaskownica"
+      "kwSandbox": "piaskownica",
+      "canaryAlertTitle": "Alert wycieku Canary",
+      "unmediatedBannerTitle": "Wcześniejsze niechronione sesje wymagają restartu",
+      "unmediatedBannerBody": "Sesje uruchomione przed trybem Wymuszonym mają zablokowane akcje uprzywilejowane do czasu restartu:",
+      "remoteHostsTitle": "Atestacja hostów zdalnych",
+      "approvalsTitle": "Oczekujące zgody Guard",
+      "policyExplainButton": "Wyjaśnij politykę",
+      "refreshButton": "Odśwież",
+      "noPendingApprovals": "Brak oczekujących zgód.",
+      "firstContactBadge": "Pierwszy kontakt",
+      "approveButton": "Zatwierdź (Sprzętowo)",
+      "denyButton": "Odrzuć",
+      "policyExplainTitle": "Wyjaśnij politykę Cedar",
+      "runExplainButton": "Oceń",
+      "auditTitle": "Dziennik audytu M8 Guard",
+      "nextPageButton": "Następna strona",
+      "auditEmpty": "Brak wpisów audytu."
     }
   },
   "sidebar": {

@@ -24002,7 +24002,23 @@
       "kwSecurity": "보안",
       "kwAdvisory": "권고",
       "kwEnforced": "강제",
-      "kwSandbox": "샌드박스"
+      "kwSandbox": "샌드박스",
+      "canaryAlertTitle": "카나리 유출 경고",
+      "unmediatedBannerTitle": "기존 비중재 세션은 재시작이 필요합니다",
+      "unmediatedBannerBody": "강제 모드 이전에 시작된 세션은 재시작할 때까지 권한 작업이 차단됩니다:",
+      "remoteHostsTitle": "원격 호스트 증명",
+      "approvalsTitle": "대기 중인 Guard 승인",
+      "policyExplainButton": "정책 설명",
+      "refreshButton": "새로 고침",
+      "noPendingApprovals": "대기 중인 승인이 없습니다.",
+      "firstContactBadge": "최초 접촉",
+      "approveButton": "승인 (하드웨어)",
+      "denyButton": "거부",
+      "policyExplainTitle": "Cedar 정책 설명",
+      "runExplainButton": "평가",
+      "auditTitle": "M8 Guard 감사 로그",
+      "nextPageButton": "다음 페이지",
+      "auditEmpty": "아직 감사 항목이 없습니다."
     }
   },
   "sidebar": {
