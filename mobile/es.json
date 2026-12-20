@@ -264,5 +264,22 @@
     "authFailed": "Vuelve a vincular este escritorio para ver sus apps.",
     "desktopOffline": "Escritorio sin conexión. Vuelve a conectarlo para ver sus apps.",
     "connecting": "Conectando con el escritorio…"
+  },
+  "guard": {
+    "canaryTitle": "Alerta canary de seguridad activada",
+    "canaryAcknowledge": "Confirmar",
+    "emergencyKillSwitch": "Terminar todas las sesiones",
+    "enrollRequiredTitle": "Registrar este dispositivo en el escritorio",
+    "enrollRequiredBody": "Las aprobaciones por hardware requieren verificación del propietario en el escritorio antes de confiar en esta clave.",
+    "deviceKeyFingerprint": "Huella de clave: {{fingerprint}}",
+    "approvalBadge": "Guard · {{action}}",
+    "firstContact": "Primer contacto",
+    "diffTruncated": "Vista previa de cambios truncada — abre el escritorio para ver el diff completo.",
+    "whyBlocked": "¿Por qué se pausó esto?",
+    "untrustedOrigin": "Origen no confiable: {{uri}}",
+    "approveBiometric": "Aprobar (Biometría)",
+    "approvalsTruncated": "Hay más aprobaciones esperando en el escritorio.",
+    "externalImageBlocked": "Imagen externa bloqueada ({{host}})",
+    "tapToLoadImage": "Toca para cargar la imagen"
   }
 }
