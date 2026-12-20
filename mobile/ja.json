@@ -264,5 +264,22 @@
     "authFailed": "アプリを表示するにはこのデスクトップを再度ペアリングしてください。",
     "desktopOffline": "デスクトップはオフラインです。再接続してアプリを表示してください。",
     "connecting": "デスクトップに接続中…"
+  },
+  "guard": {
+    "canaryTitle": "セキュリティカナリアが作動しました",
+    "canaryAcknowledge": "確認",
+    "emergencyKillSwitch": "すべてのセッションを終了",
+    "enrollRequiredTitle": "デスクトップでこの端末を登録",
+    "enrollRequiredBody": "この端末の鍵を信頼するには、デスクトップ側で所有者のハードウェア認証が必要です。",
+    "deviceKeyFingerprint": "鍵フィンガープリント: {{fingerprint}}",
+    "approvalBadge": "Guard · {{action}}",
+    "firstContact": "初回接続先",
+    "diffTruncated": "差分プレビューが省略されました — デスクトップで全体を確認してください。",
+    "whyBlocked": "一時停止された理由は？",
+    "untrustedOrigin": "信頼されていない送信元: {{uri}}",
+    "approveBiometric": "承認（生体認証）",
+    "approvalsTruncated": "デスクトップに他の承認待ちがあります。",
+    "externalImageBlocked": "外部画像をブロックしました ({{host}})",
+    "tapToLoadImage": "タップして画像を読み込む"
   }
 }

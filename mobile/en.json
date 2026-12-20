@@ -264,5 +264,22 @@
     "authFailed": "Pair this desktop again to view its apps.",
     "desktopOffline": "Desktop offline. Reconnect it to view its apps.",
     "connecting": "Connecting to desktop…"
+  },
+  "guard": {
+    "canaryTitle": "Security canary triggered",
+    "canaryAcknowledge": "Acknowledge",
+    "emergencyKillSwitch": "Terminate all sessions",
+    "enrollRequiredTitle": "Enroll this device on Desktop",
+    "enrollRequiredBody": "Hardware approvals require Desktop owner verification before trusting this phone key.",
+    "deviceKeyFingerprint": "Key fingerprint: {{fingerprint}}",
+    "approvalBadge": "Guard · {{action}}",
+    "firstContact": "First contact",
+    "diffTruncated": "Diff preview truncated — open Desktop for full diff.",
+    "whyBlocked": "Why was this paused?",
+    "untrustedOrigin": "Untrusted origin: {{uri}}",
+    "approveBiometric": "Approve (Biometric)",
+    "approvalsTruncated": "More approvals waiting on Desktop.",
+    "externalImageBlocked": "External image blocked ({{host}})",
+    "tapToLoadImage": "Tap to load image"
   }
 }

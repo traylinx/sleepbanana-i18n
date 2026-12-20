@@ -264,5 +264,22 @@
     "authFailed": "앱을 보려면 이 데스크톱을 다시 페어링하세요.",
     "desktopOffline": "데스크톱이 오프라인입니다. 앱을 보려면 다시 연결하세요.",
     "connecting": "데스크톱에 연결 중…"
+  },
+  "guard": {
+    "canaryTitle": "보안 카나리아가 감지되었습니다",
+    "canaryAcknowledge": "확인",
+    "emergencyKillSwitch": "모든 세션 종료",
+    "enrollRequiredTitle": "데스크톱에서 이 기기 등록",
+    "enrollRequiredBody": "이 휴대폰 키를 신뢰하려면 먼저 데스크톱에서 소유자 하드웨어 인증이 필요합니다.",
+    "deviceKeyFingerprint": "키 지문: {{fingerprint}}",
+    "approvalBadge": "Guard · {{action}}",
+    "firstContact": "첫 접촉 대상",
+    "diffTruncated": "변경 사항 미리보기가 잘렸습니다 — 전체 내용은 데스크톱에서 확인하세요.",
+    "whyBlocked": "왜 일시 중지되었나요?",
+    "untrustedOrigin": "신뢰할 수 없는 출처: {{uri}}",
+    "approveBiometric": "승인 (생체 인증)",
+    "approvalsTruncated": "데스크톱에 대기 중인 승인이 더 있습니다.",
+    "externalImageBlocked": "외부 이미지 차단됨 ({{host}})",
+    "tapToLoadImage": "탭하여 이미지 불러오기"
   }
 }

@@ -264,5 +264,22 @@
     "authFailed": "Kopple diesen Desktop erneut, um seine Apps anzuzeigen.",
     "desktopOffline": "Desktop offline. Verbinde ihn neu, um seine Apps anzuzeigen.",
     "connecting": "Verbindung zum Desktop wird hergestellt…"
+  },
+  "guard": {
+    "canaryTitle": "Sicherheits-Canary ausgelöst",
+    "canaryAcknowledge": "Bestätigen",
+    "emergencyKillSwitch": "Alle Sitzungen beenden",
+    "enrollRequiredTitle": "Gerät auf dem Desktop registrieren",
+    "enrollRequiredBody": "Hardware-Freigaben erfordern eine Desktop-Inhaberprüfung, bevor diesem Telefonschlüssel vertraut wird.",
+    "deviceKeyFingerprint": "Schlüssel-Fingerabdruck: {{fingerprint}}",
+    "approvalBadge": "Guard · {{action}}",
+    "firstContact": "Erstkontakt",
+    "diffTruncated": "Diff-Vorschau gekürzt — vollständigen Diff auf dem Desktop öffnen.",
+    "whyBlocked": "Warum wurde das pausiert?",
+    "untrustedOrigin": "Nicht vertrauenswürdige Quelle: {{uri}}",
+    "approveBiometric": "Freigeben (Biometrie)",
+    "approvalsTruncated": "Weitere Freigaben warten auf dem Desktop.",
+    "externalImageBlocked": "Externes Bild blockiert ({{host}})",
+    "tapToLoadImage": "Zum Laden tippen"
   }
 }

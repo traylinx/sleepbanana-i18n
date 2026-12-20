@@ -264,5 +264,22 @@
     "authFailed": "Associez de nouveau cet ordinateur pour voir ses apps.",
     "desktopOffline": "Ordinateur hors ligne. Reconnectez-le pour voir ses apps.",
     "connecting": "Connexion à l'ordinateur…"
+  },
+  "guard": {
+    "canaryTitle": "Alerte canari de sécurité déclenchée",
+    "canaryAcknowledge": "Acquitter",
+    "emergencyKillSwitch": "Arrêter toutes les sessions",
+    "enrollRequiredTitle": "Enregistrer cet appareil sur le bureau",
+    "enrollRequiredBody": "Les approbations matérielles nécessitent une vérification du propriétaire sur le bureau avant de faire confiance à cette clé.",
+    "deviceKeyFingerprint": "Empreinte de clé : {{fingerprint}}",
+    "approvalBadge": "Guard · {{action}}",
+    "firstContact": "Premier contact",
+    "diffTruncated": "Aperçu du diff tronqué — ouvrez le bureau pour le diff complet.",
+    "whyBlocked": "Pourquoi cette action est-elle en pause ?",
+    "untrustedOrigin": "Origine non fiable : {{uri}}",
+    "approveBiometric": "Approuver (Biométrie)",
+    "approvalsTruncated": "D’autres approbations attendent sur le bureau.",
+    "externalImageBlocked": "Image externe bloquée ({{host}})",
+    "tapToLoadImage": "Touchez pour charger l’image"
   }
 }

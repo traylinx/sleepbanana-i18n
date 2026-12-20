@@ -264,5 +264,22 @@
     "authFailed": "请重新配对此电脑以查看其应用。",
     "desktopOffline": "电脑已离线。重新连接后可查看其应用。",
     "connecting": "正在连接电脑…"
+  },
+  "guard": {
+    "canaryTitle": "安全金丝雀已触发",
+    "canaryAcknowledge": "确认",
+    "emergencyKillSwitch": "终止所有会话",
+    "enrollRequiredTitle": "在桌面端注册此设备",
+    "enrollRequiredBody": "信任此手机硬件密钥前，必须在桌面端完成所有者硬件验证。",
+    "deviceKeyFingerprint": "密钥指纹：{{fingerprint}}",
+    "approvalBadge": "Guard · {{action}}",
+    "firstContact": "首次接触",
+    "diffTruncated": "差异预览已截断 — 请在桌面端查看完整差异。",
+    "whyBlocked": "为什么被暂停？",
+    "untrustedOrigin": "不受信任来源：{{uri}}",
+    "approveBiometric": "批准（生物识别）",
+    "approvalsTruncated": "桌面端还有更多待批准项。",
+    "externalImageBlocked": "已拦截外部图片 ({{host}})",
+    "tapToLoadImage": "轻点加载图片"
   }
 }

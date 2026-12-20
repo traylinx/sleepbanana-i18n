@@ -264,5 +264,22 @@
     "authFailed": "Sparuj ten komputer ponownie, aby zobaczyć jego aplikacje.",
     "desktopOffline": "Komputer jest offline. Połącz go ponownie, aby zobaczyć aplikacje.",
     "connecting": "Łączenie z komputerem…"
+  },
+  "guard": {
+    "canaryTitle": "Wykryto alert bezpieczeństwa canary",
+    "canaryAcknowledge": "Potwierdź",
+    "emergencyKillSwitch": "Zakończ wszystkie sesje",
+    "enrollRequiredTitle": "Zarejestruj to urządzenie na komputerze",
+    "enrollRequiredBody": "Zatwierdzenia sprzętowe wymagają weryfikacji właściciela na komputerze, zanim klucz telefonu uzyska zaufanie.",
+    "deviceKeyFingerprint": "Odcisk klucza: {{fingerprint}}",
+    "approvalBadge": "Guard · {{action}}",
+    "firstContact": "Pierwszy kontakt",
+    "diffTruncated": "Podgląd zmian skrócony — otwórz komputer, aby zobaczyć pełny diff.",
+    "whyBlocked": "Dlaczego to wstrzymano?",
+    "untrustedOrigin": "Niezaufane źródło: {{uri}}",
+    "approveBiometric": "Zatwierdź (Biometria)",
+    "approvalsTruncated": "Więcej zatwierdzeń czeka na komputerze.",
+    "externalImageBlocked": "Zablokowano obraz zewnętrzny ({{host}})",
+    "tapToLoadImage": "Stuknij, aby wczytać obraz"
   }
 }
