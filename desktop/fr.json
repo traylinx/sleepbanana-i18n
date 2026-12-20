@@ -23978,6 +23978,32 @@
       "settingsHint": "Aussi dans Paramètres › Agents et fournisseurs › {{agent}}",
       "addWithSize": "Ajouter la discussion avec Antigravity ({{size}} Mo, une seule fois)",
       "signInSentence": "Vous n’êtes pas connecté à Antigravity. Connectez-vous dans <settings>Paramètres → Agents et fournisseurs → Antigravity</settings>, puis renvoyez votre message."
+    },
+    "madagascarGuard": {
+      "title": "Madagascar Guard",
+      "description": "Démon de sécurité externe optionnel avec modes Désactivé, Consultatif et Appliqué contrôlés par le propriétaire.",
+      "modeLabel": "Mode de protection",
+      "modeHint": "Désactivé exécute zéro processus (0 Mo RAM, 0 % CPU). Les rétrogradations exigent une vérification matérielle de l’OS.",
+      "modeOff": "Désactivé",
+      "modeAdvisory": "Consultatif",
+      "modeEnforced": "Appliqué",
+      "comingSoon": "Sprint 95",
+      "enforcedGatedTooltip": "Le mode Appliqué sera débloqué au Sprint 95 une fois M1–M6 raccordés.",
+      "isolationLabel": "Isolation",
+      "isolationSeparateUid": "Service UID séparé",
+      "isolationSameUid": "Dégradé (même UID — sans protection anti-altération)",
+      "isolationNone": "Inactif",
+      "installServiceHint": "Exécutez `madagascar service install` avec élévation pour une protection anti-altération par UID séparé.",
+      "windowsAdvisoryOnly": "Windows v0.1.0 prend uniquement en charge le mode Consultatif (named pipe + Job Object).",
+      "modulesTitle": "Modules Guard (M1–M9)",
+      "moduleActive": "Actif",
+      "moduleShadow": "Observation",
+      "moduleUnwired": "Non raccordé",
+      "kwGuard": "madagascar",
+      "kwSecurity": "sécurité",
+      "kwAdvisory": "consultatif",
+      "kwEnforced": "appliqué",
+      "kwSandbox": "bac à sable"
     }
   },
   "sidebar": {

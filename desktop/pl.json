@@ -24042,6 +24042,32 @@
       "settingsHint": "Także w: Ustawienia › Agenci i dostawcy › {{agent}}",
       "addWithSize": "Dodaj czat z Antigravity ({{size}} MB, jednorazowo)",
       "signInSentence": "Nie zalogowano się do Antigravity. Zaloguj się w sekcji <settings>Ustawienia → Agenci i dostawcy → Antigravity</settings>, a następnie wyślij wiadomość ponownie."
+    },
+    "madagascarGuard": {
+      "title": "Madagascar Guard",
+      "description": "Opcjonalny zewnętrzny demon bezpieczeństwa z trybami Wyłączony, Doradczy i Wymuszony sterowanymi przez właściciela.",
+      "modeLabel": "Tryb ochrony",
+      "modeHint": "Tryb Wyłączony nie uruchamia żadnych procesów (0 MB RAM, 0% CPU). Obniżenie trybu wymaga sprzętowej weryfikacji OS.",
+      "modeOff": "Wyłączony",
+      "modeAdvisory": "Doradczy",
+      "modeEnforced": "Wymuszony",
+      "comingSoon": "Sprint 95",
+      "enforcedGatedTooltip": "Tryb Wymuszony zostanie odblokowany w Sprincie 95 po podłączeniu M1–M6.",
+      "isolationLabel": "Izolacja",
+      "isolationSeparateUid": "Usługa z osobnym UID",
+      "isolationSameUid": "Ograniczona (ten sam UID — brak ochrony przed manipulacją)",
+      "isolationNone": "Nieaktywna",
+      "installServiceHint": "Uruchom `madagascar service install` z uprawnieniami administratora, aby uzyskać ochronę na osobnym UID.",
+      "windowsAdvisoryOnly": "Windows v0.1.0 obsługuje tylko tryb Doradczy (named pipe + Job Object).",
+      "modulesTitle": "Moduły Guard (M1–M9)",
+      "moduleActive": "Aktywny",
+      "moduleShadow": "Cień",
+      "moduleUnwired": "Niepodłączony",
+      "kwGuard": "madagascar",
+      "kwSecurity": "bezpieczeństwo",
+      "kwAdvisory": "doradczy",
+      "kwEnforced": "wymuszony",
+      "kwSandbox": "piaskownica"
     }
   },
   "sidebar": {
