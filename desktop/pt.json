@@ -23977,6 +23977,32 @@
       "settingsHint": "Também em Configurações › Agentes e provedores › {{agent}}",
       "addWithSize": "Adicionar conversa com Antigravity ({{size}} MB, uma única vez)",
       "signInSentence": "Você não está conectado ao Antigravity. Faça login em <settings>Configurações → Agentes e provedores → Antigravity</settings> e envie a mensagem novamente."
+    },
+    "madagascarGuard": {
+      "title": "Madagascar Guard",
+      "description": "Daemon de segurança externo opcional com modos Desligado, Consultivo e Imposto controlados pelo proprietário.",
+      "modeLabel": "Modo de proteção",
+      "modeHint": "Desligado executa zero processos (0 MB RAM, 0% CPU). Rebaixamentos exigem verificação de hardware do SO.",
+      "modeOff": "Desligado",
+      "modeAdvisory": "Consultivo",
+      "modeEnforced": "Imposto",
+      "comingSoon": "Sprint 95",
+      "enforcedGatedTooltip": "O modo Imposto é liberado no Sprint 95 após conectar M1–M6.",
+      "isolationLabel": "Isolamento",
+      "isolationSeparateUid": "Serviço com UID separado",
+      "isolationSameUid": "Degradado (mesmo UID — sem proteção anti-adulteração)",
+      "isolationNone": "Inativo",
+      "installServiceHint": "Execute `madagascar service install` com elevação para proteção anti-adulteração com UID separado.",
+      "windowsAdvisoryOnly": "Windows v0.1.0 executa apenas o modo Consultivo (named pipe + Job Object).",
+      "modulesTitle": "Módulos Guard (M1–M9)",
+      "moduleActive": "Ativo",
+      "moduleShadow": "Sombra",
+      "moduleUnwired": "Não conectado",
+      "kwGuard": "madagascar",
+      "kwSecurity": "segurança",
+      "kwAdvisory": "consultivo",
+      "kwEnforced": "imposto",
+      "kwSandbox": "sandbox"
     }
   },
   "sidebar": {

@@ -23977,6 +23977,32 @@
       "settingsHint": "也可在“设置 › 智能体与提供方 › {{agent}}”中找到",
       "addWithSize": "添加 Antigravity 聊天（{{size}} MB，仅需一次）",
       "signInSentence": "尚未登录 Antigravity。请在<settings>设置 → 智能体与提供方 → Antigravity</settings>中登录，然后重新发送消息。"
+    },
+    "madagascarGuard": {
+      "title": "Madagascar Guard",
+      "description": "可选的外部安全守护进程，支持由所有者控制的关闭、建议和强制模式。",
+      "modeLabel": "保护模式",
+      "modeHint": "关闭时不运行任何守护进程（0 MB 内存，0% CPU）。降级需要操作系统硬件认证。",
+      "modeOff": "关闭",
+      "modeAdvisory": "建议",
+      "modeEnforced": "强制",
+      "comingSoon": "Sprint 95",
+      "enforcedGatedTooltip": "强制模式将在 Sprint 95 完成 M1–M6 接入后开放。",
+      "isolationLabel": "隔离",
+      "isolationSeparateUid": "独立 UID 服务",
+      "isolationSameUid": "降级（相同 UID — 无防篡改保护）",
+      "isolationNone": "未激活",
+      "installServiceHint": "使用管理员权限运行 `madagascar service install` 以启用独立 UID 防篡改保护。",
+      "windowsAdvisoryOnly": "Windows v0.1.0 仅支持建议模式（命名管道 + Job Object）。",
+      "modulesTitle": "防护模块 (M1–M9)",
+      "moduleActive": "已启用",
+      "moduleShadow": "影子",
+      "moduleUnwired": "未接入",
+      "kwGuard": "madagascar",
+      "kwSecurity": "安全",
+      "kwAdvisory": "建议",
+      "kwEnforced": "强制",
+      "kwSandbox": "沙箱"
     }
   },
   "sidebar": {

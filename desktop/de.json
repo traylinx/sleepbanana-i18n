@@ -23977,6 +23977,32 @@
       "settingsHint": "Auch unter Einstellungen › Agenten und Anbieter › {{agent}}",
       "addWithSize": "Antigravity-Chat hinzufügen (einmalig {{size}} MB)",
       "signInSentence": "Du bist nicht bei Antigravity angemeldet. Melde dich unter <settings>Einstellungen → Agenten und Anbieter → Antigravity</settings> an. Sende die Nachricht anschließend erneut."
+    },
+    "madagascarGuard": {
+      "title": "Madagascar Guard",
+      "description": "Optionaler externer Sicherheitsdaemon mit vom Eigentümer gesteuerten Modi Aus, Beratung und Erzwungen.",
+      "modeLabel": "Schutzmodus",
+      "modeHint": "Im Modus Aus laufen keine Guard-Prozesse (0 MB RAM, 0 % CPU). Herabstufungen erfordern eine OS-Hardwareprüfung.",
+      "modeOff": "Aus",
+      "modeAdvisory": "Beratung",
+      "modeEnforced": "Erzwungen",
+      "comingSoon": "Sprint 95",
+      "enforcedGatedTooltip": "Der Modus Erzwungen wird in Sprint 95 freigeschaltet, sobald M1–M6 verdrahtet sind.",
+      "isolationLabel": "Isolation",
+      "isolationSeparateUid": "Dienst mit eigener UID",
+      "isolationSameUid": "Eingeschränkt (gleiche UID — kein Manipulationsschutz)",
+      "isolationNone": "Inaktiv",
+      "installServiceHint": "Führe `madagascar service install` mit erhöhten Rechten für getrennten UID-Manipulationsschutz aus.",
+      "windowsAdvisoryOnly": "Windows v0.1.0 unterstützt nur den Beratungsmodus (Named Pipe + Job Object).",
+      "modulesTitle": "Guard-Module (M1–M9)",
+      "moduleActive": "Aktiv",
+      "moduleShadow": "Schatten",
+      "moduleUnwired": "Nicht verdrahtet",
+      "kwGuard": "madagascar",
+      "kwSecurity": "sicherheit",
+      "kwAdvisory": "beratung",
+      "kwEnforced": "erzwungen",
+      "kwSandbox": "sandbox"
     }
   },
   "sidebar": {

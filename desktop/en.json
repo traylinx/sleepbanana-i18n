@@ -23896,6 +23896,32 @@
       "settingsHint": "Also in Settings › Agents & Providers › {{agent}}",
       "addWithSize": "Add Antigravity chat ({{size}} MB, one time)",
       "signInSentence": "Antigravity isn't signed in. Sign in under <settings>Settings → Agents & Providers → Antigravity</settings>. Then send your message again."
+    },
+    "madagascarGuard": {
+      "title": "Madagascar Guard",
+      "description": "Optional external security daemon with owner-controlled Off, Advisory, and Enforced modes.",
+      "modeLabel": "Protection Mode",
+      "modeHint": "Off runs zero guard processes (0 MB RAM, 0% CPU). Downgrades require OS hardware verification.",
+      "modeOff": "Off",
+      "modeAdvisory": "Advisory",
+      "modeEnforced": "Enforced",
+      "comingSoon": "Sprint 95",
+      "enforcedGatedTooltip": "Enforced mode unlocks in Sprint 95 once M1–M6 mediation seams are wired.",
+      "isolationLabel": "Isolation",
+      "isolationSeparateUid": "Separate UID service",
+      "isolationSameUid": "Degraded (same UID — non-anti-tamper)",
+      "isolationNone": "Inactive",
+      "installServiceHint": "Run `madagascar service install` with elevation for separate-UID anti-tamper protection.",
+      "windowsAdvisoryOnly": "Windows v0.1.0 runs Advisory mode only (named pipe + Job Object).",
+      "modulesTitle": "Guard Modules (M1–M9)",
+      "moduleActive": "Active",
+      "moduleShadow": "Shadow",
+      "moduleUnwired": "Unwired",
+      "kwGuard": "madagascar",
+      "kwSecurity": "security",
+      "kwAdvisory": "advisory",
+      "kwEnforced": "enforced",
+      "kwSandbox": "sandbox"
     }
   },
   "sidebar": {

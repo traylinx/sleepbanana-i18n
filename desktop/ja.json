@@ -23977,6 +23977,32 @@
       "settingsHint": "「設定 › Agent とプロバイダー › {{agent}}」にもあります",
       "addWithSize": "Antigravity チャットを追加（{{size}} MB、初回のみ）",
       "signInSentence": "Antigravity にログインしていません。<settings>設定 → Agent とプロバイダー → Antigravity</settings>でログインしてから、メッセージを再送してください。"
+    },
+    "madagascarGuard": {
+      "title": "Madagascar Guard",
+      "description": "オーナーが制御するオフ・アドバイザリー・強制モードを備えた任意の外部セキュリティデーモン。",
+      "modeLabel": "保護モード",
+      "modeHint": "オフ時はプロセスを起動しません（0 MB RAM、0% CPU）。ダウングレードには OS ハードウェア認証が必要です。",
+      "modeOff": "オフ",
+      "modeAdvisory": "アドバイザリー",
+      "modeEnforced": "強制",
+      "comingSoon": "Sprint 95",
+      "enforcedGatedTooltip": "強制モードは M1〜M6 が接続される Sprint 95 で有効になります。",
+      "isolationLabel": "分離",
+      "isolationSeparateUid": "別 UID サービス",
+      "isolationSameUid": "制限付き（同一 UID — 改ざん耐性なし）",
+      "isolationNone": "停止中",
+      "installServiceHint": "別 UID による改ざん耐性保護には管理者権限で `madagascar service install` を実行してください。",
+      "windowsAdvisoryOnly": "Windows v0.1.0 はアドバイザリーモードのみ対応します（名前付きパイプ + Job Object）。",
+      "modulesTitle": "ガードモジュール (M1–M9)",
+      "moduleActive": "有効",
+      "moduleShadow": "シャドウ",
+      "moduleUnwired": "未接続",
+      "kwGuard": "madagascar",
+      "kwSecurity": "セキュリティ",
+      "kwAdvisory": "アドバイザリー",
+      "kwEnforced": "強制",
+      "kwSandbox": "サンドボックス"
     }
   },
   "sidebar": {

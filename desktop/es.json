@@ -23978,6 +23978,32 @@
       "settingsHint": "También en Ajustes › Agentes y proveedores › {{agent}}",
       "addWithSize": "Añadir chat de Antigravity ({{size}} MB, una sola vez)",
       "signInSentence": "No has iniciado sesión en Antigravity. Inicia sesión en <settings>Ajustes → Agentes y proveedores → Antigravity</settings>. Después, vuelve a enviar el mensaje."
+    },
+    "madagascarGuard": {
+      "title": "Madagascar Guard",
+      "description": "Demonio de seguridad externo opcional con modos Apagado, Informativo y Aplicado controlados por el propietario.",
+      "modeLabel": "Modo de protección",
+      "modeHint": "Apagado no ejecuta procesos del guardián (0 MB RAM, 0 % CPU). Bajar el modo requiere verificación por hardware del SO.",
+      "modeOff": "Apagado",
+      "modeAdvisory": "Informativo",
+      "modeEnforced": "Aplicado",
+      "comingSoon": "Sprint 95",
+      "enforcedGatedTooltip": "El modo Aplicado se activa en el Sprint 95 al conectar las rutas M1–M6.",
+      "isolationLabel": "Aislamiento",
+      "isolationSeparateUid": "Servicio con UID separado",
+      "isolationSameUid": "Degradado (mismo UID — sin protección antimanipulación)",
+      "isolationNone": "Inactivo",
+      "installServiceHint": "Ejecuta `madagascar service install` con elevación para protección antimanipulación con UID separado.",
+      "windowsAdvisoryOnly": "Windows v0.1.0 ejecuta solo el modo Informativo (named pipe + Job Object).",
+      "modulesTitle": "Módulos Guard (M1–M9)",
+      "moduleActive": "Activo",
+      "moduleShadow": "Sombra",
+      "moduleUnwired": "Sin conectar",
+      "kwGuard": "madagascar",
+      "kwSecurity": "seguridad",
+      "kwAdvisory": "informativo",
+      "kwEnforced": "aplicado",
+      "kwSandbox": "sandbox"
     }
   },
   "sidebar": {

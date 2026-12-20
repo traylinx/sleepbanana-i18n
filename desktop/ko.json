@@ -23977,6 +23977,32 @@
       "settingsHint": "설정 › 에이전트 및 공급자 › {{agent}}에서도 설정할 수 있습니다",
       "addWithSize": "Antigravity 채팅 추가({{size}}MB, 한 번만)",
       "signInSentence": "Antigravity에 로그인하지 않았습니다. <settings>설정 → 에이전트 및 공급자 → Antigravity</settings>에서 로그인한 후 메시지를 다시 보내세요."
+    },
+    "madagascarGuard": {
+      "title": "Madagascar Guard",
+      "description": "소유자가 제어하는 끄기, 권고, 강제 모드를 제공하는 선택형 외부 보안 데몬입니다.",
+      "modeLabel": "보호 모드",
+      "modeHint": "끄기 상태에서는 프로세스를 실행하지 않습니다(0 MB RAM, 0% CPU). 다운그레이드에는 OS 하드웨어 인증이 필요합니다.",
+      "modeOff": "끄기",
+      "modeAdvisory": "권고",
+      "modeEnforced": "강제",
+      "comingSoon": "Sprint 95",
+      "enforcedGatedTooltip": "강제 모드는 M1–M6 연동이 완료되는 Sprint 95에서 활성화됩니다.",
+      "isolationLabel": "격리",
+      "isolationSeparateUid": "별도 UID 서비스",
+      "isolationSameUid": "제한됨(동일 UID — 변조 방지 미지원)",
+      "isolationNone": "비활성",
+      "installServiceHint": "별도 UID 변조 방지 보호를 위해 관리자 권한으로 `madagascar service install`을 실행하세요.",
+      "windowsAdvisoryOnly": "Windows v0.1.0은 권고 모드만 지원합니다(명명된 파이프 + Job Object).",
+      "modulesTitle": "가드 모듈 (M1–M9)",
+      "moduleActive": "활성",
+      "moduleShadow": "섀도우",
+      "moduleUnwired": "미연결",
+      "kwGuard": "madagascar",
+      "kwSecurity": "보안",
+      "kwAdvisory": "권고",
+      "kwEnforced": "강제",
+      "kwSandbox": "샌드박스"
     }
   },
   "sidebar": {
