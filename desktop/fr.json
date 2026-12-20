@@ -24003,7 +24003,23 @@
       "kwSecurity": "sécurité",
       "kwAdvisory": "consultatif",
       "kwEnforced": "appliqué",
-      "kwSandbox": "bac à sable"
+      "kwSandbox": "bac à sable",
+      "canaryAlertTitle": "Alerte de fuite Canary",
+      "unmediatedBannerTitle": "Les sessions préexistantes non médiatisées doivent redémarrer",
+      "unmediatedBannerBody": "Les sessions démarrées avant le mode Appliqué sont bloquées pour les actions privilégiées jusqu’au redémarrage :",
+      "remoteHostsTitle": "Attestation des hôtes distants",
+      "approvalsTitle": "Approbations Guard en attente",
+      "policyExplainButton": "Expliquer la politique",
+      "refreshButton": "Actualiser",
+      "noPendingApprovals": "Aucune approbation en attente.",
+      "firstContactBadge": "Premier contact",
+      "approveButton": "Approuver (Matériel)",
+      "denyButton": "Refuser",
+      "policyExplainTitle": "Expliquer la politique Cedar",
+      "runExplainButton": "Évaluer",
+      "auditTitle": "Journal d’audit M8 Guard",
+      "nextPageButton": "Page suivante",
+      "auditEmpty": "Aucune entrée d’audit pour le moment."
     }
   },
   "sidebar": {

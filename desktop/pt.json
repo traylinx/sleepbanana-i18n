@@ -24002,7 +24002,23 @@
       "kwSecurity": "segurança",
       "kwAdvisory": "consultivo",
       "kwEnforced": "imposto",
-      "kwSandbox": "sandbox"
+      "kwSandbox": "sandbox",
+      "canaryAlertTitle": "Alerta de vazamento Canary",
+      "unmediatedBannerTitle": "Sessões pré-existentes sem mediação precisam reiniciar",
+      "unmediatedBannerBody": "Sessões iniciadas antes do modo Obrigatório ficam bloqueadas para ações privilegiadas até reiniciar:",
+      "remoteHostsTitle": "Atestação de hosts remotos",
+      "approvalsTitle": "Aprovações pendentes do Guard",
+      "policyExplainButton": "Explicar política",
+      "refreshButton": "Atualizar",
+      "noPendingApprovals": "Nenhuma aprovação pendente.",
+      "firstContactBadge": "Primeiro contato",
+      "approveButton": "Aprovar (Hardware)",
+      "denyButton": "Negar",
+      "policyExplainTitle": "Explicar política Cedar",
+      "runExplainButton": "Avaliar",
+      "auditTitle": "Log de auditoria M8 Guard",
+      "nextPageButton": "Próxima página",
+      "auditEmpty": "Ainda não há entradas de auditoria."
     }
   },
   "sidebar": {

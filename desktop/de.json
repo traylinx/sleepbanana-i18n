@@ -24002,7 +24002,23 @@
       "kwSecurity": "sicherheit",
       "kwAdvisory": "beratung",
       "kwEnforced": "erzwungen",
-      "kwSandbox": "sandbox"
+      "kwSandbox": "sandbox",
+      "canaryAlertTitle": "Canary-Leck-Warnung",
+      "unmediatedBannerTitle": "Bereits laufende ungeschützte Sitzungen erfordern Neustart",
+      "unmediatedBannerBody": "Sitzungen, die vor dem Erzwungen-Modus gestartet wurden, sind für privilegierte Aktionen bis zum Neustart gesperrt:",
+      "remoteHostsTitle": "Remote-Host-Attestierung",
+      "approvalsTitle": "Ausstehende Guard-Freigaben",
+      "policyExplainButton": "Richtlinie erklären",
+      "refreshButton": "Aktualisieren",
+      "noPendingApprovals": "Keine ausstehenden Freigaben.",
+      "firstContactBadge": "Erstkontakt",
+      "approveButton": "Freigeben (Hardware)",
+      "denyButton": "Ablehnen",
+      "policyExplainTitle": "Cedar-Richtlinie erklären",
+      "runExplainButton": "Auswerten",
+      "auditTitle": "M8 Guard-Auditprotokoll",
+      "nextPageButton": "Nächste Seite",
+      "auditEmpty": "Noch keine Audit-Einträge."
     }
   },
   "sidebar": {
