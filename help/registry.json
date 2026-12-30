@@ -3,10 +3,10 @@
   "repo": "traylinx/sleepbanana-i18n",
   "branch": "main",
   "surface": "help",
-  "catalogHash": "e6b992585f41be68b93e22029cea881dd76fc1cd3f5b722326cd66046b24d2fb",
+  "catalogHash": "b48e24c069846e41878b017b5a51100ddc1ec55346092a052b0c7d866646eb3d",
   "canonicalDocs": 36,
   "updatedAt": "2026-12-30",
-  "version": "1.5.96",
+  "version": "1.5.99",
   "locales": [
     {
       "code": "en",
@@ -15,7 +15,7 @@
       "dir": "ltr",
       "bundled": true,
       "file": "help/en.json",
-      "version": "1.5.96",
+      "version": "1.5.99",
       "author": "SleepBanana Core",
       "coveragePct": 100,
       "translatedDocs": 36
@@ -27,7 +27,7 @@
       "dir": "ltr",
       "bundled": true,
       "file": "help/de.json",
-      "version": "1.5.96",
+      "version": "1.5.99",
       "author": "SleepBanana Core",
       "coveragePct": 100,
       "translatedDocs": 36
@@ -39,7 +39,7 @@
       "dir": "ltr",
       "bundled": true,
       "file": "help/es.json",
-      "version": "1.5.96",
+      "version": "1.5.99",
       "author": "SleepBanana Core",
       "coveragePct": 100,
       "translatedDocs": 36
@@ -51,7 +51,7 @@
       "dir": "ltr",
       "bundled": true,
       "file": "help/fr.json",
-      "version": "1.5.96",
+      "version": "1.5.99",
       "author": "SleepBanana Core",
       "coveragePct": 100,
       "translatedDocs": 36
@@ -63,7 +63,7 @@
       "dir": "ltr",
       "bundled": true,
       "file": "help/ja.json",
-      "version": "1.5.96",
+      "version": "1.5.99",
       "author": "SleepBanana Core",
       "coveragePct": 100,
       "translatedDocs": 36
@@ -75,7 +75,7 @@
       "dir": "ltr",
       "bundled": true,
       "file": "help/ko.json",
-      "version": "1.5.96",
+      "version": "1.5.99",
       "author": "SleepBanana Core",
       "coveragePct": 100,
       "translatedDocs": 36
@@ -87,7 +87,7 @@
       "dir": "ltr",
       "bundled": true,
       "file": "help/pl.json",
-      "version": "1.5.96",
+      "version": "1.5.99",
       "author": "SleepBanana Core",
       "coveragePct": 100,
       "translatedDocs": 36
@@ -99,7 +99,7 @@
       "dir": "ltr",
       "bundled": true,
       "file": "help/pt.json",
-      "version": "1.5.96",
+      "version": "1.5.99",
       "author": "SleepBanana Core",
       "coveragePct": 100,
       "translatedDocs": 36
@@ -111,7 +111,7 @@
       "dir": "ltr",
       "bundled": true,
       "file": "help/zh.json",
-      "version": "1.5.96",
+      "version": "1.5.99",
       "author": "SleepBanana Core",
       "coveragePct": 100,
       "translatedDocs": 36
