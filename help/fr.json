@@ -1,0 +1,966 @@
+{
+  "schemaVersion": 1,
+  "locale": "fr",
+  "categoryLabels": {
+    "start": "Bien démarrer",
+    "ai": "IA, agents et mémoire",
+    "workbench": "Atelier et CLI",
+    "apps": "Applis, synchro et mobile",
+    "privacy": "Confidentialité et sécurité",
+    "reference": "Référence et dépannage"
+  },
+  "quickQuestions": [
+    "Comment autoriser Chrome ou Firefox à ouvrir mes fichiers locaux ?",
+    "Quelle est la différence entre un Projet et un Espace de travail ?",
+    "Comment installer le Local Bridge pour enregistrer sur place et utiliser Git ?",
+    "Comment transférer une discussion à un autre agent ou continuer sur mon téléphone ?",
+    "Comment activer Madagascar Guard ou vérifier ce qui reste sur mon ordinateur ?",
+    "Comment convertir une page web ou un PDF en Markdown avec 2md et Search ?"
+  ],
+  "docs": {
+    "getting-started": {
+      "sourceHash": "49acef52d543",
+      "title": "Démarrage rapide",
+      "badge": "Départ",
+      "summary": "Menez un projet de la question initiale à la décision. Choisissez l'extension navigateur, Desktop ou Mobile et ouvrez votre premier tableau.",
+      "keywords": [
+        "démarrer",
+        "démarrage rapide",
+        "prise en main",
+        "installer",
+        "télécharger",
+        "aperçu",
+        "premier",
+        "aide",
+        "chrome web store",
+        "firefox add-ons",
+        "débuter"
+      ],
+      "body": "# Démarrage rapide\n\nUtilisez SleepBanana pour piloter un projet depuis un dossier. Un tableau montre ce qu'il reste à faire. Les notes, chiffres et fichiers de code derrière chaque décision restent dans le même projet. Vous pouvez faire le travail vous-même ou solliciter des agents IA, puis vérifier leur travail avant de l'accepter.\n\n## Quelle version ouvrir ?\n\n- **Extension navigateur :** ouvrez un tableau, consultez un tableur ou modifiez une proposition dans un onglet. Desktop n'est pas nécessaire pour commencer.\n- **Desktop :** gérez plusieurs projets, partez d'un modèle Factory, répartissez le travail entre agents, lancez des terminaux et relisez les modifications sur Mac, Linux et Windows 11 (bêta).\n- **Mobile :** associez votre ordinateur pour suivre vos projets et approuver les agents en déplacement, capturez des Idées hors ligne ou utilisez Chat, Mail et les appels sur votre téléphone même ordinateur éteint. Voir [SleepBanana Mobile](#help/mobile-companion).\n- **Essayer sans IA :** suivez [Peut-on promettre vendredi ?](#help/friday-launch). Cet exemple utilise un tableau local, une courte note et un fichier de suivi. Aucun compte SleepBanana n'est requis. Connecter un fournisseur reste facultatif, selon ses propres conditions et tarifs.\n\nL'[extension et Desktop](#help/extension-mobile) fonctionnent ensemble sur le même ordinateur.\n\n## Obtenir SleepBanana\n\n- **Chrome et autres navigateurs Chromium** (Brave, Arc, Vivaldi) : installez l'extension depuis le Chrome Web Store.\n- **Firefox :** installez l'extension depuis Firefox Add-ons.\n- **Desktop :** téléchargez la version Mac, Linux ou Windows 11 (bêta) sur sleepbanana.com/desktop/. Voir [Installer et mettre à jour Desktop](#help/desktop-install-update).\n\n## Démarrer avec l'extension navigateur\n\n1. Installez l'extension depuis la boutique de modules de votre navigateur.\n2. Autorisez l'ouverture des fichiers locaux. Dans Chrome, activez **Autoriser l'accès aux URL de fichier**. Dans Firefox, activez **Accéder aux fichiers locaux sur votre ordinateur**. Voir [Ouvrir des fichiers locaux](#help/open-local-files).\n3. Glissez un fichier Markdown dans le navigateur pour l'afficher. Appuyez sur `Cmd+O` sur Mac ou `Ctrl+O` ailleurs pour choisir un fichier ou un dossier.\n4. Facultatif : connectez votre propre IA dans **Paramètres**. Voir [Operator et votre IA](#help/operator-ai).\n5. Facultatif : installez gratuitement le [Local Bridge](#help/local-bridge) pour enregistrer sur place, rechercher dans tout un dossier et utiliser Git.\n\n## Démarrer avec Desktop\n\n1. Au premier lancement, choisissez vos agents installés, configurez au choix la [dictée vocale](#help/calls-voice) sur l'appareil et [Madagascar Guard](#help/madagascar-guard), puis choisissez un pseudo local et un avatar dans **Paramètres > Profil**.\n2. Cliquez sur **Ajouter un projet** dans la barre latérale. Choisissez **Local**, sélectionnez un dossier ou un dépôt Git, puis cliquez sur **Ajouter un projet**.\n3. Sélectionnez l'espace de travail sous le nom du projet (ou appuyez sur `Cmd+N` pour en créer un). Ouvrez côte à côte fichiers, terminaux, [navigateur intégré](#help/built-in-browser), **Nouvelle discussion** ou **Interroger Operator**.\n\nConsultez [Projets et espaces de travail](#help/projects-workspaces) pour comprendre ces deux niveaux, ou testez une structure prête à l'emploi dans [Démarrer un projet avec une Factory](#help/project-factories).\n\n## Trouver de l'aide\n\n- **Dans l'extension :** appuyez sur `?` pour les raccourcis, cliquez sur Aide dans la barre latérale, ouvrez **Paramètres > Aide et à propos > Aide et manuels**, ou lancez **Ouvrir le guide d'utilisation et l'aide (hors ligne)** depuis la palette de commandes (`Cmd+K` / `Ctrl+K`).\n- **Dans Desktop :** choisissez **Aide > Centre d'aide SleepBanana**. Saisissez une question et cliquez sur **Interroger Operator** pour obtenir une réponse guidée.\n- **Envoyer un commentaire :** cliquez sur **Aide** en bas de la barre latérale et choisissez **Envoyer un commentaire** (ou **Envoyer par e-mail** pour préparer un rapport dans Téléchargements à destination de support@sleepbanana.com).\n- **En ligne :** parcourez tous les guides en neuf langues sur sleepbanana.com/help/. Consultez [Dépannage](#help/troubleshooting) en cas de souci.",
+      "media": {
+        "quick-start-home": {
+          "alt": "Accueil de projet SleepBanana Desktop affichant les fichiers de l'espace de travail, les tableaux et les agents",
+          "caption": "Votre espace de travail réunit fichiers, tableaux, terminaux et discussions IA dans une seule fenêtre."
+        }
+      }
+    },
+    "desktop-install-update": {
+      "sourceHash": "6581a4c1c726",
+      "title": "Installer et mettre à jour Desktop",
+      "badge": "Installation",
+      "summary": "Installez SleepBanana Desktop sur Mac, Linux ou Windows 11 (bêta), et gardez-le à jour sans interrompre vos terminaux en cours.",
+      "keywords": [
+        "installer",
+        "installation",
+        "télécharger",
+        "mise à jour",
+        "mettre à jour",
+        "redémarrer pour mettre à jour",
+        "rechercher les mises à jour",
+        "version",
+        "mac",
+        "apple silicon",
+        "intel",
+        "linux",
+        "appimage",
+        "windows"
+      ],
+      "body": "# Installer et mettre à jour Desktop\n\nTéléchargez SleepBanana Desktop sur sleepbanana.com/desktop/ pour macOS, Linux ou Windows 11 (bêta).\n\n## Installer sur Mac\n\n1. Choisissez la version adaptée à votre Mac :\n   - **Apple silicon** pour les Mac équipés d'une puce série M\n   - **Intel** pour les Mac plus anciens à processeur Intel\n\n   Vérifiez via le menu Pomme > **À propos de ce Mac** (**Puce** ou **Processeur**).\n2. Ouvrez le fichier `.dmg` et glissez **SleepBanana** dans **Applications** (ou décompressez le `.zip` et déplacez l'app dans ce dossier).\n3. Ouvrez SleepBanana depuis Applications. Si macOS ne parvient pas à vérifier l'application, arrêtez-vous et contrôlez la source du téléchargement au lieu d'ignorer l'alerte.\n\nSur Mac Intel, SleepBanana bascule automatiquement en mode graphique OpenGL pour éviter les gels d'écran Metal tout en conservant l'accélération graphique.\n\n## Installer sur Linux\n\n1. Téléchargez le paquet **AppImage**, `.deb` (Ubuntu/Debian) ou `.rpm` (Fedora) correspondant à votre architecture (x64 ou arm64).\n2. Pour une AppImage, rendez-la exécutable (`chmod +x SleepBanana-*.AppImage`) puis lancez-la. Pour un `.deb` ou `.rpm`, utilisez le gestionnaire de paquets du système.\n3. Ouvrez SleepBanana et ajoutez votre premier dossier via **Ajouter un projet**.\n\n## Installer sur Windows 11 (bêta)\n\nSleepBanana Desktop est disponible en bêta sur Windows 11 (x64). L'installeur ne dispose pas encore de certificat payant de signature de code : Windows SmartScreen affiche donc un avertissement au premier lancement. DiskPilot et Madagascar Guard ne sont pas encore inclus sur Windows.\n\n## Mettre à jour SleepBanana Desktop\n\nDesktop vérifie `downloads.sleepbananas.com` en arrière-plan environ une fois par jour et à la sortie de veille. Rien ne se télécharge sans votre accord :\n\n1. Lorsqu'une nouvelle version est prête, une carte **Mise à jour disponible** s'affiche. Cliquez sur **Mettre à jour** pour télécharger, ou ouvrez **Notes de version** pour voir les nouveautés.\n2. Quand vous êtes prêt, cliquez sur **Redémarrer pour mettre à jour**. Les terminaux en cours restent actifs pendant la mise à jour sur Mac et Linux.\n\nVous pouvez aussi ouvrir **Paramètres > Général > Mises à jour** ou choisir **SleepBanana > Rechercher les mises à jour…** dans la barre de menus.",
+      "media": {
+        "desktop-launcher": {
+          "alt": "Écran d'accueil et lanceur rapide de SleepBanana Desktop"
+        }
+      }
+    },
+    "open-local-files": {
+      "sourceHash": "cf139016eda6",
+      "title": "Ouvrir des fichiers locaux",
+      "badge": "Fichiers",
+      "summary": "Autorisez l'extension navigateur à ouvrir des fichiers sur votre ordinateur dans Chrome, Edge, Brave, Arc, Vivaldi et Firefox.",
+      "keywords": [
+        "ouvrir",
+        "local",
+        "fichiers locaux",
+        "url de fichier",
+        "accès aux fichiers",
+        "dossier",
+        "firefox",
+        "chrome",
+        "enregistrer sous",
+        "google drive",
+        "cloner depuis une url",
+        "ouvrir un dossier ou un fichier"
+      ],
+      "body": "# Ouvrir des fichiers locaux\n\nPar défaut, les navigateurs empêchent les extensions de lire vos fichiers locaux tant que vous ne les y autorisez pas. Ce réglage ne se fait qu'une fois.\n\n## Ouvrir un fichier local dans Chrome, Edge, Brave, Arc ou Vivaldi\n\n1. Ouvrez la page des extensions du navigateur, par exemple `chrome://extensions`.\n2. Trouvez SleepBanana et cliquez sur **Détails**.\n3. Activez **Autoriser l'accès aux URL de fichier**.\n4. Rouvrez votre fichier ou dossier.\n\nSi l'accès est désactivé, SleepBanana affiche la carte **Activer l'accès aux fichiers locaux**. Cliquez sur **Ouvrir les paramètres de l'extension** pour accéder directement à la bonne page.\n\nOuvrez ensuite vos fichiers comme vous préférez :\n\n- Glissez un fichier ou un dossier dans la fenêtre du navigateur.\n- Appuyez sur `Cmd+O` (Mac) ou `Ctrl+O` pour ouvrir **Ouvrir un dossier ou un fichier**.\n- Ouvrez une adresse `file://` dans un onglet.\n- Cliquez sur un fichier dans la liste du dossier dans la barre latérale.\n\n## Ouvrir un fichier local dans Firefox\n\nFirefox 153 et versions suivantes proposent un réglage dédié aux fichiers locaux.\n\n1. Ouvrez le menu Firefox, puis **Extensions et thèmes**, **SleepBanana**, et **Permissions et données**.\n2. Activez **Accéder aux fichiers locaux sur votre ordinateur**.\n3. Rouvrez votre fichier ou dossier.\n\nLe comportement de Firefox diffère ensuite légèrement de celui de Chrome :\n\n- Vous pouvez glisser un fichier seul dans la fenêtre, mais pas un dossier. Ouvrez un dossier via son adresse `file://`.\n- SleepBanana ne peut lire que le fichier ou le dossier ouvert dans l'onglet actif.\n- Cliquer sur un autre fichier local l'ouvre dans l'onglet comme un lien.\n- Les fichiers Markdown, texte, journaux, JSON, XML et code s'ouvrent dans l'onglet. Firefox télécharge les autres formats (CSV, YAML, Word, Excel, ZIP) au lieu de les ouvrir.\n- SleepBanana ne peut pas écraser le fichier d'origine. Utilisez **Enregistrer sous...** pour enregistrer une copie.\n\nLe [Local Bridge](#help/local-bridge) gratuit supprime ces limites. Avec lui, Firefox peut enregistrer sur place, renommer des fichiers, rechercher et remplacer dans tout un dossier, ouvrir Word, Excel, PDF et CSV dans SleepBanana, lancer des outils IA locaux et utiliser Git.\n\n## Enregistrer vos modifications\n\n- Avec le Local Bridge : `Cmd+S` ou `Ctrl+S` enregistre directement sur place.\n- Chrome sans le bridge : le premier enregistrement demande l'accès en écriture au dossier. Cliquez sur **Sélectionner le dossier et enregistrer**.\n- Firefox sans le bridge : cliquez sur **Enregistrer sous...** pour enregistrer une copie.\n\n## Choisir une source dans Ouvrir un dossier ou un fichier\n\n- **Local :** avec le Local Bridge connecté, parcourez vos fichiers par **Nom**, **Taille** et **Modifié**. Sélectionnez un fichier pour l'aperçu puis ouvrez-le, ou ouvrez un dossier.\n- **Google Drive :** choisissez **Connecter Google Drive...** pour vous connecter, ou **Parcourir Google Drive** si c'est déjà fait.\n- **Cloner depuis une URL / GitHub :** avec le Local Bridge connecté, collez une adresse Git HTTPS ou SSH dans **URL du dépôt**, choisissez un dossier parent et cliquez sur **Cloner**. SleepBanana n'écrase jamais un dossier existant.\n- **SSH / Serveur distant :** suivez le lien Desktop pour configurer une connexion distante.\n- **Sélecteur Chrome :** utilisez **Choisir un fichier**, ou **Choisir un dossier** si le navigateur le propose.\n\nSans le bridge, **Local** et **Cloner depuis une URL / GitHub** affichent **Connecter Local Bridge...**.\n\n## Ouvrir des fichiers Google Drive\n\n1. Ouvrez **Paramètres > Google Drive** et connectez votre compte Google.\n2. Ajoutez un dossier Drive depuis la barre latérale pour l'utiliser comme Projet.\n\nPar défaut, SleepBanana ne voit que les fichiers Drive que vous ouvrez ou créez avec lui. Voir [Confidentialité et sécurité](#help/privacy-security).",
+      "media": {
+        "ext-open-files": {
+          "alt": "Extension navigateur SleepBanana affichant un dossier de projet local et un aperçu Markdown"
+        }
+      }
+    },
+    "projects-workspaces": {
+      "sourceHash": "99e00abe5393",
+      "title": "Projets et espaces de travail",
+      "badge": "Base",
+      "summary": "Les Projets sont vos dossiers. Les Espaces de travail sont vos zones d'activité à l'intérieur. Desktop et l'extension partagent la même liste.",
+      "keywords": [
+        "projet",
+        "projets",
+        "espace de travail",
+        "espaces de travail",
+        "workspace",
+        "worktree",
+        "dossier",
+        "git",
+        "synchronisation",
+        "workspaces.json",
+        "épingler",
+        "changer",
+        "google drive"
+      ],
+      "body": "# Projets et espaces de travail\n\nSleepBanana organise votre travail sur deux niveaux : les Projets et les Espaces de travail. Desktop et l'extension navigateur partagent exactement ces deux niveaux.\n\n## Qu'est-ce qu'un Projet ?\n\nUn **Projet** est un dossier dans lequel vous souhaitez travailler :\n\n- Un **dossier simple** contient des notes, documents, tableurs ou autres fichiers. Git n'est pas obligatoire.\n- Un **dépôt Git** ajoute les branches, les diffs et les worktrees Git.\n- Un dossier Google Drive peut aussi devenir un Projet et s'ouvre dans le navigateur.\n- Le menu projet de **Fichiers** liste chaque dossier une seule fois ; un Espace de travail dans son propre worktree Git garde sa propre entrée.\n\n## Qu'est-ce qu'un Espace de travail ?\n\nUn **Espace de travail** est une zone dédiée dans un Projet, dotée de ses propres onglets, terminaux et discussions IA.\n\n- Dans un dossier simple, vous pouvez créer des Espaces de travail nommés sur le même dossier, par exemple `planning` et `review` dans `~/Projects/my-project`.\n- Dans un dépôt Git, un Espace de travail correspond soit au dossier principal, soit à un worktree Git séparé sur sa propre branche afin que des agents parallèles n'écrasent pas leurs fichiers mutuels.\n\n## Ouvrir un Projet dans Desktop\n\nCliquez sur **Ajouter un projet** à côté de **Projets** dans la barre latérale et choisissez une source :\n\n- **Local :** parcourez vos dossiers ou cliquez sur **Retrouver les projets utilisés avec vos agents**, puis cliquez sur **Ajouter un projet**.\n- **Google Drive :** listez vos dossiers via l'extension SleepBanana associée et cliquez sur **Se connecter**. Voir [Utiliser Desktop et l'extension navigateur ensemble](#help/extension-mobile).\n- **Cloner depuis une URL ou GitHub :** saisissez l'**URL Git** et le **Dossier parent**, puis cliquez sur **Cloner**.\n- **Hôte SSH** et **Serveur SleepBanana distant :** voir [Hôtes distants et serveurs toujours actifs](#help/remote-hosts).\n\nAvec **Local** et **Cloner**, le sélecteur **Hôte** permet de choisir sur quel ordinateur travailler.\n\n## Partager les Projets entre Desktop et l'extension\n\nDesktop et l'extension partagent une liste unique dans `~/.sleepbanana/workspaces.json` sur votre ordinateur (via le [Local Bridge](#help/local-bridge)) :\n\n- Les dossiers épinglés dans le navigateur apparaissent dans Desktop, et les Espaces de travail Desktop apparaissent sous **Projets** dans l'extension.\n- Cliquez sur **Synchroniser les projets et espaces de travail** à côté de **Projets** dans l'extension pour actualiser immédiatement.\n- Retirer un Projet ou un Espace de travail d'un côté le retire aussi de l'autre.\n\n## Créer et changer d'Espace de travail dans Desktop\n\n1. Cliquez sur **Nouvel espace de travail** (**+** à côté de **Projets**) ou appuyez sur `Cmd+N`.\n2. Choisissez le **Projet**, saisissez un **Nom de l'espace de travail** (dossier simple) ou la branche **Créer à partir de** (Git), sélectionnez éventuellement un **Agent**, puis cliquez sur **Créer un espace de travail** ou **Créer un worktree**.\n3. Changez d'espace en cliquant dans la barre latérale, avec `Cmd+1` à `Cmd+9`, ou avec `Cmd+Shift+J`.\n\n## Organiser et inspecter les Espaces de travail dans Desktop\n\nOuvrez le menu d'options de **Projets et espaces de travail** pour **Trier par** Nom, Activité des agents, Récents ou Manuel, filtrer sur **Uniquement les espaces de travail dont les agents travaillent ou nécessitent une intervention**, activer les filtres Git, déplier/replier les projets ou ouvrir **Statuts des espaces de travail…**.\n\nCliquez sur l'icône **Informations sur l'espace de travail** d'une ligne pour consulter l'hôte, le chemin, l'état Git, la **Tâche** active, la **Dernière activité**, le modèle, l'outil en cours, la durée et les agents enfants, ou ouvrir le dossier dans le Finder ou votre éditeur.\n\n## Créer et changer d'Espace de travail dans l'extension navigateur\n\n- Ouvrez un dossier local et cliquez sur **Épingler \"<nom du dossier>\"** (ou clic droit > **Épingler comme projet**).\n- Survolez un Projet et cliquez sur **+** pour ajouter un Espace de travail nommé, ou connectez Google Drive dans **Paramètres > Google Drive**.\n- Appuyez sur `Alt+1` à `Alt+9` (`Option+1` à `Option+9` sur Mac) pour passer entre vos neuf premiers dossiers.",
+      "media": {
+        "projects-switcher": {
+          "alt": "Sélecteur rapide de Projets et Espaces de travail dans SleepBanana Desktop"
+        }
+      }
+    },
+    "operator-ai": {
+      "sourceHash": "e2c9f7b8f821",
+      "title": "Operator et votre IA",
+      "badge": "IA",
+      "summary": "Connectez votre propre IA, interrogez Operator sur un fichier, validez ses modifications et sachez où vont vos données.",
+      "keywords": [
+        "operator",
+        "ia",
+        "assistant",
+        "agent",
+        "discussion",
+        "fournisseur",
+        "clé api",
+        "ollama",
+        "claude",
+        "codex",
+        "openrouter",
+        "voix",
+        "dictée",
+        "outils",
+        "petit modèle",
+        "répétition",
+        "403"
+      ],
+      "body": "# Operator et votre IA\n\n**Operator** est l'assistant IA de SleepBanana. Il reste inactif tant que vous ne connectez pas d'IA. Vous choisissez le fournisseur et réutilisez les abonnements ou clés que vous possédez déjà.\n\n## Connecter une IA dans l'extension navigateur\n\n1. Ouvrez **Paramètres > Operator** et cliquez sur **Connecter Operator**.\n2. Choisissez un type de fournisseur :\n   - **CLI locaux avec abonnement (via Bridge) :** outils déjà installés comme Claude Code ou OpenAI Codex (nécessite le [Local Bridge](#help/local-bridge)).\n   - **Connexion en 1 clic (OAuth) :** cliquez sur **Se connecter avec OpenRouter**.\n   - **Passerelles locales :** Ollama (`http://127.0.0.1:11434/v1`) ou LM Studio (`http://127.0.0.1:1234/v1`).\n   - **API cloud (clé API) :** OpenAI, Anthropic, Google Gemini, GitHub Models, Groq, Mistral AI, DeepSeek ou Traylinx AI.\n   - **Personnalisé :** toute adresse compatible OpenAI.\n3. Ouvrez Operator avec `Alt+A` (`Option+A` sur Mac) ou **Ouvrir Operator** dans le menu de la barre d'outils.\n\n## Connecter une IA dans Desktop\n\n1. Ouvrez **Paramètres > Agents et fournisseurs**, installez ou activez un agent (tel que Claude Code, Codex ou Antigravity), puis choisissez **Définir par défaut**. Voir [Agents et fournisseurs](#help/agents-providers).\n2. Cliquez sur **Interroger Operator** ou lancez une **Nouvelle discussion** depuis la barre d'onglets.\n\nOperator peut piloter les fonctions de SleepBanana et les applis du Store via des actions explicites. Il demande votre accord avant de modifier des fichiers ou réglages (**Approuver**, **Approuver et ne plus demander**, ou **Refuser**). Les suppressions redemandent toujours confirmation, et **Annuler l'étape** / **Annuler la tâche** reviennent en arrière.\n\n## Poser une question sur un fichier ou une sélection\n\n- Sélectionnez du texte, du code, des cellules de tableau ou une sortie de terminal pour afficher **Interroger Operator**, **Expliquer**, **Réécrire**, **Corriger** et **+ Note**.\n- **+ Note** regroupe vos remarques de relecture sur plusieurs fichiers afin de les envoyer ensemble. Rien n'est envoyé avant votre clic sur Envoyer.\n- Cliquez sur le micro (ou appuyez sur `Cmd+E` dans Desktop) pour dicter. Voir [Appels et dictée vocale locale](#help/calls-voice).\n\n## Approuver et annuler les modifications\n\n- Choisissez **Autoriser une fois**, **Ne plus demander** ou **Refuser** (en indiquant si besoin une autre marche à suivre).\n- Toute suppression exige **Confirmer la suppression** ; **Ne plus demander** ne s'applique jamais aux suppressions.\n- Utilisez **Annuler la tâche** ou **Tout annuler** pour revenir en arrière, et consultez l'historique dans **Paramètres > Operator > Activité et confiance**.\n\n## Outils, petits modèles locaux et Ollama (extension navigateur)\n\nAjustez l'accès aux outils dans la zone de discussion avec `/tools auto` (par défaut), `/tools all`, `/tools core` ou `/tools off`.\n\nLes modèles locaux sous 3B (comme `qwen3:0.6b` dans Ollama) tournent par défaut en mode discussion seule pour éviter les boucles d'appels d'outils ; saisissez `/tools all` pour forcer. Si un modèle se répète en boucle, Operator s'arrête en conservant ce qui a déjà été rédigé (\"Arrêté : le modèle se répétait en boucle.\").\n\nSi Ollama renvoie \"HTTP 403\", définissez `OLLAMA_ORIGINS` sur `chrome-extension://*,moz-extension://*` puis redémarrez Ollama (sur Mac : `launchctl setenv OLLAMA_ORIGINS \"chrome-extension://*,moz-extension://*\"`, puis quittez et relancez Ollama).\n\n## Où vont vos données\n\nLes prompts, extraits de fichiers utiles et résultats d'outils partent uniquement vers le fournisseur IA choisi (Ollama reste sur votre ordinateur ; Traylinx AI suit la politique de confidentialité de Traylinx). SleepBanana n'intercale aucun serveur. Les discussions sont enregistrées dans `~/.sleepbanana/sessions/` et la mémoire IA partagée dans `~/.sleepbanana/memory/`.\n\n## Firefox demande d'abord l'autorisation\n\nDans Firefox, SleepBanana demande l'autorisation du navigateur avant de contacter un fournisseur en ligne. Gérez vos choix à tout moment dans **Autorisations de données Firefox** depuis le menu de la barre d'outils.\n\n## Interroger Operator sur SleepBanana\n\nDans le Centre d'aide, saisissez votre question et cliquez sur **Interroger Operator** pour obtenir des réponses directement appuyées sur ces guides hors ligne.",
+      "media": {
+        "ext-operator-panel": {
+          "alt": "Panneau Operator de SleepBanana répondant aux questions et proposant des modifications sûres de fichiers"
+        }
+      }
+    },
+    "agents-providers": {
+      "sourceHash": "6ec398451958",
+      "title": "Agents et fournisseurs",
+      "badge": "IA",
+      "summary": "Installez et gérez vos agents IA, choisissez celui par défaut et travaillez dans l'interface Chat avec file d'attente, Prompt Stash, transfert et sous-agents.",
+      "keywords": [
+        "agent",
+        "ajouter un agent",
+        "fournisseur",
+        "cli",
+        "claude code",
+        "codex",
+        "antigravity",
+        "ollama",
+        "lm studio",
+        "installer",
+        "par défaut",
+        "relancer la détection",
+        "chat ui",
+        "transfert",
+        "hand off",
+        "prompt stash",
+        "file d'attente",
+        "continuer sur le téléphone",
+        "sous-agents",
+        "approbation",
+        "bots",
+        "salons",
+        "tâches en arrière-plan"
+      ],
+      "body": "# Agents et fournisseurs\n\nOuvrez **Paramètres > Agents et fournisseurs** pour gérer les agents IA et serveurs de modèles locaux utilisés dans Desktop.\n\n## Trouver ou ajouter un agent\n\nLes cartes vedettes incluent **Claude Code**, **Codex**, **Antigravity**, **Mistral Vibe**, **Ollama** et **LM Studio**. Chaque carte permet d'**Installer**, **Activer**, **Définir par défaut** ou masquer un CLI via **Détails > Désactivé**. Cliquez sur **Relancer la détection** après avoir installé un nouvel outil.\n\nOuvrez **Plus** pour chercher d'autres fournisseurs (comme **Gemini CLI**) ou cliquez sur **Ajouter un outil en ligne de commande** pour déclarer un chemin personnalisé. Desktop actualise son catalogue de CLI connus depuis `downloads.sleepbananas.com` sans jamais rien installer automatiquement.\n\n## Sélecteurs, détails du fournisseur et comptes\n\nLes sélecteurs d'agents (**+** dans la barre d'onglets, **Nouvel espace de travail**, **Agents**) affichent vos agents actifs avec votre agent par défaut en premier. Ouvrez **Détails** sur une carte pour régler les hooks d'activité, l'[Économiseur intelligent de tokens (Headroom)](#help/memory-search), la participation au [Conseil](#help/council), les permissions, **Ajouter un compte** ou le modèle d'aide du terminal.\n\n## Agents persistants : Bots\n\nOuvrez **Bots** en bas de la barre latérale pour créer des rôles dans **Nouveau Bot et modèles**, importer des briefs dans **Importer un Bot**, régler **Soul**, **Mémoire**, **Planification** (dont la maintenance nocturne facultative **Background Upkeep**) et **Outils**, ou collaborer dans **Nouveau salon**. Voir [Bots, mémoire et salons](#help/bots-rooms).\n\n## Tâches en arrière-plan\n\nLes **Automatisations** planifiées, exécutions Kanban en arrière-plan et tours de bots persistants survivent aux redémarrages de Desktop sur Mac et Linux (sur Windows ils s'arrêtent à la fermeture de Desktop), mettent en pause les délais d'expiration pendant la veille et se mettent en file d'attente sous forte pression mémoire.\n\n## Interface Chat\n\nL'interface Chat exécute les agents pris en charge (Claude Code, Codex, Antigravity) dans une vue conversationnelle native plutôt qu'un terminal brut, avec parité complète :\n\n- **File d'attente :** envoyez un message pendant que l'agent travaille pour empiler des cartes que vous pouvez **Modifier**, **Envoyer maintenant** ou retirer sans interrompre la réponse en cours.\n- **Prompt Stash :** appuyez sur `Cmd+S` (`Ctrl+S`) dans la zone de saisie pour mettre de côté un brouillon ou un message en attente et le rappeler plus tard.\n- **Transférer à un autre Agent :** cliquez sur l'icône **Hand Off** dans la barre inférieure (ou **Plus d'actions du volet** `…`, menu contextuel, ou sélecteur **Fournisseur**) pour lancer une nouvelle session Chat ou Terminal avec l'agent de votre choix, accompagnée d'un résumé ciblé ou de la transcription complète, sans toucher à la discussion actuelle.\n- **Continuer sur le téléphone et menu du volet :** cliquez sur l'icône téléphone pour ouvrir cette discussion sur votre mobile associé, ouvrez `…` pour scinder dans les quatre directions et **Copier l'ID de session SleepBanana**, changez de fil via **Sessions**, ou recommencez avec **+ Nouveau**.\n- **Sous-agents en direct, mode Objectif et retour arrière :** suivez les sous-agents et commandes en arrière-plan dans le bandeau en direct, surveillez l'usage du contexte dans l'anneau, revenez à un tour précédent ou basculez en terminal via **Continuer avec l'agent de terminal** (pour les agents qui dupliquent les sessions).\n- **Approbations sûres et reconnexions :** les cartes d'approbation signalent les caractères Unicode invisibles et replient les commandes très longues (**Développer** pour lire en entier). La ligne d'état indique **Reconnexion**, **Passage en HTTPS**, **Limite de débit** et **Reprise**. Après un redémarrage, **Reprendre les discussions interrompues ?** restaure les sessions en cours.",
+      "media": {
+        "agents-providers-settings": {
+          "alt": "Cartes de réglages Agents et fournisseurs dans SleepBanana Desktop"
+        },
+        "agents-chat-split": {
+          "alt": "Deux volets de discussion d'agents IA côte à côte dans SleepBanana Desktop",
+          "caption": "Faites tourner des agents côte à côte, mettez des suivis en file, gardez des brouillons ou transférez entre agents."
+        }
+      }
+    },
+    "local-bridge": {
+      "sourceHash": "636eb1325c58",
+      "title": "Local Bridge",
+      "badge": "Bridge",
+      "summary": "Un utilitaire gratuit sur votre ordinateur qui permet à l'extension navigateur d'enregistrer sur place, chercher dans des dossiers, utiliser Git et lancer des outils IA locaux.",
+      "keywords": [
+        "bridge",
+        "local bridge",
+        "messagerie native",
+        "installer",
+        "node",
+        "node.js",
+        "trouver de nouveaux cli",
+        "nvm",
+        "fnm",
+        "mise à jour",
+        "enregistrer",
+        "git",
+        "recherche"
+      ],
+      "body": "# Local Bridge\n\nLe Local Bridge est un petit programme gratuit qui tourne sur votre ordinateur. Votre navigateur le démarre quand l'extension en a besoin et communique directement avec lui via la messagerie native du navigateur. Il n'ouvre aucun port réseau.\n\nIl n'est pas nécessaire pour lire des fichiers. Installez-le dès que vous voulez aller plus loin.\n\n## Installer le Local Bridge\n\nNode.js 18 ou plus récent est requis. S'il manque, installez-le d'abord depuis nodejs.org.\n\n1. Dans l'extension, ouvrez **Paramètres > Local Bridge**.\n2. Choisissez votre système (**macOS**, **Linux** ou **Windows**) et cliquez sur le bouton de téléchargement :\n   - macOS : `Install-SleepBanana-Bridge.sh`\n   - Linux : `install-sleepbanana-bridge.sh`\n   - Windows : `Install-SleepBanana-Bridge.bat`\n3. Lancez l'installeur :\n   - macOS : `sh ~/Downloads/Install-SleepBanana-Bridge.sh`\n   - Linux : `sh ~/Downloads/install-sleepbanana-bridge.sh`\n   - Windows : double-cliquez sur le fichier dans Téléchargements.\n4. De retour dans **Paramètres > Local Bridge**, cliquez sur **Revérifier la connexion au Local Bridge**.\n\nL'installeur fonctionne hors ligne et est préparé pour votre exemplaire de l'extension. Vérifiez Node.js 18+ avec `node --version`.\n\n## Ce qu'apporte le Local Bridge\n\nDans tous les navigateurs :\n\n- Enregistrer les fichiers sur place avec `Cmd+S` ou `Ctrl+S`, sans boîte de dialogue, et profiter de l'enregistrement automatique\n- Renommer des fichiers avec `F2`, créer des fichiers et dossiers, déplacer vers la Corbeille et révéler dans le Finder ou l'Explorateur\n- Voir aussitôt les modifications faites par d'autres apps et rechercher/remplacer dans tout un dossier\n- Utiliser Git : modifications, commits et branches\n- Lancer les agents IA installés sur votre ordinateur, comme Google Antigravity (AGY), Claude Code ou Codex\n- Partager vos Projets avec SleepBanana Desktop via `~/.sleepbanana/workspaces.json`\n\nDans Firefox, il permet aussi d'ouvrir les autres fichiers du dossier et de consulter Word, Excel, PDF et CSV directement dans SleepBanana.\n\n## Détecter un CLI installé plus tard\n\nÀ l'ouverture d'Operator, l'extension réanalyse vos CLI installés (y compris les versions Node gérées par nvm et fnm) si la dernière analyse remonte à plus de cinq minutes. Cliquez sur **Find new CLIs** dans **Paramètres > Operator** ou à côté de la liste des fournisseurs pour analyser aussitôt sans réinstaller le bridge.\n\n## Ce qui est installé\n\n- Le programme dans `~/.sleepbanana/` (`sleepbanana-bridge` et `sleepbanana-bridge.mjs` ; sous Windows `sleepbanana-bridge.cmd`)\n- Une déclaration de messagerie native nommée `com.sleepbanana.bridge` pour chaque navigateur pris en charge détecté\n\n## Mises à jour\n\nQuand le navigateur met à jour l'extension, celle-ci met automatiquement à jour le Local Bridge à la connexion suivante. Si **Paramètres > Local Bridge** signale une mise à jour, relancez l'installeur.\n\n## Supprimer le Local Bridge\n\nExécutez `~/.sleepbanana/sleepbanana-bridge --uninstall` dans le Terminal (Windows : `%USERPROFILE%\\Downloads\\Install-SleepBanana-Bridge.bat --uninstall`). Vos données dans `~/.sleepbanana/` sont conservées. Voir [Supprimer SleepBanana](#help/uninstall).\n\n## Local Bridge et SleepBanana Desktop\n\nSleepBanana Desktop enregistre sa propre connexion navigateur, si bien que l'extension peut joindre Desktop sans Local Bridge. Voir [Utiliser Desktop et l'extension navigateur ensemble](#help/extension-mobile)."
+    },
+    "documents-knowledge": {
+      "sourceHash": "bac5740dff5b",
+      "title": "Documents et formats",
+      "badge": "Docs",
+      "summary": "Les formats ouverts par SleepBanana, l'édition et l'enregistrement, ainsi que les tableaux, tâches, graphe et recherche.",
+      "keywords": [
+        "markdown",
+        "formats",
+        "csv",
+        "excel",
+        "xlsx",
+        "word",
+        "docx",
+        "pdf",
+        "json",
+        "kanban",
+        "tâches",
+        "graphe",
+        "recherche",
+        "historique des versions",
+        "diapositives",
+        "zip"
+      ],
+      "body": "# Documents et formats\n\nSleepBanana travaille directement avec les fichiers ordinaires de vos dossiers. Il ne les convertit dans aucun format propriétaire : vous continuez à utiliser vos autres applications sur les mêmes fichiers.\n\n## Formats de fichiers pris en charge\n\n| Type de fichier | Extensions | Actions possibles |\n| --- | --- | --- |\n| Markdown | `.md`, `.mdx`, `.markdown` | Éditer avec aperçu en direct ou en mode source. Diagrammes (Mermaid, Graphviz), maths, tableaux, `[[wikilinks]]` et propriétés. Export PDF ou HTML. |\n| Tableurs et données | `.csv`, `.tsv`, `.xlsx` | Afficher les feuilles en tableaux. Modifier les cellules CSV et TSV. |\n| Word et PDF | `.docx`, `.pdf` | Lire les fichiers Word avec plan des titres, copier ou enregistrer en Markdown. Lire les PDF. |\n| Données structurées et diffs | `.json`, `.jsonl`, `.xml`, `.yaml`, `.toml`, `.diff`, `.patch` | Parcourir en arbre ou texte formaté. Inspecter les changements ligne par ligne. |\n| Code, journaux et archives | Code source, `.log`, `.txt`, `.html`, `.zip` | Lire avec numéros de ligne. Prévisualiser le HTML en sécurité. Inspecter les ZIP. |\n| Médias | Images, `.svg`, audio, vidéo | Prévisualiser, zoomer et afficher en plein écran. |\n\n## Ce qui fonctionne selon le navigateur\n\n- **Chrome, Edge, Brave, Arc et Vivaldi :** tous les formats ci-dessus s'ouvrent une fois l'accès aux fichiers locaux activé. Voir [Ouvrir des fichiers locaux](#help/open-local-files).\n- **Firefox sans le Local Bridge :** Markdown, texte, journaux, JSON, XML et code s'ouvrent dans l'onglet ; installez le [Local Bridge](#help/local-bridge) pour ouvrir Word, Excel, PDF et CSV dans SleepBanana.\n- **SleepBanana Desktop :** tous les formats ci-dessus.\n\n## Éditer et enregistrer\n\n- L'enregistrement automatique écrit vos changements dès que vous arrêtez de taper (ou via `Cmd+S` / `Ctrl+S`).\n- Avec le [Local Bridge](#help/local-bridge), l'extension enregistre sur place. Sans lui, Chrome demande une fois (**Sélectionner le dossier et enregistrer**) et Firefox enregistre une copie (**Enregistrer sous...**).\n- Si une autre app, Git ou un agent IA modifie un fichier ouvert alors que vous avez des changements non enregistrés, choisissez **Recharger depuis le disque**, **Garder mes modifications** ou **Voir le diff**.\n- **Historique des versions** garde des instantanés locaux pour comparer et restaurer des versions antérieures.\n\n## Tableaux, tâches, diapositives et graphe\n\n- **Tableaux :** les fichiers Markdown structurés avec des titres `## Colonne` et des tâches `- [ ]` s'ouvrent en tableaux glisser-déposer. Voir [Tableaux et équipe IA](#help/boards-ai-team).\n- **Tâches :** regroupe toutes les tâches de votre Projet.\n- **Diapositives :** présente un fichier Markdown en diaporama plein écran.\n- **Graphe :** montre comment vos notes se relient par `[[wikilinks]]`.\n- **Notes du jour :** ouvre la note du jour, nommée par exemple `2026-12-31.md`.\n\n## Recherche\n\nAppuyez sur `Cmd+Shift+F` (Mac) ou `Ctrl+Shift+F` pour chercher dans votre Espace de travail via **Notes classées**, **Exacte / Regex** ou recherche sémantique **IA** (voir [Mémoire partagée et Économiseur intelligent de tokens](#help/memory-search)). Le remplacement sur plusieurs fichiers dans l'extension exige le Local Bridge.\n\n## Envoyer une sélection à votre IA\n\nSélectionnez du texte, des cellules, du code, un diff ou une sortie de terminal pour afficher **Interroger Operator**, **Expliquer** et **+ Note**. Rien n'est transmis avant votre clic sur Envoyer. Voir [Operator et votre IA](#help/operator-ai).",
+      "media": {
+        "docs-markdown-split": {
+          "alt": "Édition Markdown et aperçu rendu côte à côte dans SleepBanana"
+        }
+      }
+    },
+    "terminals-automations": {
+      "sourceHash": "1612d28ffc36",
+      "title": "Terminaux et agents",
+      "badge": "Outils",
+      "summary": "Naviguez entre onglets de terminal, écrivez aux agents avec Rich Input, transférez vos sessions, suivez les badges de boîte de réception et planifiez des automatisations.",
+      "keywords": [
+        "terminal",
+        "console",
+        "onglets de terminal",
+        "recherche de commandes",
+        "commandes slash",
+        "mentions",
+        "workflows",
+        "agent",
+        "rich input",
+        "transfert",
+        "hand off",
+        "continuer sur le téléphone",
+        "boîte de réception",
+        "tableau des agents",
+        "sous-agents",
+        "dicter",
+        "scinder",
+        "historique",
+        "automatisations",
+        "tâches",
+        "volet"
+      ],
+      "body": "# Terminaux et agents\n\nSleepBanana Desktop offre à chaque Espace de travail ses propres terminaux persistants et agents IA juste à côté de vos fichiers.\n\n## Les terminaux restent actifs\n\nCliquez sur un onglet en haut pour basculer aussitôt. Le titre affiche la commande active ou récente (survolez-le pour le chemin complet et la branche Git). Un point indique une commande en cours ; un triangle rouge signale un code de sortie non nul.\n\nShells et agents survivent aux rechargements de fenêtre et aux redémarrages de Desktop sur Mac et Linux. En cas de terminal bloqué, ouvrez **Paramètres > Terminal > Gérer les sessions** pour redémarrer le service en arrière-plan ou arrêter toutes les sessions.\n\n## Lancer et suivre vos agents\n\nOuvrez **+** dans la barre d'onglets pour choisir un agent (`Cmd+Option+T` sur Mac lance votre agent par défaut). Ouvrez **Agents > Tableau de tous les agents** pour voir les travaux de tous vos Projets répartis en **En attente**, **En activité**, **À vous de jouer**, **À approuver**, **Terminé aujourd'hui** et **Arrêté**, activez **Afficher les agents enfants**, ou appuyez sur `Cmd+J` pour passer au prochain agent qui vous attend.\n\n## Barre d'agent, Rich Input et transfert\n\nChaque volet de terminal d'agent dispose d'une barre inférieure compacte alignée sur l'interface Chat :\n\n- **Rich Input (`Cmd+I`) :** éditeur multiligne avec collage/glisser-déposer d'images et dictée (**Enter** envoie, **Shift+Enter** ajoute une ligne, **Esc** ferme). Pour Claude et Codex il envoie directement ; pour les autres agents il place le texte sur la ligne d'invite. Les brouillons persistent après redémarrage, et Rich Input s'efface automatiquement lors des demandes d'autorisation.\n- **Mentionner un fichier (`@`) :** insère `@` dans l'invite des agents pris en charge.\n- **Transférer à un autre Agent :** démarre une nouvelle session Chat ou Terminal avec n'importe quel agent, accompagnée d'un résumé ciblé ou de la transcription complète, en laissant le volet d'origine intact.\n- **Continuer sur le téléphone :** envoie une notification à votre téléphone associé pour ouvrir exactement ce volet.\n- **Badge de boîte de réception :** un compteur passif signale les messages non lus dans la boîte de ce terminal sans injecter de texte dans le shell.\n\n## Scinder les volets\n\nOuvrez **Plus d'actions du volet** (`…`), faites un clic droit dans le volet ou passez par le menu **Terminal** pour scinder à droite, à gauche, en bas ou en haut (`Cmd+D` scinde à droite, `Cmd+Shift+D` vers le bas). `Cmd+]` et `Cmd+[` changent de volet ; `Cmd+Shift+Enter` agrandit ou réduit un volet.\n\n## Historique, commandes slash et workflows\n\nCliquez sur **Historique des commandes** ou tapez `/history` pour parcourir **historique**, **prompts**, **workflows** ou **variables d'environnement** (**Enter** insère ; `Cmd+Enter` / `Ctrl+Enter` exécute après contrôle de sécurité). Tapez `/` pour les commandes slash (`/history`, `/workflows`), `@` pour le sélecteur de mentions, ou lancez des workflows paramétrés `{{arg}}` (`Shift+Tab` passe d'un champ à l'autre). Voir [Terminal intelligent](#help/smart-terminal).\n\n## Terminal flottant, hôtes distants et Automatisations\n\n- `Cmd+Option+A` affiche ou masque un terminal flottant partagé entre tous les Espaces de travail. Voir [Hôtes distants et serveurs toujours actifs](#help/remote-hosts) pour vos machines SSH.\n- Connectez GitHub, GitLab, Linear et Jira dans **Paramètres > Sources de tâches** pour ouvrir des espaces de travail depuis vos tickets.\n- **Automatisations** exécute un prompt enregistré selon un calendrier (**Nouvelle automatisation**, **Exécuter maintenant**). Les exécutions en arrière-plan survivent aux redémarrages sur Mac et Linux.",
+      "media": {
+        "terminals-split": {
+          "alt": "Volets de terminal scindés et barre d'agent dans SleepBanana Desktop"
+        }
+      }
+    },
+    "smart-terminal": {
+      "sourceHash": "7e12ddef70ee",
+      "title": "Terminal intelligent",
+      "badge": "Outils",
+      "summary": "Utilisez le terminal structuré en local ou sur vos hôtes SSH distants pour éditer des commandes, inspecter les blocs, filtrer la sortie et corriger les erreurs avec l'IA.",
+      "keywords": [
+        "terminal intelligent",
+        "smart terminal",
+        "invite shell",
+        "terminal structuré",
+        "blocs d'exécution",
+        "éditeur unifié",
+        "filtrer la sortie",
+        "signets",
+        "coloration syntaxique",
+        "texte fantôme",
+        "corriger",
+        "sécurité",
+        "expliquer",
+        "assistant ia",
+        "suggestions",
+        "mode local uniquement",
+        "invite classique",
+        "expliquer et corriger",
+        "ssh"
+      ],
+      "body": "# Terminal intelligent\n\nDans un terminal shell Desktop, vous saisissez vos commandes dans la zone unifiée en bas de l'écran. **Enter** lance la commande ; `Shift+Enter` ajoute une ligne ; les accents et saisies IME fonctionnent naturellement. Pendant qu'une commande s'exécute, les touches lui sont transmises directement, et la zone se masque dans les outils plein écran comme `vim` ou `less`.\n\n## Écrire une commande\n\nCommandes, options et chaînes sont colorées pendant la saisie ; un soulignement rouge pointillé signale une commande inconnue. Survolez un mot pour voir son explication.\n\nAppuyez sur **Tab** pour l'autocomplétion (30 spécifications de commandes intégrées, branches Git, scripts npm, chemins et complétions natives zsh/bash). Appuyez sur **Flèche droite** en fin de ligne pour accepter les suggestions en texte fantôme. Appuyez sur **Haut** sur la première ligne ou `Ctrl+R` pour parcourir l'**Historique**.\n\n## Lire et réutiliser les blocs de commandes\n\nSous zsh (et sous bash/zsh sur vos hôtes distants connectés), chaque commande et sa sortie forment un bloc indiquant dossier, branche Git et durée. Les commandes en échec s'affichent en rouge avec leur code de sortie. Survolez un bloc pour **Copier la sortie**, **Interroger l'IA sur ce bloc** (**Expliquer et corriger** en cas d'échec), ou **Plus d'actions du bloc** (**Copier la commande**, **Copier la commande et la sortie**, **Remettre la commande dans la saisie**).\n\n`Cmd+Up` et `Cmd+Down` (`Ctrl+Shift+Up` / `Ctrl+Shift+Down` sous Windows et Linux) passent d'un bloc à l'autre ; `Cmd+C` copie le bloc sélectionné. Dans les autres shells, cliquez sur **Blocs** au-dessus de la zone pour **Copier la commande**, **Copier la sortie**, **Basculer le signet**, **Ressaisir** et **Filtrer la sortie du bloc** (**Copier la sortie filtrée**).\n\n## Terminal intelligent distant (SSH et serveurs associés)\n\nLa zone de saisie unifiée, le suivi de dossier (`cd`), la complétion Tab et **Demander à l'IA de corriger** fonctionnent aussi sur les serveurs distants associés et les sessions SSH. Les commandes IA distantes subissent un contrôle de sécurité prudent avant exécution. Voir [Hôtes distants et serveurs toujours actifs](#help/remote-hosts).\n\n## Poser une question depuis l'invite\n\nFormulez une question en langage courant dans l'une des neuf langues prises en charge. Vérifiez l'indicateur **IA** / **Shell** sous la zone (`Cmd+I` sur Mac, `Alt+I` ailleurs pour basculer ; préfixez par `! ` pour forcer le mode Shell).\n\n## Vérifier la réponse et corriger les échecs\n\nChaque commande proposée porte un badge de sécurité : **Lecture seule**, **Modifie l'état**, **Dangereux** (double confirmation requise) ou **Copie seule**. Cliquez sur **Modifier** pour l'examiner dans la zone d'abord, ou **Exécuter** pour la lancer. Appuyez deux fois sur **Esc** en moins d'une seconde pour interrompre une réponse en cours.\n\nLes corrections de faute de frappe (comme `gti status`) apparaissent juste sous la zone ; appuyez sur `Ctrl+Enter` pour accepter. Cliquez sur **Expliquer et corriger** sur un bloc rouge ou appuyez sur `Cmd+Shift+L` (`Ctrl+Shift+L`) pour joindre la dernière erreur à une question IA.\n\n## Réglages et invite classique\n\nChoisissez votre **Fournisseur pour les questions dans le terminal** dans **Paramètres > Agents et fournisseurs > Détails** (ou activez le **Mode local uniquement** dans **Paramètres > Terminal > Assistant IA**). **Paramètres > Terminal** regroupe **Blocs d'exécution structurés**, **Compositeur unifié**, **Aide IA intégrée au terminal**, **Suggestions passives d'erreurs à distance** (désactivées par défaut) et **Saisie intelligente**. Cliquez sur **Invite classique** ou tapez `/classic` pour revenir à tout moment à votre invite habituelle (**Compositeur structuré** la rétablit).",
+      "media": {
+        "smart-terminal-blocks": {
+          "alt": "Terminal intelligent SleepBanana affichant des blocs de commandes structurés et leur sortie"
+        }
+      }
+    },
+    "app-store": {
+      "sourceHash": "4336a34558d4",
+      "title": "App Store",
+      "badge": "Applis",
+      "summary": "Installez, mettez à jour, restaurez et supprimez des applis signées, outils IA locaux (2md, Search), DiskPilot, modèles Factory, modèles d'agents et Mes Apps.",
+      "keywords": [
+        "app store",
+        "boutique",
+        "sleepbananas",
+        "applis",
+        "applications",
+        "installer",
+        "mettre à jour",
+        "rétablir",
+        "supprimer",
+        "modèles",
+        "blender",
+        "wordcraft",
+        "solidcraft",
+        "2md",
+        "search",
+        "vérification",
+        "pilotes ia",
+        "mes apps",
+        "modèles d'agents",
+        "mini-applis"
+      ],
+      "body": "# App Store\n\nLa **Boutique d'applis SleepBanana** dans Desktop vous permet d'installer des applications auditées (comme **DiskPilot**, **2md**, **Search**, **WordCraft**, **SolidCraft**, **Blender**, Visual Studio Code et Zed), des **Modèles Factory**, des **Modèles d'agents**, **Mes Apps** et des applis web depuis un catalogue signé sur sleepbananas.com. Les nouvelles applis apportent leur logo, leurs captures et leur fiche traduite sans nécessiter de mise à jour de Desktop.\n\n[Où Chat, Mail et Files conservent vos données](#help/peer-data)\n\n## Ouvrir l'App Store\n\nCliquez sur **Applications** en bas de la barre latérale, sur **Toutes les applis > Obtenir plus d'applis** en haut à gauche, ou sur **Paramètres > Général > Ouvrir les applis**. Parcourez six onglets : **Découvrir**, **Installés**, **Modèles Factory**, **Modèles d'agents**, **Mes Apps** et **Personnalisé**, ou cherchez par nom ou par extension (par exemple `.docx`).\n\n## Chat, Mail et Files\n\nDans un espace de travail local, un badge de téléchargement ouvre la fiche correspondante. Choisissez **Détails > Lire le guide de l'appli**, puis **Installer** et **Ouvrir**. **Indisponible** n'a pas le même sens que **Non installé**.\n\n## Installer, mettre à jour, restaurer et désinstaller\n\n1. Ouvrez les **Détails** d'une appli pour consulter sa version, sa taille par architecture, ses permissions, ses types de fichiers et son historique d'audit.\n2. Cliquez sur **Installer** (Desktop vérifie les empreintes SHA-256 et Gatekeeper / Apple Team ID sous macOS avant activation).\n3. Ouvrez vos fichiers via **Ouvrir dans** (ou **Ouvrir l'appli web** pour les applis web). Cliquez sur **Actualiser le catalogue** pour chercher des mises à jour auditées, **Rétablir la version précédente** dans **Installés** pour revenir en arrière, ou **Désinstaller** pour retirer l'appli.\n\nLe catalogue est signé cryptographiquement : Desktop refuse les catalogues expirés ou altérés et bloque les versions révoquées. Les entrées marquées **En attente d'audit** restent en lecture seule jusqu'à la fin de l'examen.\n\n## Pilotes IA\n\nOperator peut travailler dans de nombreuses applications pour vous. Le guide [Operator dans vos applications](#help/operator-apps) dans Desktop explique comment. Activez ou désactivez cette option avec **AI Driver: On** et **AI Driver: Off**. Les applications ajoutées manuellement peuvent ouvrir des fichiers, mais pas exécuter d'outils IA.\n## Modèles Factory et Modèles d'agents\n\nDans **Modèles Factory**, cliquez sur **Utiliser la Factory** et vérifiez **Vérifier et appliquer** avant de cliquer sur **Appliquer la Factory** (les fichiers existants ne sont jamais écrasés). Voir [Démarrer un projet avec une Factory](#help/project-factories). Dans **Modèles d'agents**, cliquez sur **Aperçu et installer** ; ces modèles s'installent toujours en pause.\n\n## Mes Apps\n\n**Mes Apps** liste les petites applis et connecteurs créés dans `~/.sleepbanana/my-apps`. Cliquez sur **Analyser le dossier** pour détecter les nouveaux. Chaque appli démarre en **Consentement en attente** jusqu'à votre clic sur **Approuver et activer** et indique exactement quels hôtes web et agents elle peut joindre. Toute modification du code déclenche **Nouveau consentement requis**. **Révoquer** désactive une appli ; **Retirer** supprime ses données.\n\nLes applis JavaScript (niveau 2) tournent dans un bac à sable WASI isolé sur Mac et Linux x64, sans accès direct aux fichiers, au réseau ni aux clés brutes. Les agents les construisent et les testent avec `sleepbanana app build`, `app check` et `app run`.\n\n## Modifier un fichier depuis l'extension navigateur\n\nLorsque l'extension est reliée à Desktop, **Modifier dans** dans la visionneuse ouvre le fichier dans l'application par défaut définie dans Desktop.",
+      "media": {
+        "app-store-discover": {
+          "alt": "Catalogue Découvrir de l'App Store SleepBanana avec applications signées et commandes d'installation"
+        },
+        "app-store-my-apps": {
+          "alt": "Onglet Mes Apps montrant l'état du consentement et les connecteurs d'agents en bac à sable"
+        }
+      }
+    },
+    "operator-apps": {
+      "sourceHash": "7ce7dc0dde73",
+      "title": "Operator dans vos applications",
+      "badge": "Apps",
+      "summary": "Laissez Operator rédiger des lettres, créer des présentations et dessiner dans de vraies applications de l'App Store, tout en contrôlant ce qu'il peut modifier.",
+      "keywords": [
+        "operator",
+        "app store",
+        "lettre",
+        "présentation",
+        "logo",
+        "dessin",
+        "pdf",
+        "wordcraft",
+        "autorisation",
+        "autoriser dans ce projet",
+        "cette fois uniquement",
+        "piloter applications"
+      ],
+      "body": "# Operator dans vos applications\n\nOperator peut travailler dans de vraies applications de l'[App Store](#help/app-store) : rédiger une lettre, concevoir une présentation, dessiner un logo, retoucher une image ou créer un modèle 3D.\n\n## Demander un résultat\n\n1. Ouvrez un chat Operator dans votre projet.\n2. Indiquez ce que vous souhaitez, par exemple : \"Dessine un logo, insère-le dans une lettre et une présentation, puis enregistre les deux en PDF.\"\n\nVous n'avez pas besoin d'ouvrir les applications. Operator lance celles dont il a besoin en arrière-plan, vérifie son travail et le corrige. S'il manque une application adaptée, il vous indique laquelle installer.\n\nLe chat affiche un aperçu du résultat. Le bouton en dessous ouvre le document dans l'application réelle afin de poursuivre manuellement.\n\n## Votre autorisation\n\nOperator peut consulter les fichiers du projet sans demander. Avant la première modification dans une application, SleepBanana ouvre une fenêtre dédiée :\n\n- **Not now** ne modifie rien.\n- **Only this time** autorise uniquement cette modification.\n- **Allow in this project** s'applique à tous les chats de ce projet jusqu'à la fermeture de SleepBanana.\n\nChaque application et chaque projet dispose de sa propre demande. Après une mise à jour de l'application, SleepBanana redemande. Les scripts Blender demandent à chaque fois en affichant tout le script.\n\n## Ce qu'une application peut atteindre\n\nLorsque des agents travaillent dans une application, elle n'accède qu'aux fichiers de ce projet et n'a pas accès à Internet. Les outils qui répondraient en votre nom ou utiliseraient des services payants ne sont pas proposés aux agents.\n\n## Bon à savoir\n\n- Fermer un chat fait perdre le travail non enregistré dans ses applications. Demandez d'abord à Operator d'enregistrer.\n- Le même fichier est ouvert dans la fenêtre de l'application ? Fermez-le d'abord ou demandez à Operator d'enregistrer sous un nouveau nom.\n- PdfCraft, SoundCraft et GridCraft ne peuvent être ouverts que par vous : les agents ne peuvent pas y travailler.\n- Pour bloquer les agents dans une application, ouvrez sa fiche dans l'App Store et choisissez **AI Driver: Off**. Cela révoque aussi votre autorisation.",
+      "media": {
+        "operator-apps-wordcraft": {
+          "alt": "Éditeur de documents WordCraft dans SleepBanana Desktop avec le pilote IA d'Operator"
+        }
+      }
+    },
+    "app-bar": {
+      "sourceHash": "e9d9d609e965",
+      "title": "Vos applis en haut à gauche",
+      "badge": "Applis",
+      "summary": "Basculez entre Projets, Chat, Mail, Files, Idées et DiskPilot, choisissez les icônes affichées dans la barre et capturez vos idées pour vos agents.",
+      "keywords": [
+        "barre d'applis",
+        "toutes les applis",
+        "dans la barre",
+        "obtenir plus d'applis",
+        "haut à gauche",
+        "icônes",
+        "changer d'appli",
+        "masquer une appli",
+        "idées",
+        "nouvelle idée",
+        "statuts des espaces de travail"
+      ],
+      "body": "# Vos applis en haut à gauche\n\nLa première rangée en haut à gauche rassemble vos applications : **Projets**, **Chat**, **Mail**, **Files**, **Idées** et, une fois installé, **DiskPilot**. Cette rangée reste au même endroit dans chaque appli, pour passer de l'une à l'autre en un clic. Survolez une icône pour voir son nom. Les compteurs sur Chat et Mail indiquent vos messages non lus.\n\n## Choisir ce qui figure dans la barre\n\n1. Cliquez sur **Toutes les applis** au bout de la rangée.\n2. Cliquez sur un nom pour ouvrir l'application.\n3. Utilisez le bouton sous **Dans la barre** pour afficher ou masquer son icône. Une appli masquée reste installée et accessible dans **Toutes les applis**.\n4. **Obtenir plus d'applis** ouvre l'[App Store](#help/app-store).\n\n## La seconde rangée appartient à Projets\n\n**Projets**, **Fichiers** et **Plan** apparaissent sous les applis, avec **Modifications** dans un dépôt Git. Ici, **Fichiers** affiche les fichiers de votre Espace de travail. [SleepBanana Files](#help/sleepbanana-files) dans la première rangée sert à envoyer des fichiers à vos contacts.\n\n**Statuts des espaces de travail…** se trouve dans le menu d'options de la liste des projets. Voir [Projets et espaces de travail](#help/projects-workspaces).\n\n## Collecter des idées\n\n**Idées** conserve vos pistes jusqu'au moment d'y travailler.\n\n1. Cliquez sur l'ampoule, puis sur **Nouvelle idée**.\n2. Écrivez ou dictez-la. Ajoutez des photos et fichiers de moins de 30 Mo chacun.\n3. Quand vous êtes prêt, choisissez **Démarrer**, puis un projet et un agent. Votre idée devient le premier message envoyé à l'agent.\n\nAucune IA ne lit une idée avant son démarrage. **Démarré** et **Non démarré** filtrent la liste, et chaque idée indique ce que fait son agent.\n\n## Travailler avec un agent\n\nOperator peut ouvrir chaque appli pour vous et afficher ou masquer des icônes. Demandez par exemple : \"Ouvre DiskPilot\" ou \"Masque Mail dans la barre\".",
+      "media": {
+        "app-bar-launcher": {
+          "alt": "Barre d'applications et lanceur d'espaces de travail de SleepBanana Desktop"
+        }
+      }
+    },
+    "diskpilot": {
+      "sourceHash": "b6692a24a1e5",
+      "title": "DiskPilot",
+      "badge": "Applis",
+      "summary": "Visualisez ce qui remplit votre disque, analysez en arrière-plan, comparez deux analyses d'un dossier et mettez à la Corbeille ce qui ne sert plus.",
+      "keywords": [
+        "diskpilot",
+        "espace disque",
+        "disque plein",
+        "stockage",
+        "nettoyer",
+        "libérer de l'espace",
+        "gros fichiers",
+        "analyser",
+        "relancer l'analyse",
+        "corbeille",
+        "évolution",
+        "accès complet au disque",
+        "analyse seule"
+      ],
+      "body": "# DiskPilot\n\nDiskPilot montre ce qui occupe de l'espace sur votre ordinateur et vous aide à faire le tri. Il fonctionne sur Mac et Linux, sans IA et sans internet. Il ne lit que les noms et les tailles, jamais le contenu de vos fichiers.\n\nInstallez-le une fois depuis l'[App Store](#help/app-store). Son icône rejoint alors vos autres [applis en haut à gauche](#help/app-bar).\n\n## Analyser un disque ou un dossier\n\n- **Un disque :** choisissez **Tous les disques**, puis **Analyser** à côté du disque.\n- **Un dossier :** cliquez sur **+** et sélectionnez le dossier.\n\nVous pouvez passer à autre chose pendant l'analyse : elle tourne en arrière-plan, une fine barre sous l'icône indique sa progression et une notification prévient quand elle se termine. **Arrêter** interrompt l'analyse en laissant un résultat précédent intact.\n\nSur Mac, DiskPilot ignore les dossiers protégés comme Documents et Mail tant que l'**Accès complet au disque** n'est pas activé pour SleepBanana. Cette autorisation vaut pour toute l'app, terminaux et agents inclus. **Non visible pour cette analyse** indique le volume manquant.\n\n## Lire le résultat\n\nLes anneaux et la liste affichent les mêmes données, des plus gros éléments aux plus petits. Cliquez sur un élément pour voir sa taille, ouvrez un dossier pour descendre d'un niveau et utilisez **Retour** ou le fil d'Ariane pour remonter. **Révéler dans le Finder** (**Afficher dans Fichiers** sur Linux) ouvre son emplacement. **Analyser le dossier en entier** mesure un dossier précis dans le détail.\n\n## Voir ce qui a grossi\n\nRelancez l'analyse d'un dossier avec **Analyser à nouveau**, puis ouvrez **Évolution**. **Comparer avec** sélectionne l'analyse précédente. **Mesurer une exécution** compare un dossier avant et après le travail d'un agent. La vue Évolution fonctionne pour les dossiers, pas pour des disques entiers.\n\n## Faire du ménage\n\n1. Glissez des fichiers ou dossiers vers le bas de la page, ou survolez un élément et appuyez sur **C**.\n2. Vérifiez la liste et choisissez **Déplacer vers la Corbeille…**.\n3. Confirmez. L'espace se libère lorsque vous videz la Corbeille ; d'ici là, tout reste récupérable.\n\nDiskPilot refuse les éléments à risque : fichiers système, dossier personnel, mots de passe et clés, éléments modifiés après l'analyse, ainsi que projets contenant du travail sans copie ailleurs. Un message explique pourquoi. **Analyse seule** identifie un disque consultable mais non nettoyable, par exemple en lecture seule.\n\n## Où sont conservés vos résultats\n\nLes résultats restent dans la liste à gauche (un par disque ou dossier, jusqu'aux 12 plus récents), y compris après redémarrage. Ils sont protégés localement par une clé dans le trousseau du système ; sans trousseau, ils durent jusqu'à la fermeture de SleepBanana.\n\n- **Supprimer le résultat** dans le menu d'une ligne efface un résultat.\n- Pour un dossier, **Historique et confidentialité** propose **Mémoriser les totaux par catégorie sur cet appareil** (pour comparer plus tard) et **Oublier les mesures**.\n- Désinstaller DiskPilot efface toutes ses données conservées. Vos fichiers restent intacts.\n\n## En parler à votre agent\n\n**Poser une question à ce sujet…** transmet à votre agent un court résumé, une seule fois, après votre validation. Operator peut ouvrir DiskPilot, mais vous seul pouvez lancer une analyse ou envoyer un élément à la Corbeille.",
+      "media": {
+        "diskpilot-size": {
+          "alt": "Anneaux de stockage DiskPilot et vue triée par taille de dossier dans SleepBanana Desktop"
+        }
+      }
+    },
+    "peer-data": {
+      "sourceHash": "7df2a0e20492",
+      "title": "Où Chat, Mail et Files conservent vos données",
+      "badge": "Confidentialité",
+      "summary": "Ce qui reste sur votre ordinateur, comment fonctionnent les boîtes de dépôt et connexions directes, et où vivent les comptes e-mail connectés.",
+      "keywords": [
+        "pair-à-pair",
+        "p2p",
+        "décentralisé",
+        "où sont mes données",
+        "boîte de dépôt",
+        "meshnet home",
+        "connexions directes",
+        "se connecter directement aux contacts",
+        "introducteur",
+        "annuaire public",
+        "adresse internet",
+        "confidentialité mail",
+        "gmail",
+        "outlook",
+        "imap",
+        "smtp",
+        "auto-hébergé",
+        "sauvegarde"
+      ],
+      "body": "# Où Chat, Mail et Files conservent vos données\n\n[SleepBanana Chat](#help/sleepbanana-chat), [SleepBanana Mail](#help/sleepbanana-mail) et [SleepBanana Files](#help/sleepbanana-files) échangent messages, courriers et fichiers entre les installations SleepBanana de chaque personne. Chaque appli s'installe séparément depuis l'[App Store](#help/app-store). Fermer un onglet ne désinstalle pas l'appli.\n\n## Ce qui reste sur cet ordinateur\n\nVos contacts, messages Chat, courriers, **Messages enregistrés**, **Brouillons** locaux, **Mes dossiers** et fichiers reçus dans **Fichiers partagés** sont stockés dans votre profil SleepBanana sur cet ordinateur.\n\n- Désinstaller une appli via **Installés** → **Désinstaller** conserve vos données enregistrées sur cet ordinateur.\n- SleepBanana ne maintient aucune sauvegarde cloud de ces éléments. Pensez à sauvegarder votre ordinateur vous-même.\n- Supprimer une appli ou un contact n'efface pas les copies déjà reçues par une autre personne.\n\n## Où patientent les éléments quand un ordinateur est éteint\n\nQuand l'ordinateur d'un contact est éteint, messages, courriers et fichiers attendent dans sa boîte de dépôt jusqu'à ce que son SleepBanana la relève.\n\nPar défaut, vos éléments attendent dans la boîte de dépôt SleepBanana lorsque votre ordinateur est éteint.\n\nVous pouvez aussi héberger votre propre boîte sur un serveur ou un ordinateur allumé en permanence (par exemple un Mac toujours actif) :\n\n1. Lancez `meshnet home` sur cette machine, puis créez un code à usage unique avec `meshnet home code`.\n2. Dans la barre latérale de Chat, Mail ou Files, ouvrez **Contacts** puis descendez jusqu'à **Boîte de dépôt**.\n3. Collez le code dans **Code de votre propre boîte** et choisissez **Se connecter**.\n\nVos contacts apprennent automatiquement la nouvelle adresse, et SleepBanana continue de vérifier l'ancienne boîte pour les éléments déjà en transit. Pour revenir en arrière à tout moment, choisissez **Utiliser la boîte SleepBanana** sous **Contacts** → **Boîte de dépôt**.\n\n## Connexions directes\n\nQuand les deux ordinateurs sont allumés, messages, courriers et fichiers circulent directement entre eux sans passer par une boîte de dépôt.\n\nSous **Contacts** → **Boîte de dépôt**, l'option **Se connecter directement aux contacts** est activée par défaut. Les connexions directes exposent votre adresse internet aux ordinateurs de vos contacts ainsi qu'à un annuaire public qui aide vos contacts à vous joindre. Désactivez **Se connecter directement aux contacts** pour faire transiter messages, courriers et fichiers par votre boîte de dépôt.\n\nLes appels peuvent tout de même se connecter directement lorsque cette option est désactivée : l'ordinateur de votre correspondant peut alors voir votre adresse internet.\n\n## Comment deux ordinateurs se trouvent\n\nPour établir une connexion directe sur internet, SleepBanana s'appuie sur deux intermédiaires. Tous deux voient votre adresse internet, mais aucun message, courrier ni fichier ne transite par eux.\n\n- **L'introducteur** est un serveur SleepBanana qui aide uniquement deux ordinateurs à se localiser.\n- **L'annuaire public** appartient au réseau BitTorrent. Votre ordinateur y dépose une entrée que seuls vos contacts peuvent ouvrir.\n\n## Comptes e-mail connectés (Gmail, Outlook et IMAP/SMTP)\n\nLes comptes ajoutés sous **Comptes e-mail** dans **SleepBanana Mail** restent hébergés chez leur fournisseur ou sur votre propre serveur de messagerie.\n\n- Pour **Gmail** et **Outlook**, vous vous connectez dans votre navigateur ; SleepBanana ne conserve que le jeton de session sur cet ordinateur.\n- Pour les autres comptes IMAP/SMTP ajoutés via **Ajouter un compte e-mail**, votre mot de passe reste sur cet ordinateur et n'est envoyé qu'à votre serveur de messagerie.\n- Les brouillons locaux enregistrés pour un compte connecté restent sur cet ordinateur.\n- Les e-mails envoyés passent par votre fournisseur et s'enregistrent dans votre dossier Envoyés ; le fournisseur du destinataire peut en garder une copie.\n- Choisissez **Déconnecter** dans l'en-tête d'un compte pour le dissocier et supprimer ses données de connexion de cet ordinateur.\n\nConsultez l'[App Store](#help/app-store) pour installer ou retirer une application."
+    },
+    "extension-mobile": {
+      "sourceHash": "53379e8fe6f0",
+      "title": "Utiliser Desktop et l'extension navigateur ensemble",
+      "badge": "Synchro",
+      "summary": "Comment l'extension navigateur se relie à SleepBanana Desktop sur le même ordinateur et ce que cette liaison apporte.",
+      "keywords": [
+        "extension",
+        "desktop",
+        "associer",
+        "connecter",
+        "ensemble",
+        "synchronisation",
+        "transfert",
+        "modifier dans",
+        "dossiers google drive",
+        "mobile"
+      ],
+      "body": "# Utiliser Desktop et l'extension navigateur ensemble\n\nL'extension navigateur et SleepBanana Desktop fonctionnent chacun de leur côté. Lorsqu'ils tournent sur le même ordinateur, l'extension se relie automatiquement à Desktop sans code ni compte.\n\nPour utiliser votre téléphone avec SleepBanana (associé à un ordinateur ou de façon autonome pour Chat, Mail et les appels), voir [SleepBanana Mobile](#help/mobile-companion).\n\n## Relier l'extension à Desktop\n\n1. Installez SleepBanana Desktop et ouvrez-le une fois : Desktop enregistre sa propre connexion auprès de vos navigateurs.\n2. Ouvrez un fichier dans l'extension navigateur.\n3. Regardez la pastille **Desktop** dans la barre supérieure de l'extension : son point passe au vert dès que la liaison est prête.\n\nL'extension vérifie la présence de Desktop au démarrage du navigateur, au retour sur la fenêtre et toutes les quelques minutes. Si le point reste gris, vérifiez que Desktop est ouvert puis rechargez l'onglet.\n\n## Ce qu'apporte la liaison\n\nCliquez sur la pastille **Desktop** pour accéder aux outils Desktop :\n\n- **Ouvrir le fichier dans Desktop** ou **Ouvrir un dossier**\n- **Rechercher dans les connaissances**\n- **Interroger l'assistant** et **Enregistrer une note**\n- **Lancer un workflow**\n\nDans la visionneuse de fichiers, **Modifier dans** ouvre un fichier local dans l'appli par défaut définie dans Desktop. Voir [App Store](#help/app-store).\n\nLe menu de la barre d'outils affiche aussi **Agents qui ont besoin de vous** lorsqu'un agent IA de Desktop attend votre décision (**Autoriser une fois**, **Refuser** ou **Répondre**).\n\n## Ouvrir un dossier Google Drive depuis Desktop\n\nDans la boîte **Ouvrir** de Desktop, choisissez **Google Drive**. Desktop liste vos dossiers via l'extension associée en utilisant l'accès Drive de ce profil navigateur. Choisissez un dossier, cliquez sur **Se connecter** et approuvez la demande pour ajouter un projet Drive qui s'ouvrira dans votre navigateur.\n\n## Partager Projets et Espaces de travail\n\nDesktop et l'extension partagent une liste unique de Projets et d'Espaces de travail dans `~/.sleepbanana/workspaces.json` via le [Local Bridge](#help/local-bridge). Voir [Projets et espaces de travail](#help/projects-workspaces).\n\n## Desktop ou Local Bridge ?\n\nVous n'avez pas besoin des deux :\n\n- **Desktop** apporte à l'extension les outils Desktop décrits ci-dessus.\n- **Le Local Bridge** permet à l'extension d'enregistrer sur place, chercher dans des dossiers, utiliser Git et lancer des outils IA locaux même quand Desktop est fermé. Voir [Local Bridge](#help/local-bridge).",
+      "media": {
+        "ext-desktop-sync": {
+          "alt": "Extension navigateur SleepBanana connectée à Desktop avec actions rapides"
+        }
+      }
+    },
+    "built-in-browser": {
+      "sourceHash": "81ddd544b350",
+      "title": "Navigateur intégré, 2md et Recherche IA",
+      "badge": "Web",
+      "summary": "Consultez vos docs et serveurs locaux dans Desktop, convertissez n'importe quelle page ou fichier en Markdown propre avec 2md et lancez des recherches web IA sourcées.",
+      "keywords": [
+        "navigateur",
+        "navigateur intégré",
+        "2md",
+        "vers markdown",
+        "page vers markdown",
+        "search",
+        "recherche ia",
+        "recherche web",
+        "réponses sourcées",
+        "fonds d'écran",
+        "demander à un agent",
+        "bouton accueil"
+      ],
+      "body": "# Navigateur intégré, 2md et Recherche IA\n\nSleepBanana Desktop intègre un onglet navigateur à côté de votre code, de vos fichiers et de vos discussions, avec **2md** et **Search** directement dans la barre du navigateur et accessibles à tous vos agents.\n\n## Ouvrir et personnaliser le navigateur intégré\n\nAppuyez sur `Cmd+Shift+B` (Mac) ou `Ctrl+Shift+B` (Windows et Linux) pour ouvrir un onglet navigateur.\n\n- Utilisez la barre d'adresse pour ouvrir vos serveurs de dev locaux (`localhost`), votre documentation ou vos applis web.\n- Cliquez sur l'icône **Accueil** dans la barre d'outils pour revenir à l'écran d'accueil du navigateur depuis une page web, Search ou 2md.\n- Choisissez un fond d'écran personnalisé sur l'écran d'accueil du navigateur pour adapter votre espace.\n- Utilisez **Demander à un agent** dans la barre d'outils pour envoyer la page ouverte à un agent, lancer **Page vers Markdown (2md)** sur la page active, ou lancer une **Recherche IA** à son sujet.\n\n## Convertir des pages et fichiers avec 2md\n\n**SleepBanana 2md** transforme des pages web, petits sites et fichiers locaux (PDF, Word, Excel, CSV, HTML, images et audio) en Markdown propre et structuré grâce à votre propre IA connectée.\n\n1. Installez **2md** une fois depuis l'[App Store](#help/app-store).\n2. Cliquez sur l'icône **2md** dans la barre du navigateur pour convertir la page ouverte sur place, ou collez une URL ou déposez un fichier local.\n3. Copiez le Markdown obtenu ou enregistrez-le directement dans votre Espace de travail actif.\n\nDans l'extension navigateur, utilisez **Enregistrer la page en Markdown** lorsque vous êtes relié à Desktop ou au Local Bridge.\n\n## Obtenir des réponses sourcées avec Search\n\n**SleepBanana Search** explore le web et compose une réponse appuyée sur des sources vérifiables grâce à votre propre fournisseur IA (aucun compte de recherche SleepBanana requis).\n\n1. Installez **Search** une fois depuis l'[App Store](#help/app-store).\n2. Cliquez sur l'icône **Search** dans la barre du navigateur ou ouvrez-le depuis l'écran d'accueil pour approfondir un sujet ou vérifier un point de la page ouverte.\n\n## Disponible pour Operator, les agents et le CLI\n\nUne fois installés, **2md** et **Search** sont automatiquement disponibles dans Operator, toutes les discussions IA, les Bots et le CLI `sleepbanana` (`sleepbanana 2md` et `sleepbanana search`). Ils tournent en local sur le runtime Node embarqué, sans aucun processus en arrière-plan au repos. Voir [SleepBanana CLI](#help/sleepbanana-cli)."
+    },
+    "madagascar-guard": {
+      "sourceHash": "8bb61c458a27",
+      "title": "Madagascar Guard",
+      "badge": "Protection",
+      "summary": "Ajoutez un bouclier local facultatif qui contrôle les actions risquées des agents IA, demande une confirmation matérielle et ajoute un arrêt d'urgence mobile.",
+      "keywords": [
+        "madagascar",
+        "madagascar guard",
+        "guard",
+        "bouclier de sécurité",
+        "consultatif",
+        "appliqué",
+        "arrêt d'urgence",
+        "kill switch",
+        "présence humaine",
+        "touch id",
+        "médiation",
+        "sécurité"
+      ],
+      "body": "# Madagascar Guard\n\n**Madagascar Guard** est un bouclier de sécurité facultatif et 100 % local, écrit en Rust, qui surveille les actions risquées des agents dans SleepBanana Desktop et sur vos appareils mobiles associés. Il est disponible sur Mac et Linux (pas encore inclus sous Windows).\n\n## Trois modes de fonctionnement\n\nConfigurez Madagascar Guard dans **Paramètres > Sécurité** (ou lors de la prise en main initiale) :\n\n- **Désactivé (par défaut) :** totalement inactif, ne lance aucun processus en arrière-plan et consomme 0 % de CPU et 0 Mo de RAM.\n- **Consultatif :** inspecte les actions sensibles des agents (commandes shell, écritures de fichiers, appels d'applis externes, actions Bridge et accès aux identifiants) et vous avertit sans bloquer votre flux habituel.\n- **Appliqué :** intercepte chaque action sensible avant exécution. Les raccourcis enregistrés du type \"autoriser dans ce projet\" sont suspendus afin que chaque écriture ou action à haut risque exige votre validation explicite.\n\n## Confirmation matérielle de présence humaine\n\nChanger de mode (par exemple désactiver le mode Appliqué) et approuver une action à haut risque peuvent exiger une vérification matérielle du système (comme Touch ID ou le mot de passe système sur Mac) afin qu'une injection de prompt ou un script indésirable ne puisse pas affaiblir votre protection en silence.\n\n## Protection mobile et arrêt d'urgence\n\nQuand Madagascar Guard est actif sur votre ordinateur, vous pouvez enregistrer la clé matérielle de votre téléphone associé dans **Paramètres > Sécurité** pour :\n\n- Recevoir des alertes d'approbation sans métadonnées sur votre téléphone (les détails sensibles ne transitent pas par les relais de notification et ne se chargent qu'au toucher).\n- Déclencher un arrêt instantané **Arrêter tous les agents** depuis votre téléphone si un agent se comporte de façon anormale loin de votre bureau.\n\nLorsque Guard est sur **Désactivé**, la section Guard reste automatiquement masquée sur mobile.\n\n## Ce qui reste privé\n\nMadagascar Guard tourne strictement sur votre ordinateur. Les décisions de politique, journaux d'audit et clés d'appareils enregistrés ne quittent jamais vos appareils.",
+      "media": {
+        "madagascar-security-audit": {
+          "alt": "Vue de politique de sécurité et d'audit SleepBanana pour les actions des agents"
+        }
+      }
+    },
+    "calls-voice": {
+      "sourceHash": "32a906df5b33",
+      "title": "Appels et dictée vocale locale",
+      "badge": "Voix",
+      "summary": "Passez des appels audio et vidéo avec partage d'écran entre Desktop, iPhone et Android, et dictez vos notes et prompts localement sur votre appareil.",
+      "keywords": [
+        "appels",
+        "appel audio",
+        "appel vidéo",
+        "partage d'écran",
+        "dictée",
+        "dictée vocale",
+        "voix",
+        "microphone",
+        "transcription",
+        "whisper",
+        "maintenir pour parler",
+        "relais d'appel"
+      ],
+      "body": "# Appels et dictée vocale locale\n\nSleepBanana réunit les appels audio et vidéo directs avec vos contacts et une dictée vocale rapide sur l'appareil pour rédiger prompts, notes et cartes de tableau.\n\n## Appels audio et vidéo\n\nAppelez tout contact ajouté dans **Contacts** de [SleepBanana Chat](#help/sleepbanana-chat) depuis Desktop, iPhone/iPad ou Android :\n\n1. Ouvrez la conversation d'un contact dans **SleepBanana Chat**.\n2. Cliquez sur l'icône **Appel vocal** ou **Appel vidéo** dans l'en-tête.\n3. Pendant l'appel, coupez ou activez micro et caméra, basculez entre caméra avant et arrière sur mobile, ou partagez votre écran depuis Desktop.\n\nSur Android et iPhone, les appels actifs affichent des commandes claires (dont **Raccrocher** sur les écrans verrouillés pris en charge) et se libèrent aussitôt l'appel terminé.\n\nLes appels se connectent directement entre vos appareils quand c'est possible et passent par le relais d'appel SleepBanana lorsqu'un pare-feu empêche la connexion directe. Notez qu'un appel direct peut exposer votre adresse internet à l'appareil de votre correspondant même si **Se connecter directement aux contacts** est désactivé. Voir [Où Chat, Mail et Files conservent vos données](#help/peer-data).\n\n## Dictée vocale locale\n\nParlez au lieu de taper dans n'importe quelle zone de discussion IA, Rich Input, Idées ou carte de tableau :\n\n1. Ouvrez **Paramètres > Voix** dans Desktop (ou les réglages vocaux de l'extension navigateur) pour télécharger une seule fois un modèle vocal sur l'appareil.\n2. Cliquez sur le bouton micro ou appuyez sur `Cmd+E` (Mac) / `Ctrl+E` (Windows et Linux) pour commencer à dicter.\n3. Choisissez entre le mode **Bascule** (un clic pour démarrer, un second pour arrêter) et le mode **Maintenir pour parler** dans **Paramètres > Voix**.\n\n## Confidentialité vocale\n\nLorsque la dictée sur l'appareil est activée dans Desktop, l'audio est transcrit localement sur votre ordinateur sans aucun envoi dans le cloud. Si vous sélectionnez un service de transcription en ligne dans l'extension ou les Paramètres, l'audio est envoyé uniquement au service choisi. Voir [Confidentialité et sécurité](#help/privacy-security)."
+    },
+    "mobile-companion": {
+      "sourceHash": "986de68bf7e6",
+      "title": "SleepBanana Mobile",
+      "badge": "Mobile",
+      "summary": "Associez votre iPhone ou téléphone Android à votre ordinateur, poursuivez vos discussions en déplacement, capturez des Idées hors ligne et utilisez Chat, Mail et les appels en autonomie.",
+      "keywords": [
+        "mobile",
+        "téléphone",
+        "iphone",
+        "ipad",
+        "android",
+        "associer un appareil",
+        "connecter un ordinateur",
+        "continuer sur le téléphone",
+        "téléphone autonome",
+        "idées",
+        "à vous de jouer",
+        "profil",
+        "avatars"
+      ],
+      "body": "# SleepBanana Mobile\n\nSleepBanana Mobile (iPhone, iPad et Android) vous permet de garder la main sur vos projets où que vous soyez et de continuer à échanger avec vos contacts même lorsque votre ordinateur est éteint.\n\n## Associer votre téléphone à un ordinateur\n\n1. Dans Desktop, ouvrez **Paramètres > Mobile** et choisissez **Associer un appareil**.\n2. Sur votre téléphone, choisissez **Connecter un ordinateur** et suivez l'appairage pour confirmer les mots de vérification identiques.\n3. Par défaut, **Accès direct au réseau local** est désactivé afin que Desktop n'ouvre aucun port réseau en écoute.\n\nVous pouvez aussi associer votre téléphone à un serveur distant toujours actif pour garder vos projets accessibles même ordinateur portable fermé. Voir [Hôtes distants et serveurs toujours actifs](#help/remote-hosts).\n\n## Continuer sur le téléphone\n\nCliquez sur l'icône **Continuer sur le téléphone** dans la barre inférieure de n'importe quel Chat IA ou Terminal d'agent de Desktop. SleepBanana envoie une notification à votre téléphone associé ; touchez-la pour ouvrir directement ce fil ou ce volet précis.\n\n## Travailler sur vos projets et répondre dans À vous de jouer\n\nOuvrez **Projets** sur votre téléphone pour naviguer entre **Operator**, **Terminal**, **Modifications**, **Fichiers** et **Web** dans vos espaces de travail ouverts. Dès qu'un agent attend une validation ou une réponse, **À vous de jouer** vous le signale aussitôt pour répondre ou autoriser une fois depuis votre téléphone. Vous pouvez aussi consulter vos Bots et l'état en lecture seule de **Mes Apps**.\n\n## Capturer des Idées hors ligne\n\nOuvrez **Idées** sur votre téléphone pour écrire ou dicter vos pensées et joindre des photos, même sans connexion internet. Les notes non envoyées restent marquées **Brouillon**. Quand vous êtes prêt, choisissez un projet et un agent pour lui transmettre l'idée comme premier message. Aucune IA ne lit une idée avant que vous ne la démarriez.\n\n## Utiliser votre téléphone de façon autonome (Chat, Mail et appels)\n\nDans **Chat** ou **Mail** sur un téléphone associé, choisissez **Utiliser ce téléphone en autonomie** et confirmez le code à 8 chiffres sur Desktop (**Lier**). Le téléphone copie vos contacts et messages récents, puis fait fonctionner Chat, Mail et les [appels audio/vidéo](#help/calls-voice) même ordinateur éteint. Gérez les téléphones liés à tout moment sous **Contacts > Vos appareils**.\n\n## Profil et diagnostics intégrés\n\nChoisissez un pseudo local et un avatar (200 choix) dans **Paramètres > Profil** ; les deux restent sur vos appareils. Sous **Paramètres > Aide**, utilisez **Problèmes courants** et **Vérifier la connexion** hors ligne à tout moment pour diagnostiquer l'appairage ou le réseau.",
+      "media": {
+        "mobile-pairing-screen": {
+          "alt": "Écran d'appairage de SleepBanana Mobile pour connecter un ordinateur"
+        },
+        "mobile-projects-screen": {
+          "alt": "Écran Projets de SleepBanana Mobile affichant les espaces de travail, agents et modifications"
+        },
+        "mobile-ideas-screen": {
+          "alt": "Écran Idées de SleepBanana Mobile pour capturer des pensées hors ligne"
+        }
+      }
+    },
+    "bots-rooms": {
+      "sourceHash": "3d0b00c7a256",
+      "title": "Bots, mémoire et salons",
+      "badge": "Bots",
+      "summary": "Confiez un rôle précis à un rédacteur et un relecteur, choisissez qui peut répondre et vérifiez un bot avant de le laisser tourner.",
+      "keywords": [
+        "bots",
+        "soul.md",
+        "memory.md",
+        "mention uniquement",
+        "planification",
+        "importer un bot",
+        "nouveau salon",
+        "mémoire du bot",
+        "modèles",
+        "en pause",
+        "salons"
+      ],
+      "body": "# Bots, mémoire et salons\n\nUn bot est un rôle réutilisable, pas le service d'IA lui-même. C'est un [fournisseur d'agent](#help/agents-providers) qui exécute le travail. [SleepBanana Chat](#help/sleepbanana-chat) est une messagerie distincte. Un nom sur un tableau n'est pas automatiquement un bot actif.\n\n## Donner une mission claire à chaque bot\n\n1. Ouvrez **Bots** en bas de la barre latérale. Choisissez **Nouveau Bot et modèles**. Lisez le modèle avant de le retenir et vérifiez s'il s'agit d'un modèle signé ou local. Vous pouvez aussi rédiger vos propres instructions.\n2. Commencez avec un rédacteur et un relecteur. Par exemple, donnez à Robin ce brief : \"Écris deux phrases pour le client. Nomme la personne qui agit ensuite. N'envoie rien.\" Confiez à June un autre rôle : \"Trouve une source pour chaque date. Cite-la. Signale tout point non confirmé.\"\n3. Si le bot tourne déjà, choisissez d'abord **Pause**. Dans **Détails**, ouvrez **Soul** pour vérifier son identité et ses consignes. Dans **Mémoire**, relisez le contexte enregistré. Gardez les faits du projet séparés des consignes permanentes. Ne stockez jamais de mots de passe dans l'un ou l'autre.\n4. Sous **Outils**, contrôlez le moteur, le modèle et la règle d'approbation. Choisissez **Aucun outil** pour une tâche purement rédactionnelle lorsque c'est disponible. Ouvrez **Planification** pour vérifier les déclenchements ; laissez-la vide pour un usage à la demande. Une planification requiert un nom, une récurrence et un prompt : vérifiez la récurrence réelle, pas seulement son titre.\n\n## Donner un lieu au passage de relais\n\nChoisissez **Nouveau salon**, nommez-le et sélectionnez les membres. Laissez **Laisser tous les membres répondre sans @mention** désactivé afin d'interpeller des membres précis. Vérifiez les noms puis choisissez **Créer un salon**.\n\nDans **Salons**, ouvrez le salon. Quand il affiche **@mention uniquement**, choisissez **Demander à Robin** ou tapez l'identifiant d'un membre. Essayez ce brouillon :\n\n> @robin Rédige deux lignes à partir des notes de lancement. @june Quelles promesses manquent de source ?\n\nUn brouillon ne lance aucune exécution. Envoyer vers un fournisseur connecté peut engendrer des coûts. Fournissez les notes utiles et vérifiez d'abord l'audience, le fournisseur et les permissions. Un salon ne garantit pas un ordre séquentiel : si June doit vérifier le texte exact de Robin, attendez le brouillon puis citez-le dans une requête séparée. Comparez la réponse aux fichiers sources ; vous seul décidez quoi publier.\n\n## Importer un brief existant\n\nDans **Importer un Bot**, choisissez une source ou collez des instructions, puis cliquez sur **Prévisualiser l'import**. Vérifiez le nom, la cible et les éléments ignorés. Quittez sans enregistrer si quelque chose cloche. Ne choisissez **Confirmer l'import (en pause)** que si vous souhaitez garder le bot. Relisez instructions, mémoire et outils avant de cliquer sur **Reprendre**.\n\n## Si un bot ne répond pas\n\nVérifiez la règle de réponse du salon et l'orthographe de son identifiant. Sélectionnez le bot pour contrôler s'il est en pause, relié à un fournisseur fonctionnel ou en attente de votre décision. Consultez **Exécutions** avant de relancer ; ne soumettez pas un doublon pendant qu'une tâche est en cours.",
+      "media": {
+        "bots-rooms-view": {
+          "alt": "Salon Bots de SleepBanana réunissant plusieurs rôles IA collaborant ensemble"
+        }
+      }
+    },
+    "friday-launch": {
+      "sourceHash": "8e2b59798820",
+      "title": "Peut-on promettre vendredi ?",
+      "badge": "Essai",
+      "summary": "Transformez une question de lancement en décision vérifiée grâce au tableau d'exemple, aux notes de réunion et au suivi. Sans modèle ni compte.",
+      "keywords": [
+        "lancement vendredi",
+        "launch-board.md",
+        "projet d'exemple",
+        "point client",
+        "tracker.csv",
+        "date de lancement",
+        "essai sans ia"
+      ],
+      "body": "# Peut-on promettre vendredi ?\n\nUne annonce est attendue. Le guide est prêt. Cela suffit-il pour promettre au client un lancement vendredi ? Vérifiez-le sans rien envoyer.\n\n## Ouvrir l'exemple\n\n1. Tant que vous êtes en ligne, rendez-vous sur sleepbanana.com/#factory et téléchargez l'exemple Friday (en anglais). Vous pourrez ensuite travailler hors ligne. Décompressez-le avant d'ouvrir le tableau. Prenez une copie propre si vous voulez déplacer des cartes et gardez tout le dossier `friday-update` intact.\n2. **Dans l'extension :** activez l'accès aux fichiers locaux, puis ouvrez `boards/launch-board.md` dans le navigateur. Voir [Ouvrir des fichiers locaux](#help/open-local-files). Lire un fichier ne donne pas automatiquement le droit de l'enregistrer.\n3. **Dans Desktop :** utilisez **Ajouter un projet** pour ouvrir le dossier extrait. Sélectionnez son espace de travail, ouvrez **Tableaux** et choisissez le tableau de lancement. Si vous avez un kit plus ancien, placez `launch-board.md` dans un dossier `boards` à la racine du projet puis rouvrez Tableaux.\n\n## Trouver qui peut répondre\n\n1. **Tableau** regroupe les tâches par statut. Trois des neuf cartes sont terminées. Repérez l'annonce sous **À faire**. Qui attend ?\n2. Passez en vue **Flux d'agents**. Les mêmes cartes sont rangées par responsable. Cherchez Sam et Maya : ce sont des exemples d'attribution, pas la preuve qu'une IA a tourné.\n3. Ouvrez la carte concernant la confirmation de date. Comparez sa description avec `meeting-notes.md` et la date de lancement dans `tracker.csv`. Les deux sources concordent : vendredi a été proposé, jamais confirmé.\n\n## Rédiger une réponse défendable\n\nRédigez deux phrases dans une nouvelle note. Indiquez ce qui est prêt et nommez la prochaine personne qui agit. Par exemple : \"Le guide de bienvenue est prêt. Maya confirmera la date de lancement avant que Sam envoie l'annonce.\"\n\nComparez votre formulation avec `example-update.md`. Une date proposée est utile ; une promesse engage autrement. Si vous utilisez [Operator](#help/operator-ai), demandez-lui de citer la ligne exacte qui appuie chaque affirmation. Vérifiez vous-même les citations avant de partager. Ni l'exemple ni le tableau n'envoient l'annonce.\n\n## Déjà hors ligne sans le ZIP ?\n\nVous pouvez quand même pratiquer l'exercice. Copiez ces faits dans une note : \"Lea : guide de bienvenue prêt. Maya : vendredi proposé, non validé. Sam : prêt à envoyer.\" Rédigez le point client. Vérifiez que seul le guide est déclaré prêt et que Maya est nommée pour confirmer la date. Téléchargez l'exemple plus tard pour le tableau et le suivi.\n\n## Adapter ce schéma à vos projets\n\nPour une proposition, remplacez par le brief client, la liste des livrables et une date de validation. Pour une mise en production, remplacez le suivi par les résultats de tests et reliez le changement à une carte de revue. Gardez la décision visible sur le [tableau](#help/boards-ai-team), avec les pièces justificatives dans le projet.",
+      "media": {
+        "friday-board-view": {
+          "alt": "Tableau d'exemple du lancement vendredi avec cartes, responsables et colonnes de statut"
+        }
+      }
+    },
+    "sleepbanana-mail": {
+      "sourceHash": "542d77762ea8",
+      "title": "SleepBanana Mail",
+      "badge": "Mail",
+      "summary": "Envoyez des courriers à vos contacts SleepBanana ou connectez Gmail, Outlook et d'autres comptes e-mail IMAP/SMTP.",
+      "keywords": [
+        "sleepbanana mail",
+        "mail",
+        "courrier",
+        "e-mail",
+        "nouveau courrier",
+        "boîte de réception",
+        "envoyés",
+        "brouillons",
+        "enregistrer le brouillon",
+        "comptes e-mail",
+        "gmail",
+        "outlook",
+        "imap",
+        "smtp",
+        "ajouter un compte e-mail",
+        "paramètres du serveur"
+      ],
+      "body": "# SleepBanana Mail\n\n**SleepBanana Mail** réunit deux types de courriers dans un même onglet : les courriers échangés avec vos contacts SleepBanana et vos comptes e-mail Internet habituels.\n\nSélectionnez **SleepBanana Mail** dans la première rangée de la barre latérale. Si un badge de téléchargement apparaît, ouvrez-le dans l'[App Store](#help/app-store), consultez **Détails**, choisissez **Installer**, puis **Ouvrir**.\n\n[Où Chat, Mail et Files conservent vos données](#help/peer-data)\n\n## Envoyer un courrier à un contact SleepBanana\n\nLes contacts sont partagés avec [Chat](#help/sleepbanana-chat) et [Files](#help/sleepbanana-files). Ajoutez d'abord un contact sous **Contacts** dans la barre latérale avec **Inviter quelqu'un**, ou collez un lien dans **Coller un lien d'invitation** puis cliquez sur **Ajouter**.\n\n1. Choisissez **Nouveau courrier**.\n2. Choisissez un contact dans **À**, indiquez un **Objet** et rédigez votre **Message**.\n3. Cliquez sur **Envoyer**.\n\nLes courriers reçus apparaissent dans **Boîte de réception**, et ceux envoyés dans **Envoyés**. Sélectionnez un courrier puis **Marquer comme lu** ou **Marquer comme non lu** pour changer son état.\n\nDans **Envoyés**, chaque message affiche son statut : **en attente d'envoi** tant qu'il reste sur votre ordinateur, aucune mention supplémentaire une fois parti, **distribué** dès que le SleepBanana du destinataire l'a reçu, **lu** quand il le marque comme lu, ou **envoi impossible** si la boîte de dépôt l'a refusé. Décochez **Envoyer des accusés de lecture** dans **Contacts** pour désactiver les accusés de lecture ; les accusés de réception restent toujours envoyés.\n\nOuvrez **Brouillons**, choisissez **Nouveau brouillon** puis **Enregistrer le brouillon** pour garder des notes non envoyées sur cet ordinateur.\n\n## Sur votre téléphone\n\nUne fois votre téléphone lié (voir [Utiliser votre téléphone en autonomie](#help/sleepbanana-chat)), les courriers de vos contacts SleepBanana arrivent sur votre téléphone même lorsque cet ordinateur est éteint, et vous pouvez écrire depuis le téléphone. Les comptes e-mail connectés restent sur cet ordinateur.\n\n## Connecter Gmail ou Outlook\n\n1. Sous **Comptes e-mail** dans la barre latérale de Mail, sélectionnez **Gmail** ou **Outlook**.\n2. Saisissez votre **Adresse e-mail** et choisissez **Se connecter via votre fournisseur**.\n3. Terminez la connexion dans votre navigateur. SleepBanana ne demande jamais votre mot de passe.\n\nUne fois connecté, cliquez sur **Ouvrir la boîte** ou **Envoyé**. Naviguez entre **Boîte de réception**, **Envoyés**, **Brouillons**, **Indésirables** et **Corbeille**. Utilisez **Nouvel e-mail** ou **Répondre**, **Enregistrer le brouillon** pour garder un brouillon local sur cet ordinateur, et **Vérifier l'e-mail** avant envoi. Cliquez sur **Déconnecter** dans l'en-tête du compte pour le dissocier.\n\n## Connecter un autre compte e-mail (IMAP et SMTP)\n\nVous pouvez connecter jusqu'à 20 comptes IMAP/SMTP : iCloud, Yahoo, GMX, Fastmail, messagerie d'entreprise ou domaine personnel.\n\n1. Sous **Comptes e-mail**, choisissez **Ajouter un compte e-mail**.\n2. Saisissez votre **Adresse e-mail** et votre **Mot de passe**, puis cliquez sur **Se connecter**. Certains fournisseurs (comme iCloud ou Yahoo) demandent un mot de passe d'application créé dans les réglages de votre compte.\n3. SleepBanana détecte automatiquement les paramètres serveur. S'ils sont introuvables ou à ajuster, ouvrez **Paramètres du serveur** et remplissez **Nom d'utilisateur**, **Serveur entrant (IMAP)**, **Serveur sortant (SMTP)** et **Port**.\n\nUne fois relié, vous accédez à **Boîte de réception**, **Envoyés**, **Brouillons**, **Indésirables** et **Corbeille**, et pouvez répondre, écrire et enregistrer des brouillons locaux. Les e-mails envoyés sont aussi copiés dans votre dossier Envoyés.\n\nLes comptes e-mail connectés restent hébergés chez leur fournisseur. Voir [Où Chat, Mail et Files conservent vos données](#help/peer-data).",
+      "media": {
+        "mail-mobile-view": {
+          "alt": "Vue de la boîte de réception SleepBanana Mail sur mobile"
+        }
+      }
+    },
+    "sleepbanana-chat": {
+      "sourceHash": "dbd2247a176f",
+      "title": "SleepBanana Chat",
+      "badge": "Chat",
+      "summary": "Ajoutez des contacts avec un lien d'invitation, lancez des discussions directes ou de groupe et lisez les statuts de distribution.",
+      "keywords": [
+        "sleepbanana chat",
+        "chat",
+        "contacts",
+        "inviter quelqu'un",
+        "lien d'invitation",
+        "messages directs",
+        "groupes",
+        "nouveau groupe",
+        "accusés de lecture",
+        "en attente d'envoi",
+        "distribué",
+        "lu",
+        "boîte de dépôt",
+        "téléphone",
+        "vos appareils"
+      ],
+      "body": "# SleepBanana Chat\n\nUtilisez **SleepBanana Chat** pour échanger avec des contacts qui utilisent aussi SleepBanana. Sélectionnez **SleepBanana Chat** dans la première rangée de la barre latérale. Si un badge de téléchargement s'affiche, ouvrez-le dans l'[App Store](#help/app-store), vérifiez **Détails**, choisissez **Installer**, puis **Ouvrir**.\n\n[Où Chat, Mail et Files conservent vos données](#help/peer-data)\n\n## Ajouter un contact dans Contacts\n\nLes contacts sont partagés entre Chat, [Mail](#help/sleepbanana-mail) et [Files](#help/sleepbanana-files).\n\n1. Ouvrez **Contacts** dans la barre latérale. Au premier usage, saisissez **Votre nom** et cliquez sur **Enregistrer**.\n2. Cliquez sur **Inviter quelqu'un**, puis **Copier**. Envoyez ce lien à une seule personne : chaque lien est à usage unique et valable 3 jours.\n3. Pour accepter le lien d'une autre personne, ouvrez **Contacts**, collez-le dans **Coller un lien d'invitation** et cliquez sur **Ajouter**. Dès que son ordinateur se connecte, vous apparaissez mutuellement dans vos contacts.\n\nVous pouvez **Renommer** ou **Retirer** un contact dans **Contacts** à tout moment.\n\n## Démarrer une conversation\n\nSélectionnez un contact sous **Messages directs** dans la barre latérale. Saisissez votre texte dans le champ du bas et cliquez sur **Envoyer**.\n\nUtilisez **Messages enregistrés** et **Enregistrer la note** pour des notes qui restent uniquement sur cet ordinateur.\n\n## Créer un groupe\n\n1. Dans **Contacts**, cliquez sur **Nouveau groupe**.\n2. Saisissez un **Nom du groupe** et cochez de 1 à 31 contacts.\n3. Cliquez sur **Créer le groupe**.\n\nLe groupe apparaît sous **Groupes** dans la barre latérale. Tous les membres peuvent s'écrire entre eux, même s'ils n'étaient pas contacts auparavant : le créateur les présente. Seul le créateur peut modifier le nom du groupe ou la liste des membres.\n\n## Signification des statuts de distribution\n\nLes libellés apparaissent à côté de **Vous** sur vos messages envoyés :\n\n- **en attente d'envoi** : le message est encore sur votre ordinateur (par exemple hors ligne). **Contacts** indique aussi combien d'éléments attendent d'être envoyés.\n- Aucun libellé après **Vous** (envoyé) : le message a quitté votre ordinateur vers celui du contact ou sa boîte de dépôt.\n- **distribué** : le SleepBanana du destinataire l'a reçu. En groupe, un compteur s'affiche (par ex. `distribué à 2 sur 3`). Les accusés de réception sont toujours envoyés.\n- **lu** : le destinataire a ouvert la conversation. En groupe, un compteur s'affiche (par ex. `lu par 2 sur 3`).\n- **envoi impossible** : la boîte de dépôt a définitivement refusé le message.\n\nPour ne plus envoyer d'accusés de lecture, décochez **Envoyer des accusés de lecture** dans **Contacts**. Les accusés de réception restent envoyés.\n\n## Quand l'autre ordinateur est éteint\n\nQuand les deux ordinateurs sont allumés et que **Se connecter directement aux contacts** est activé, les messages circulent directement entre eux. Si l'autre machine est éteinte ou injoignable directement, les messages attendent dans la boîte de dépôt du contact jusqu'à ce que son SleepBanana la relève. Voir [Où Chat, Mail et Files conservent vos données](#help/peer-data) pour changer de boîte ou régler les connexions directes sous **Boîte de dépôt**.\n\n## Utiliser votre téléphone en autonomie\n\nOuvrez Chat ou Mail sur l'app mobile pendant que votre téléphone est associé à cet ordinateur, puis choisissez **Utiliser ce téléphone en autonomie**. Les deux appareils affichent le même code à 8 chiffres : vérifiez qu'il correspond et cliquez sur **Lier** sur l'ordinateur. Le téléphone copie vos contacts et messages récents, puis maintient Chat et Mail actifs même ordinateur éteint. Ce que vous envoyez d'un appareil apparaît sur l'autre, et vos contacts ne voient qu'une seule personne. Les notifications affichent seulement \"Nouveau message\" ou \"Nouveau courrier\", sans expéditeur ni contenu ; touchez-les pour ouvrir.\n\n**Contacts → Vos appareils** sur l'ordinateur liste vos téléphones liés. **Retirer** cesse d'envoyer les nouveaux messages vers un téléphone et le dissocie ; ce qui s'y trouve déjà y reste.\n\n## Chat, discussion IA ou salon de bots ?\n\n- **SleepBanana Chat** sert à discuter avec de vrais contacts (et garder des notes locales dans **Messages enregistrés**).\n- Une nouvelle discussion avec un [fournisseur d'IA](#help/agents-providers) interroge un modèle IA dans un espace de travail.\n- Un salon dans **Bots** fait collaborer des agents IA persistants. Voir [Bots, mémoire et salons](#help/bots-rooms).",
+      "media": {
+        "chat-mobile-view": {
+          "alt": "Vue des conversations directes et de groupe dans SleepBanana Chat"
+        }
+      }
+    },
+    "sleepbanana-files": {
+      "sourceHash": "a3ffd26cae92",
+      "title": "SleepBanana Files",
+      "badge": "Fichiers",
+      "summary": "Envoyez des fichiers jusqu'à 100 Mo à vos contacts SleepBanana, ouvrez les fichiers reçus dans le Finder et distinguez cette appli de l'onglet Fichiers du projet.",
+      "keywords": [
+        "sleepbanana files",
+        "fichiers partagés",
+        "envoyer un fichier",
+        "choisir un fichier",
+        "afficher dans le finder",
+        "mes dossiers",
+        "nouveau dossier",
+        "limite de taille",
+        "100 mo",
+        "onglet fichiers"
+      ],
+      "body": "# SleepBanana Files\n\nSleepBanana Desktop propose deux vues de fichiers distinctes :\n\n- L'onglet **Fichiers** à côté de **Projets**, dans la deuxième rangée de la barre latérale, affiche les fichiers sur disque de votre espace de travail actif.\n- **SleepBanana Files**, à côté de Chat et Mail dans la première rangée, envoie des copies de fichiers à vos contacts SleepBanana et liste vos envois et réceptions.\n\nSi **SleepBanana Files** affiche un badge de téléchargement, ouvrez-le dans l'[App Store](#help/app-store), vérifiez **Détails**, cliquez sur **Installer**, puis **Ouvrir**.\n\n[Où Chat, Mail et Files conservent vos données](#help/peer-data)\n\n## Envoyer un fichier à un contact\n\nLes contacts sont partagés avec [Chat](#help/sleepbanana-chat) et [Mail](#help/sleepbanana-mail). Ajoutez d'abord le contact sous **Contacts** avec **Inviter quelqu'un**, ou collez un lien dans **Coller un lien d'invitation** puis cliquez sur **Ajouter**.\n\n1. Dans **SleepBanana Files**, choisissez **Envoyer un fichier…**.\n2. Sélectionnez un contact dans **À**.\n3. Cliquez sur **Choisir un fichier…** et sélectionnez un fichier sur votre ordinateur.\n\nSleepBanana envoie une copie indépendante de ce fichier au contact. L'entrée s'affiche dans **Fichiers partagés** avec **Vous** et le nom du destinataire.\n\n## Limite de taille\n\nChaque fichier peut peser jusqu'à 100 Mo. Les fichiers volumineux sont découpés en morceaux pendant le transfert puis réassemblés sur l'ordinateur du destinataire. Les fichiers de plus de 100 Mo sont refusés.\n\n## Ce que voit le destinataire\n\nUne fois le transfert terminé, le fichier apparaît dans la liste **Fichiers partagés** du destinataire avec votre nom, le nom du fichier et sa taille.\n\n- Les copies reçues sont enregistrées sur l'ordinateur du destinataire.\n- Cliquez sur **Afficher dans le Finder** sur un fichier reçu pour ouvrir son dossier sur le disque.\n- **Afficher dans le Finder** n'apparaît que sur les fichiers reçus, pas sur ceux que vous avez envoyés.\n- Envoyer un fichier en fait une copie ponctuelle. Modifier, déplacer ou supprimer votre original ne modifie pas la copie du destinataire.\n\nSi l'ordinateur du destinataire est éteint au moment de l'envoi, le fichier attend dans sa boîte de dépôt jusqu'à ce que son SleepBanana le récupère. Quand les deux ordinateurs sont allumés et que les connexions directes sont activées, le transfert se fait directement entre eux.\n\n## Dossiers locaux\n\nSous **Mes dossiers**, vous pouvez classer votre propre liste dans **SleepBanana Files** avec **Nouveau dossier** (saisissez un **Nom du dossier** et cliquez sur **Créer**) et **Renommer** (saisissez un **Nouveau nom** puis **Renommer**). Ces dossiers existent uniquement dans SleepBanana et non dans le Finder.\n\nSi vous cherchez les fichiers d'un projet de code ou de documents, revenez à l'onglet **Fichiers** de votre espace de travail dans la barre latérale. Voir [Projets et espaces de travail](#help/projects-workspaces)."
+    },
+    "project-factories": {
+      "sourceHash": "e60446460f87",
+      "title": "Démarrer un projet avec une Factory",
+      "badge": "Factories",
+      "summary": "Montez une proposition, une revue budgétaire ou une évolution logicielle sans concevoir votre organisation de zéro.",
+      "keywords": [
+        "software factory",
+        "modèles factory",
+        "dossier de départ",
+        "gestion de projet",
+        "proposition commerciale",
+        "base de recherche",
+        "rapport d'écart",
+        "compiler et tester",
+        "relire un patch"
+      ],
+      "body": "# Démarrer un projet avec une Factory\n\nUne Factory est un kit de démarrage de projet. Elle fournit une arborescence, un tableau initial et des consignes écrites. Ce n'est pas un agent en cours d'exécution : ouvrir un modèle ne lance aucune commande et n'accomplit pas le travail automatiquement.\n\n## Choisir un modèle et sa destination\n\n- **Depuis le site web :** sur sleepbanana.com/store/, choisissez une Factory dotée d'un ZIP de départ. Extrayez-le dans un nouveau dossier. Lisez `README.md`, `CHARTER.md` et le tableau dans `boards/`. Les fichiers de départ sont en anglais. Vous pouvez ouvrir chaque fichier dans l'extension navigateur sans installer d'autre application.\n- **Depuis Desktop :** sélectionnez un espace de travail, ouvrez **App Store > Modèles Factory** et examinez le modèle. Cliquez sur **Utiliser la Factory**. Dans **Vérifier et appliquer**, contrôlez l'espace cible, les fichiers et les conflits éventuels. Gardez une copie à part de votre travail existant. Ne cliquez sur **Appliquer la Factory** que si vous voulez ajouter les fichiers proposés.\n- **Vous avez déjà un projet ?** Essayez d'abord le modèle dans un dossier séparé, puis ne copiez que ce qui vous sert. Une Factory structure un projet ; un **Modèle d'agent** définit un rôle. Aucun bot n'est nécessaire pour utiliser une Factory.\n\n## Rédiger une proposition\n\nChoisissez le modèle bureautique. Copiez `docs/BRIEF-TEMPLATE.md` et renseignez l'audience, la décision attendue, le responsable et l'échéance. Travaillez dans `drafts/`. N'incluez pas de dates incertaines dans vos engagements. Structurez votre brouillon Markdown avec des titres, puis choisissez **Présenter sous forme de diapositives** pour parcourir les sections sans créer un second fichier. Ne déplacez une copie validée dans `final/` qu'après relecture : un nom de dossier ne vaut pas validation.\n\n## Vérifier un budget\n\nPartez du modèle finance. Gardez l'export brut dans `inbox/`. Calculez réel moins budget pour chaque ligne et rapprochez la somme du total. Si les campagnes dépassent de 280 et que d'autres postes économisent 90, l'écart total est de +190, pas +280. Servez-vous de `templates/VARIANCE-REPORT.md` pour consigner l'écart et qui le vérifiera.\n\n## Faire une petite modification logicielle dans Desktop\n\n1. Ouvrez le tableau Software Factory en commençant par **Intake**. Remplacez les commandes d'exemple de `FACTORY.md` par des commandes vérifiées sur votre projet. N'exécutez jamais un exemple fictif.\n2. Dans **Spec**, écrivez le résultat attendu avant de coder. Pour un import de stock : une quantité à zéro doit rester zéro ; seules les données manquantes prennent la valeur par défaut.\n3. Reproduisez l'anomalie dans un test. Apportez le changement minimal dans un espace de travail séparé. Inspectez les lignes modifiées et relancez le test en vérifiant zéro, une quantité positive et une valeur absente.\n4. Enregistrez le résultat du test dans la tâche. Relisez le changement avant de passer à **Ship** : un test vert prouve un cas, il ne vaut pas feu vert de mise en production.\n\nVoir [Projets et espaces de travail](#help/projects-workspaces), [Tableaux et équipe IA](#help/boards-ai-team) et [App Store](#help/app-store).",
+      "media": {
+        "factories-catalog": {
+          "alt": "Catalogue Modèles Factory de l'App Store SleepBanana proposant des modèles d'espaces de travail prêts à l'emploi"
+        }
+      }
+    },
+    "boards-ai-team": {
+      "sourceHash": "b30a68a0d554",
+      "title": "Tableaux et équipe IA",
+      "badge": "Tableaux",
+      "summary": "Trouvez et créez des tableaux, planifiez vos cartes avec la boîte de réception et le planificateur, confiez des cartes à des coéquipiers IA et vérifiez leur travail.",
+      "keywords": [
+        "tableaux",
+        "kanban",
+        "cartes",
+        "accueil du projet",
+        "nouveau tableau",
+        "créer avec l'ia",
+        "boîte de réception",
+        "planificateur",
+        "équipe ia",
+        "coéquipier",
+        "approuver et terminer",
+        "suivi de tâches",
+        "tickets"
+      ],
+      "body": "# Tableaux et équipe IA\n\nLes tableaux affichent les tâches de votre Projet sous forme de cartes déplaçables. Vous pouvez confier une carte à un coéquipier IA et contrôler son travail. Les tableaux sont de simples fichiers Markdown dans votre Projet.\n\n## Ouvrir les tableaux\n\n- **Dans Desktop :** un Projet sans onglet ouvert démarre sur **Accueil du projet**. Ouvrez **Tableaux** depuis la barre latérale ou la barre de titre. Les tableaux, la page **Équipe** et la liste des tâches s'ouvrent dans un même onglet **Tableaux**.\n- **Dans l'extension navigateur :** la page d'un dossier propose les boutons **Tableaux**, **Équipe IA** et **Revue de code**. Appuyez sur `Alt+T` (`Option+T` sur Mac) pour afficher toutes les tâches du projet en liste.\n\n## Trouver et créer des tableaux\n\nLa page Tableaux comporte **Tous**, **Épinglés** et **Connecté**. Elle répertorie les tableaux créés ou épinglés, y compris les fichiers du dossier `boards/`. Pour inclure aussi les notes ressemblant à des tableaux, chaque dossier contenant des tâches et toutes les tâches du projet, activez **Trouver les tableaux dans mes notes** dans **Vue et filtres**. Appuyez sur **B** pour changer de tableau.\n\nCliquez sur **+ Nouveau tableau** pour en créer un :\n\n- **Créer avec l'IA** : décrivez le travail et l'IA propose colonnes et premières cartes, entièrement modifiables. Nécessite une IA connectée.\n- **Tableau Markdown vierge** : un fichier de tableau vide.\n- **Depuis un dossier** : rassemble les tâches présentes dans un dossier.\n\nDesktop et l'extension partagent la liste des tableaux dans `.sleepbanana/boards.json` au sein du Projet.\n\n## Travailler sur un tableau\n\n- Ajoutez une carte via **Ajouter une carte** en bas d'une colonne, ou dictez-la. Filtrez par étiquette, personne, échéance ou priorité.\n- Le menu d'une colonne peut **Ajouter un résumé du tableau** (compteur en direct des cartes terminées et ouvertes) ou changer sa **Couleur**.\n- **Décrire une modification…** laisse l'IA modifier le tableau : vous inspectez un **Aperçu** avant de cliquer sur **Appliquer**.\n- Alternez entre **Tableau** et **Liste**. La barre inférieure ouvre la **Boîte de réception** pour capturer vite et le **Planificateur** pour les échéances. Appuyez sur **I** pour la boîte de réception.\n- Cliquez sur une carte pour l'ouvrir : détails, liste de contrôle, membres et pièces jointes d'un côté ; commentaires et activité IA de l'autre. Déposez un fichier du projet ou un lien web sur une carte pour l'attacher sans déplacer le fichier.\n\n## Travailler avec votre équipe IA\n\n1. Ouvrez la page **Équipe** (**Équipe IA** dans l'extension) et cliquez sur **Créer l'équipe**. SleepBanana propose une équipe de départ de coéquipiers IA.\n2. Attribuez une carte à un coéquipier sous **Membres**, puis cliquez sur **Démarrer** sur la carte.\n3. La carte indique ce que fait le coéquipier. S'il pose une question, cliquez sur **Répondre**. S'il demande une autorisation, choisissez **Autoriser une fois** ou **Ne pas autoriser**.\n4. À l'étape **Prêt pour vérification**, ouvrez **Ce qui a changé**. Choisissez ensuite **Approuver et terminer**, **Renvoyer** ou **Abandonner les modifications**. Même après validation, **Annuler les modifications** revient en arrière.\n\nLes réglages **Outil d'IA et sécurité** de chaque coéquipier définissent son outil IA, la façon dont il enregistre les fichiers et quand il vous consulte. Pour retirer l'équipe, cliquez sur **Retirer l'équipe** sur la page Équipe (annulable depuis Activité).\n\nDans l'extension navigateur, un coéquipier agit sur un fichier local via le [Local Bridge](#help/local-bridge) connecté, ou via un SleepBanana Desktop associé.\n\n## Outils de suivi connectés\n\n**Connecté** affiche vos tableaux GitHub, GitLab, Jira et Linear. Connectez-les dans Desktop sous **Paramètres > Sources de tâches**. L'extension les affiche via un Desktop associé. Vous pouvez y déplacer une carte et annuler le déplacement.\n\nDans Desktop, vous pouvez confier un ticket connecté à un coéquipier IA. Après validation, choisissez **Publier** pour ajouter le résumé au ticket, ou **Sauter**.",
+      "media": {
+        "boards-kanban-view": {
+          "alt": "Vue Tableaux et flux de travail de l'équipe IA dans SleepBanana"
+        }
+      }
+    },
+    "remote-hosts": {
+      "sourceHash": "9037e786210b",
+      "title": "Hôtes distants et serveurs toujours actifs",
+      "badge": "Distant",
+      "summary": "Ajoutez un hôte SSH ou un serveur distant toujours actif pour garder vos espaces de travail accessibles depuis Desktop et votre téléphone même ordinateur portable fermé.",
+      "keywords": [
+        "hôtes distants",
+        "ssh",
+        "hôtes ssh",
+        "ssh config",
+        "serveur sleepbanana distant",
+        "toujours actif",
+        "laisser en marche",
+        "mobilité",
+        "terminal ssh simple",
+        "code d'appairage",
+        "miroir node.js",
+        "noexec"
+      ],
+      "body": "# Hôtes distants et serveurs toujours actifs\n\nDans Desktop, vous pouvez travailler sur un autre ordinateur ou serveur Linux via SSH pour vos fichiers, terminaux intelligents, Git et agents. Votre code et vos fichiers restent sur cette machine.\n\n## Ajouter un hôte\n\n- Ouvrez **Paramètres > Hôtes SSH** (dans **Hôtes distants**). Cliquez sur **Ajouter un hôte** ou **Synchroniser ~/.ssh/config** (les hôtes réservés à Git comme `github.com` sont ignorés).\n- Ou cliquez sur **Ajouter un projet** dans la barre latérale et choisissez **Hôte SSH** (saisie manuelle ou **Remplir depuis ~/.ssh/config…**).\n- Pour vous associer à un SleepBanana déjà lancé sur une autre machine, choisissez **Serveur SleepBanana distant**, exécutez `sleepbanana serve --pairing-address <host>` sur cette machine, puis collez l'URL obtenue dans **Code d'appairage**.\n\n## Connecter et installer\n\nCliquez sur **Se connecter** sur la carte de l'hôte. La première fois, Desktop demande **Configurer SleepBanana sur <host> ?** et installe un petit serveur dans `~/.sleepbanana-remote` :\n\n- **Configurer et se connecter** installe le serveur puis se connecte.\n- **Terminal SSH simple** ouvre une session SSH classique sans rien installer.\n- **Annuler** s'arrête là.\n\nVotre accord est lié à cet hôte, port, utilisateur et rebond précis. Tant que l'installation dure, la carte affiche **Configuration serveur autorisée** ; cliquez sur **Révoquer** pour retirer l'accord et stopper la mise en place.\n\n## Serveurs toujours actifs (travailler depuis le téléphone, portable fermé)\n\nActivez **Laisser en marche** sur un serveur SSH pour que SleepBanana y reste actif après la fermeture de votre ordinateur portable. Associez votre téléphone à ce serveur (ou choisissez-le dans le sélecteur d'hôte mobile) pour continuer à gérer terminaux, discussions, fichiers et approbations partout. Voir [SleepBanana Mobile](#help/mobile-companion).\n\n## Gérer les hôtes\n\nLa barre d'état indique les hôtes connectés (par exemple **0/13 hôtes**). Sur une carte, choisissez **Déconnecter**, **Tester la connexion**, **Modifier…** ou **Supprimer…** (supprimer ne modifie jamais `~/.ssh/config`). Utilisez le sélecteur **Hôte** dans **Ajouter un projet** pour cibler une machine distante.\n\n## Si la connexion échoue\n\n- **Impossible de télécharger Node.js :** choisissez **Utiliser un miroir Node.js…** ou vérifiez l'accès réseau des deux machines.\n- **Dossier personnel monté avec `noexec` :** demandez à l'administrateur du serveur d'autoriser l'exécution dans `~/.sleepbanana-remote`.\n- **Hôte non pris en charge :** le message précise la cause (par exemple transfert de port SSH désactivé ou système non pris en charge).",
+      "media": {
+        "remote-hosts-orchestration": {
+          "alt": "SleepBanana Desktop travaillant simultanément sur des sessions locales et d'hôtes distants"
+        }
+      }
+    },
+    "memory-search": {
+      "sourceHash": "e2d128f50ecf",
+      "title": "Mémoire partagée et Économiseur intelligent de tokens",
+      "badge": "Mémoire",
+      "summary": "Partagez une mémoire durable entre vos outils IA, retrouvez vos notes par leur sens grâce à la recherche locale et compressez automatiquement les sorties de commande volumineuses.",
+      "keywords": [
+        "mémoire partagée",
+        "mémoire",
+        "recherche sémantique",
+        "embeddings",
+        "économiseur intelligent de tokens",
+        "headroom",
+        "compression de tokens",
+        "contexte",
+        "hooks"
+      ],
+      "body": "# Mémoire partagée et Économiseur intelligent de tokens\n\nSleepBanana aide vos agents IA à retenir le contexte d'un projet d'une session à l'autre tout en gardant des prompts légers et rapides.\n\n## Mémoire partagée des agents\n\nLorsque la mémoire partagée est activée, vos agents IA connectés (comme Claude Code, Codex et Antigravity) lisent et enrichissent un même espace local dans `~/.sleepbanana/memory/` au lieu de repartir de zéro dans chaque outil.\n\n- Vous restez maître des fichiers : consultez, modifiez ou supprimez toute entrée quand vous voulez.\n- Les agents consignent les décisions durables avec leur provenance et ne stockent jamais de secrets ni de clés API brutes dans la mémoire partagée.\n- Activez ou désactivez la mémoire partagée et les hooks d'activité par fournisseur dans **Paramètres > Agents et fournisseurs > Détails**.\n\n## Recherche sémantique locale\n\nLorsqu'une recherche par mot-clé exact passe à côté d'une note formulée autrement, la recherche **IA** dans `Cmd+Shift+F` (`Ctrl+Shift+F`) classe vos notes par sens grâce à des embeddings locaux sur l'appareil. L'indexation et la recherche tournent entièrement sur votre ordinateur, sans aucun envoi dans le cloud.\n\n## Économiseur intelligent de tokens (Headroom)\n\nLes sorties de commande volumineuses (journaux de build, traces de tests, grands listings) consomment vite la fenêtre de contexte d'une IA. L'**Économiseur intelligent de tokens** s'exécute automatiquement via les hooks d'agent pour **Claude Code**, **Antigravity** et **Codex** :\n\n- Les sorties dépassant 4 Ko sont compressées proprement avant d'entrer dans le contexte du modèle, tout en préservant mot pour mot les lignes d'erreur, chemins, empreintes et codes de sortie.\n- Les diffs (`git diff`, `gh pr diff`), lectures directes de fichiers et secrets potentiels passent sans modification.\n- Si l'agent a besoin de chaque ligne brute, une seule commande récupère aussitôt la sortie exacte mise en cache.\n\nVérifiez la couverture par fournisseur dans **Paramètres > Agents et fournisseurs > Détails**.",
+      "media": {
+        "memory-agents-view": {
+          "alt": "Vue de la mémoire partagée des agents dans SleepBanana"
+        }
+      }
+    },
+    "council": {
+      "sourceHash": "c6db0ad40538",
+      "title": "Conseil multi-modèles",
+      "badge": "Conseil",
+      "summary": "Soumettez un plan, un diff ou une décision à plusieurs modèles IA indépendants côte à côte pour éviter l'angle mort d'un seul modèle.",
+      "keywords": [
+        "conseil",
+        "council",
+        "multi-modèles",
+        "revue",
+        "délibération",
+        "second avis",
+        "validateurs",
+        "critique",
+        "comparer"
+      ],
+      "body": "# Conseil multi-modèles\n\nLe **Conseil** vous permet d'envoyer une même question, un plan d'architecture ou un diff de code à plusieurs modèles IA indépendants en parallèle, de recueillir des critiques séparées et de synthétiser la réponse la plus solide sans angle mort lié à un seul modèle.\n\n## Choisir les membres du Conseil\n\n1. Ouvrez **Paramètres > Agents et fournisseurs**.\n2. Ouvrez **Détails** sur chaque fournisseur actif que vous souhaitez intégrer au Conseil (par exemple Claude Code, Codex et Gemini/Antigravity) puis activez **Participation au Conseil**.\n3. Le Conseil n'interroge que les fournisseurs que vous avez installés, connectés et activés.\n\n## Lancer une revue du Conseil\n\n- Ouvrez **Conseil** dans votre espace de travail pour examiner des fichiers modifiés, comparer deux approches ou délibérer sur un ADR, un PRD ou un plan de migration.\n- Chaque membre examine d'abord le sujet de façon indépendante afin que l'angle d'un modèle n'influence pas les autres.\n- Lisez le verdict synthétisé, examinez les désaccords ou avis minoritaires, puis décidez ce que vous appliquez.\n\n## Coût et confidentialité\n\nChaque membre activé reçoit le prompt ou le diff soumis dans le cadre de son propre abonnement ou forfait API. Le Conseil ne modifie jamais vos fichiers automatiquement : vous examinez les constats et choisissez quoi changer.",
+      "media": {
+        "council-menu-view": {
+          "alt": "Configuration d'une revue du Conseil multi-modèles dans SleepBanana Desktop"
+        }
+      }
+    },
+    "sleepbanana-cli": {
+      "sourceHash": "288bd0ad6657",
+      "title": "SleepBanana CLI",
+      "badge": "CLI",
+      "summary": "Pilotez espaces de travail, terminaux, onglets navigateur, 2md, Search, Mes Apps et bots persistants directement depuis votre shell ou vos scripts.",
+      "keywords": [
+        "cli",
+        "sleepbanana cli",
+        "ligne de commande",
+        "sleepbanana terminal",
+        "sleepbanana worktree",
+        "sleepbanana browser",
+        "sleepbanana 2md",
+        "sleepbanana search",
+        "sleepbanana app",
+        "sleepbanana bot",
+        "sleepbanana serve",
+        "sleepbanana uninstall"
+      ],
+      "body": "# SleepBanana CLI\n\nL'outil en ligne de commande `sleepbanana` vous permet, ainsi qu'à vos agents IA, de piloter les fonctions de Desktop depuis n'importe quel terminal ou script dans le respect des mêmes limites locales de sécurité.\n\n## Espaces de travail et terminaux\n\n- Gérez projets, worktrees et espaces de travail de dossier sans quitter le shell (`sleepbanana worktree`).\n- Ouvrez, inspectez, attendez ou transférez des volets de terminal gérés par Desktop (`sleepbanana terminal`).\n- Consultez les compteurs de messages non lus des terminaux et envoyez des notifications dans la boîte de réception sans taper dans un shell actif.\n\n## Navigateur intégré, 2md et Search\n\n- Ouvrez des URL, inspectez les erreurs de console ou prenez des captures d'écran dans le navigateur intégré de SleepBanana (`sleepbanana browser`).\n- Convertissez des pages web ou fichiers locaux en Markdown avec votre propre IA (`sleepbanana 2md <url-or-path>`) et lancez des recherches web sourcées (`sleepbanana search \"<query>\"`) une fois ces applis du Store installées. Voir [Navigateur intégré, 2md et Recherche IA](#help/built-in-browser).\n\n## Mes Apps et Bots\n\n- Construisez, vérifiez et testez vos mini-applis locales dans `~/.sleepbanana/my-apps` avec `sleepbanana app build`, `sleepbanana app check` et `sleepbanana app run`.\n- Inspectez et gérez vos bots persistants avec `sleepbanana agent` (ou l'alias `sleepbanana bot`).\n\n## Serveur distant et désinstallation propre\n\n- Démarrez un hôte SleepBanana distant appairable avec `sleepbanana serve --pairing-address <host>`. Voir [Hôtes distants et serveurs toujours actifs](#help/remote-hosts).\n- Déconnectez proprement SleepBanana des outils externes avant de supprimer Desktop avec `sleepbanana uninstall`. Voir [Supprimer SleepBanana](#help/uninstall).\n\nLancez `sleepbanana --help` (ou `sleepbanana <subcommand> --help`) dans un terminal pour voir toutes les options de votre version installée."
+    },
+    "languages": {
+      "sourceHash": "fb3125df52d5",
+      "title": "Langues",
+      "badge": "Langue",
+      "summary": "Basculez Desktop, l'extension navigateur, Mobile et les guides d'aide parmi neuf langues intégrées, ou ajoutez des packs communautaires.",
+      "keywords": [
+        "langue",
+        "langues",
+        "traduction",
+        "locale",
+        "français",
+        "anglais",
+        "allemand",
+        "espagnol",
+        "japonais",
+        "coréen",
+        "chinois",
+        "portugais",
+        "polonais"
+      ],
+      "body": "# Langues\n\nSleepBanana et ses guides d'aide hors ligne sont fournis en neuf langues intégrées : English, Deutsch, Español, Français, Polski, Português (Brasil), 日本語, 한국어 et 中文 (简体).\n\n## Changer de langue dans l'extension navigateur\n\n1. Ouvrez **Paramètres > Langue**.\n2. Dans **Langue et packs de la communauté**, cliquez sur votre langue ou choisissez **Auto** pour suivre celle du navigateur (repli sur l'anglais si indisponible).\n\nVous pouvez aussi changer de langue depuis le menu **Langue** dans le menu de la barre d'outils.\n\n## Ajouter un pack de langue communautaire\n\nDes bénévoles traduisent SleepBanana dans d'autres langues au sein du catalogue public de localisation.\n\n1. Dans **Paramètres > Langue**, cliquez sur **Parcourir GitHub**.\n2. Cliquez sur **Installer** à côté d'une langue, puis sur **Basculer** pour l'activer.\n3. Cliquez sur **Retirer** sous **Packs de la communauté installés** pour désinstaller un pack, ou chargez un fichier via **Importer .json**.\n\nDans Firefox, SleepBanana demande votre accord avant de contacter GitHub. Cliquez sur **Traduire SleepBanana** pour contribuer.\n\n## Changer de langue dans Desktop\n\n1. Ouvrez **Paramètres > Apparence** et choisissez une langue sous **Langue** (ou **Système** pour suivre votre ordinateur).\n2. Les menus, guides d'aide, Agents et fournisseurs et Autorisations système basculent immédiatement.\n3. Cliquez sur **Parcourir les langues communautaires** pour installer un pack communautaire.\n\nSur le web, changez de langue sur sleepbanana.com/help/ via le sélecteur de langue."
+    },
+    "shortcuts": {
+      "sourceHash": "80ec5b2f6a78",
+      "title": "Raccourcis clavier",
+      "badge": "Clavier",
+      "summary": "Raccourcis clavier pour Desktop, Chat, le terminal structuré, DiskPilot et l'extension navigateur sur Mac, Windows et Linux.",
+      "keywords": [
+        "raccourci",
+        "raccourcis",
+        "raccourcis clavier",
+        "clavier",
+        "touches",
+        "f6",
+        "volets",
+        "prompt stash",
+        "cmd",
+        "ctrl",
+        "alt",
+        "option"
+      ],
+      "body": "# Raccourcis clavier\n\n## Raccourcis Desktop (Mac)\n\nPersonnalisables dans **Paramètres > Raccourcis** (enregistrés dans `~/.sleepbanana/keybindings.json`). Sur Windows et Linux, remplacez `Cmd` par `Ctrl`.\n\n| Action | Mac |\n| --- | --- |\n| Aller au fichier / Nouvel espace / Changer d'espace | `Cmd+P` / `Cmd+N` / `Cmd+Shift+J` |\n| Espace 1 à 9 / Précédent et suivant | `Cmd+1..9` / `Cmd+Shift+Up/Down` |\n| Afficher ou masquer barre gauche / droite | `Cmd+B` / `Cmd+L` |\n| Explorateur / Recherche / Contrôle de source | `Cmd+Shift+E` / `Cmd+Shift+F` / `Cmd+Shift+G` |\n| Nouveau terminal / Agent par défaut / Onglet web | `Cmd+T` / `Cmd+Option+T` / `Cmd+Shift+B` |\n| Nouvel onglet / Ouvrir onglet Markdown | `Cmd+Shift+M` / `Cmd+Shift+O` |\n| Fermer / Rouvrir onglet / Onglet préc. et suiv. | `Cmd+W` / `Cmd+Shift+T` / `Cmd+Shift+[/]` |\n| Sélectionner l'onglet 1 à 9 | `Ctrl+1` à `Ctrl+9` |\n| Scinder à droite / en bas (gauche et haut via menu) | `Cmd+D` / `Cmd+Shift+D` |\n| Volet suivant / précédent / Agrandir le volet | `Cmd+]` / `Cmd+[` / `Cmd+Shift+Enter` |\n| Effacer terminal / Rich Input / Prochain agent en attente | `Cmd+K` / `Cmd+I` / `Cmd+J` |\n| Dictée vocale / Terminal flottant | `Cmd+E` / `Cmd+Option+A` |\n| Enregistrer (ou Prompt Stash dans Chat) | `Cmd+S` |\n| Rechercher / Remplacer / Aperçu Markdown / Note de revue | `Cmd+F` / `Cmd+Opt+F` / `Cmd+Shift+V` / `Cmd+Shift+A` |\n| DiskPilot : préparer un élément pour la Corbeille | `C` (en survolant l'élément) |\n| Zoom avant / arrière / réinitialiser / Aide raccourcis | `Cmd+=` / `Cmd+-` / `Cmd+0` / `Cmd+Shift+/` |\n| Réinitialisation sûre (touches par défaut, plugins coupés) | `Ctrl+Option+Shift+Esc` |\n\n### Invite du terminal\n\nLes lignes *Liste des blocs* concernent les shells autres que zsh.\n\n| Action | Mac | Windows / Linux |\n| --- | --- | --- |\n| Bloc précédent / suivant | `Cmd+Up` / `Cmd+Down` | `Ctrl+Shift+Up` / `Ctrl+Shift+Down` |\n| Copier le bloc sélectionné | `Cmd+C` | `Ctrl+Shift+C` |\n| Joindre la dernière erreur à l'IA | `Cmd+Shift+L` | `Ctrl+Shift+L` |\n| Basculer Shell / IA | `Cmd+I` | `Alt+I` |\n| Commandes récentes / Effacer l'écran | `Up` ou `Ctrl+R` / `Ctrl+L` | `Up` ou `Ctrl+R` / `Ctrl+L` |\n| Exécuter la sélection dans la recherche | `Cmd+Enter` | `Ctrl+Enter` |\n| Filtrer la sortie (*Liste des blocs*) | `Cmd+Opt+F` | `Ctrl+Shift+F` |\n| Basculer le signet (*Liste des blocs*) | `Cmd+Shift+B` | `Ctrl+Shift+B` |\n| Signet précédent / suivant (*Liste des blocs*) | `Cmd+Opt+Up` / `Cmd+Opt+Down` | `Ctrl+Shift+[` / `Ctrl+Shift+]` |\n\nDans *Liste des blocs*, `F6` / `Shift+F6` déplace le focus. `Ctrl+Enter` accepte une correction de faute ; `Tab` complète ; `Right Arrow` accepte le texte fantôme ; `Shift+Tab` parcourt les paramètres de workflow. Sur Windows/Linux, `Alt` ouvre les menus.\n\n## Raccourcis de l'extension navigateur\n\nSur Mac, `Cmd` fonctionne aussi avec `Ctrl` ; `Option` et `F2` se mettent en pause dans les champs texte.\n\n| Action | Mac | Windows / Linux |\n| --- | --- | --- |\n| Palette de commandes / Sélecteur rapide / Ouvrir | `Cmd+K` / `Cmd+P` / `Cmd+O` | `Ctrl+K` / `Ctrl+P` / `Ctrl+O` |\n| Chercher dans l'espace / Git / Paramètres / Enregistrer | `Cmd+Shift+F` / `G` / `Cmd+,` / `S` | `Ctrl+Shift+F` / `G` / `Ctrl+,` / `S` |\n| Fermer panneau / Aide / Operator | `Esc` / `?` / `Option+A` | `Esc` / `?` / `Alt+A` |\n| Dossier 1 à 9 / Précédent et suivant | `Option+1..9` / `Option+Left/Right` | `Alt+1..9` / `Alt+Left/Right` |\n| Fermer / Onglet préc. et suiv. / Renommer / Favori | `Option+W` / `[` / `]` / `F2` / `Option+B` | `Alt+W` / `[` / `]` / `F2` / `Alt+B` |\n| Rechercher-remplacer / Scinder / Historique versions | `Option+Shift+F` / `Option+\\` / `Option+H` | `Alt+Shift+F` / `Alt+\\` / `Alt+H` |\n| Tableaux / Tâches / Graphe / Diapos / Zen / Plein écran | `Option+K` / `T` / `G` / `P` / `Z` / `F` | `Alt+K` / `T` / `G` / `P` / `Z` / `F` |\n| Zoom avant / arrière / réinitialiser | `Option+=` / `-` / `0` | `Alt+=` / `-` / `0` |\n\nConfigurables dans le navigateur : Barre latérale (`Opt/Alt+Shift+B`), Thème (`+T`), Largeur (`+C`), Rechargement auto (`+R`). Diapositives : flèches/`Space`, `O` vue d'ensemble, `N` notes, `F` plein écran."
+    },
+    "privacy-security": {
+      "sourceHash": "6baa55715cea",
+      "title": "Confidentialité et sécurité",
+      "badge": "Confidentialité",
+      "summary": "Ce qui reste sur votre ordinateur, ce qui en sort et à quel moment, ainsi que les contacts dédiés.",
+      "keywords": [
+        "confidentialité",
+        "sécurité",
+        "données",
+        "télémétrie",
+        "données d'usage",
+        "analytique",
+        "local",
+        "contact",
+        "réseau",
+        "vie privée"
+      ],
+      "body": "# Confidentialité et sécurité\n\nAucun compte SleepBanana n'est nécessaire pour travailler sur vos fichiers locaux. Ouvrir un fichier local ne le téléverse jamais sur un serveur SleepBanana. SleepBanana n'envoie aucune donnée d'usage.\n\nPour Chat, Mail et Files, voir [Où Chat, Mail et Files conservent vos données](#help/peer-data). Pour le bouclier de sécurité local facultatif, voir [Madagascar Guard](#help/madagascar-guard).\n\n## Extension navigateur\n\n- Zéro télémétrie, zéro pistage et zéro publicité. Lecture, édition et recherche de fichiers locaux s'exécutent dans votre navigateur.\n- Les réglages non sensibles se synchronisent dans `~/.sleepbanana/extension/settings.json` ; aucune clé API n'y est jamais écrite.\n- Le [Local Bridge](#help/local-bridge) communique uniquement via la messagerie native du navigateur (zéro port réseau).\n- Des données ne quittent votre ordinateur que lorsque vous utilisez un service choisi : **votre fournisseur IA** (Ollama reste local ; Traylinx AI suit sa propre politique), **Google Drive** (uniquement les fichiers ouverts ou créés avec l'extension), **la saisie vocale**, ou **GitHub** pour les packs de langue communautaires.\n- Dans Firefox, SleepBanana demande votre autorisation avant de contacter un service en ligne (**Autorisations de données Firefox** dans le menu). Notice complète : sleepbanana.com/extension/privacy.html.\n\n## SleepBanana Desktop et Mobile\n\n- Desktop conserve les données partagées dans `~/.sleepbanana/` et les données d'application dans le profil du système (`~/Library/Application Support/SleepBanana` sur Mac).\n- Aucune donnée d'utilisation n'est collectée ni transmise.\n- Les rapports de plantage restent locaux sauf si vous les relisez et cliquez sur **Envoyer le rapport** (**Aide > Signaler un plantage...**). **Envoyer un commentaire** n'envoie que ce que vous écrivez et joignez (ou enregistre un rapport local dans Téléchargements via **Envoyer par e-mail**).\n- **Accès direct au réseau local** dans **Paramètres > Mobile** est désactivé par défaut : aucun port en écoute n'est ouvert.\n- Les **dossiers Google Drive** dans Desktop sont listés localement via votre extension associée et ne sont jamais accessibles aux agents.\n\nDesktop ne contacte les services SleepBanana que pour des tâches explicites :\n\n- `downloads.sleepbananas.com` pour les mises à jour et `downloads.sleepbananas.com/catalog/agents-v1.json` pour le catalogue d'agents connus (sans cookies, ni liste de vos agents, ni données de projet)\n- `sleepbananas.com` pour le catalogue signé de l'App Store et les téléchargements\n- `sleepbanana.com` pour les nouveautés, notes de version, liste de sûreté des plugins, et les commentaires ou rapports de plantage que vous choisissez d'envoyer\n- `share.sleepbanana.com` uniquement lorsque vous publiez un lien d'artefact partagé\n- la boîte de dépôt SleepBanana, l'introducteur, le relais d'appel et les services d'appairage/relais Mobile, uniquement quand vous utilisez ces fonctions\n\nLes services tiers (modèles vocaux Hugging Face, packs de langue GitHub, nodejs.org pour les [hôtes distants](#help/remote-hosts) ou votre fournisseur IA) ne sont contactés que lorsque vous les sollicitez.\n\n## Politiques et contact\n\n- Confidentialité : sleepbanana.com/privacy/ (Desktop : `/desktop/privacy.html`, Extension : `/extension/privacy.html`, Mobile : `/mobile/privacy.html`)\n- Conditions : sleepbanana.com/terms/ | Transparence IA : sleepbanana.com/ai-transparency/ | Licences : sleepbanana.com/licenses/\n- Support : support@sleepbanana.com | Confidentialité : privacy@sleepbanana.com (n'envoyez jamais de fichiers privés, clés ni mots de passe par e-mail).",
+      "media": {
+        "privacy-security-view": {
+          "alt": "Contrôles de confidentialité locale et zéro télémétrie dans SleepBanana"
+        }
+      }
+    },
+    "troubleshooting": {
+      "sourceHash": "21be138dd990",
+      "title": "Dépannage",
+      "badge": "Dépannage",
+      "summary": "Résolvez les problèmes de terminal, fichiers locaux, Local Bridge, fournisseurs, agents, Google Drive, permissions, limite de tâches et mises à jour.",
+      "keywords": [
+        "dépannage",
+        "problème",
+        "erreur",
+        "ne fonctionne pas",
+        "compositeur absent",
+        "terminal classique",
+        "support shell",
+        "corriger",
+        "support",
+        "bridge",
+        "firefox",
+        "mise à jour",
+        "aide",
+        "ollama",
+        "403",
+        "limite de workers",
+        "pression mémoire"
+      ],
+      "body": "# Dépannage\n\n## Chrome affiche \"Activer l'accès aux fichiers locaux\"\n\nCliquez sur **Ouvrir les paramètres de l'extension** (ou `chrome://extensions` > **SleepBanana > Détails**), activez **Autoriser l'accès aux URL de fichier**, puis rouvrez le fichier.\n\n## Firefox n'ouvre pas les fichiers locaux\n\nDans Firefox 153+, ouvrez **Extensions et thèmes > SleepBanana > Permissions et données**, activez **Accéder aux fichiers locaux sur votre ordinateur**, puis rouvrez le fichier.\n\n## Firefox n'ouvre que le fichier de l'onglet\n\nSans le bridge, Firefox ne lit que l'onglet ouvert. Installez le [Local Bridge](#help/local-bridge) pour chercher dans un dossier, enregistrer sur place, renommer et afficher Office/PDF/CSV.\n\n## \"Enregistrez une copie avec Enregistrer sous\" au lieu d'enregistrer\n\nChoisissez **Enregistrer sous...** pour une copie, ou installez le [Local Bridge](#help/local-bridge) pour enregistrer sur place (dans Chrome, cliquez aussi sur **Sélectionner le dossier et enregistrer**).\n\n## Le Local Bridge n'est pas connecté ou demande une mise à jour\n\n1. Ouvrez **Paramètres > Local Bridge** et cliquez sur **Revérifier la connexion au Local Bridge** (relancez l'installeur si une mise à jour est proposée).\n2. Vérifiez Node.js 18+ (`node --version`), rouvrez SleepBanana dans votre navigateur, relancez l'installeur puis redémarrez le navigateur.\n\n## \"Le Local Bridge est nécessaire pour les opérations Git\"\n\nInstallez le bridge depuis **Paramètres > Local Bridge** et vérifiez que Git est installé sur votre ordinateur.\n\n## Un Projet Desktop n'apparaît pas dans l'extension\n\nCliquez sur **Synchroniser les projets et espaces de travail** à côté de **Projets**, vérifiez **Paramètres > Local Bridge**, puis rechargez l'onglet.\n\n## Votre IA ne répond pas ou rejette la clé\n\nVérifiez fournisseur, modèle et clé API dans **Paramètres > Operator** (HTTP 401 signifie clé invalide). Vérifiez qu'Ollama ou LM Studio tourne (pour Ollama \"HTTP 403\", voir [Operator et votre IA](#help/operator-ai)). Pour un CLI, testez la commande dans un terminal.\n\n## Firefox indique \"Données non envoyées\"\n\nOuvrez **Autorisations de données Firefox** dans le menu de la barre d'outils SleepBanana, autorisez la fonction et réessayez.\n\n## Google Drive n'est pas connecté\n\nOuvrez **Paramètres > Google Drive** et cliquez sur **Connecter Google Drive** pour renouveler une session expirée.\n\n## Une mise à jour Desktop ne s'est pas installée\n\nChoisissez **SleepBanana > Rechercher les mises à jour…**, cliquez sur **Mettre à jour**, puis **Redémarrer pour mettre à jour**. Si cela échoue encore, téléchargez le dernier installeur sur sleepbanana.com/desktop/ ; vos réglages restent intacts.\n\n## Un élément de l'App Store ne peut pas s'installer\n\n**En attente d'audit** signifie que l'installation ouvrira après validation. Un message demandant de mettre le client à jour ou restaurer son état signifie qu'il faut d'abord mettre à jour Desktop.\n\n## Desktop ne détecte pas un agent installé\n\nVérifiez que le CLI fonctionne dans un terminal, puis cliquez sur **Relancer la détection** dans **Paramètres > Agents et fournisseurs** et activez-le.\n\n## \"Host worker admission denied\" ou \"Detached worker limit reached\"\n\nDesktop et l'extension partagent un plafond de tâches en arrière-plan pour préserver la réactivité. Attendez la fin d'une exécution active, fermez les terminaux inactifs ou réessayez quand la pression mémoire baisse.\n\n## Desktop demande une autorisation système\n\nOuvrez **Paramètres > Autorisations système** et cliquez sur **Corriger…** (ou suivez l'invite macOS affichée).\n\n## L'affichage Desktop se fige sur un Mac Intel\n\nDesktop utilise automatiquement OpenGL sur Mac Intel. Mettez Desktop à jour et signalez tout blocage persistant via **Aide > Signaler un plantage...**.\n\n## Le terminal Desktop affiche l'invite shell habituelle\n\nLes blocs avec en-têtes requièrent zsh (ou bash/zsh distant pris en charge) ; les autres shells listent les blocs sous **Blocs**. Les applis plein écran (`vim`, `less`) et saisies de mot de passe masquent le compositeur. Vérifiez **Paramètres > Terminal** (**Blocs d'exécution structurés**, **Compositeur unifié**, **Activer la Saisie intelligente**) ou cliquez sur **Compositeur structuré** pour quitter **Invite classique**.\n\n## Un onglet de terminal affiche un avertissement rouge\n\nLa dernière commande a quitté avec un code non nul. Survolez le bloc rouge et choisissez **Expliquer et corriger**. Voir [Terminal intelligent](#help/smart-terminal).\n\n## Contacter le support\n\nÉcrivez à support@sleepbanana.com en précisant version de l'appli, système, navigateur (pour l'extension), étapes et message d'erreur. Utilisez des fichiers d'exemple ; n'envoyez jamais de fichiers privés, clés, mots de passe, codes d'appairage ni journaux bruts."
+    },
+    "uninstall": {
+      "sourceHash": "dd4dd84ae3e9",
+      "title": "Supprimer SleepBanana",
+      "badge": "Supprimer",
+      "summary": "Déconnectez SleepBanana proprement et désinstallez l'extension navigateur, le Local Bridge ou Desktop sur Mac, Windows et Linux.",
+      "keywords": [
+        "désinstaller",
+        "supprimer",
+        "retirer",
+        "effacer",
+        "tout déconnecter",
+        "supprimer mes données",
+        "dossier de données",
+        ".sleepbanana",
+        "réinitialiser"
+      ],
+      "body": "# Supprimer SleepBanana\n\nVous pouvez retirer chaque composant séparément. Supprimer SleepBanana n'efface jamais les documents de projet stockés dans vos propres dossiers.\n\n## Déconnecter Desktop avant de désinstaller\n\nAvant de supprimer SleepBanana Desktop sur tout système :\n\n1. Ouvrez **Paramètres > IA et agents** et choisissez **Déconnecter SleepBanana de vos autres applis**, puis **Tout déconnecter** (ou lancez `sleepbanana uninstall` dans un terminal).\n2. Vérifiez le rapport récapitulatif avant de poursuivre. Le nettoyage facultatif (**Supprimer mes données**) permet d'effacer l'état de l'application tout en conservant votre mémoire partagée si vous le souhaitez.\n\n## Supprimer SleepBanana Desktop (Mac, Windows et Linux)\n\n- **macOS :** quittez SleepBanana, puis déplacez **SleepBanana** depuis **Applications** vers la Corbeille. Facultatif : déplacez aussi `~/Library/Application Support/SleepBanana` vers la Corbeille.\n- **Windows :** ouvrez **Paramètres > Applications > Applications installées**, trouvez **SleepBanana** et choisissez **Désinstaller**.\n- **Linux :** exécutez l'étape de déconnexion pour chaque utilisateur, puis retirez le paquet via votre gestionnaire (`apt`, `dnf`) ou supprimez le fichier AppImage.\n\n## Supprimer l'extension navigateur\n\nOuvrez `chrome://extensions` (Chrome, Edge, Brave, Arc, Vivaldi) ou **Extensions et thèmes** (Firefox), trouvez **SleepBanana**, puis cliquez sur **Supprimer**. Cela efface les réglages et clés de l'extension stockés dans votre profil navigateur.\n\n## Supprimer le Local Bridge\n\nExécutez `~/.sleepbanana/sleepbanana-bridge --uninstall` dans le Terminal (Windows : `\"%USERPROFILE%\\Downloads\\Install-SleepBanana-Bridge.bat\" --uninstall`). Cela retire le binaire du bridge et les déclarations navigateur sans toucher à `~/.sleepbanana/`.\n\n## Supprimer le dossier de données partagé (facultatif)\n\n`~/.sleepbanana/` stocke `workspaces.json`, `sessions/`, `memory/`, les applis du Store installées, les raccourcis et `extension/settings.json`. Sauvegardez ce que vous voulez garder, quittez Desktop et désinstallez d'abord le Local Bridge, puis déplacez `~/.sleepbanana` vers la Corbeille."
+    }
+  }
+}

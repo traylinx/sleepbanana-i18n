@@ -1,0 +1,965 @@
+{
+  "schemaVersion": 1,
+  "locale": "zh",
+  "categoryLabels": {
+    "start": "快速入门",
+    "ai": "AI、智能体与记忆",
+    "workbench": "工作台与 CLI",
+    "apps": "应用、同步与移动端",
+    "privacy": "隐私与安全",
+    "reference": "参考与故障排查"
+  },
+  "quickQuestions": [
+    "如何允许 Chrome 或 Firefox 打开我的本地文件？",
+    "项目和工作区有什么区别？",
+    "如何安装 Local Bridge 以支持就地保存和 Git 功能？",
+    "如何将对话交接给另一个智能体，或在手机上继续？",
+    "如何启用 Madagascar Guard，或查看哪些数据保留在本机？",
+    "如何使用 2md 和 Search 将网页或 PDF 转换为 Markdown？"
+  ],
+  "docs": {
+    "getting-started": {
+      "sourceHash": "49acef52d543",
+      "title": "快速入门",
+      "badge": "入门",
+      "summary": "在本地文件夹中推动项目从问题走向决策。选择浏览器扩展、桌面端或移动端，快速上手你的第一个看板。",
+      "keywords": [
+        "入门",
+        "快速入门",
+        "开始使用",
+        "安装",
+        "下载",
+        "概览",
+        "首次使用",
+        "帮助",
+        "Chrome Web Store",
+        "Firefox Add-ons"
+      ],
+      "body": "# 快速入门\n\n使用 SleepBanana 直接在文件夹中管理项目。看板展示待办事项，每项决策背后的笔记、数据和代码都保存在同一个项目中。你可以亲自完成工作，也可以请 AI 智能体协助，并在采纳前审核它们的修改。\n\n## 应该打开哪一个版本？\n\n- **浏览器扩展：** 在单个标签页中打开看板、查看电子表格或修改方案。无需先安装桌面端即可开始。\n- **桌面端：** 在 Mac、Linux 和 Windows 11（测试版）上管理多个项目、从 Factory 模板起步、将任务分配给多个智能体、运行终端并审核更改。\n- **移动端：** 与电脑配对，随时随地查看项目并审批智能体操作；支持离线记录灵感，即使电脑关机也能在手机上使用 Chat、Mail 和通话。详见 [SleepBanana 移动端](#help/mobile-companion)。\n- **不用 AI 也能体验：** 按照 [周五能按期发布吗？](#help/friday-launch) 示例操作，只需本地看板、简短笔记和进度表。无需 SleepBanana 账号；连接模型提供方完全可选，适用其各自的条款和费用。\n\n[浏览器扩展和桌面端](#help/extension-mobile) 可以在同一台电脑上协同工作。\n\n## 获取 SleepBanana\n\n- **Chrome 及其他 Chromium 内核浏览器**（Brave、Arc、Vivaldi）：前往 Chrome Web Store 获取扩展。\n- **Firefox：** 前往 Firefox Add-ons 获取扩展。\n- **桌面端：** 前往 sleepbanana.com/desktop/ 下载 Mac、Linux 或 Windows 11（测试版）安装包。详见 [安装与更新桌面端](#help/desktop-install-update)。\n\n## 从浏览器扩展开始\n\n1. 从浏览器的扩展商店安装扩展。\n2. 允许扩展打开本地文件。在 Chrome 中开启 **允许访问文件网址**；在 Firefox 中开启 **访问计算机上的本地文件**。详见 [打开本地文件](#help/open-local-files)。\n3. 将 Markdown 文件拖入浏览器窗口即可预览。按 `Cmd+O`（Mac）或 `Ctrl+O`（其他系统）可选择文件或文件夹。\n4. 可选：在 **设置** 中连接你自己的 AI。详见 [Operator 与你的 AI](#help/operator-ai)。\n5. 可选：安装免费的 [Local Bridge](#help/local-bridge)，以支持就地保存文件、搜索整个文件夹和使用 Git。\n\n## 从桌面端开始\n\n1. 首次运行时，选择已安装的智能体，按需配置本地 [语音听写](#help/calls-voice) 和 [Madagascar Guard](#help/madagascar-guard)，并在 **设置 > 个人资料** 中设置本地昵称和头像。\n2. 在侧边栏点击 **添加项目**，选择 **本地**，选中文件夹或 Git 仓库后点击 **添加项目**。\n3. 在项目名称下选择一个工作区（或按 `Cmd+N` 新建），即可并排打开文件、终端、[内置浏览器](#help/built-in-browser)、**新建聊天** 或 **询问 Operator**。\n\n查看 [项目与工作区](#help/projects-workspaces) 了解两级结构如何运作，或前往 [使用 Factory 启动项目](#help/project-factories) 体验现成的项目模板。\n\n## 查找帮助\n\n- **在浏览器扩展中：** 按 `?` 查看快捷键，点击侧边栏的“帮助”，打开 **设置 > 帮助与关于 > 帮助与手册**，或在命令面板（`Cmd+K` / `Ctrl+K`）运行 **打开用户指南与帮助（离线）**。\n- **在桌面端中：** 选择 **帮助 > SleepBanana 帮助中心**。输入问题并点击 **询问 Operator** 即可获取引导式解答。\n- **发送反馈：** 点击侧边栏底部的 **帮助** 并选择 **发送反馈**（或点击 **改用邮件发送**，在“下载”目录生成发往 support@sleepbanana.com 的报告草稿）。\n- **在线文档：** 前往 sleepbanana.com/help/ 浏览全部九种语言的指南。遇到异常请查看 [故障排查](#help/troubleshooting)。",
+      "media": {
+        "quick-start-home": {
+          "alt": "SleepBanana 桌面端项目主页，展示工作区文件、看板与智能体",
+          "caption": "在同一个窗口中整合文件、看板、终端与 AI 对话。"
+        }
+      }
+    },
+    "desktop-install-update": {
+      "sourceHash": "6581a4c1c726",
+      "title": "安装与更新桌面端",
+      "badge": "安装",
+      "summary": "在 Mac、Linux 或 Windows 11（测试版）上安装 SleepBanana 桌面端，并在不中断运行中终端的情况下保持版本最新。",
+      "keywords": [
+        "安装",
+        "下载",
+        "更新",
+        "升级",
+        "重启更新",
+        "检查更新",
+        "版本",
+        "Mac",
+        "Apple 芯片",
+        "Intel",
+        "Linux",
+        "AppImage",
+        "Windows"
+      ],
+      "body": "# 安装与更新桌面端\n\n前往 sleepbanana.com/desktop/ 下载适用于 macOS、Linux 或 Windows 11（测试版）的 SleepBanana 桌面端。\n\n## 在 Mac 上安装\n\n1. 根据你的 Mac 选择对应版本：\n   - **Apple silicon**：适用于搭载 M 系列芯片的 Mac\n   - **Intel**：适用于搭载 Intel 处理器的旧款 Mac\n\n   可在左上角苹果菜单 > **关于本机** 中查看 **芯片** 或 **处理器**。\n2. 打开 `.dmg` 文件并将 **SleepBanana** 拖入 **应用程序** 文件夹（或解压 `.zip` 后移至该目录）。\n3. 从“应用程序”打开 SleepBanana。如果 macOS 无法验证应用，请先停止并核对下载来源，切勿强行绕过警告。\n\n在 Intel Mac 上，SleepBanana 会自动采用 OpenGL 图形模式，既保留硬件加速，又可避免 Metal 导致的画面卡死。\n\n## 在 Linux 上安装\n\n1. 下载对应架构（x64 或 arm64）的 **AppImage**、`.deb`（Ubuntu/Debian）或 `.rpm`（Fedora）安装包。\n2. 若使用 AppImage，请赋予可执行权限（`chmod +x SleepBanana-*.AppImage`）后运行；若使用 `.deb` 或 `.rpm`，请通过系统包管理器安装。\n3. 打开 SleepBanana，点击 **添加项目** 加入第一个文件夹。\n\n## 在 Windows 11（测试版）上安装\n\nSleepBanana 桌面端现已推出 Windows 11（x64）测试版。安装程序尚未配备商业代码签名证书，首次启动前 Windows SmartScreen 会弹出提示。DiskPilot 与 Madagascar Guard 暂未包含在 Windows 版中。\n\n## 更新 SleepBanana 桌面端\n\n桌面端大约每天一次以及从休眠唤醒时会在后台检查 `downloads.sleepbananas.com`，未经你确认不会自动下载：\n\n1. 检测到新版本后会显示 **可用更新** 卡片。点击 **更新** 下载安装包，或打开 **发布说明** 查看变更内容。\n2. 准备好后点击 **重启即可更新**。在 Mac 和 Linux 上，正在运行的终端会在更新重启后保持存活。\n\n你也可以前往 **设置 > 通用 > 更新**，或在菜单栏选择 **SleepBanana > 检查更新…**。",
+      "media": {
+        "desktop-launcher": {
+          "alt": "SleepBanana 桌面端欢迎界面与快速启动器"
+        }
+      }
+    },
+    "open-local-files": {
+      "sourceHash": "cf139016eda6",
+      "title": "打开本地文件",
+      "badge": "文件",
+      "summary": "在 Chrome、Edge、Brave、Arc、Vivaldi 和 Firefox 中授权浏览器扩展打开你电脑上的本地文件。",
+      "keywords": [
+        "打开",
+        "本地",
+        "文件",
+        "文件网址",
+        "本地文件权限",
+        "文件夹",
+        "Firefox",
+        "Chrome",
+        "另存为",
+        "Google Drive",
+        "克隆",
+        "打开文件夹或文件"
+      ],
+      "body": "# 打开本地文件\n\n浏览器默认禁止扩展读取电脑上的本地文件，你只需手动授权一次。\n\n## 在 Chrome、Edge、Brave、Arc 或 Vivaldi 中打开本地文件\n\n1. 打开浏览器的扩展管理页面，例如 `chrome://extensions`。\n2. 找到 SleepBanana 并点击 **详细信息**。\n3. 开启 **允许访问文件网址**。\n4. 重新打开你的文件或文件夹。\n\n如果未开启权限，SleepBanana 会显示 **开启本地文件访问权限** 卡片，点击卡片上的 **打开扩展程序设置** 即可直达设置页。\n\n随后可通过以下任意方式打开文件：\n\n- 直接将文件或文件夹拖入浏览器窗口。\n- 按 `Cmd+O`（Mac）或 `Ctrl+O` 打开 **打开文件夹或文件**。\n- 在标签页中输入 `file://` 地址。\n- 在侧边栏的文件夹列表中点击文件。\n\n## 在 Firefox 中打开本地文件\n\nFirefox 153 及更高版本为本地文件提供了独立权限开关。\n\n1. 打开 Firefox 菜单，依次进入 **扩展和主题** > **SleepBanana** > **权限和数据**。\n2. 开启 **访问计算机上的本地文件**。\n3. 重新打开你的文件或文件夹。\n\n授权后，Firefox 的行为与 Chrome 略有不同：\n\n- 可以将单个文件拖入窗口，但不能拖入文件夹；打开文件夹需通过 `file://` 地址。\n- SleepBanana 仅能读取当前标签页已打开的文件或文件夹。\n- 点击其他本地文件时，会像网页链接一样在当前标签页打开。\n- Markdown、纯文本、日志、JSON、XML 和代码文件会直接在标签页打开；CSV、YAML、Word、Excel 和 ZIP 等格式会被 Firefox 触发下载。\n- SleepBanana 无法直接覆盖保存原文件，请使用 **另存为...** 保存副本。\n\n安装免费的 [Local Bridge](#help/local-bridge) 可消除这些限制：Firefox 也能就地保存、重命名文件、跨文件夹查找替换、在 SleepBanana 内直接打开 Word/Excel/PDF/CSV、调用本地 AI 工具及使用 Git。\n\n## 保存更改\n\n- 已连接 Local Bridge：按 `Cmd+S` 或 `Ctrl+S` 直接就地保存。\n- 未装桥接的 Chrome：首次保存时会请求文件夹写入权限，点击 **选择文件夹并保存**。\n- 未装桥接的 Firefox：点击 **另存为...** 保存副本。\n\n## 在“打开文件夹或文件”中选择来源\n\n- **本地：** 连接 Local Bridge 后，可按 **名称**、**大小** 和 **修改时间** 浏览目录，选中文件预览后打开，或直接打开文件夹。\n- **Google Drive：** 选择 **连接 Google Drive...** 登录，已连接时点击 **浏览 Google Drive**。\n- **从 URL / GitHub 克隆：** 连接 Local Bridge 后，在 **仓库 URL** 中粘贴 HTTPS 或 SSH Git 地址，选择上级文件夹并点击 **克隆**。SleepBanana 不会覆盖已存在的文件夹。\n- **SSH / 远程服务器：** 点击桌面端链接以配置远程连接。\n- **Chrome 选择器：** 使用 **选择文件**，或在浏览器支持时使用 **选择文件夹**。\n\n未连接桥接时，**本地** 和 **从 URL / GitHub 克隆** 会显示为 **连接 Local Bridge...**。\n\n## 打开 Google Drive 文件\n\n1. 打开 **设置 > Google Drive** 并连接你的 Google 账号。\n2. 从侧边栏添加 Drive 文件夹作为一个项目。\n\n默认情况下，SleepBanana 仅能访问你通过它打开或创建的 Drive 文件。详见 [隐私与安全](#help/privacy-security)。",
+      "media": {
+        "ext-open-files": {
+          "alt": "SleepBanana 浏览器扩展展示本地项目文件夹与 Markdown 实时预览"
+        }
+      }
+    },
+    "projects-workspaces": {
+      "sourceHash": "99e00abe5393",
+      "title": "项目与工作区",
+      "badge": "核心",
+      "summary": "项目是你的文件夹，工作区是你在其中开展工作的独立空间。桌面端和浏览器扩展共享同一份列表。",
+      "keywords": [
+        "项目",
+        "工作区",
+        "工作树",
+        "worktree",
+        "文件夹",
+        "Git",
+        "同步",
+        "workspaces.json",
+        "置顶",
+        "切换",
+        "Google Drive"
+      ],
+      "body": "# 项目与工作区\n\nSleepBanana 使用两级结构组织工作：项目（Project）与工作区（Workspace）。桌面端和浏览器扩展共用这套层级。\n\n## 什么是项目？\n\n**项目** 是你要开展工作的文件夹：\n\n- **普通文件夹** 用于存放笔记、文档、表格或其他文件，无需 Git。\n- **Git 仓库** 在此基础上提供分支、差异对比和 Git 工作树功能。\n- Google Drive 文件夹也可以作为项目添加，并在浏览器中打开。\n- **文件** 项目菜单中每个文件夹只列出一次；位于独立 Git 工作树中的工作区保留单独条目。\n\n## 什么是工作区？\n\n**工作区** 是项目内部的工作环境，拥有独立的标签页、终端和 AI 对话。\n\n- 在普通文件夹中，你可以为同一目录创建多个命名工作区，例如在 `~/Projects/my-project` 下创建 `planning` 和 `review`。\n- 在 Git 仓库中，工作区对应主检出目录或位于独立分支上的 Git 工作树，使并行工作的智能体互不覆盖文件。\n\n## 在桌面端打开项目\n\n点击侧边栏 **项目** 旁的 **添加项目** 并选择来源：\n\n- **本地：** 浏览文件夹或点击 **查找你曾与智能体一起使用的项目**，然后点击 **添加项目**。\n- **Google Drive：** 通过已配对的 SleepBanana 扩展列出云端文件夹并点击 **连接**。详见 [协同使用桌面端与浏览器扩展](#help/extension-mobile)。\n- **从 URL / GitHub 克隆：** 填写 **Git URL** 和 **上级文件夹**，然后点击 **克隆**。\n- **SSH 主机** 与 **远程 SleepBanana 服务器：** 详见 [远程主机与常驻服务器](#help/remote-hosts)。\n\n在 **本地** 和 **克隆** 中可使用 **主机** 选择器指定要在哪台机器上操作。\n\n## 在桌面端与扩展之间共享项目\n\n桌面端和浏览器扩展通过 [Local Bridge](#help/local-bridge) 共用电脑上的 `~/.sleepbanana/workspaces.json`：\n\n- 在浏览器中固定的文件夹会出现在桌面端；桌面端工作区也会显示在扩展的 **项目** 列表中。\n- 在扩展的 **项目** 旁点击 **同步项目与工作区** 即可立即刷新。\n- 在任意一端移除项目或工作区，另一端也会同步移除。\n\n## 在桌面端创建与切换工作区\n\n1. 点击 **新建工作区**（**项目** 旁的 **+**）或按 `Cmd+N`。\n2. 选择 **项目**，输入 **工作区名称**（普通文件夹）或 **基准分支**（Git），按需选择 **智能体**，点击 **创建工作区** 或 **创建工作树**。\n3. 在侧边栏点击即可切换，也可按 `Cmd+1` 至 `Cmd+9` 或 `Cmd+Shift+J` 快速切换。\n\n## 在桌面端整理与检查工作区\n\n打开 **项目与工作区** 选项菜单，可按名称、智能体活动、最近使用或手动排序，筛选 **仅显示智能体正在工作或需要处理的工作区**、切换 Git 筛选器、展开/折叠项目，或打开 **工作区状态…**。\n\n点击某一行上的 **工作区信息** 图标，可查看主机、路径、Git 状态、当前 **任务**、**最新消息**、模型、当前工具、运行时与子智能体，或在 Finder / 编辑器中打开该文件夹。\n\n## 在浏览器扩展中创建与切换工作区\n\n- 打开本地文件夹后点击 **固定“<文件夹名>”**（或右键选择 **固定为项目**）。\n- 将鼠标移至项目上点击 **+** 可添加命名工作区，或在 **设置 > Google Drive** 中连接 Google Drive。\n- 按 `Alt+1` 至 `Alt+9`（Mac 为 `Option+1` 至 `Option+9`）可在前九个文件夹之间快速跳转。",
+      "media": {
+        "projects-switcher": {
+          "alt": "SleepBanana 桌面端项目与工作区快速切换视图"
+        }
+      }
+    },
+    "operator-ai": {
+      "sourceHash": "e2c9f7b8f821",
+      "title": "Operator 与你的 AI",
+      "badge": "AI",
+      "summary": "连接你自己的 AI 服务，向 Operator 询问文件内容，审批每一次修改，并清楚了解数据流向。",
+      "keywords": [
+        "Operator",
+        "AI",
+        "助手",
+        "智能体",
+        "聊天",
+        "提供方",
+        "API 密钥",
+        "Ollama",
+        "Claude",
+        "Codex",
+        "OpenRouter",
+        "语音",
+        "听写",
+        "工具",
+        "小模型",
+        "重复输出",
+        "403"
+      ],
+      "body": "# Operator 与你的 AI\n\n**Operator** 是 SleepBanana 内置的 AI 助手。在你主动连接 AI 之前，它保持关闭状态。你可以自由选择提供方，继续使用已有的订阅或密钥。\n\n## 在浏览器扩展中连接 AI\n\n1. 打开 **设置 > Operator** 并点击 **连接 Operator**。\n2. 选择提供方类型：\n   - **本地订阅 CLI（通过 Bridge）：** 本机已安装的 CLI，如 Claude Code 或 OpenAI Codex（需要 [Local Bridge](#help/local-bridge)）。\n   - **一键登录（OAuth）：** 点击 **使用 OpenRouter 登录**。\n   - **本地网关：** Ollama（`http://127.0.0.1:11434/v1`）或 LM Studio（`http://127.0.0.1:1234/v1`）。\n   - **云端 API（API 密钥）：** OpenAI、Anthropic、Google Gemini、GitHub Models、Groq、Mistral AI、DeepSeek 或 Traylinx AI。\n   - **自定义：** 任意兼容 OpenAI 接口的地址。\n3. 按 `Alt+A`（Mac 为 `Option+A`）或在工具栏弹窗点击 **打开 Operator** 即可呼出。\n\n## 在桌面端连接 AI\n\n1. 打开 **设置 > 智能体与提供方**，安装或启用一个智能体（如 Claude Code、Codex 或 Antigravity），并点击 **设为默认**。详见 [智能体与提供方](#help/agents-providers)。\n2. 在标签栏点击 **询问 Operator** 或开启 **新建聊天**。\n\nOperator 可通过明确的操作指令控制 SleepBanana 功能和商店应用。修改文件或设置前会请求确认（**批准**、**批准且不再询问** 或 **拒绝**）。删除操作始终需要再次确认，且支持 **撤销步骤** / **撤销任务**。\n\n## 针对文件或选中内容提问\n\n- 选中文字、代码、表格单元格或终端输出时，会浮现 **询问 Operator**、**解释**、**改写**、**修复** 和 **+ 批注**。\n- **+ 批注** 可跨文件收集审核意见并一并发送。在你点击发送前，不会提交任何内容。\n- 点击麦克风按钮（桌面端按 `Cmd+E`）即可语音输入。详见 [通话与本地语音听写](#help/calls-voice)。\n\n## 审批并撤销更改\n\n- 选择 **允许一次**、**不再询问** 或 **拒绝**（拒绝时可补充指示 Operator 改用其他方案）。\n- 删除文件必须经过 **确认删除**；**不再询问** 永远不对删除生效。\n- 使用 **撤销任务** 或 **全部撤销** 可回滚修改，并可在 **设置 > Operator > 活动与信任规则** 查看历史记录。\n\n## 工具权限、本地小模型与 Ollama（浏览器扩展）\n\n在输入框中使用 `/tools auto`（默认）、`/tools all`、`/tools core` 或 `/tools off` 调整工具访问权限。\n\n参数量小于 3B 的本地模型（例如 Ollama 中的 `qwen3:0.6b`）默认以纯对话模式运行，防止工具调用死循环；输入 `/tools all` 可手动开启。若模型陷入重复输出，Operator 会自动中止并保留已生成内容（“Stopped: the model kept repeating itself.”）。\n\n若 Ollama 返回“HTTP 403”，请将 `OLLAMA_ORIGINS` 设为 `chrome-extension://*,moz-extension://*` 并重启 Ollama（Mac 可运行 `launchctl setenv OLLAMA_ORIGINS \"chrome-extension://*,moz-extension://*\"`，然后完全退出并重新打开 Ollama）。\n\n## 数据流向说明\n\n提示词、相关文件片段与工具结果仅发送至你选定的 AI 提供方（Ollama 全程留在本地；Traylinx AI 遵循 Traylinx 隐私政策）。SleepBanana 不在中间架设中转服务器。对话保存在 `~/.sleepbanana/sessions/`，共享 AI 记忆保存在 `~/.sleepbanana/memory/`。\n\n## Firefox 优先征询权限\n\n在 Firefox 中，SleepBanana 连接任何在线提供方前都会先弹出浏览器权限确认。随时可在工具栏菜单的 **Firefox 数据权限** 中调整授权。\n\n## 向 Operator 咨询 SleepBanana 用法\n\n在帮助中心输入问题并点击 **询问 Operator**，即可基于这套离线帮助指南获得准确解答。",
+      "media": {
+        "ext-operator-panel": {
+          "alt": "SleepBanana Operator 面板回答问题并提出安全的文件编辑建议"
+        }
+      }
+    },
+    "agents-providers": {
+      "sourceHash": "6ec398451958",
+      "title": "智能体与提供方",
+      "badge": "AI",
+      "summary": "安装并管理 AI 智能体、设置默认项，并在原生聊天界面中顺畅使用排队发送、提示词暂存、会话交接与子智能体功能。",
+      "keywords": [
+        "智能体",
+        "添加智能体",
+        "提供方",
+        "CLI",
+        "Claude Code",
+        "Codex",
+        "Antigravity",
+        "Ollama",
+        "LM Studio",
+        "安装",
+        "默认",
+        "重新扫描",
+        "聊天界面",
+        "交接",
+        "提示词暂存",
+        "消息队列",
+        "手机继续",
+        "子智能体",
+        "审批",
+        "重连",
+        "限流",
+        "机器人",
+        "群组房间",
+        "后台任务"
+      ],
+      "body": "# 智能体与提供方\n\n打开 **设置 > 智能体与提供方**，即可管理桌面端使用的所有 AI 智能体和本地模型服务。\n\n## 查找或添加智能体\n\n推荐卡片包括 **Claude Code**、**Codex**、**Antigravity**、**Mistral Vibe**、**Ollama** 和 **LM Studio**。在卡片上可直接 **安装**、**启用**、**设为默认**，或通过 **详情 > 禁用** 隐藏某个 CLI。安装新 CLI 后点击 **重新扫描** 即可识别。\n\n打开 **更多** 可搜索其他提供方（如 **Gemini CLI**），或点击 **添加任意命令行工具** 注册自定义命令路径。桌面端会从 `downloads.sleepbananas.com` 刷新已知 CLI 目录，但不会自动安装任何软件。\n\n## 选择器、提供方详情与账号管理\n\n各处的智能体选择器（标签栏 **+**、**新建工作区**、**智能体**）都会列出已启用的智能体，并将默认项排在首位。打开任意卡片的 **详情** 可配置活动钩子、[智能 Token 节省（Headroom）](#help/memory-search)、[评议会](#help/council) 成员资格、权限、**添加账户** 或终端 Ask 模型。\n\n## 常驻智能体：机器人\n\n点击侧边栏底部的 **机器人**，可在 **新建机器人与蓝图** 中创建固定角色、在 **导入机器人** 中导入指令、配置 **Soul**、**记忆**、**计划**（含可选的夜间 **后台维护**）与 **工具**，或通过 **新建房间** 协同工作。详见 [机器人、记忆与群组房间](#help/bots-rooms)。\n\n## 后台工作进程\n\n定时 **自动化**、后台看板运行以及常驻机器人轮次在 Mac 和 Linux 上可跨越桌面端重启持续运行（Windows 上会在退出桌面端时停止）；系统休眠时会自动暂停轮次超时计时，内存压力偏高时自动排队。\n\n## 原生聊天界面（Chat UI）\n\nChat UI 让受支持的智能体（如 Claude Code、Codex、Antigravity）以原生对话界面运行，而非原始终端，同时与终端智能体窗格保持完整功能对等：\n\n- **后续消息排队：** 智能体仍在输出时继续发送，消息会排入待发卡片队列，你可以随时 **编辑**、**引导** 或移除，不会打断当前回答。\n- **提示词暂存（Prompt Stash）：** 在输入框按 `Cmd+S`（`Ctrl+S`）将草稿或排队消息暂存起来，稍后一键切回。\n- **交接给其他智能体（Hand Off）：** 点击底栏的 **交接** 图标（或 **更多窗格操作** `…`、右键菜单、**提供方** 切换器），可携带精炼摘要或完整记录为任意智能体开启新的聊天或终端会话，同时完整保留当前对话。\n- **在手机上继续与窗格菜单：** 点击手机图标可在已配对的手机上打开当前对话；点击 **…** 支持四个方向分屏及 **复制 SleepBanana 会话 ID**；通过 **会话** 切换历史对话，或点击 **+ 新建** 重新开始。\n- **实时子智能体、目标模式与回溯：** 在状态条中实时查看派生的子智能体与后台命令，通过圆环观察上下文占用，随时回溯某一轮对话，或点击 **改用终端智能体继续**（适用于支持会话分叉的智能体）。\n- **安全审批与自动重连：** 审批卡片会标记不可见 Unicode 字符并折叠超长命令（点击 **展开** 查看全文）；状态行清晰提示 **正在重连**、**已切换至 HTTPS**、**已触发限流** 与 **已恢复**。重启后点击 **恢复中断的对话？** 即可接续未完成的任务。",
+      "media": {
+        "agents-providers-settings": {
+          "alt": "SleepBanana 桌面端智能体与提供方设置卡片视图"
+        },
+        "agents-chat-split": {
+          "alt": "SleepBanana 桌面端中并排运行的两个 AI 智能体聊天窗格",
+          "caption": "并排运行多个智能体，随时排队追问、暂存草稿或跨智能体交接任务。"
+        }
+      }
+    },
+    "local-bridge": {
+      "sourceHash": "636eb1325c58",
+      "title": "Local Bridge",
+      "badge": "桥接",
+      "summary": "运行在你电脑上的免费轻量辅助程序，让浏览器扩展实现就地保存、文件夹搜索、Git 操作和调用本地 AI 工具。",
+      "keywords": [
+        "桥接",
+        "Local Bridge",
+        "原生消息通信",
+        "安装",
+        "Node",
+        "Node.js",
+        "扫描新 CLI",
+        "nvm",
+        "fnm",
+        "更新",
+        "保存",
+        "Git",
+        "搜索"
+      ],
+      "body": "# Local Bridge\n\nLocal Bridge 是运行在你电脑上的免费轻量辅助程序。当扩展需要它时，浏览器会自动拉起并通过浏览器的原生消息通道（Native Messaging）直接通信，不监听任何网络端口。\n\n仅阅读文件时无需安装；需要更强本地能力时再按需安装即可。\n\n## 安装 Local Bridge\n\n需要 Node.js 18 或更高版本。如尚未安装，请先前往 nodejs.org 安装。\n\n1. 在浏览器扩展中打开 **设置 > Local Bridge**。\n2. 选择你的操作系统（**macOS**、**Linux** 或 **Windows**）并点击下载按钮：\n   - macOS：`Install-SleepBanana-Bridge.sh`\n   - Linux：`install-sleepbanana-bridge.sh`\n   - Windows：`Install-SleepBanana-Bridge.bat`\n3. 运行安装脚本：\n   - macOS：`sh ~/Downloads/Install-SleepBanana-Bridge.sh`\n   - Linux：`sh ~/Downloads/install-sleepbanana-bridge.sh`\n   - Windows：在“下载”目录双击该文件。\n4. 回到 **设置 > Local Bridge**，点击 **重新检测 Local Bridge 连接**。\n\n安装脚本支持离线运行，并与你当前的扩展版本绑定。可运行 `node --version` 确认 Node.js 18+ 已就绪。\n\n## Local Bridge 带来的能力\n\n在所有浏览器中：\n\n- 按 `Cmd+S` 或 `Ctrl+S` 无弹窗就地保存文件，并支持自动保存\n- 按 `F2` 重命名文件、新建文件和文件夹、移至废纸篓并在 Finder 或资源管理器中显示\n- 实时感知其他应用对文件的修改，并支持跨整个文件夹查找和替换\n- 使用 Git：查看变更、提交与切换分支\n- 调用本机已安装的 AI 智能体，例如 Google Antigravity (AGY)、Claude Code 或 Codex\n- 通过 `~/.sleepbanana/workspaces.json` 与 SleepBanana 桌面端共享项目列表\n\n在 Firefox 中，它还能让 SleepBanana 打开目录内的其他文件，并直接查看 Word、Excel、PDF 和 CSV 文件。\n\n## 发现后来新安装的 CLI\n\n打开 Operator 时，如果距离上次扫描已超过 5 分钟，扩展会自动重新扫描本机 CLI（包含由 nvm 和 fnm 管理的 Node 版本）。也可在 **设置 > Operator** 或提供方列表旁点击 **查找新 CLI**（Find new CLIs）立即扫描，无需重装桥接程序。\n\n## 安装内容说明\n\n- 位于 `~/.sleepbanana/` 下的程序文件（`sleepbanana-bridge` 与 `sleepbanana-bridge.mjs`；Windows 为 `sleepbanana-bridge.cmd`）\n- 为本机检测到的每个受支持浏览器写入名为 `com.sleepbanana.bridge` 的原生消息注册项\n\n## 更新\n\n当浏览器更新扩展时，扩展会在下次连接时自动升级 Local Bridge。若 **设置 > Local Bridge** 提示有可用更新，重新运行一次安装脚本即可。\n\n## 卸载 Local Bridge\n\n在终端运行 `~/.sleepbanana/sleepbanana-bridge --uninstall`（Windows 运行 `%USERPROFILE%\\Downloads\\Install-SleepBanana-Bridge.bat --uninstall`）。此操作会保留 `~/.sleepbanana/` 中的个人数据。详见 [卸载 SleepBanana](#help/uninstall)。\n\n## Local Bridge 与 SleepBanana 桌面端\n\nSleepBanana 桌面端会注册独立的浏览器连接，因此扩展无需安装 Local Bridge 即可连上桌面端。详见 [协同使用桌面端与浏览器扩展](#help/extension-mobile)。"
+    },
+    "documents-knowledge": {
+      "sourceHash": "bac5740dff5b",
+      "title": "文档与文件格式",
+      "badge": "文档",
+      "summary": "了解 SleepBanana 支持打开哪些文件格式、如何编辑与保存，以及看板、任务、关系图谱与搜索功能。",
+      "keywords": [
+        "Markdown",
+        "格式",
+        "CSV",
+        "Excel",
+        "xlsx",
+        "Word",
+        "docx",
+        "PDF",
+        "JSON",
+        "看板",
+        "任务",
+        "图谱",
+        "搜索",
+        "版本历史",
+        "幻灯片",
+        "ZIP"
+      ],
+      "body": "# 文档与文件格式\n\nSleepBanana 直接处理你文件夹中的普通文件，不会将其转换成专有格式，你可以继续用其他软件编辑同一批文件。\n\n## 支持的文件格式\n\n| 文件类型 | 扩展名 | 支持的操作 |\n| --- | --- | --- |\n| Markdown | `.md`、`.mdx`、`.markdown` | 实时预览或源码编辑；支持图表（Mermaid、Graphviz）、数学公式、表格、`[[双链]]` 与属性；可导出 PDF 或 HTML。 |\n| 电子表格与数据 | `.csv`、`.tsv`、`.xlsx` | 以表格形式查看工作表；支持直接编辑 CSV 和 TSV 单元格。 |\n| Word 与 PDF | `.docx`、`.pdf` | 带标题大纲阅读 Word 文档，支持复制或另存为 Markdown；直接阅读 PDF 文档。 |\n| 结构化数据与差异 | `.json`、`.jsonl`、`.xml`、`.yaml`、`.toml`、`.diff`、`.patch` | 按树形或格式化文本浏览，逐行查看差异变更。 |\n| 代码、日志与压缩包 | 源代码、`.log`、`.txt`、`.html`、`.zip` | 带行号阅读；安全预览 HTML；浏览 ZIP 压缩包内容。 |\n| 媒体文件 | 图片、`.svg`、音频、视频 | 预览、缩放与全屏查看。 |\n\n## 各浏览器的支持情况\n\n- **Chrome、Edge、Brave、Arc 和 Vivaldi：** 开启本地文件访问权限后即可打开上述全部格式。详见 [打开本地文件](#help/open-local-files)。\n- **未装 Local Bridge 的 Firefox：** 标签页可直接打开 Markdown、纯文本、日志、JSON、XML 与代码文件；安装 [Local Bridge](#help/local-bridge) 后即可在 SleepBanana 内打开 Word、Excel、PDF 和 CSV。\n- **SleepBanana 桌面端：** 支持上述全部格式。\n\n## 编辑与保存\n\n- 停止输入片刻后自动保存（或按 `Cmd+S` / `Ctrl+S` 手动保存）。\n- 配合 [Local Bridge](#help/local-bridge)，扩展可直接就地保存；未安装桥接时，Chrome 首次需授权（**选择文件夹并保存**），Firefox 通过 **另存为...** 保存副本。\n- 如果在你存在未保存编辑期间，其他软件、Git 或 AI 智能体修改了磁盘上的文件，可选择 **从磁盘重新加载**、**保留我的修改** 或 **查看差异**。\n- **版本历史** 在本地保留文件快照，方便对比并恢复早期版本。\n\n## 看板、任务、幻灯片与关系图谱\n\n- **看板：** 包含 `## 列名` 标题和 `- [ ]` 任务项的 Markdown 文件会自动以可拖拽看板形式打开。详见 [看板与 AI 团队](#help/boards-ai-team)。\n- **任务：** 汇总列出整个项目中的所有任务。\n- **幻灯片：** 将 Markdown 文档全屏演示为幻灯片。\n- **图谱：** 可视化展示笔记之间通过 `[[wikilinks]]` 建立的关联。\n- **每日笔记：** 快速打开今日笔记（命名格式如 `2026-12-31.md`）。\n\n## 搜索\n\n按 `Cmd+Shift+F`（Mac）或 `Ctrl+Shift+F` 在工作区中搜索，支持 **相关性笔记**、**精确 / 正则** 以及 **AI** 语义搜索（详见 [共享记忆与智能 Token 节省](#help/memory-search)）。在浏览器扩展中跨文件替换需要 Local Bridge。\n\n## 将选中内容发送给 AI\n\n选中文本、表格单元格、代码、差异或终端输出后，会显示 **询问 Operator**、**解释** 与 **+ 批注**。点击发送前不会传出任何数据。详见 [Operator 与你的 AI](#help/operator-ai)。",
+      "media": {
+        "docs-markdown-split": {
+          "alt": "SleepBanana 中左右分栏的 Markdown 编辑与实时渲染预览"
+        }
+      }
+    },
+    "terminals-automations": {
+      "sourceHash": "1612d28ffc36",
+      "title": "终端与智能体",
+      "badge": "工具",
+      "summary": "快速切换终端标签页、用 Rich Input 给智能体发消息、交接会话、查看终端收件箱角标并安排定时自动化任务。",
+      "keywords": [
+        "终端",
+        "控制台",
+        "终端标签页",
+        "命令搜索",
+        "斜杠命令",
+        "文件提及",
+        "工作流",
+        "智能体",
+        "Rich Input",
+        "交接",
+        "手机继续",
+        "收件箱角标",
+        "智能体看板",
+        "子智能体",
+        "语音听写",
+        "分屏",
+        "历史记录",
+        "补全",
+        "自动化",
+        "任务",
+        "窗格"
+      ],
+      "body": "# 终端与智能体\n\nSleepBanana 桌面端为每个工作区提供常驻终端和 AI 智能体窗格，就在你的文件旁边。\n\n## 终端持续运行\n\n点击顶部标签页即可瞬间切换。标题会显示正在运行或最近执行的命令（悬停可查看完整路径与 Git 分支）。圆点代表命令正在运行，红色警告三角代表上次退出码非零。\n\n在 Mac 和 Linux 上，Shell 与智能体会跨越窗口刷新和桌面端重启继续存活。如果某个终端卡住，可前往 **设置 > 终端 > 管理会话** 重启后台服务或停止全部会话。\n\n## 启动与跟踪智能体\n\n点击标签栏的 **+** 选择智能体（Mac 按 `Cmd+Option+T` 启动默认智能体）。打开 **智能体 > 所有智能体看板**，按 **排队中**、**进行中**、**需要你处理**、**待批准**、**今日完成** 与 **已停止** 纵览全部项目的任务，可切换 **显示子智能体**，或按 `Cmd+J` 直接跳到下一个等你处理的智能体。\n\n## 智能体窗格底栏、Rich Input 与交接\n\n每个终端智能体窗格底部都配备与 Chat UI 一致的紧凑操作栏：\n\n- **Rich Input（`Cmd+I`）：** 多行富文本输入框，支持粘贴/拖入图片和语音听写（**Enter** 发送，**Shift+Enter** 换行，**Esc** 关闭）。对 Claude 和 Codex 直接发送；对其他智能体会填入提示符行。草稿在重启后保留，遇到权限确认提示时自动隐藏。\n- **提及文件（`@`）：** 在受支持的智能体提示符处插入 `@` 以引用文件。\n- **交接给其他智能体（Hand Off）：** 携带精炼摘要或完整记录为任意智能体开启新聊天或终端会话，原窗格保持不变。\n- **在手机上继续：** 向已配对手机推送提醒，点按直达当前窗格。\n- **收件箱角标：** 被动计数器显示当前终端收件箱中的未读消息数，不会往终端里强行注入文本。\n\n## 分屏窗格\n\n点击 **更多窗格操作**（`…`）、右键窗格或通过 **终端** 菜单向四个方向分屏（`Cmd+D` 向右分屏，`Cmd+Shift+D` 向下分屏）。`Cmd+]` 与 `Cmd+[` 在窗格间切换，`Cmd+Shift+Enter` 展开或还原窗格。\n\n## 命令历史、斜杠命令与工作流\n\n点击 **命令历史** 或输入 `/history` 搜索 **历史命令**、**提示词**、**工作流** 或 **环境变量**（**Enter** 插入；`Cmd+Enter` / `Ctrl+Enter` 经安全检查后直接执行）。输入 `/` 呼出斜杠命令（`/history`、`/workflows`），输入 `@` 呼出提及选择器，或运行带 `{{arg}}` 参数的工作流（`Shift+Tab` 切换空位）。详见 [智能终端](#help/smart-terminal)。\n\n## 浮动终端、远程主机与自动化\n\n- 按 `Cmd+Option+A` 呼出跨工作区共享的浮动终端。使用 SSH 机器请参阅 [远程主机与常驻服务器](#help/remote-hosts)。\n- 在 **设置 > 任务来源** 中连接 GitHub、GitLab、Linear 和 Jira，可直接从工单卡片启动工作区。\n- **自动化** 按计划定时运行保存的提示词（**新建自动化**、**立即运行**）。后台任务在 Mac 和 Linux 上跨越重启持续生效。",
+      "media": {
+        "terminals-split": {
+          "alt": "SleepBanana 桌面端中的分屏终端窗格与智能体操作栏"
+        }
+      }
+    },
+    "smart-terminal": {
+      "sourceHash": "7e12ddef70ee",
+      "title": "智能终端",
+      "badge": "工具",
+      "summary": "在本地或远程 SSH 主机上使用结构化终端编辑命令、检查执行块、筛选输出并借助 AI 修复报错。",
+      "keywords": [
+        "智能终端",
+        "Shell 提示符",
+        "结构化终端",
+        "执行块",
+        "统一输入框",
+        "输出筛选",
+        "书签",
+        "命令检查器",
+        "语法高亮",
+        "行内补全",
+        "Ask",
+        "快捷修复",
+        "重新运行",
+        "安全检查",
+        "解释并修复",
+        "AI 助手",
+        "仅本地模式",
+        "经典提示符",
+        "远程智能终端"
+      ],
+      "body": "# 智能终端\n\n在桌面端 Shell 终端中，你可以直接在底部的统一输入框内编写命令。**Enter** 执行命令，`Shift+Enter` 换行，重音符号和中文输入法都能自然组合输入。命令执行期间按键会直接交给运行中的程序；进入 `vim`、`less` 等全屏工具时输入框自动隐藏。\n\n## 编写命令\n\n输入时命令、选项与字符串会实时语法高亮，未知命令下方会出现红色虚线。将光标悬停在词条上即可查看说明。\n\n按 **Tab** 触发补全（涵盖 30 套内置命令规范、Git 分支、npm 脚本、文件路径及原生 zsh/bash 补全）。在行尾按 **右方向键** 可采纳浅色幽灵文本建议；在第一行按 **上方向键** 或 `Ctrl+R` 可搜索 **历史记录**。\n\n## 阅读与复用命令块\n\n在 zsh（以及已连接远程主机上的 bash/zsh）中，每条命令及其输出构成独立执行块，展示目录、Git 分支与耗时。失败命令会以红色高亮并标出退出码。悬停执行块可执行 **复制输出**、**向 AI 询问此块**（失败时显示 **解释并修复**）或 **更多块操作**（**复制命令**、**复制命令与输出**、**将命令填入输入框**）。\n\n按 `Cmd+Up` 与 `Cmd+Down`（Windows 和 Linux 为 `Ctrl+Shift+Up` / `Ctrl+Shift+Down`）在执行块之间跳转，按 `Cmd+C` 复制选中的执行块。在其他 Shell 中，可点击输入框上方的 **块列表（Blocks）** 执行 **复制命令**、**复制输出**、**切换书签**、**重新填入** 和 **筛选块输出**（**复制筛选后的输出**）。\n\n## 远程智能终端（SSH 与已配对服务器）\n\n统一输入框、目录跟踪（`cd`）、Tab 补全以及 **请 AI 修复此错误** 同样支持已配对的远程服务器和 SSH 会话。远程 AI 建议的命令在运行前都会经过更保守的安全校验。详见 [远程主机与常驻服务器](#help/remote-hosts)。\n\n## 在提示符中直接提问\n\n支持用九种受支持语言中的任意一种直接输入自然语言问题。留意输入框下方的 **AI** / **Shell** 模式指示器（Mac 按 `Cmd+I`、其他系统按 `Alt+I` 切换；以 `! ` 开头可强制走 Shell 模式）。\n\n## 审核建议并修复失败命令\n\n每条 AI 建议的命令都附带安全级别标签：**只读**、**修改状态**、**危险**（需二次确认）或 **仅复制**。点击 **编辑** 先放入输入框检查，或点击 **运行** 直接执行。一秒内连按两次 **Esc** 可中止流式回答。\n\n拼写纠错（如 `gti status`）会直接显示在输入框下方，按 `Ctrl+Enter` 即可采纳。点击红色执行块上的 **解释并修复**，或按 `Cmd+Shift+L`（`Ctrl+Shift+L`），可将最近一次报错附加给 AI 排查。\n\n## 设置与经典提示符\n\n在 **设置 > 智能体与提供方 > 详情** 中选择 **终端 Ask 提供方**（或在 **设置 > 终端 > AI 助手** 中开启 **仅本地模式**）。**设置 > 终端** 提供 **结构化执行块**、**统一终端输入框**、**流内 AI 终端帮助**、**远程被动报错建议**（默认关闭）与 **智能输入** 开关。点击 **经典提示符** 或输入 `/classic` 可随时切回原生提示符，点击 **结构化输入框** 即可恢复。",
+      "media": {
+        "smart-terminal-blocks": {
+          "alt": "SleepBanana 智能终端中的结构化命令执行块与输出展示"
+        }
+      }
+    },
+    "app-store": {
+      "sourceHash": "4336a34558d4",
+      "title": "应用商店",
+      "badge": "应用",
+      "summary": "安装、更新、回滚和卸载经过签名的应用、本地 AI 工具（2md、Search）、DiskPilot、Factory 模板、蓝图以及我的应用。",
+      "keywords": [
+        "应用商店",
+        "App Store",
+        "sleepbananas",
+        "应用",
+        "安装",
+        "更新",
+        "回滚",
+        "卸载",
+        "模板",
+        "Blender",
+        "WordCraft",
+        "SolidCraft",
+        "2md",
+        "Search",
+        "签名校验",
+        "AI 驱动",
+        "我的应用",
+        "蓝图",
+        "小应用"
+      ],
+      "body": "# 应用商店\n\n桌面端的 **SleepBanana 应用商店** 从 sleepbananas.com 的签名目录为你提供经过安全审计的应用（如 **DiskPilot**、**2md**、**Search**、**WordCraft**、**SolidCraft**、**Blender**、Visual Studio Code 和 Zed）、**Factories**、**智能体蓝图**、**我的应用** 与 Web 应用。上架新应用自带图标、截图和多语言介绍，无需更新桌面端。\n\n[Chat、Mail 与 Files 的数据存放在哪里](#help/peer-data)\n\n## 打开应用商店\n\n点击侧边栏底部的 **应用**、左上角 **所有应用 > 获取更多应用**，或 **设置 > 通用 > 打开应用**。支持六个标签页：**发现**、**已安装**、**Factories**、**智能体蓝图**、**我的应用** 与 **自定义**，也可按名称或文件扩展名（如 `.docx`）搜索。\n\n## Chat、Mail 与 Files\n\n在本地工作区中，带有下载角标的应用图标会直接打开对应商店页。先查看 **详情 > 阅读应用指南**，再点击 **安装** 和 **打开**。注意：**不可用** 不同于 **未安装**。\n\n## 安装、更新、回滚与卸载\n\n1. 打开应用的 **详情**，查看版本号、对应架构体积、权限、支持的文件类型及审计记录。\n2. 点击 **安装**（激活前桌面端会校验 SHA-256 摘要，以及 macOS Gatekeeper / Apple Team ID）。\n3. 通过 **打开方式** 打开文件（Web 应用点击 **启动 Web 应用**）。点击 **刷新目录** 检查审计更新，在 **已安装** 中点击 **回滚** 退回旧版，或点击 **卸载** 移除。\n\n商店目录采用密码学签名校验；桌面端会拒绝过期或被篡改的目录，并拦截已撤回版本。标注 **等待审计** 的项目在审核完成前保持只读。\n\n## AI 驱动\n\nOperator 可以在众多应用中替你工作。桌面端的 [在应用中使用 Operator](#help/operator-apps) 指南介绍了具体用法。可通过 **AI Driver: On** 和 **AI Driver: Off** 开启或关闭。你手动添加的自定义应用只能打开文件，不能运行 AI 工具。\n## Factory 模板与智能体蓝图\n\n在 **Factories** 中点击 **使用 Factory**，在 **检查并应用** 界面确认后再点击 **应用 Factory**（绝不覆盖现有文件），详见 [使用 Factory 启动项目](#help/project-factories)。在 **智能体蓝图** 中点击 **预览并安装**，所有蓝图安装后均默认处于暂停状态。\n\n## 我的应用\n\n**我的应用** 列出 `~/.sleepbanana/my-apps` 中的本地小应用与连接器，点击 **扫描目录** 发现新增项。每个应用初始状态为 **待批准**，展示其可访问的准确域名和智能体后，经你点击 **批准并启用** 才会生效。代码一旦变动即触发 **需重新批准**；**撤销** 可停用应用，**移除** 会清理其数据。\n\nJavaScript 应用（Tier 2）在 Mac 和 Linux x64 上运行于隔离的 WASI 沙箱中，无法直接访问文件、网络或原始密钥。智能体可通过 `sleepbanana app build`、`app check` 和 `app run` 构建并测试它们。\n\n## 从浏览器扩展编辑文件\n\n连接桌面端后，扩展文件查看器中的 **编辑方式** 会使用你在桌面端设定的默认应用打开对应文件。",
+      "media": {
+        "app-store-discover": {
+          "alt": "SleepBanana 应用商店发现页，展示签名应用与安装按钮"
+        },
+        "app-store-my-apps": {
+          "alt": "我的应用标签页，显示授权状态与沙箱化的智能体连接器"
+        }
+      }
+    },
+    "operator-apps": {
+      "sourceHash": "7ce7dc0dde73",
+      "title": "在应用中使用 Operator",
+      "badge": "应用",
+      "summary": "让 Operator 在 App Store 的真实应用中撰写文档、制作演示文稿和绘图，并由你决定它能修改哪些内容。",
+      "keywords": [
+        "operator",
+        "app store",
+        "信件",
+        "演示文稿",
+        "标志",
+        "绘图",
+        "pdf",
+        "wordcraft",
+        "权限",
+        "在此项目中允许",
+        "仅这一次",
+        "控制应用"
+      ],
+      "body": "# 在应用中使用 Operator\n\nOperator 可以在来自 [App Store](#help/app-store) 的真实应用中直接工作：撰写信件、制作演示文稿、绘制标志、编辑图片或制作 3D 模型。\n\n## 直接提出想要的结果\n\n1. 在你的项目中打开一个 Operator 对话。\n2. 说出你想要的结果，例如：“画一个标志，放到一封信和一份演示文稿里，并把两者都保存为 PDF。”\n\n你不必手动打开这些应用。Operator 会在后台启动所需应用，检查自己的输出并加以修正。如果缺少合适的应用，它会提示你安装哪一款。\n\n对话中会显示结果预览图，点击下方按钮即可在真实应用中打开文档继续手动编辑。\n\n## 你的权限\n\nOperator 可以直接查看项目中的文件而无需询问。在应用内首次执行修改前，SleepBanana 会弹出独立窗口向你确认：\n\n- **Not now**：不做任何更改。\n- **Only this time**：仅允许这一次修改。\n- **Allow in this project**：在关闭 SleepBanana 前，对该项目中的所有对话均有效。\n\n每个应用与每个项目都会独立询问；应用更新后会再次询问。Blender 脚本每次运行都会询问并完整展示脚本内容。\n\n## 应用的访问范围\n\n当代理在应用中工作时，应用仅能访问当前项目的文件，且无法联网。可能以你的名义回复或调用付费服务的工具不会提供给代理。\n\n## 实用提示\n\n- 关闭对话后，应用中未保存的内容会丢失。关闭前请先让 Operator 保存。\n- 如果同一个文件已在应用窗口中打开，请先关闭它，或让 Operator 另存为新文件名。\n- PdfCraft、SoundCraft 和 GridCraft 仅支持由你手动打开，代理无法在其中操作。\n- 若要停止代理操作某款应用，请在 App Store 打开其详情页并选择 **AI Driver: Off**，同时也会收回已授予的权限。",
+      "media": {
+        "operator-apps-wordcraft": {
+          "alt": "在 SleepBanana Desktop 中通过 Operator AI 驱动运行的 WordCraft 文档编辑器"
+        }
+      }
+    },
+    "app-bar": {
+      "sourceHash": "e9d9d609e965",
+      "title": "左上角应用栏",
+      "badge": "应用",
+      "summary": "在项目、Chat、Mail、Files、灵感和 DiskPilot 之间一键切换，自定义常驻图标，并随时收集发给智能体的灵感。",
+      "keywords": [
+        "应用栏",
+        "所有应用",
+        "常驻栏中",
+        "获取更多应用",
+        "左上角",
+        "侧边栏图标",
+        "切换应用",
+        "隐藏应用",
+        "灵感",
+        "新建灵感",
+        "工作区状态"
+      ],
+      "body": "# 左上角应用栏\n\n左上角第一行放置你的核心应用：**项目**、**Chat**、**Mail**、**Files**、**灵感（Ideas）**，以及安装后的 **DiskPilot**。这一行在每个应用中都固定在相同位置，单击即可自由切换。将指针停在图标上可查看名称，Chat 与 Mail 上的数字提示未读数量。\n\n## 自定义应用栏显示的图标\n\n1. 点击行尾的 **所有应用**。\n2. 点击任意应用名称即可直接打开。\n3. 使用 **在栏中显示** 开关控制对应图标的显隐。隐藏后的应用依然保留安装，并可随时在 **所有应用** 中找到。\n4. 点击 **获取更多应用** 可打开 [应用商店](#help/app-store)。\n\n## 第二行属于当前项目\n\n应用栏下方是 **项目**、**文件** 和 **大纲**，在 Git 仓库中还会显示 **更改**。这里的 **文件** 展示当前工作区磁盘目录中的文件；第一行的 [SleepBanana Files](#help/sleepbanana-files) 则用于向联系人传送文件。\n\n**工作区状态…** 位于项目列表的选项菜单中。详见 [项目与工作区](#help/projects-workspaces)。\n\n## 收集灵感\n\n**灵感（Ideas）** 帮你暂存随时冒出的想法，等准备好时再动手推进。\n\n1. 点击灯泡图标，然后选择 **新建灵感**。\n2. 用文字写下或语音口述，也可附加不超过 30 MB 的图片和文件。\n3. 准备开始时点击 **开始**，选择一个项目和智能体，你的灵感将作为第一条消息发给该智能体。\n\n在你点击开始之前，没有任何 AI 会读取你的灵感。列表支持按 **已开始** 与 **未开始** 筛选，并会显示对应智能体的执行进展。\n\n## 让智能体帮你操作\n\nOperator 可以代你打开任意应用或显示/隐藏栏内图标，例如直接说“打开 DiskPilot”或“把 Mail 从应用栏隐藏”。",
+      "media": {
+        "app-bar-launcher": {
+          "alt": "SleepBanana 桌面端左上角应用栏与工作区启动器"
+        }
+      }
+    },
+    "diskpilot": {
+      "sourceHash": "b6692a24a1e5",
+      "title": "DiskPilot",
+      "badge": "应用",
+      "summary": "直观查看磁盘空间占用、后台扫描、对比同一文件夹的两次扫描结果，并将不再需要的内容安全移至废纸篓。",
+      "keywords": [
+        "DiskPilot",
+        "磁盘空间",
+        "磁盘已满",
+        "存储清理",
+        "清理",
+        "释放空间",
+        "大文件",
+        "扫描",
+        "重新扫描",
+        "废纸篓",
+        "增长对比",
+        "完全磁盘访问权限",
+        "仅扫描"
+      ],
+      "body": "# DiskPilot\n\nDiskPilot 帮你查明电脑上哪些文件占用了空间并安全清理。它在 Mac 和 Linux 上运行，无需 AI 也无需联网，仅读取文件名和体积，绝不读取文件内容。\n\n在 [应用商店](#help/app-store) 安装一次后，它的图标就会出现在 [左上角应用栏](#help/app-bar) 中。\n\n## 扫描磁盘或文件夹\n\n- **扫描磁盘：** 选择 **所有磁盘**，然后点击对应磁盘旁的 **扫描**。\n- **扫描文件夹：** 点击 **+** 并选择目标文件夹。\n\n扫描在后台静默进行，你可以继续处理其他工作。图标下方的细进度条展示进度，完成后会弹出简短通知。点击 **停止** 可中断扫描，先前的结果保持不变。\n\n在 Mac 上，除非为 SleepBanana 开启 **完全磁盘访问权限**，否则 DiskPilot 会跳过“文稿”“邮件”等受保护目录。该授权对整个应用生效（包括其中的终端和智能体）。**本次扫描不可见** 会提示跳过部分的大小。\n\n## 解读扫描结果\n\n环形图与列表展示完全相同的数据，按体积从大到小排序。点击条目查看大小，打开文件夹可逐层深入，通过 **返回** 或路径栏回退。**在访达中显示**（Linux 为 **在文件中显示**）可定位所在目录，**完整扫描文件夹** 可精细统计磁盘中的单个目录。\n\n## 查看空间增长\n\n点击 **重新扫描** 再次扫描同一文件夹后，打开 **增长** 标签页。通过 **对比对象** 选择早先的扫描记录，或使用 **测量单次运行** 对比智能体作业前后的目录变化。增长对比适用于文件夹，不适用于整块磁盘。\n\n## 清理空间\n\n1. 将文件或文件夹拖至页面底部，或将指针悬停在条目上按 **C** 键收集。\n2. 核对待清理清单后选择 **移至废纸篓…**。\n3. 确认操作。清空废纸篓后空间才会真正释放；在此之前随时可以全部还原。\n\nDiskPilot 会自动拦截高风险项：系统文件、用户主目录、密码与密钥文件、扫描后发生变动的文件，以及仅有本地孤本的项目，并说明拒绝原因。**仅扫描** 标记表示该磁盘（例如只读卷）仅可查看，不可清理。\n\n## 扫描结果的保存位置\n\n结果保存在左侧列表中（每个磁盘或文件夹保留一份，最多保留最近 12 条），重启后依然存在，并通过系统钥匙串中的本地凭据加以保护；若系统无钥匙串，则仅保留至退出 SleepBanana。\n\n- 在条目菜单中点击 **移除结果** 可清除单条记录。\n- 文件夹的 **历史与隐私** 中提供 **在此设备记住分类汇总**（保留粗略分类总计用于后续对比）以及 **忘记测量数据**。\n- 卸载 DiskPilot 会清空它保存的全部记录，你的磁盘文件完好无损。\n\n## 请智能体协助分析\n\n点击 **询问此项…** 会在经你核对后，一次性向智能体发送精简摘要。Operator 可以帮你打开 DiskPilot，但只有你本人才能启动扫描或将文件移至废纸篓。",
+      "media": {
+        "diskpilot-size": {
+          "alt": "SleepBanana 桌面端中的 DiskPilot 磁盘环形图与文件夹体积排行视图"
+        }
+      }
+    },
+    "peer-data": {
+      "sourceHash": "7df2a0e20492",
+      "title": "Chat、Mail 与 Files 的数据存放在哪里",
+      "badge": "隐私",
+      "summary": "了解哪些数据留在本机、离线信箱和直连机制如何工作，以及已连接邮箱账号的数据存放位置。",
+      "keywords": [
+        "点对点",
+        "P2P",
+        "去中心化",
+        "数据位置",
+        "信箱",
+        "meshnet home",
+        "直连",
+        "直接连接联系人",
+        "引导节点",
+        "公共目录",
+        "网络地址",
+        "邮件隐私",
+        "Gmail",
+        "Outlook",
+        "IMAP",
+        "SMTP",
+        "自托管",
+        "备份"
+      ],
+      "body": "# Chat、Mail 与 Files 的数据存放在哪里\n\n[SleepBanana Chat](#help/sleepbanana-chat)、[SleepBanana Mail](#help/sleepbanana-mail) 与 [SleepBanana Files](#help/sleepbanana-files) 在每位用户电脑上安装的 SleepBanana 之间交换消息、邮件和文件。三款应用在 [应用商店](#help/app-store) 中分别独立安装；关闭标签页不会卸载应用。\n\n## 保留在本机的内容\n\n你的联系人、Chat 消息、站内邮件、**已保存消息**、本地 **草稿**、**我的文件夹** 以及在 **共享文件** 中收到的文件，全部保存在这台电脑的 SleepBanana 配置目录中。\n\n- 在 **已安装** → **卸载** 中移除应用，不会删除已保存在本机的数据。\n- SleepBanana 不会为这些内容保留云端备份，请自行做好本机数据备份。\n- 移除应用或联系人，不会删除对方已经收到的副本。\n\n## 电脑关机时消息暂存在哪里\n\n当联系人的电脑关机时，消息、邮件和文件会在对方的信箱中等待，直到对方的 SleepBanana 上线拉取。\n\n默认情况下，你电脑关机期间收到的内容会暂存在 SleepBanana 信箱中。\n\n你也可以在自己的服务器或常开电脑（例如长期不关机的 Mac）上自建信箱：\n\n1. 在那台电脑上启动 `meshnet home`，再运行 `meshnet home code` 生成一次性配对码。\n2. 在 Chat、Mail 或 Files 侧边栏打开 **联系人（People）**，向下滚动至 **信箱（Mailbox）**。\n3. 将配对码粘贴到 **自有信箱配对码** 中并点击 **连接**。\n\n你的联系人会自动获知新的信箱地址，同时 SleepBanana 仍会继续检查旧信箱，以免遗漏已在途中的内容。随时可在 **联系人** → **信箱** 中选择 **使用 SleepBanana 信箱** 切回默认配置。\n\n## 直连模式\n\n当双方电脑都在线时，消息、邮件与文件会在两台电脑之间直接传输，不经过信箱。\n\n在 **联系人** → **信箱** 中，**直接连接联系人** 默认开启。直连会让联系人电脑以及协助寻址的公共目录看到你的网络地址。关闭 **直接连接联系人** 后，消息、邮件和文件将改走你的信箱。\n\n即使关闭该项，通话仍可能尝试直连，届时对方电脑仍能看到你的网络地址。\n\n## 两台电脑如何找到彼此\n\n在互联网上建立直连时，SleepBanana 会借助两项辅助服务。两者均可见你的网络地址，但消息、邮件与文件正文从不经由它们传递：\n\n- **引导服务器（introducer）：** 由 SleepBanana 运行，仅帮助两台电脑定位彼此。\n- **公共目录：** 位于 BitTorrent 网络中，你的电脑在其中留下一条仅限联系人识别的记录。\n\n## 已连接的电子邮件账号（Gmail、Outlook 与 IMAP/SMTP）\n\n你在 **SleepBanana Mail** 的 **邮箱账号** 下添加的邮箱仍托管在原服务商或你的自建邮件服务器上：\n\n- **Gmail** 与 **Outlook** 通过浏览器完成登录，SleepBanana 仅在本机保存登录令牌。\n- 通过 **添加邮箱账号** 接入的其他 IMAP/SMTP 账号，密码仅保留在本机并仅发送给你的邮件服务器。\n- 为已连接账号保存的本地草稿仅存在本机。\n- 发出的邮件经由你的邮件服务商投递并存入账号的“已发送”文件夹；收件人服务商也可能留存副本。\n- 在账号顶部点击 **断开连接**，即可解除绑定并清除本机保存的登录信息。\n\n安装或卸载相关应用请查看 [应用商店](#help/app-store)。"
+    },
+    "extension-mobile": {
+      "sourceHash": "53379e8fe6f0",
+      "title": "协同使用桌面端与浏览器扩展",
+      "badge": "同步",
+      "summary": "了解浏览器扩展如何自动连接同一台电脑上的 SleepBanana 桌面端，以及连接后解锁的联动功能。",
+      "keywords": [
+        "扩展",
+        "桌面端",
+        "配对",
+        "连接",
+        "协同",
+        "同步",
+        "交接",
+        "应用内编辑",
+        "Google Drive 文件夹",
+        "移动端"
+      ],
+      "body": "# 协同使用桌面端与浏览器扩展\n\n浏览器扩展和 SleepBanana 桌面端均可独立使用。当两者在同一台电脑上同时运行时，扩展会自动连接到桌面端，无需配对码或账号。\n\n若想在手机上使用 SleepBanana（无论是配对电脑，还是独立使用 Chat、Mail 和通话），请参阅 [SleepBanana 移动端](#help/mobile-companion)。\n\n## 将扩展连接到桌面端\n\n1. 安装 SleepBanana 桌面端并至少打开一次，桌面端会自动向你的浏览器注册本地连接。\n2. 在浏览器扩展中打开任意文件。\n3. 留意扩展顶栏的 **Desktop** 胶囊按钮，连接就绪后其指示点会变为绿色。\n\n扩展会在浏览器启动、窗口聚焦时及每隔数分钟自动检测桌面端。若指示点保持灰色，请确认桌面端正在运行并刷新标签页。\n\n## 连接后新增的能力\n\n点击 **Desktop** 胶囊即可调用桌面端工具：\n\n- **在桌面应用中打开文件** 或 **打开文件夹**\n- **搜索知识库**\n- **询问助手** 与 **保存笔记**\n- **运行工作流**\n\n在文件查看器中，**编辑方式** 会使用你在桌面端设定的默认应用打开本地文件。详见 [应用商店](#help/app-store)。\n\n当桌面端有 AI 智能体等待你的决定时，浏览器工具栏弹窗也会显示 **需要你处理的智能体**，可直接点击 **允许一次**、**拒绝** 或 **回复**。\n\n## 从桌面端打开 Google Drive 文件夹\n\n在桌面端的 **打开** 对话框中选择 **Google Drive**。桌面端会借由已配对的扩展列出该浏览器配置文件下的 Drive 文件夹；选中文件夹点击 **连接** 并批准请求，即可添加可在浏览器中打开的 Drive 项目。\n\n## 共享项目与工作区\n\n桌面端和浏览器扩展通过 [Local Bridge](#help/local-bridge) 共用 `~/.sleepbanana/workspaces.json` 中的项目与工作区列表。详见 [项目与工作区](#help/projects-workspaces)。\n\n## 桌面端还是 Local Bridge？\n\n两者无需同时安装：\n\n- **桌面端** 为扩展提供上述桌面协同工具。\n- **Local Bridge** 让扩展即便在桌面端未打开时，也能就地保存、搜索文件夹、使用 Git 并运行本地 AI 工具。详见 [Local Bridge](#help/local-bridge)。",
+      "media": {
+        "ext-desktop-sync": {
+          "alt": "已连接桌面端的 SleepBanana 浏览器扩展与快捷联动操作菜单"
+        }
+      }
+    },
+    "built-in-browser": {
+      "sourceHash": "81ddd544b350",
+      "title": "内置浏览器、2md 与 AI 搜索",
+      "badge": "网页",
+      "summary": "在桌面端中浏览文档与本地开发服务器，用 2md 将网页或文件转为整洁 Markdown，并运行带引用的 AI 网络搜索。",
+      "keywords": [
+        "浏览器",
+        "内置浏览器",
+        "2md",
+        "转 Markdown",
+        "网页转 Markdown",
+        "搜索",
+        "AI 搜索",
+        "网页搜索",
+        "引用来源",
+        "壁纸",
+        "询问智能体",
+        "主页按钮"
+      ],
+      "body": "# 内置浏览器、2md 与 AI 搜索\n\nSleepBanana 桌面端将浏览器标签页直接整合在代码、文件与对话旁边，并在浏览器工具栏中内置了 **2md** 和 **Search**，同时向所有智能体开放。\n\n## 打开与定制内置浏览器\n\n按 `Cmd+Shift+B`（Mac）或 `Ctrl+Shift+B`（Windows 和 Linux）新建浏览器标签页。\n\n- 在地址栏访问本地开发服务器（`localhost`）、技术文档或 Web 应用。\n- 点击工具栏的 **主页** 图标，可从任意网页、AI 搜索页或 2md 视图一键返回浏览器主页。\n- 在浏览器主页可挑选自定义背景壁纸，打造个性化工作区。\n- 点击工具栏中的 **询问智能体**，可将当前页面发给智能体、运行 **网页转 Markdown（2md）**，或针对当前页面发起 **AI 搜索**。\n\n## 使用 2md 转换网页与文件\n\n**SleepBanana 2md** 依托你自己连接的 AI，将网页、小型站点以及本地文件（PDF、Word、Excel、CSV、HTML、图片和音频）转换为干净、结构化的 Markdown。\n\n1. 在 [应用商店](#help/app-store) 安装一次 **2md**。\n2. 点击浏览器工具栏中的 **2md** 图标即可当场转换当前网页，也可粘贴任意 URL 或拖入本地文件。\n3. 复制生成的 Markdown，或直接保存至当前活动工作区。\n\n在浏览器扩展中，连接桌面端或 Local Bridge 后也可使用 **将网页保存为 Markdown** 功能。\n\n## 使用 AI 搜索获取带引用的答案\n\n**SleepBanana Search** 检索网页并结合你自己的 AI 提供方生成附带可验证来源引用的答案，无需注册任何 SleepBanana 搜索账号。\n\n1. 在 [应用商店](#help/app-store) 安装一次 **Search**。\n2. 点击浏览器工具栏的 **Search** 图标或从浏览器主页打开，即可调研主题或核查当前网页中的事实信息。\n\n## Operator、智能体与 CLI 全面可用\n\n安装完成后，**2md** 与 **Search** 会自动向 Operator、所有 AI 对话、机器人以及 `sleepbanana` CLI（`sleepbanana 2md` 与 `sleepbanana search`）开放。它们基于内置固定的 Node 运行时在本地执行，空闲时零后台进程。详见 [SleepBanana CLI](#help/sleepbanana-cli)。"
+    },
+    "madagascar-guard": {
+      "sourceHash": "8bb61c458a27",
+      "title": "Madagascar Guard",
+      "badge": "安全",
+      "summary": "启用可选的本地安全护盾，审查高风险 AI 智能体操作、要求硬件级本人确认，并在手机端提供紧急熔断开关。",
+      "keywords": [
+        "Madagascar",
+        "Madagascar Guard",
+        "安全护盾",
+        "建议模式",
+        "强制模式",
+        "熔断开关",
+        "紧急停止",
+        "本人确认",
+        "Touch ID",
+        "安全审查",
+        "防护"
+      ],
+      "body": "# Madagascar Guard\n\n**Madagascar Guard** 是一款由 Rust 构建、100% 本地运行的可选安全护盾，用于监控 SleepBanana 桌面端及已配对移动设备上的高风险智能体操作。支持 Mac 和 Linux（暂未包含在 Windows 版中）。\n\n## 三种运行模式\n\n在 **设置 > 安全**（或首次启动引导时）配置 Madagascar Guard：\n\n- **关闭（默认）：** 完全停用，不启动任何后台进程，占用 0% CPU 和 0 MB 内存。\n- **建议（Advisory）：** 审查敏感智能体操作（Shell 命令、文件写入、外部应用调用、Bridge 操作及凭据路径）并向你发出警示，但不会阻断常规工作流。\n- **强制（Enforced）：** 在每项敏感操作执行前进行拦截仲裁，并暂停此前保存的“项目内免询问”快捷放行，确保每次写入或高危动作都经你明确批准。\n\n## 硬件级本人确认\n\n更改 Guard 模式（例如关闭强制模式）及批准高风险操作可要求系统级本人验证（如 Mac 上的 Touch ID 或系统密码），防止提示词注入或恶意脚本暗中削弱防护。\n\n## 移动端协同保护与紧急停止\n\n当电脑上的 Madagascar Guard 处于启用状态时，你可以在 **设置 > 安全** 中注册已配对手机的硬件密钥，实现以下能力：\n\n- 在手机上接收零元数据安全审批唤醒通知（敏感载荷不经过推送通道，仅在你点开查看时按需加载）。\n- 离开电脑期间若发现智能体行为异常，可从手机一键触发 **停止所有智能体** 紧急熔断开关。\n\n当 Guard 设为 **关闭** 时，手机端会自动隐藏 Guard 相关区块。\n\n## 隐私边界\n\nMadagascar Guard 严格运行在你自己的电脑上。策略决策、审计日志与已注册设备密钥均绝不离开你的设备。",
+      "media": {
+        "madagascar-security-audit": {
+          "alt": "SleepBanana 智能体操作安全与审计策略视图"
+        }
+      }
+    },
+    "calls-voice": {
+      "sourceHash": "32a906df5b33",
+      "title": "通话与本地语音听写",
+      "badge": "语音",
+      "summary": "在桌面端、iPhone 和 Android 之间发起带屏幕共享的语音和视频通话，并在设备本地完成笔记与提示词语音听写。",
+      "keywords": [
+        "通话",
+        "语音通话",
+        "视频通话",
+        "屏幕共享",
+        "听写",
+        "语音",
+        "语音输入",
+        "麦克风",
+        "语音转文字",
+        "Whisper",
+        "按住说话",
+        "通话中继"
+      ],
+      "body": "# 通话与本地语音听写\n\nSleepBanana 将联系人直连语音/视频通话与高效的本机语音听写结合在一起，方便随时沟通并口述提示词、笔记和看板卡片。\n\n## 语音与视频通话\n\n在桌面端、iPhone/iPad 或 Android 上，可向你在 [SleepBanana Chat](#help/sleepbanana-chat) 的 **联系人（People）** 中添加的任意联系人发起通话：\n\n1. 在 **SleepBanana Chat** 中打开联系人会话。\n2. 点击顶部标题栏的 **语音通话** 或 **视频通话** 图标。\n3. 通话中可随时开关麦克风或摄像头、在手机上切换前后镜头，或在桌面端共享屏幕。\n\n在 Android 和 iPhone 上，进行中的通话会提供清晰控制按钮（在受支持的锁屏界面包含 **挂断**），通话结束后立即释放资源。\n\n通话会优先在双方设备之间直接建立连接；若防火墙阻挡直连，则回退使用 SleepBanana 通话中继。请注意：即使关闭了 **直接连接联系人**，直连通话仍可能向对方设备显示你的网络地址。详见 [Chat、Mail 与 Files 的数据存放在哪里](#help/peer-data)。\n\n## 本地语音听写\n\n在任意 AI 聊天输入框、Rich Input 输入框、灵感输入框或看板卡片中，都可以用说话代替打字：\n\n1. 在桌面端打开 **设置 > 语音**（或在浏览器扩展的语音设置中），下载一次本地语音识别模型。\n2. 点击麦克风图标，或按 `Cmd+E`（Mac）/ `Ctrl+E`（Windows 和 Linux）开始听写。\n3. 可在 **设置 > 语音** 中切换 **点按切换** 模式（点一下开始、再点一下停止）或 **按住说话** 模式。\n\n## 语音隐私\n\n在桌面端启用本机听写时，音频完全在你的电脑本地转写，零云端上传。如果你在扩展或设置中主动选用了云端转写服务，音频也只会发往你选定的服务商。详见 [隐私与安全](#help/privacy-security)。"
+    },
+    "mobile-companion": {
+      "sourceHash": "986de68bf7e6",
+      "title": "SleepBanana 移动端",
+      "badge": "移动",
+      "summary": "将 iPhone 或 Android 手机与电脑配对，随时随地接续对话、离线捕捉灵感，并可独立使用 Chat、Mail 与通话。",
+      "keywords": [
+        "移动端",
+        "手机",
+        "iPhone",
+        "iPad",
+        "Android",
+        "配对设备",
+        "连接电脑",
+        "在手机上继续",
+        "独立手机模式",
+        "灵感",
+        "需要你处理",
+        "个人资料",
+        "头像",
+        "通话"
+      ],
+      "body": "# SleepBanana 移动端\n\nSleepBanana 移动端（iPhone、iPad 与 Android）让你出门在外也能掌控项目进度，并在电脑关机时继续与联系人沟通。\n\n## 将手机与电脑配对\n\n1. 在桌面端打开 **设置 > 移动端** 并选择 **配对设备**。\n2. 在手机上选择 **连接电脑**，按照配对引导核对两端一致的校验词。\n3. 默认情况下 **局域网直接访问** 处于关闭状态，桌面端不监听任何网络端口。\n\n你也可以将手机配对到一台常开远程服务器，合上笔记本电脑后项目依然随时可达。详见 [远程主机与常驻服务器](#help/remote-hosts)。\n\n## 在手机上继续\n\n点击桌面端任意 AI 聊天或终端智能体底栏中的 **在手机上继续** 图标。SleepBanana 会向已配对手机发送提醒，轻点通知即可直达那个具体的对话或终端窗格。\n\n## 处理项目与回复“需要你处理”\n\n在手机上打开 **项目**，可在已打开的工作区中切换 **Operator**、**终端**、**更改**、**文件** 与 **网页** 视图。当智能体暂停等待审批或向你提问时，**需要你处理** 会立即呈现，方便在手机上直接回复或批准一次。你也可以查看机器人状态以及只读的 **我的应用** 列表。\n\n## 离线记录灵感\n\n在手机上打开 **灵感（Ideas）**，即使没有网络也能打字或口述想法并附加照片，未发送内容会保留为 **草稿**。准备好后挑选项目与智能体，即可将灵感作为第一条消息交给它处理。在你启动之前，没有任何 AI 会读取灵感内容。\n\n## 让手机独立运行（Chat、Mail 与通话）\n\n在已配对手机的 **Chat** 或 **Mail** 中选择 **独立使用此手机**，并在桌面端核对 8 位验证码后点击 **关联**。手机会同步联系人和近期消息，此后即使电脑关机，也能照常使用 Chat、Mail 和 [语音/视频通话](#help/calls-voice)。随时可在桌面端 **联系人 > 你的设备** 管理已关联手机。\n\n## 个人资料与内置诊断\n\n在 **设置 > 个人资料** 中设置本地昵称和头像（内置 200 款可选），两者仅保存在你自己的设备上。在 **设置 > 帮助** 中可随时离线使用 **常见问题** 与 **检查连接** 排查配对或网络故障。",
+      "media": {
+        "mobile-pairing-screen": {
+          "alt": "SleepBanana 移动端连接电脑的配对界面"
+        },
+        "mobile-projects-screen": {
+          "alt": "SleepBanana 移动端项目界面，展示工作区、智能体与代码更改"
+        },
+        "mobile-ideas-screen": {
+          "alt": "SleepBanana 移动端灵感界面，用于离线记录想法"
+        }
+      }
+    },
+    "bots-rooms": {
+      "sourceHash": "3d0b00c7a256",
+      "title": "机器人、记忆与群组房间",
+      "badge": "机器人",
+      "summary": "为撰写者和审校者分配清晰职责、控制谁能回复，并在放行前仔细核对机器人配置。",
+      "keywords": [
+        "机器人",
+        "Bots",
+        "SOUL.md",
+        "MEMORY.md",
+        "仅限 @提及",
+        "计划",
+        "导入机器人",
+        "新建房间",
+        "群组房间",
+        "机器人记忆",
+        "蓝图",
+        "暂停",
+        "交接"
+      ],
+      "body": "# 机器人、记忆与群组房间\n\n机器人（Bot）是可复用的工作角色，而不是 AI 服务本身；真正执行任务的是你配置的 [智能体提供方](#help/agents-providers)。[SleepBanana Chat](#help/sleepbanana-chat) 则是用于真人联络的独立消息应用。看板上出现的名字也不会自动变成运行中的机器人。\n\n## 让每个机器人专注一项职责\n\n1. 点击侧边栏底部的 **机器人**，选择 **新建机器人与蓝图**。选用前先阅读入门模板，确认它属于已签名蓝图还是本地模板；你也可以自己撰写指令。\n2. 建议先从“一位撰写者 + 一位审校者”开始。例如给 Robin 安排：“面向客户写两句话，写明下一步负责人，不要发送任何内容。”给 June 安排另一项职责：“为每个日期找到依据并引用原文，标出所有未经确认的承诺。”\n3. 若机器人正在运行，先点击 **暂停**。在 **详情** 中打开 **Soul** 检查角色定位与指令，在 **记忆** 中核查已保存的上下文。将项目事实与长期规则分开存放，切勿在任一处保存密码。\n4. 在 **工具** 中检查引擎、模型与审批策略，纯文本任务如有提供建议选 **无工具**。打开 **计划** 检查唤醒规则；按需触发的机器人应保持计划为空。每条计划需具备名称、周期与提示词，请核对实际执行周期而非只看名称。\n\n## 为协作交接建立房间\n\n选择 **新建房间**，输入名称并挑选成员。保持 **允许所有成员无需 @提及 直接回复** 为关闭状态，以便按需点名特定成员。核对名单后点击 **创建房间**。\n\n在 **群组房间** 中打开房间。当显示 **仅限 @提及** 时，可点击 **询问 Robin** 或输入成员代号，先起草类似下面的内容：\n\n> @robin 根据发布笔记草拟两句话。 @june 哪些承诺缺少出处？\n\n草稿不会触发运行，发送到外部模型提供方可能产生费用。请先附上相关笔记，并核实受众、提供方与权限。群组房间不保证成员严格按先后顺序发言：若 June 需要核查 Robin 的确切措辞，请先等待草稿产出，再在下一条消息中引用原文。务必将回复与源文件核对，最终发布由你决定。\n\n## 导入已有角色设定\n\n在 **导入机器人** 中选择来源或粘贴说明，点击 **预览导入**，检查名称、目标与跳过项。若发现异常可直接离开不保存；确认无误后再点击 **确认导入（暂停状态）**，审阅指令、记忆与工具后再点击 **恢复**。\n\n## 机器人没有回复怎么办\n\n先检查房间的回复策略与代号拼写，再选中该机器人查看它是否处于暂停状态、提供方是否可用，或是否正在等待你的审批。重试前先查看 **运行记录**，不要对仍在进行中的任务重复提交第二份请求。",
+      "media": {
+        "bots-rooms-view": {
+          "alt": "SleepBanana 机器人群组房间中多个具名 AI 角色协作视图"
+        }
+      }
+    },
+    "friday-launch": {
+      "sourceHash": "8e2b59798820",
+      "title": "周五能按期发布吗？",
+      "badge": "体验",
+      "summary": "使用示例看板、会议纪要与进度表，将一次发布疑问转化为有据可依的决策。无需连接模型或账号。",
+      "keywords": [
+        "周五发布",
+        "launch-board.md",
+        "示例项目",
+        "客户更新",
+        "tracker.csv",
+        "发布日期"
+      ],
+      "body": "# 周五能按期发布吗？\n\n公告即将发出，指南也已备好。这是否意味着你可以向客户承诺周五发布？在不发出任何消息的前提下亲自查明答案。\n\n## 打开示例项目\n\n1. 联网时前往 sleepbanana.com/#factory 下载英文版 Friday 示例包，下载后即可全程离线练习。打开看板前请先解压；若想尝试拖拽卡片，建议使用一份全新副本，并保持整个 `friday-update` 文件夹结构完整。\n2. **在浏览器扩展中：** 开启本地文件访问权限，然后在浏览器中打开 `boards/launch-board.md`。详见 [打开本地文件](#help/open-local-files)。仅读取文件不会自动授予保存权限。\n3. **在桌面端中：** 使用 **添加项目** 打开解压后的文件夹，选中工作区，打开 **看板** 并选择该发布看板。若你持有早期版本示例包，请先将 `launch-board.md` 移入项目根目录下的 `boards` 文件夹，再重新打开看板。\n\n## 找到能够拍板的人\n\n1. **看板** 按状态归类任务。九张卡片中已完成三张，在 **待办** 列中找到发布公告卡片，看看谁在等待推进。\n2. 切换到 **智能体流（Agent Flow）**，同一批卡片会按负责人分组呈现。找到 Sam 和 Maya。这些标签仅是示例中的责任人，并不代表有 AI 已经运行。\n3. 打开确认日期的卡片，将其描述与 `meeting-notes.md` 以及 `tracker.csv` 中的发布日期交叉核对。两份资料结论一致：周五只是提议日期，尚未确认。\n\n## 写出一份经得起核查的回复\n\n在新建笔记中拟写两句话，说明哪些内容已就绪，并明确下一步责任人。例如：“欢迎指南已准备就绪。在 Sam 发出公告前，将由 Maya 确认最终发布日期。”\n\n将你的措辞与 `example-update.md` 对比：提议日期有参考价值，但对外承诺截然不同。如果使用 [Operator](#help/operator-ai)，可以要求它为每一项表述引用支撑原文；对外发送前务必亲自核对引文。示例和看板本身都不会替你发出公告。\n\n## 已离线且手头没有 ZIP 示例包？\n\n你依然可以演练这套决策方法。将以下事实抄入一篇笔记：“Lea：欢迎指南已就绪。Maya：周五仅为提议，尚未敲定。Sam：等待发送通知。”据此起草简讯，确认只把指南列为已完成事项，并写明由 Maya 确认日期。稍后联网时再下载完整示例体验看板和进度表。\n\n## 将这套模式用到自己的工作中\n\n撰写方案时，可替换为客户需求单、交付清单和签核日期；筹备版本发布时，可将进度表换成测试结果并将改动关联到审核卡片。让决策清晰呈现在 [看板](#help/boards-ai-team) 上，把支撑文件留在同一个项目中。",
+      "media": {
+        "friday-board-view": {
+          "alt": "周五发布示例看板，展示任务卡片、负责人与状态列"
+        }
+      }
+    },
+    "sleepbanana-mail": {
+      "sourceHash": "542d77762ea8",
+      "title": "SleepBanana Mail",
+      "badge": "邮件",
+      "summary": "向 SleepBanana 联系人发送站内邮件，或连接 Gmail、Outlook 及其他 IMAP/SMTP 电子邮箱账号。",
+      "keywords": [
+        "SleepBanana Mail",
+        "邮件",
+        "电子邮箱",
+        "写邮件",
+        "信件",
+        "收件箱",
+        "已发送",
+        "草稿",
+        "保存草稿",
+        "邮箱账号",
+        "Gmail",
+        "Outlook",
+        "IMAP",
+        "SMTP",
+        "添加邮箱账号",
+        "服务器设置"
+      ],
+      "body": "# SleepBanana Mail\n\n**SleepBanana Mail** 在同一个标签页中处理两类邮件：你与 SleepBanana 联系人之间的点对点邮件，以及你现有的互联网电子邮箱账号。\n\n在侧边栏第一行选择 **SleepBanana Mail**。若图标带有下载角标，请前往 [应用商店](#help/app-store) 查看 **详情**，点击 **安装**，再点击 **打开**。\n\n[Chat、Mail 与 Files 的数据存放在哪里](#help/peer-data)\n\n## 向 SleepBanana 联系人发邮件\n\n联系人与 [Chat](#help/sleepbanana-chat) 和 [Files](#help/sleepbanana-files) 共享。请先在侧边栏 **联系人（People）** 下点击 **邀请他人**，或将邀请链接粘贴到 **粘贴邀请链接** 后点击 **添加**。\n\n1. 点击 **写邮件（New mail）**。\n2. 在 **收件人** 中选择联系人，填写 **主题** 与 **正文**。\n3. 点击 **发送**。\n\n收到的邮件显示在 **收件箱**，发出的邮件显示在 **已发送**。选中邮件后可切换 **标为已读** 或 **标为未读**。\n\n在 **已发送** 中，每封邮件都会标注投递状态：**等待发送** 表示仍留在本机；离开本机后不再显示额外标签；**已送达** 表示对方 SleepBanana 已签收；**已读** 表示对方已标为已读；**无法发送** 表示对方信箱拒收。在 **联系人** 中取消勾选 **发送已读回执** 即可关闭已读回执；送达回执始终发送。\n\n打开 **草稿**，选择 **新建草稿** 并点击 **保存草稿**，可将未发出的内容留存在本机。\n\n## 在手机上收发\n\n关联手机后（详见 [独立使用此手机](#help/sleepbanana-chat)），即使这台电脑关机，来自 SleepBanana 联系人的邮件也会送达手机，你也可以直接从手机回复。已连接的传统邮箱账号仍仅保留在这台电脑上。\n\n## 连接 Gmail 或 Outlook\n\n1. 在 Mail 侧边栏的 **邮箱账号** 下选择 **Gmail** 或 **Outlook**。\n2. 输入你的 **邮箱地址** 并点击 **通过服务商登录**。\n3. 在浏览器中完成登录。SleepBanana 从不索要你的账号密码。\n\n连接后可选择 **打开收件箱** 或 **已发送**，并在 **收件箱**、**已发送**、**草稿**、**垃圾邮件** 和 **废纸篓** 间切换。点击 **新邮件** 或 **回复** 撰写内容，用 **保存草稿** 存为本机草稿，发送前可点击 **检查邮件** 核对。点击账号顶部的 **断开连接** 即可解绑。\n\n## 连接其他邮箱账号（IMAP 与 SMTP）\n\n最多可连接 20 个 IMAP/SMTP 邮箱账号，包括 iCloud、Yahoo、GMX、Fastmail、企业邮箱或自有域名邮箱。\n\n1. 在 Mail 侧边栏的 **邮箱账号** 下点击 **添加邮箱账号**。\n2. 输入 **邮箱地址** 与 **密码** 后点击 **连接**。部分服务商（如 iCloud、Yahoo）需先在账号设置中生成应用专用密码。\n3. SleepBanana 会自动查找服务器配置；若未找到或需调整，请点击 **服务器设置**，手动填写 **用户名**、**收件服务器（IMAP）**、**发件服务器（SMTP）** 和 **端口**。\n\n连接后即可管理 **收件箱**、**已发送**、**草稿**、**垃圾邮件** 与 **废纸篓**，支持回复、撰写和保存本地草稿，发出的邮件也会同步存入账号的“已发送”文件夹。\n\n已连接邮箱账号仍托管在对应服务商处。详见 [Chat、Mail 与 Files 的数据存放在哪里](#help/peer-data)。",
+      "media": {
+        "mail-mobile-view": {
+          "alt": "SleepBanana Mail 移动端收件箱界面"
+        }
+      }
+    },
+    "sleepbanana-chat": {
+      "sourceHash": "dbd2247a176f",
+      "title": "SleepBanana Chat",
+      "badge": "聊天",
+      "summary": "通过邀请链接添加联系人，发起私聊或群聊，读懂消息投递状态标签，并可在手机上独立使用。",
+      "keywords": [
+        "SleepBanana Chat",
+        "聊天",
+        "联系人",
+        "邀请他人",
+        "粘贴邀请链接",
+        "私聊",
+        "群组",
+        "新建群组",
+        "已读回执",
+        "等待发送",
+        "已送达",
+        "已读",
+        "信箱",
+        "手机",
+        "独立使用此手机",
+        "你的设备"
+      ],
+      "body": "# SleepBanana Chat\n\n使用 **SleepBanana Chat** 与同样使用 SleepBanana 的联系人沟通。在侧边栏第一行选择 **SleepBanana Chat**；如果图标带有下载角标，请前往 [应用商店](#help/app-store) 查看 **详情**，点击 **安装** 后再点击 **打开**。\n\n[Chat、Mail 与 Files 的数据存放在哪里](#help/peer-data)\n\n## 在“联系人”中添加好友\n\n联系人与 [Mail](#help/sleepbanana-mail) 和 [Files](#help/sleepbanana-files) 共享。\n\n1. 打开侧边栏中的 **联系人（People）**。首次使用时先填写 **你的名称** 并点击 **保存**。\n2. 点击 **邀请他人**，再点击 **复制**，把邀请链接发给对方。每个链接仅限单次使用，有效期 3 天。\n3. 要接受对方的链接，请打开 **联系人**，将其粘贴到 **粘贴邀请链接** 后点击 **添加**。对方电脑连线后，双方即互为联系人。\n\n随时可以在 **联系人** 中对好友执行 **重命名** 或 **移除**。\n\n## 发起私聊\n\n在侧边栏的 **私聊（Direct messages）** 下选中联系人，在底部输入框写好内容并点击 **发送**。\n\n使用 **已保存消息** 与 **保存笔记** 可记录仅留在本机的个人备忘。\n\n## 创建群组\n\n1. 在 **联系人** 中点击 **新建群组**。\n2. 输入 **群组名称** 并勾选 1 至 31 位联系人。\n3. 点击 **创建群组**。\n\n群组会显示在侧边栏的 **群组** 栏目下。群内所有成员均可互相发消息，即便彼此此前不是好友，群主也会自动完成引荐。仅群组创建者可修改群名称或成员列表。\n\n## 投递状态标签说明\n\n你发出的消息旁在 **你** 之后会显示对应状态：\n\n- **等待发送：** 消息仍留在本机（例如当前离线）。**联系人** 页面也会显示等待发送的条目数。\n- **你** 后无额外标签（已发出）：消息已离开本机，到达对方电脑或信箱。\n- **已送达：** 对方的 SleepBanana 已收到。在群组中会显示计数（如 `delivered to 2 of 3`）。送达回执始终发送。\n- **已读：** 对方已打开对话。在群组中会显示计数（如 `read by 2 of 3`）。\n- **无法发送：** 对方信箱永久拒收该消息。\n\n如需停发已读回执，在 **联系人** 中取消勾选 **发送已读回执**；送达回执仍会正常发送。\n\n## 对方电脑关机时\n\n双方电脑均在线且开启 **直接连接联系人** 时，消息直接在两台电脑间传递。对方关机或无法直连时，消息会在对方信箱中等待其 SleepBanana 上线拉取。如需更换信箱或调整直连设置，详见 [Chat、Mail 与 Files 的数据存放在哪里](#help/peer-data)。\n\n## 独立使用此手机\n\n当手机与本机配对时，在手机版 SleepBanana 中打开 Chat 或 Mail，选择 **独立使用此手机**。手机与电脑会显示同一组 8 位验证码，核对无误后在电脑上点击 **关联**。手机会复制联系人和近期消息，此后电脑关机也能继续收发 Chat 与 Mail。任一端发出的内容都会同步呈现在另一端，对方看到的仍是同一身份。新消息通知仅显示“新消息”或“新邮件”，不含发件人与正文，轻点即可打开阅读。\n\n电脑端 **联系人 → 你的设备** 列出所有已关联手机。点击 **移除** 会停止向该手机投递新消息并解除配对，手机上已有记录会保留在本地。\n\n## Chat、AI 聊天还是机器人群组？\n\n- **SleepBanana Chat** 用于与真实联系人沟通（以及在 **已保存消息** 中记本地备忘）。\n- 在工作区用 [AI 提供方](#help/agents-providers) 开启新对话，是向 AI 模型求助。\n- **机器人** 中的房间用于让多个常驻 AI 智能体协同工作，详见 [机器人、记忆与群组房间](#help/bots-rooms)。",
+      "media": {
+        "chat-mobile-view": {
+          "alt": "SleepBanana Chat 私聊与群组对话界面"
+        }
+      }
+    },
+    "sleepbanana-files": {
+      "sourceHash": "a3ffd26cae92",
+      "title": "SleepBanana Files",
+      "badge": "文件",
+      "summary": "向 SleepBanana 联系人发送最大 100 MB 的文件，在访达中打开收到的副本，并分清它与项目“文件”标签页的区别。",
+      "keywords": [
+        "SleepBanana Files",
+        "共享文件",
+        "发送文件",
+        "选择文件",
+        "在访达中显示",
+        "我的文件夹",
+        "新建文件夹",
+        "文件大小限制",
+        "100 MB",
+        "文件标签页"
+      ],
+      "body": "# SleepBanana Files\n\nSleepBanana 桌面端包含两处文件视图：\n\n- 侧边栏第二行中 **项目** 旁的 **文件** 标签页，显示当前活动项目工作区在磁盘上的文件。\n- 第一行中与 Chat、Mail 并列的 **SleepBanana Files**，用于向 SleepBanana 联系人发送文件副本，并列出收发记录。\n\n若 **SleepBanana Files** 显示下载角标，请打开 [应用商店](#help/app-store) 查看 **详情**，点击 **安装** 后再点击 **打开**。\n\n[Chat、Mail 与 Files 的数据存放在哪里](#help/peer-data)\n\n## 向联系人发送文件\n\n联系人与 [Chat](#help/sleepbanana-chat) 和 [Mail](#help/sleepbanana-mail) 共享。请先在 **联系人** 中点击 **邀请他人**，或粘贴链接至 **粘贴邀请链接** 后点击 **添加**。\n\n1. 在 **SleepBanana Files** 中点击 **发送文件…**。\n2. 在 **收件人** 中选择联系人。\n3. 点击 **选择文件…**，从电脑中选取要发送的文件。\n\nSleepBanana 会向对方发送该文件的一份独立副本，并在你的 **共享文件** 列表中标注 **你** 与收件人姓名。\n\n## 文件大小上限\n\n单个文件最大支持 100 MB。较大文件在传输时会自动分块并在收件人电脑上重组；超过 100 MB 的文件会被拒绝。\n\n## 收件人看到什么\n\n传输完成后，文件会出现在收件人的 **共享文件** 列表中，附带你的姓名、文件名与大小。\n\n- 收到的副本保存在收件人的电脑上。\n- 在收到的文件上点击 **在访达中显示**（Show in Finder）即可打开磁盘目录。\n- **在访达中显示** 仅对收到的文件提供，发出的记录不显示此项。\n- 发送动作只复制一次文件；随后你修改、移动或删除本地原件，都不会影响对方已收到的副本。\n\n若发送时对方电脑关机，文件会暂存在对方信箱中等待其 SleepBanana 拉取；若双方在线且开启了直连，文件会在两台电脑之间直接传送。\n\n## 本地整理文件夹\n\n在 **我的文件夹** 下，你可以用 **新建文件夹**（填写 **文件夹名称** 后点击 **创建**）和 **重命名**（输入 **新名称** 后点击 **重命名**）整理 **SleepBanana Files** 内的清单。这些分类仅存在于 SleepBanana 内部，不会在访达中创建真实文件夹。\n\n如果你想浏览代码或文档项目中的磁盘文件，请切回侧边栏的工作区 **文件** 标签页。详见 [项目与工作区](#help/projects-workspaces)。"
+    },
+    "project-factories": {
+      "sourceHash": "e60446460f87",
+      "title": "使用 Factory 启动项目",
+      "badge": "模板",
+      "summary": "无需从零设计工作流，直接用 Factory 模板启动方案撰写、预算核查或软件迭代项目。",
+      "keywords": [
+        "软件工厂",
+        "Factory 模板",
+        "起步文件夹",
+        "项目管理",
+        "办公方案",
+        "研究资料库",
+        "差异报告",
+        "构建与测试",
+        "审核补丁"
+      ],
+      "body": "# 使用 Factory 启动项目\n\nFactory 是项目起步模板，为你准备好目录结构、初始看板和书面工作说明。它本身不是运行中的智能体，打开模板不会自动执行命令或替你完成工作。\n\n## 选择模板与目标位置\n\n- **从网站获取：** 前往 sleepbanana.com/store/ 挑选带起步 ZIP 的 Factory，解压至新建文件夹并阅读 `README.md`、`CHARTER.md` 及 `boards/` 下的看板。起步文件为英文；你可以直接在浏览器扩展中打开单个文件，无需再装其他应用。\n- **从桌面端获取：** 选中工作区，打开 **应用商店 > Factories** 审阅模板后点击 **使用 Factory**。在 **检查并应用** 中确认目标工作区、新增文件与冲突项，请先保留现有工作的独立备份，确认要写入建议文件时再点击 **应用 Factory**。\n- **已有项目？** 建议先在单独目录试用模板，再按需复制所需文件。Factory 用于搭建项目结构，**智能体蓝图** 用于配置角色；使用 Factory 并不要求先配置机器人。\n\n## 撰写方案\n\n选用办公类起步模板，复制 `docs/BRIEF-TEMPLATE.md` 并填写受众、决策事项、负责人与截止日期，在 `drafts/` 中起草内容，避免把未敲定的日期写成对外承诺。在 Markdown 草稿中用标题分段，点击 **以幻灯片演示** 即可直接逐节宣讲，无需另建演示文件。仅在审核通过后才将定稿移入 `final/`，文件夹名字本身不代表已获批准。\n\n## 核查预算\n\n选用财务模板，将原始导出表保留在 `inbox/`。逐行核算“实际值减预算值”，并将各项之和与总计勾稽：若营销超支 280 而其他科目节余 90，总体应为超支 190 而非 280。使用 `templates/VARIANCE-REPORT.md` 记录异常项及复核责任人。\n\n## 在桌面端完成一次小型软件改动\n\n1. 打开 Software Factory 看板，从 **Intake** 开始，将 `FACTORY.md` 中的示例命令替换为你已验证过的项目真实命令，切勿直接运行占位命令。\n2. 在 **Spec** 中动手前先写清预期结果。例如库存导入规则：数量为 0 时必须保持 0，只有数据缺失时才套用默认值。\n3. 先用测试用例复现缺陷，再在独立工作区中做出最小化改动，逐行检查变更并重跑测试，同时验证零值、正数和缺失值三种情况。\n4. 将测试结果附在任务中，经审核后再移入 **Ship**。某一条测试变绿只是单个场景的证据，不等于可以直接发布。\n\n另请参阅 [项目与工作区](#help/projects-workspaces)、[看板与 AI 团队](#help/boards-ai-team) 与 [应用商店](#help/app-store)。",
+      "media": {
+        "factories-catalog": {
+          "alt": "SleepBanana 应用商店中的 Factories 可运行工作区模板目录"
+        }
+      }
+    },
+    "boards-ai-team": {
+      "sourceHash": "b30a68a0d554",
+      "title": "看板与 AI 团队",
+      "badge": "看板",
+      "summary": "查找并创建看板、使用收件箱和规划器排期、将卡片交给 AI 队友处理并审核他们的成果。",
+      "keywords": [
+        "看板",
+        "Kanban",
+        "卡片",
+        "项目主页",
+        "新建看板",
+        "用 AI 创建",
+        "在笔记中查找看板",
+        "收件箱",
+        "规划器",
+        "AI 团队",
+        "AI 队友",
+        "批准并完成",
+        "工单跟踪器"
+      ],
+      "body": "# 看板与 AI 团队\n\n看板以可拖拽卡片呈现项目中的任务。你可以把卡片分配给 AI 队友处理并审核其改动。每个看板本质上都是项目里的普通 Markdown 文件。\n\n## 打开看板\n\n- **在桌面端：** 没有打开任何标签页的项目会默认进入 **项目主页**。从侧边栏或标题栏打开 **看板**，即可在同一个 **看板** 标签页内切换各看板、**团队** 页面与任务列表。\n- **在浏览器扩展中：** 文件夹首页提供 **看板**、**AI 团队** 与 **代码审查** 按钮。按 `Alt+T`（Mac 为 `Option+T`）可以列表形式查看全部项目任务。\n\n## 查找与创建看板\n\n看板页提供 **全部**、**已置顶** 和 **已连接** 视图，展示你创建或置顶的看板（包括 `boards/` 目录中的看板文件）。若想一并发现形似看板的笔记、含任务的目录及全部项目任务，请在 **视图与筛选** 中开启 **在笔记中查找看板**。按 **B** 可快速切换看板。\n\n点击 **+ 新建看板** 开始创建：\n\n- **用 AI 创建：** 描述工作内容，由 AI 草拟列和首批卡片，之后你可任意修改（需已连接 AI）。\n- **空白 Markdown 看板：** 新建一张空白看板文件。\n- **从文件夹创建：** 汇总指定文件夹中的所有任务。\n\n桌面端和浏览器扩展通过项目中的 `.sleepbanana/boards.json` 共享看板列表。\n\n## 在看板上工作\n\n- 点击列底部的 **添加卡片** 新建任务，也支持语音口述；可按标签、负责人、截止日期或优先级筛选卡片。\n- 列菜单支持 **添加看板汇总**（实时统计已完成与未完成卡片数）或更改 **颜色**。\n- 点击 **描述一项更改…** 可让 AI 编辑看板，先查看 **预览** 再点击 **应用**。\n- 随时在 **看板** 与 **列表** 视图间切换。底部停靠栏可打开快速记录用的 **收件箱**（快捷键 **I**）与按日期排期的 **规划器**。\n- 点击卡片打开详情：一侧管理说明、清单、成员与附件，另一侧查看评论与 AI 动态。将项目文件或网页链接拖放到卡片即可附加，原文件位置不变。\n\n## 与 AI 团队协作\n\n1. 打开 **团队** 页面（扩展中为 **AI 团队**）并点击 **创建团队**，SleepBanana 会推荐一套起步 AI 队友配置。\n2. 在卡片的 **成员** 中指派一名队友，然后点击卡片上的 **开始**。\n3. 卡片会实时呈现队友的工作进展；若它提问，点击 **回复**；若请求权限，选择 **允许一次** 或 **不允许**。\n4. 进入 **待审核** 后，先查看 **变更内容**，再选择 **批准并完成**、**退回** 或 **放弃更改**。批准后仍可通过 **撤销更改** 回滚。\n\n每位队友的 **AI 工具与安全** 设置用于指定所用的 AI 工具、保存方式和何时征询你。在团队页面点击 **移除团队** 可解散团队，并在活动记录中支持撤销。\n\n在浏览器扩展中，AI 队友需在连接 [Local Bridge](#help/local-bridge) 后操作本地文件，或借助已配对的 SleepBanana 桌面端运行。\n\n## 已连接的外部工单系统\n\n**已连接** 展示你的 GitHub、GitLab、Jira 和 Linear 看板。在桌面端 **设置 > 任务来源** 中完成接入；浏览器扩展则通过已配对的桌面端同步展示。你可以直接在其中移动卡片并撤销移动。\n\n在桌面端还可以将外部工单卡片指派给 AI 队友，审核批准后选择 **发布** 将工作摘要同步回对应议题，或点击 **跳过**。",
+      "media": {
+        "boards-kanban-view": {
+          "alt": "SleepBanana 看板与 AI 团队协作工作流界面"
+        }
+      }
+    },
+    "remote-hosts": {
+      "sourceHash": "9037e786210b",
+      "title": "远程主机与常驻服务器",
+      "badge": "远程",
+      "summary": "添加 SSH 主机或常驻远程服务器，合上笔记本电脑后也能从桌面端和手机访问工作区。",
+      "keywords": [
+        "远程主机",
+        "SSH",
+        "SSH 主机",
+        "SSH 配置",
+        "远程 SleepBanana 服务器",
+        "常驻运行",
+        "保持运行",
+        "出差",
+        "安装 SleepBanana",
+        "普通 SSH 终端",
+        "已允许服务器安装",
+        "配对码",
+        "Node.js 镜像",
+        "noexec"
+      ],
+      "body": "# 远程主机与常驻服务器\n\n在桌面端中，你可以通过 SSH 直接在另一台电脑或 Linux 服务器上使用文件浏览、智能终端、Git 与智能体，代码和文件始终保留在远端机器上。\n\n## 添加主机\n\n- 打开 **设置 > SSH 主机**（位于 **远程主机** 中），点击 **添加主机** 或 **同步 ~/.ssh/config**（会自动跳过 `github.com` 等纯 Git 主机）。\n- 或点击侧边栏的 **添加项目** 并选择 **SSH 主机**（手动填写或点击 **从 ~/.ssh/config 填充…**）。\n- 如需配对运行在另一台机器上的 SleepBanana，选择 **远程 SleepBanana 服务器**，在远端运行 `sleepbanana serve --pairing-address <host>`，并将输出的配对 URL 粘贴到 **配对码** 中。\n\n## 连接与初始化安装\n\n点击目标主机上的 **连接**。首次连接时桌面端会询问 **要在 <host> 上安装 SleepBanana 吗？**，并在 `~/.sleepbanana-remote` 部署轻量服务端：\n\n- **安装并连接：** 部署服务端并建立连接。\n- **普通 SSH 终端：** 不安装任何组件，仅打开标准 SSH 会话。\n- **取消：** 终止本次操作。\n\n你的确认严格绑定该主机、端口、用户名与跳板机。安装完成前卡片显示 **已允许服务器安装**，点击 **撤销** 可立即撤回授权并中止安装。\n\n## 常驻服务器（合盖后也能用手机工作）\n\n为 SSH 服务器开启 **保持运行**，合上笔记本电脑后远端的 SleepBanana 仍会持续在线。将手机与该服务器配对（或在手机端主机切换器中切到该服务器），即可随时随地操作终端、聊天、文件和审批。详见 [SleepBanana 移动端](#help/mobile-companion)。\n\n## 管理主机\n\n状态栏会显示已连接主机数（如 **0/13 主机**）。在主机卡片上可选择 **断开连接**、**测试连接**、**编辑…** 或 **移除…**（移除绝不会修改 `~/.ssh/config`）。在 **添加项目** 中通过 **主机** 选择器即可指定远端目标。\n\n## 连接失败怎么办\n\n- **无法下载 Node.js：** 选择 **使用 Node.js 镜像…** 或检查两端网络连通性。\n- **主目录以 `noexec` 挂载：** 请联系服务器管理员，允许 `~/.sleepbanana-remote` 具备执行权限。\n- **不支持该主机：** 错误提示会说明具体原因（例如 SSH 端口转发被禁用或操作系统不受支持）。",
+      "media": {
+        "remote-hosts-orchestration": {
+          "alt": "SleepBanana 桌面端跨本地与远程主机协同管理会话视图"
+        }
+      }
+    },
+    "memory-search": {
+      "sourceHash": "e2d128f50ecf",
+      "title": "共享记忆与智能 Token 节省",
+      "badge": "记忆",
+      "summary": "让不同 AI 工具共享持久记忆，用本地语义搜索按含义查找笔记，并自动压缩冗长的命令输出。",
+      "keywords": [
+        "共享记忆",
+        "记忆",
+        "语义搜索",
+        "向量嵌入",
+        "智能 Token 节省",
+        "Headroom",
+        "Token 压缩",
+        "上下文",
+        "钩子"
+      ],
+      "body": "# 共享记忆与智能 Token 节省\n\nSleepBanana 让你的 AI 智能体跨会话记住项目背景，同时保持提示词精炼高效。\n\n## 共享智能体记忆\n\n启用共享记忆后，已连接的 AI 智能体（如 Claude Code、Codex 和 Antigravity）会共同读写 `~/.sleepbanana/memory/` 下的本地共享记忆库，而无需在每个工具里从零开始了解项目。\n\n- 文件完全归你所有：随时可以查阅、编辑或删除任意条目。\n- 智能体会附带出处记录持久决策，绝不把密钥或原始 API Key 写入共享记忆。\n- 可在 **设置 > 智能体与提供方 > 详情** 中为每个提供方单独开关共享记忆与活动钩子。\n\n## 本地语义搜索\n\n当你记不清笔记里的确切用词时，在 `Cmd+Shift+F`（`Ctrl+Shift+F`）中使用 **AI** 搜索，它会借助本机嵌入模型按语义相关性排序结果。建索引与匹配全部在你电脑本地完成，零云端上传。\n\n## 智能 Token 节省（Headroom）\n\n冗长的命令输出（构建日志、测试堆栈、大型目录清单）会迅速耗尽 AI 上下文窗口。**智能 Token 节省** 通过智能体钩子为 **Claude Code**、**Antigravity** 与 **Codex** 自动运行：\n\n- 超过 4 KB 的输出会在进入模型上下文前被智能压缩，同时原封不动保留报错行、文件路径、哈希值和退出码。\n- 差异对比（`git diff`、`gh pr diff`）、直接文件读取以及疑似密钥内容会原样直通，不做压缩。\n- 一旦智能体需要查看每一行原始输出，只需一条命令即可立即取回完整缓存。\n\n可在 **设置 > 智能体与提供方 > 详情** 查看各提供方的覆盖状态。",
+      "media": {
+        "memory-agents-view": {
+          "alt": "SleepBanana 共享智能体记忆管理视图"
+        }
+      }
+    },
+    "council": {
+      "sourceHash": "c6db0ad40538",
+      "title": "多模型评议会",
+      "badge": "评议",
+      "summary": "将方案、代码差异或关键决策同时交给多个独立 AI 模型并排评审，避免单一模型的认知盲区。",
+      "keywords": [
+        "评议会",
+        "Council",
+        "多模型",
+        "评审",
+        "会审",
+        "第二意见",
+        "验证器",
+        "审查",
+        "对比"
+      ],
+      "body": "# 多模型评议会\n\n**评议会（Council）** 允许你将同一个问题、架构方案或代码差异同时发送给多个独立的 AI 模型，分别收集审查意见并综合出更可靠的结论，消除单一模型的盲点。\n\n## 选择评议会成员\n\n1. 打开 **设置 > 智能体与提供方**。\n2. 依次打开你想加入评议会的已启用提供方 **详情**（例如 Claude Code、Codex 与 Gemini/Antigravity），开启 **评议会成员资格**。\n3. 评议会只会调用你本机已安装、已登录且已启用的提供方。\n\n## 发起评议会评审\n\n- 在工作区中打开 **评议会**，可评审已修改文件、对比两套方案，或审议 ADR、PRD 及迁移计划。\n- 每位成员先独立作答，避免彼此的措辞框架产生相互干扰。\n- 查看汇总结论、审阅分歧点与少数派意见，再由你决定采纳哪些建议。\n\n## 费用与隐私\n\n每位启用的成员都会按照对应提供方各自的订阅或 API 计费规则接收你提交的提示词或差异内容。评议会绝不会自动修改你的文件，最终改动完全由你审核并决定。",
+      "media": {
+        "council-menu-view": {
+          "alt": "SleepBanana 桌面端多模型评议会评审配置界面"
+        }
+      }
+    },
+    "sleepbanana-cli": {
+      "sourceHash": "288bd0ad6657",
+      "title": "SleepBanana CLI",
+      "badge": "CLI",
+      "summary": "直接从终端或脚本控制工作区、终端窗格、内置浏览器标签页、2md、Search、我的应用及常驻机器人。",
+      "keywords": [
+        "CLI",
+        "命令行",
+        "SleepBanana CLI",
+        "sleepbanana terminal",
+        "sleepbanana worktree",
+        "sleepbanana browser",
+        "sleepbanana 2md",
+        "sleepbanana search",
+        "sleepbanana app",
+        "sleepbanana bot",
+        "sleepbanana serve",
+        "sleepbanana uninstall"
+      ],
+      "body": "# SleepBanana CLI\n\n`sleepbanana` 命令行工具让你和你的 AI 智能体能够在相同的本地安全边界下，从任意终端或脚本驱动桌面端功能。\n\n## 工作区与终端\n\n- 无需离开 Shell 即可管理项目、Git 工作树与普通文件夹工作区（`sleepbanana worktree`）。\n- 打开、读取、等待或交接由桌面端托管的终端窗格（`sleepbanana terminal`）。\n- 查询终端收件箱未读数，并发送仅入收件箱的通知，避免向活跃 Shell 误注入文本。\n\n## 内置浏览器、2md 与 Search\n\n- 在 SleepBanana 内置浏览器中打开网页、检查控制台报错或截取页面截图（`sleepbanana browser`）。\n- 安装对应商店应用后，即可使用自己的 AI 将网页或本地文件转为 Markdown（`sleepbanana 2md <url-or-path>`），以及发起带引用的网络搜索（`sleepbanana search \"<query>\"`）。详见 [内置浏览器、2md 与 AI 搜索](#help/built-in-browser)。\n\n## 我的应用与机器人\n\n- 使用 `sleepbanana app build`、`sleepbanana app check` 与 `sleepbanana app run` 构建、校验并测试 `~/.sleepbanana/my-apps` 中的本地小应用。\n- 使用 `sleepbanana agent`（或其别名 `sleepbanana bot`）查看并管理常驻机器人。\n\n## 远程服务与干净卸载\n\n- 运行 `sleepbanana serve --pairing-address <host>` 启动可配对的远程 SleepBanana 主机。详见 [远程主机与常驻服务器](#help/remote-hosts)。\n- 卸载桌面端前，运行 `sleepbanana uninstall` 干净断开 SleepBanana 与外部工具的关联。详见 [卸载 SleepBanana](#help/uninstall)。\n\n在任意终端运行 `sleepbanana --help`（或 `sleepbanana <subcommand> --help`），即可查看当前安装版本支持的全部参数。"
+    },
+    "languages": {
+      "sourceHash": "fb3125df52d5",
+      "title": "语言设置",
+      "badge": "语言",
+      "summary": "在九种内置语言之间切换桌面端、浏览器扩展、移动端和帮助指南，或安装社区语言包。",
+      "keywords": [
+        "语言",
+        "多语言",
+        "翻译",
+        "区域设置",
+        "中文",
+        "简体中文",
+        "英语",
+        "德语",
+        "西班牙语",
+        "法语",
+        "日语",
+        "韩语",
+        "葡萄牙语",
+        "波兰语"
+      ],
+      "body": "# 语言设置\n\nSleepBanana 及其离线帮助指南内置九种语言：English、Deutsch、Español、Français、Polski、Português (Brasil)、日本語、한국어 和 中文 (简体)。\n\n## 在浏览器扩展中切换语言\n\n1. 打开 **设置 > 语言**。\n2. 在 **语言与社区语言包** 中点击目标语言，或选择 **自动** 以跟随浏览器设置（无匹配时回退至英语）。\n\n你也可以从工具栏弹窗的 **语言** 菜单快速切换。\n\n## 添加社区语言包\n\n社区志愿者在公开的本地化目录中将 SleepBanana 翻译为更多语言。\n\n1. 在 **设置 > 语言** 中点击 **浏览 GitHub**。\n2. 点击目标语言旁的 **安装**，随后点击 **切换** 立即生效。\n3. 在 **已安装的社区语言包** 下点击 **移除** 可卸载，或点击 **导入 .json** 加载本地语言包文件。\n\n在 Firefox 中，连接 GitHub 前 SleepBanana 会先征求确认。点击 **参与翻译 SleepBanana** 即可贡献翻译。\n\n## 在桌面端切换语言\n\n1. 打开 **设置 > 外观**，在 **语言** 下选择所需语言（或选 **跟随系统** 匹配电脑设置）。\n2. 菜单、帮助指南、智能体与提供方以及系统权限界面会立即切换。\n3. 点击 **浏览社区语言** 可安装社区语言包。\n\n在网页端访问 sleepbanana.com/help/ 时，可使用页面上的语言选择器切换。"
+    },
+    "shortcuts": {
+      "sourceHash": "80ec5b2f6a78",
+      "title": "键盘快捷键",
+      "badge": "快捷键",
+      "summary": "Mac、Windows 和 Linux 下桌面端、聊天界面、结构化终端、DiskPilot 与浏览器扩展的常用键盘快捷键速查。",
+      "keywords": [
+        "快捷键",
+        "热键",
+        "键盘",
+        "按键绑定",
+        "F6",
+        "窗格导航",
+        "提示词暂存",
+        "Cmd",
+        "Ctrl",
+        "Alt",
+        "Option"
+      ],
+      "body": "# 键盘快捷键\n\n## 桌面端快捷键（Mac）\n\n可在 **设置 > 快捷键** 中自定义（保存在 `~/.sleepbanana/keybindings.json`）。在 Windows 和 Linux 上，将 Mac 的 `Cmd` 替换为 `Ctrl`。\n\n| 操作 | Mac |\n| --- | --- |\n| 跳转文件 / 新建工作区 / 切换工作区 | `Cmd+P` / `Cmd+N` / `Cmd+Shift+J` |\n| 选择工作区 1 至 9 / 上一个与下一个 | `Cmd+1..9` / `Cmd+Shift+Up/Down` |\n| 切换左侧 / 右侧边栏 | `Cmd+B` / `Cmd+L` |\n| 资源管理器 / 搜索 / 源代码管理 | `Cmd+Shift+E` / `Cmd+Shift+F` / `Cmd+Shift+G` |\n| 新建终端 / 默认智能体 / 浏览器标签页 | `Cmd+T` / `Cmd+Option+T` / `Cmd+Shift+B` |\n| 新建 / 打开 Markdown 标签页 | `Cmd+Shift+M` / `Cmd+Shift+O` |\n| 关闭 / 重新打开 / 上一个与下一个标签页 | `Cmd+W` / `Cmd+Shift+T` / `Cmd+Shift+[/]` |\n| 选择标签页 1 至 9 | `Ctrl+1` 至 `Ctrl+9` |\n| 向右 / 向下分屏（向左与向上见菜单） | `Cmd+D` / `Cmd+Shift+D` |\n| 下一窗格 / 上一窗格 / 展开窗格 | `Cmd+]` / `Cmd+[` / `Cmd+Shift+Enter` |\n| 清屏 / Rich Input / 下一个待处理智能体 | `Cmd+K` / `Cmd+I` / `Cmd+J` |\n| 语音听写 / 浮动终端 | `Cmd+E` / `Cmd+Option+A` |\n| 保存文件（在聊天输入框中为提示词暂存） | `Cmd+S` |\n| 查找 / 替换 / Markdown 预览 / 审阅批注 | `Cmd+F` / `Cmd+Opt+F` / `Cmd+Shift+V` / `Cmd+Shift+A` |\n| DiskPilot 收集条目移至废纸篓 | `C`（悬停在条目上时） |\n| 放大 / 缩小 / 重置缩放 / 快捷键帮助 | `Cmd+=` / `Cmd+-` / `Cmd+0` / `Cmd+Shift+/` |\n| 安全重置（恢复默认按键并禁用插件） | `Ctrl+Option+Shift+Esc` |\n\n### 终端提示符\n\n标注 *块列表* 的快捷键适用于 zsh 之外的 Shell。\n\n| 操作 | Mac | Windows / Linux |\n| --- | --- | --- |\n| 上一个 / 下一个命令块 | `Cmd+Up` / `Cmd+Down` | `Ctrl+Shift+Up` / `Ctrl+Shift+Down` |\n| 复制选中的命令块 | `Cmd+C` | `Ctrl+Shift+C` |\n| 将最近报错附给 AI | `Cmd+Shift+L` | `Ctrl+Shift+L` |\n| 切换 Shell / AI 模式 | `Cmd+I` | `Alt+I` |\n| 最近命令 / 清屏 | `Up` 或 `Ctrl+R` / `Ctrl+L` | `Up` 或 `Ctrl+R` / `Ctrl+L` |\n| 在命令搜索中直接运行选中项 | `Cmd+Enter` | `Ctrl+Enter` |\n| 筛选块输出（*块列表*） | `Cmd+Opt+F` | `Ctrl+Shift+F` |\n| 切换书签（*块列表*） | `Cmd+Shift+B` | `Ctrl+Shift+B` |\n| 上一个 / 下一个书签（*块列表*） | `Cmd+Opt+Up` / `Cmd+Opt+Down` | `Ctrl+Shift+[` / `Ctrl+Shift+]` |\n\n在 *块列表* 中按 `F6` / `Shift+F6` 移动焦点；`Ctrl+Enter` 采纳拼写纠错；`Tab` 补全；`Right Arrow` 采纳行内幽灵文本；`Shift+Tab` 切换工作流参数。Windows/Linux 按 `Alt` 呼出菜单栏。\n\n## 浏览器扩展快捷键\n\n在 Mac 上，`Cmd` 也可与 `Ctrl` 互用；在文本输入框内 `Option` 与 `F2` 会自动暂停触发。\n\n| 操作 | Mac | Windows / Linux |\n| --- | --- | --- |\n| 命令面板 / 快速切换 / 打开 | `Cmd+K` / `Cmd+P` / `Cmd+O` | `Ctrl+K` / `Ctrl+P` / `Ctrl+O` |\n| 搜索工作区 / Git / 设置 / 保存 | `Cmd+Shift+F` / `G` / `Cmd+,` / `S` | `Ctrl+Shift+F` / `G` / `Ctrl+,` / `S` |\n| 关闭面板 / 帮助 / Operator | `Esc` / `?` / `Option+A` | `Esc` / `?` / `Alt+A` |\n| 文件夹 1 至 9 / 后退与前进 | `Option+1..9` / `Option+Left/Right` | `Alt+1..9` / `Alt+Left/Right` |\n| 关闭 / 上下标签 / 重命名 / 星标 | `Option+W` / `[` / `]` / `F2` / `Option+B` | `Alt+W` / `[` / `]` / `F2` / `Alt+B` |\n| 查找替换 / 分屏 / 版本历史 | `Option+Shift+F` / `Option+\\` / `Option+H` | `Alt+Shift+F` / `Alt+\\` / `Alt+H` |\n| 看板 / 任务 / 图谱 / 幻灯片 / 禅模式 / 全屏 | `Option+K` / `T` / `G` / `P` / `Z` / `F` | `Alt+K` / `T` / `G` / `P` / `Z` / `F` |\n| 放大 / 缩小 / 重置 | `Option+=` / `-` / `0` | `Alt+=` / `-` / `0` |\n\n可在浏览器快捷键设置中自定义：侧边栏（`Opt/Alt+Shift+B`）、主题（`+T`）、宽度（`+C`）、实时重载（`+R`）。幻灯片模式：方向键/`Space` 翻页，`O` 总览，`N` 备注，`F` 全屏。"
+    },
+    "privacy-security": {
+      "sourceHash": "6baa55715cea",
+      "title": "隐私与安全",
+      "badge": "隐私",
+      "summary": "清楚了解哪些数据始终留在本机、哪些数据会在何时发出，以及隐私与支持联系方式。",
+      "keywords": [
+        "隐私",
+        "安全",
+        "数据",
+        "遥测",
+        "使用数据",
+        "统计分析",
+        "本地",
+        "联系",
+        "网络通信"
+      ],
+      "body": "# 隐私与安全\n\n处理本地文件不需要注册 SleepBanana 账号。打开本地文件绝不会将其上传至 SleepBanana 服务器，SleepBanana 也不发送任何使用数据。\n\n有关 Chat、Mail 和 Files 的机制请参阅 [Chat、Mail 与 Files 的数据存放在哪里](#help/peer-data)；有关可选本地安全护盾请参阅 [Madagascar Guard](#help/madagascar-guard)。\n\n## 浏览器扩展\n\n- 零遥测、零追踪、零广告。本地文件的读取、编辑和搜索全部在你的浏览器内完成。\n- 非敏感设置同步至 `~/.sleepbanana/extension/settings.json`，API 密钥绝不会写入该文件。\n- [Local Bridge](#help/local-bridge) 仅通过浏览器原生消息通道通信，不开放任何网络端口。\n- 仅当你主动使用所选服务时数据才会离开本机：**你的 AI 提供方**（Ollama 留在本地；Traylinx AI 遵循 Traylinx 政策）、**Google Drive**（仅限你打开或创建的文件）、**语音输入**，或用于社区语言包的 **GitHub**。\n- 在 Firefox 中，连接任何在线服务前都会先征求许可（可在工具栏菜单的 **Firefox 数据权限** 管理）。完整声明见 sleepbanana.com/extension/privacy.html。\n\n## SleepBanana 桌面端与移动端\n\n- 桌面端将共享数据保存在 `~/.sleepbanana/`，应用数据保存在系统配置目录（Mac 为 `~/Library/Application Support/SleepBanana`）。\n- 零使用数据采集与回传。\n- 崩溃报告默认留在本机，除非你审阅后点击 **发送报告**（**帮助 > 发送崩溃报告...**）。**发送反馈** 仅提交你亲手填写并附加的内容（也可通过 **改用邮件发送** 在“下载”目录生成本地报告）。\n- **设置 > 移动端** 中的 **局域网直接访问** 默认关闭，零监听端口。\n- 桌面端中的 **Google Drive 文件夹** 通过已配对扩展在本地列举，智能体无法访问其中的内容。\n\n桌面端仅在执行明确任务时连接 SleepBanana 服务：\n\n- `downloads.sleepbananas.com`：应用更新检查，以及 `downloads.sleepbananas.com/catalog/agents-v1.json` 已知智能体目录（不发送 Cookie、已装智能体清单或项目数据）\n- `sleepbananas.com`：经过签名的应用商店目录与安装包下载\n- `sleepbanana.com`：更新亮点、发布说明、插件安全清单，以及你主动提交的反馈或崩溃报告\n- `share.sleepbanana.com`：仅在你主动发布可分享制品链接时访问\n- SleepBanana 信箱、引导节点、通话中继及移动端配对/中继服务：仅在使用对应功能时连接\n\n外部服务（Hugging Face 语音模型、GitHub 语言包、用于 [远程主机](#help/remote-hosts) 的 nodejs.org，或你自选的 AI 提供方）仅在你调用相关功能时访问。\n\n## 政策与联系方式\n\n- 隐私政策：sleepbanana.com/privacy/（桌面端 `/desktop/privacy.html`、扩展 `/extension/privacy.html`、移动端 `/mobile/privacy.html`）\n- 服务条款：sleepbanana.com/terms/ | AI 透明度：sleepbanana.com/ai-transparency/ | 开源许可：sleepbanana.com/licenses/\n- 帮助支持：support@sleepbanana.com | 隐私事务：privacy@sleepbanana.com（请勿通过邮件发送私密文件、密钥或密码）。",
+      "media": {
+        "privacy-security-view": {
+          "alt": "SleepBanana 本地优先隐私控制与零遥测界面"
+        }
+      }
+    },
+    "troubleshooting": {
+      "sourceHash": "21be138dd990",
+      "title": "故障排查",
+      "badge": "排障",
+      "summary": "快速解决终端、本地文件、Local Bridge、提供方、智能体、Google Drive、权限、后台任务上限与更新问题。",
+      "keywords": [
+        "故障排查",
+        "问题",
+        "报错",
+        "无法使用",
+        "输入框消失",
+        "经典终端",
+        "Shell 支持",
+        "修复",
+        "支持",
+        "桥接",
+        "Firefox",
+        "更新",
+        "帮助",
+        "Ollama",
+        "403",
+        "工作进程上限",
+        "拒绝准入",
+        "内存压力"
+      ],
+      "body": "# 故障排查\n\n## Chrome 提示“开启本地文件访问权限”\n\n点击 **打开扩展程序设置**（或打开 `chrome://extensions` > **SleepBanana > 详细信息**），开启 **允许访问文件网址**，然后重新打开文件。\n\n## Firefox 无法打开本地文件\n\n在 Firefox 153+ 中，打开 **扩展和主题 > SleepBanana > 权限和数据**，开启 **访问计算机上的本地文件**，再重新打开文件。\n\n## Firefox 只能打开当前标签页的文件\n\n未安装桥接时，Firefox 仅可读取当前标签页。安装 [Local Bridge](#help/local-bridge) 后即可搜索目录、就地保存、重命名并查看 Office/PDF/CSV 文件。\n\n## 保存时提示“使用另存为保存副本”\n\n点击 **另存为...** 保存副本，或安装 [Local Bridge](#help/local-bridge) 实现就地保存（Chrome 中也可点击 **选择文件夹并保存**）。\n\n## Local Bridge 未连接或需要更新\n\n1. 打开 **设置 > Local Bridge** 点击 **重新检测 Local Bridge 连接**（若提示有更新请重跑安装脚本）。\n2. 运行 `node --version` 确认 Node.js 18+，在浏览器重新打开 SleepBanana，重跑安装脚本并重启浏览器。\n\n## 提示“Git 操作需要 Local Bridge”\n\n在 **设置 > Local Bridge** 中安装桥接，并确认电脑已安装 Git。\n\n## 桌面端项目未在扩展中显示\n\n点击 **项目** 旁的 **同步项目与工作区**，检查 **设置 > Local Bridge** 状态并刷新标签页。\n\n## AI 无响应或拒绝密钥\n\n在 **设置 > Operator** 核对提供方、模型与 API 密钥（HTTP 401 代表密钥无效）。确认 Ollama 或 LM Studio 正在运行（Ollama 报“HTTP 403”见 [Operator 与你的 AI](#help/operator-ai)）。CLI 工具请先在终端验证命令可用。\n\n## Firefox 提示“数据未发送”\n\n在 SleepBanana 工具栏菜单打开 **Firefox 数据权限**，允许对应功能后重试。\n\n## Google Drive 未连接\n\n打开 **设置 > Google Drive**，点击 **连接 Google Drive** 刷新过期会话。\n\n## 桌面端更新未完成安装\n\n选择 **SleepBanana > 检查更新…**，点击 **更新** 后再点 **重启即可更新**。若仍失败，前往 sleepbanana.com/desktop/ 下载最新安装包覆盖安装，设置不受影响。\n\n## 应用商店项目无法安装\n\n**等待审计** 表示需待安全审核完成后开放安装；若提示“Client upgrade or state recovery required”，请先更新桌面端。\n\n## 桌面端未检测到已安装的智能体\n\n先在终端确认该 CLI 能正常执行，再到 **设置 > 智能体与提供方** 点击 **重新扫描** 并启用它。\n\n## 提示“Host worker admission denied”或“Detached worker limit reached”\n\n桌面端与扩展共享后台工作进程上限以保障系统流畅。请等待当前任务完成、关闭闲置终端，或在内存压力降低后重试。\n\n## 桌面端需要系统权限\n\n打开 **设置 > 系统权限** 点击 **修复…**（或按 macOS 弹窗提示授权）。\n\n## Intel Mac 上桌面端画面卡死\n\n桌面端已在 Intel Mac 自动启用 OpenGL。请更新至最新版，若问题持续请通过 **帮助 > 发送崩溃报告...** 反馈。\n\n## 桌面端终端只显示普通 Shell 提示符\n\n带标题栏的命令块需要 zsh（或受支持的远程 bash/zsh），其他 Shell 可在 **块列表（Blocks）** 中查看。全屏程序（`vim`、`less`）和密码提示会隐藏输入框。检查 **设置 > 终端** 开关，或点击 **结构化输入框** 退出 **经典提示符**。\n\n## 终端标签页出现红色警告\n\n上一条命令退出码非零。将光标悬停在红色执行块上并点击 **解释并修复**。详见 [智能终端](#help/smart-terminal)。\n\n## 联系支持\n\n发送邮件至 support@sleepbanana.com，附上应用版本、操作系统、浏览器（扩展问题）、复现步骤及报错文本。请用示例文件，切勿发送私密文件、密钥、密码、配对码或原始日志。"
+    },
+    "uninstall": {
+      "sourceHash": "dd4dd84ae3e9",
+      "title": "卸载 SleepBanana",
+      "badge": "卸载",
+      "summary": "安全断开 SleepBanana 连接，并在 Mac、Windows 和 Linux 上按需卸载浏览器扩展、Local Bridge 或桌面端。",
+      "keywords": [
+        "卸载",
+        "移除",
+        "删除",
+        "全部断开",
+        "删除我的数据",
+        "数据文件夹",
+        ".sleepbanana",
+        "重置"
+      ],
+      "body": "# 卸载 SleepBanana\n\n你可以单独移除各个组件。卸载 SleepBanana 绝不会删除你存放在个人文件夹中的项目文档。\n\n## 卸载桌面端前先断开连接\n\n在任意操作系统上移除 SleepBanana 桌面端前，建议先执行以下步骤：\n\n1. 打开 **设置 > AI 与智能体**，选择 **断开 SleepBanana 与其他应用的连接**，然后点击 **全部断开**（或在终端运行 `sleepbanana uninstall`）。\n2. 继续前请核对摘要报告。可选的数据清理（**删除我的数据**）可清除应用状态，同时允许你按需保留共享记忆。\n\n## 卸载 SleepBanana 桌面端（Mac、Windows 与 Linux）\n\n- **macOS：** 退出 SleepBanana，将 **应用程序** 中的 **SleepBanana** 移至废纸篓。可选：同时将 `~/Library/Application Support/SleepBanana` 移至废纸篓。\n- **Windows：** 打开 **设置 > 应用 > 安装的应用**，找到 **SleepBanana** 并点击 **卸载**。\n- **Linux：** 为每个用户执行断开连接步骤，然后使用系统包管理器（`apt`、`dnf`）卸载软件包，或直接删除 AppImage 文件。\n\n## 卸载浏览器扩展\n\n打开 `chrome://extensions`（Chrome、Edge、Brave、Arc、Vivaldi）或 **扩展和主题**（Firefox），找到 **SleepBanana** 并点击 **移除**。此操作会清除浏览器配置文件中保存的扩展设置与密钥。\n\n## 卸载 Local Bridge\n\n在终端运行 `~/.sleepbanana/sleepbanana-bridge --uninstall`（Windows 运行 `\"%USERPROFILE%\\Downloads\\Install-SleepBanana-Bridge.bat\" --uninstall`）。此操作会移除桥接程序和浏览器注册项，同时完整保留 `~/.sleepbanana/` 目录。\n\n## 删除共享数据目录（可选）\n\n`~/.sleepbanana/` 保存了 `workspaces.json`、`sessions/`、`memory/`、已安装的商店应用、快捷键配置及 `extension/settings.json`。请先备份需要保留的内容，退出桌面端并卸载 Local Bridge 后，再将 `~/.sleepbanana` 移至废纸篓。"
+    }
+  }
+}
