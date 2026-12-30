@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "repo": "traylinx/sleepbanana-i18n",
+  "branch": "main",
+  "surface": "help",
+  "catalogHash": "e6b992585f41be68b93e22029cea881dd76fc1cd3f5b722326cd66046b24d2fb",
+  "canonicalDocs": 36,
+  "updatedAt": "2026-12-30",
+  "version": "1.5.96",
+  "locales": [
+    {
+      "code": "en",
+      "name": "English",
+      "nativeName": "English",
+      "dir": "ltr",
+      "bundled": true,
+      "file": "help/en.json",
+      "version": "1.5.96",
+      "author": "SleepBanana Core",
+      "coveragePct": 100,
+      "translatedDocs": 36
+    },
+    {
+      "code": "de",
+      "name": "German",
+      "nativeName": "Deutsch",
+      "dir": "ltr",
+      "bundled": true,
+      "file": "help/de.json",
+      "version": "1.5.96",
+      "author": "SleepBanana Core",
+      "coveragePct": 100,
+      "translatedDocs": 36
+    },
+    {
+      "code": "es",
+      "name": "Spanish",
+      "nativeName": "Español",
+      "dir": "ltr",
+      "bundled": true,
+      "file": "help/es.json",
+      "version": "1.5.96",
+      "author": "SleepBanana Core",
+      "coveragePct": 100,
+      "translatedDocs": 36
+    },
+    {
+      "code": "fr",
+      "name": "French",
+      "nativeName": "Français",
+      "dir": "ltr",
+      "bundled": true,
+      "file": "help/fr.json",
+      "version": "1.5.96",
+      "author": "SleepBanana Core",
+      "coveragePct": 100,
+      "translatedDocs": 36
+    },
+    {
+      "code": "ja",
+      "name": "Japanese",
+      "nativeName": "日本語",
+      "dir": "ltr",
+      "bundled": true,
+      "file": "help/ja.json",
+      "version": "1.5.96",
+      "author": "SleepBanana Core",
+      "coveragePct": 100,
+      "translatedDocs": 36
+    },
+    {
+      "code": "ko",
+      "name": "Korean",
+      "nativeName": "한국어",
+      "dir": "ltr",
+      "bundled": true,
+      "file": "help/ko.json",
+      "version": "1.5.96",
+      "author": "SleepBanana Core",
+      "coveragePct": 100,
+      "translatedDocs": 36
+    },
+    {
+      "code": "pl",
+      "name": "Polish",
+      "nativeName": "Polski",
+      "dir": "ltr",
+      "bundled": true,
+      "file": "help/pl.json",
+      "version": "1.5.96",
+      "author": "SleepBanana Core",
+      "coveragePct": 100,
+      "translatedDocs": 36
+    },
+    {
+      "code": "pt",
+      "name": "Portuguese (Brazil)",
+      "nativeName": "Português (Brasil)",
+      "dir": "ltr",
+      "bundled": true,
+      "file": "help/pt.json",
+      "version": "1.5.96",
+      "author": "SleepBanana Core",
+      "coveragePct": 100,
+      "translatedDocs": 36
+    },
+    {
+      "code": "zh",
+      "name": "Chinese (Simplified)",
+      "nativeName": "中文 (简体)",
+      "dir": "ltr",
+      "bundled": true,
+      "file": "help/zh.json",
+      "version": "1.5.96",
+      "author": "SleepBanana Core",
+      "coveragePct": 100,
+      "translatedDocs": 36
+    }
+  ]
+}
