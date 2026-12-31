@@ -24843,7 +24843,7 @@
       "importApplyFailed": "Import nie powiódł się.",
       "importConfirmBtn": "Potwierdź import (wstrzymany)",
       "importDirPlaceholder": "Ścieżka folderu",
-      "importHeading": "Importuj z Orca, OpenClaw, Hermes lub tekstu",
+      "importHeading": "Importuj z OpenClaw, Hermes, folderu lub tekstu",
       "importPastePlaceholder": "Wklej SOUL.md lub instrukcje (czyszczone przed importem)...",
       "importPreviewBtn": "Podgląd importu",
       "importPreviewReady": "Podgląd gotowy (instalacja wstrzymana)",

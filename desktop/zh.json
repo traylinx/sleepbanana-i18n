@@ -24778,7 +24778,7 @@
       "importApplyFailed": "导入失败。",
       "importConfirmBtn": "确认导入（暂停状态）",
       "importDirPlaceholder": "文件夹路径",
-      "importHeading": "从 Orca、OpenClaw、Hermes 或文本导入",
+      "importHeading": "从 OpenClaw、Hermes、文件夹或文本导入",
       "importPastePlaceholder": "粘贴代理 SOUL.md 或指令（导入前自动脱敏）...",
       "importPreviewBtn": "预览导入",
       "importPreviewReady": "预览就绪（将以暂停状态安装）",

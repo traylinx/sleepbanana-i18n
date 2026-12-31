@@ -24778,7 +24778,7 @@
       "importApplyFailed": "가져오기에 실패했습니다.",
       "importConfirmBtn": "가져오기 확인 (일시 중지)",
       "importDirPlaceholder": "폴더 경로",
-      "importHeading": "Orca, OpenClaw, Hermes 또는 텍스트에서 가져오기",
+      "importHeading": "OpenClaw, Hermes, 폴더 또는 텍스트에서 가져오기",
       "importPastePlaceholder": "SOUL.md 또는 지침 붙여넣기 (민감 정보 자동 제거)...",
       "importPreviewBtn": "가져오기 미리보기",
       "importPreviewReady": "미리보기 준비 완료 (일시 중지 상태로 설치)",

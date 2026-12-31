@@ -24778,7 +24778,7 @@
       "importApplyFailed": "Import fehlgeschlagen.",
       "importConfirmBtn": "Import bestätigen (pausiert)",
       "importDirPlaceholder": "Ordnerpfad",
-      "importHeading": "Import aus Orca, OpenClaw, Hermes oder Text",
+      "importHeading": "Import aus OpenClaw, Hermes, einem Ordner oder Text",
       "importPastePlaceholder": "SOUL.md oder Anweisungen einfügen (vor Import bereinigt)...",
       "importPreviewBtn": "Import-Vorschau",
       "importPreviewReady": "Vorschau bereit (wird pausiert installiert)",
