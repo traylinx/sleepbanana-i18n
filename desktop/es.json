@@ -24779,7 +24779,7 @@
       "importApplyFailed": "Error al importar.",
       "importConfirmBtn": "Confirmar importación (pausado)",
       "importDirPlaceholder": "Ruta de carpeta",
-      "importHeading": "Importar desde Orca, OpenClaw, Hermes o texto",
+      "importHeading": "Importar desde OpenClaw, Hermes, una carpeta o texto",
       "importPastePlaceholder": "Pega SOUL.md o instrucciones (se depura antes de importar)...",
       "importPreviewBtn": "Previsualizar importación",
       "importPreviewReady": "Vista previa lista (se instala en pausa)",

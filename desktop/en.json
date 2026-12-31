@@ -24697,7 +24697,7 @@
       "importApplyFailed": "Import failed.",
       "importConfirmBtn": "Confirm Import (Paused)",
       "importDirPlaceholder": "Folder path",
-      "importHeading": "Import from Orca, OpenClaw, Hermes, or Text",
+      "importHeading": "Import from OpenClaw, Hermes, a folder or text",
       "importPastePlaceholder": "Paste agent SOUL.md or instructions (scrubbed before import)...",
       "importPreviewBtn": "Preview Import",
       "importPreviewReady": "Preview ready (installs paused)",

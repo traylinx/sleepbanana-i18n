@@ -24778,7 +24778,7 @@
       "importApplyFailed": "インポートに失敗しました。",
       "importConfirmBtn": "インポート確定（一時停止）",
       "importDirPlaceholder": "フォルダパス",
-      "importHeading": "Orca、OpenClaw、Hermes、またはテキストからインポート",
+      "importHeading": "OpenClaw、Hermes、フォルダー、またはテキストからインポート",
       "importPastePlaceholder": "SOUL.md や指示を貼り付け（機密情報を除去します）...",
       "importPreviewBtn": "インポートをプレビュー",
       "importPreviewReady": "プレビュー準備完了（一時停止で導入）",
