@@ -1,5 +1,7 @@
 # SleepBanana Global Translations (`sleepbanana-i18n`)
 
+[SleepBanana](https://sleepbanana.com) is free and needs no account.
+
 Shared internationalization (i18n) repository for both **SleepBanana Browser Extension** (`locales/`) and **SleepBanana Desktop** (`desktop/`).
 
 Every language in this repository can be installed live with one click — no store review or app rebuild required:
